@@ -52,3 +52,8 @@ redirect_urls = [
 url = "https://bundlestack.jitechnologysolutions.com/app-proxy"
 subpath = "bundlestack"
 prefix = "apps"
+
+# Storefront JS loads from the theme extension CDN and fetches
+# /apps/bundlestack and /cart on the shop domain. Those hosts are not declared.
+[network_access]
+allowed_sources = []

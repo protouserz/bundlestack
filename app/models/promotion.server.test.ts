@@ -3,7 +3,7 @@ import {
   defaultConfigForType,
   summarizePromotionConfig,
 } from "./promotion.types";
-import { parsePromotionForm } from "./promotion.server";
+import { mixPiecesFromNodes, parsePromotionForm } from "./promotion.server";
 
 describe("defaultConfigForType", () => {
   it("returns sensible BOGO defaults", () => {
@@ -23,6 +23,40 @@ describe("summarizePromotionConfig", () => {
     expect(
       summarizePromotionConfig("mix_match", defaultConfigForType("mix_match")),
     ).toBe("Any 3+ · 15% off");
+  });
+});
+
+describe("mixPiecesFromNodes", () => {
+  it("keeps numeric variant ids and drops products without variants", () => {
+    expect(
+      mixPiecesFromNodes([
+        {
+          id: "gid://shopify/Product/1",
+          title: "Brush",
+          featuredMedia: { image: { url: "https://cdn.example/brush.jpg" } },
+          variants: {
+            nodes: [
+              {
+                id: "gid://shopify/ProductVariant/11",
+                title: "Pink",
+                price: "22.99",
+                availableForSale: true,
+              },
+            ],
+          },
+        },
+        { id: "gid://shopify/Product/2", title: "Empty", variants: { nodes: [] } },
+      ]),
+    ).toEqual([
+      {
+        id: "gid://shopify/Product/1",
+        title: "Brush",
+        imageUrl: "https://cdn.example/brush.jpg",
+        variants: [
+          { id: "11", title: "Pink", price: "22.99", available: true },
+        ],
+      },
+    ]);
   });
 });
 

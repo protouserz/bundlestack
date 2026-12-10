@@ -15,14 +15,14 @@ describe("planAllowsAovFeatures", () => {
 });
 
 describe("planIncludesPromotionType", () => {
-  it("keeps upsell and cross-sell (FBT) on Free", () => {
+  it("keeps upsells and mix & match on Free", () => {
     expect(planIncludesPromotionType("free", "fbt")).toBe(true);
+    expect(planIncludesPromotionType("free", "mix_match")).toBe(true);
   });
 
   it("gates other promotion types behind Pro", () => {
     expect(planIncludesPromotionType("free", "bogo")).toBe(false);
     expect(planIncludesPromotionType("free", "free_gift")).toBe(false);
-    expect(planIncludesPromotionType("free", "mix_match")).toBe(false);
     expect(planIncludesPromotionType("free", "bundle_builder")).toBe(false);
     expect(planIncludesPromotionType("pro", "bogo")).toBe(true);
     expect(planIncludesPromotionType("starter", "bundle_builder")).toBe(true);

@@ -75,6 +75,20 @@ export async function listPromotions(shop: string, type?: PromotionType) {
   return rows.map(serializePromotion);
 }
 
+export type MixPieceVariant = {
+  id: string;
+  title: string;
+  price: string;
+  available: boolean;
+};
+
+export type MixPiece = {
+  id: string;
+  title: string;
+  imageUrl?: string;
+  variants: MixPieceVariant[];
+};
+
 export type StorefrontPromotion = {
   id: string;
   title: string;
@@ -85,6 +99,7 @@ export type StorefrontPromotion = {
   giftProductIds?: string[];
   recommendedProductIds?: string[];
   steps?: BundleBuilderConfig["steps"];
+  pieces?: MixPiece[];
 };
 
 function promotionAppliesToProduct(
@@ -337,4 +352,121 @@ export function parsePromotionForm(
     productIds,
     collectionIds: parseIdList(collectionIdsRaw),
   };
+}
+
+type MixProductNode = {
+  id?: string | null;
+  title?: string | null;
+  featuredMedia?: {
+    image?: { url?: string | null } | null;
+  } | null;
+  variants?: {
+    nodes?: Array<{
+      id?: string | null;
+      title?: string | null;
+      price?: string | null;
+      availableForSale?: boolean | null;
+    } | null> | null;
+  } | null;
+};
+
+function variantNumericId(gid: string) {
+  const match = /(\d+)$/.exec(gid);
+  return match?.[1] ?? "";
+}
+
+/** Map Admin product nodes into piece-picker options. */
+export function mixPiecesFromNodes(nodes: Array<MixProductNode | null>): MixPiece[] {
+  const pieces: MixPiece[] = [];
+  for (const node of nodes) {
+    if (!node?.id || !node.title) continue;
+    const variants = (node.variants?.nodes ?? [])
+      .map((variant) => {
+        const id = variantNumericId(variant?.id ?? "");
+        if (!id) return null;
+        return {
+          id,
+          title: variant?.title?.trim() || "Default",
+          price: String(variant?.price ?? ""),
+          available: variant?.availableForSale !== false,
+        };
+      })
+      .filter((variant): variant is MixPieceVariant => Boolean(variant));
+    if (variants.length === 0) continue;
+    pieces.push({
+      id: node.id,
+      title: node.title,
+      ...(node.featuredMedia?.image?.url
+        ? { imageUrl: node.featuredMedia.image.url }
+        : {}),
+      variants,
+    });
+  }
+  return pieces;
+}
+
+type AdminGraphql = {
+  graphql: (
+    query: string,
+    options?: { variables?: Record<string, unknown> },
+  ) => Promise<Response>;
+};
+
+/** Attach product and variant choices for active mix & match promotions. */
+export async function attachMixMatchPieces(
+  admin: AdminGraphql,
+  promotions: StorefrontPromotion[],
+): Promise<StorefrontPromotion[]> {
+  const ids: string[] = [];
+  for (const promotion of promotions) {
+    if (promotion.promotionType !== "mix_match") continue;
+    for (const id of promotion.productIds) {
+      if (ids.length >= 12) break;
+      if (id && !ids.includes(id)) ids.push(id);
+    }
+  }
+  if (ids.length === 0) return promotions;
+
+  try {
+    const response = await admin.graphql(
+      `#graphql
+        query mixMatchPieces($ids: [ID!]!) {
+          nodes(ids: $ids) {
+            ... on Product {
+              id
+              title
+              featuredMedia {
+                ... on MediaImage {
+                  image { url }
+                }
+              }
+              variants(first: 15) {
+                nodes {
+                  id
+                  title
+                  price
+                  availableForSale
+                }
+              }
+            }
+          }
+        }`,
+      { variables: { ids } },
+    );
+    const json = (await response.json()) as {
+      data?: { nodes?: Array<MixProductNode | null> };
+    };
+    const byId = new Map(
+      mixPiecesFromNodes(json.data?.nodes ?? []).map((piece) => [piece.id, piece]),
+    );
+    return promotions.map((promotion) => {
+      if (promotion.promotionType !== "mix_match") return promotion;
+      const pieces = promotion.productIds
+        .map((id) => byId.get(id))
+        .filter((piece): piece is MixPiece => Boolean(piece));
+      return pieces.length > 0 ? { ...promotion, pieces } : promotion;
+    });
+  } catch {
+    return promotions;
+  }
 }

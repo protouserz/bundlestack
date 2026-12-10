@@ -5,7 +5,10 @@ import {
   getActiveOffersForProduct,
   getShopBillingPlan,
 } from "../models/bundle.server";
-import { getActivePromotionsForProduct } from "../models/promotion.server";
+import {
+  attachMixMatchPieces,
+  getActivePromotionsForProduct,
+} from "../models/promotion.server";
 import { planIncludesPromotionType } from "../models/promotion-access.server";
 
 type AdminClient = {
@@ -91,9 +94,15 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
     getActiveOffersForProduct(shop, productId),
     getShopBillingPlan(shop).then(async (shopPlan) => {
       const active = await getActivePromotionsForProduct(shop, productId);
-      return active.filter((promotion) =>
+      const allowed = active.filter((promotion) =>
         planIncludesPromotionType(shopPlan, promotion.promotionType),
       );
+      const needsPieces = allowed.some(
+        (promotion) => promotion.promotionType === "mix_match",
+      );
+      if (!needsPieces) return allowed;
+      const admin = await resolveAdmin(shop, proxyAdmin);
+      return admin ? attachMixMatchPieces(admin, allowed) : allowed;
     }),
   ]);
 

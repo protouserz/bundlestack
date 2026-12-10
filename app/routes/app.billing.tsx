@@ -506,10 +506,10 @@ export default function BillingPage() {
         <s-section heading="Pricing plans">
           <s-stack direction="block" gap="large">
             <s-paragraph>
-              Free includes quantity breaks, BOGO, and product-page upsells.
-              The Pro plan unlocks gifts, mix & match, builders, coupons, and
-              email help — approve the $2/month charge in Shopify. You can
-              return to Free anytime without reinstalling.
+              Free includes quantity breaks, BOGO, mix & match, and
+              product-page upsells. The Pro plan unlocks gifts, builders,
+              coupons, and email help — approve the $2/month charge in
+              Shopify. You can return to Free anytime without reinstalling.
             </s-paragraph>
 
             <div className={styles.gridCards}>
@@ -531,14 +531,13 @@ export default function BillingPage() {
                 <s-unordered-list>
                   <s-list-item>
                     Free includes unlimited quantity-break and simple BOGO
-                    offers, product-page upsells, the theme widget and photo
-                    tags, and automatic Shopify discounts
+                    offers, mix & match, product-page upsells, the theme
+                    widget and photo tags, and automatic Shopify discounts
                   </s-list-item>
                   <s-list-item>
-                    Pro is $2/month and adds extra BOGO types, free gifts, mix
-                    & match, bundle builders, coupons, and email customer
-                    support — approve the charge in Shopify (not billed
-                    automatically)
+                    Pro is $2/month and adds extra BOGO types, free gifts,
+                    bundle builders, coupons, and email customer support —
+                    approve the charge in Shopify (not billed automatically)
                   </s-list-item>
                   <s-list-item>
                     Return to Free anytime from this page

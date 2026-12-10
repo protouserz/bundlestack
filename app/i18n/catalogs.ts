@@ -48,7 +48,7 @@ const es: Catalog = {
   "dashboard.promotionsPaid":
     "Regalos, mix and match, armadores de packs, comprados juntos y códigos de descuento en el pago.",
   "dashboard.promotionsFree":
-    "Comprados juntos (upsell y cross-sell) está incluido. Regalos, mix and match, armadores y cupones se desbloquean en Pro.",
+    "Mezcla y combina y comprados juntos están incluidos. Los compradores eligen cada pieza en la página de producto. Regalos, armadores y cupones se desbloquean en Pro.",
   "dashboard.refreshStats": "Actualizar canjes",
   "dashboard.planLine": "Plan actual: ",
   "dashboard.perMonth": " · ${price}/mes",

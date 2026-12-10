@@ -118,6 +118,12 @@
       clear: "Clear selection",
       preview: "Preview the live store.",
       viewOffers: "View volume discount offers",
+      mixMatch: "Mix & match",
+      mixHint: "Mix and match any {count} items. Choose a product for each piece.",
+      piece: "Piece {n}",
+      addMix: "Add mix to cart",
+      mixEmpty: "Choose an available product for each piece.",
+      mixError: "Could not add this mix. Try again.",
     };
     var s = (global.__bsI18n && global.__bsI18n[key]) || fallback[key] || "";
     if (vars) {

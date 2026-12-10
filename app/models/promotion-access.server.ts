@@ -11,10 +11,10 @@ type BillingCheck = {
   }>;
 };
 
-/** Product-page upsell / cross-sell stays on Free. */
-export const FREE_PROMOTION_TYPES: readonly PromotionType[] = ["fbt"];
+/** Product-page upsells and mix & match stay on Free. */
+export const FREE_PROMOTION_TYPES: readonly PromotionType[] = ["fbt", "mix_match"];
 
-/** FBT is free; other AOV promotion types require Pro. */
+/** FBT and mix & match are free; other AOV promotion types require Pro. */
 export function planIncludesPromotionType(
   plan: BillingPlan,
   type: PromotionType,

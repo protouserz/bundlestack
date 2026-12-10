@@ -35,7 +35,7 @@ const FEATURES = [
   {
     icon: "🛒",
     title: "Product-page upsells",
-    text: "Frequently bought together stays on Free. Pro unlocks extra BOGO types, gifts, mix & match, builders, and coupons.",
+    text: "Mix and match and frequently bought together stay on Free. Shoppers pick each piece on the product page. Pro unlocks extra BOGO types, gifts, builders, and coupons.",
   },
 ];
 
@@ -80,7 +80,13 @@ const COMPARE_ROWS = [
     suites: "Usually a flagship feature",
   },
   {
-    label: "Gifts, mix & match, builders, coupons",
+    label: "Mix & match",
+    us: "Included on Free, with a product-page piece picker",
+    specialists: "Usually on a paid plan",
+    suites: "Usually included",
+  },
+  {
+    label: "Gifts, builders, coupons",
     us: "Pro",
     specialists: "Varies by app",
     suites: "Usually included",
@@ -112,8 +118,8 @@ const COMPARE_ROWS = [
 ];
 
 const PROS = [
-  "No revenue cap on Free for quantity breaks, simple BOGO, and product-page upsells.",
-  "Pro is $2/month for extra BOGO types, gifts, mix & match, builders, coupons, and email support.",
+  "No revenue cap on Free for quantity breaks, simple BOGO, mix & match, and product-page upsells.",
+  "Pro is $2/month for extra BOGO types, gifts, builders, coupons, and email support.",
   "Discounts apply at checkout through a Shopify Function, not a code shoppers have to enter.",
   "Uninstall removes the discounts BundleStack created.",
   "Admin stays small: pick products, set tiers, go live.",
@@ -122,7 +128,7 @@ const PROS = [
 const CONS = [
   "Fewer public reviews and installs than Bundler, Kaching, Bold, or Rebuy, so social proof is weaker.",
   "The theme embed still needs a Save in the theme editor before the widget shows on the live store.",
-  "Extra BOGO types, mix & match, free gifts, bundle builders, and coupons are Pro-only.",
+  "Extra BOGO types, free gifts, bundle builders, and coupons are Pro-only.",
   "Not a merchandising platform — no email flows, A/B tests, or cart-drawer ecosystem.",
   "Free-gift discounts only apply when the gift is already in the cart.",
 ];
@@ -154,7 +160,7 @@ export default function App() {
           </h1>
 
           <p className={styles.text}>
-            Quantity breaks, simple BOGO, and product-page upsells on Free —
+            Quantity breaks, simple BOGO, mix and match, and product-page upsells on Free —
             Buy 2 save 10%, Buy 3 save 15% — with a product-page widget, photo
             tags, and automatic Shopify discount sync. Pro is $2/month.
           </p>

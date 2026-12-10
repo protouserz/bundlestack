@@ -12,6 +12,12 @@
     "clear": "Clear selection",
     "preview": "Preview the live store.",
     "view_offers": "View volume discount offers",
+    "mix_match": "Mix & match",
+    "mix_hint": "Mix and match any {count} items. Choose a product for each piece.",
+    "piece": "Piece {n}",
+    "add_mix": "Add mix to cart",
+    "mix_empty": "Choose an available product for each piece.",
+    "mix_error": "Could not add this mix. Try again.",
     "widget": {
       "heading": "Buy more, save more",
       "loading": "Loading offers...",

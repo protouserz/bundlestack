@@ -224,3 +224,91 @@
   font-size: 0.875rem;
   color: var(--bs-text-muted);
 }
+
+.bundlestack-widget__mix-badge {
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  background: #166534;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.bundlestack-widget__mix {
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--bs-emerald-border);
+  border-radius: 10px;
+  background: var(--bs-surface);
+}
+
+.bundlestack-widget__mix-title {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.bundlestack-widget__mix-hint,
+.bundlestack-widget__mix-status {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  color: var(--bs-text-muted);
+}
+
+.bundlestack-widget__mix-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.bundlestack-widget__mix-piece {
+  display: grid;
+  grid-template-columns: 3rem 1fr auto;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.625rem;
+  border: 1px solid var(--bs-border);
+  border-radius: 8px;
+}
+
+.bundlestack-widget__mix-piece img {
+  width: 3rem;
+  height: 3rem;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #f3f3f3;
+}
+
+.bundlestack-widget__mix-piece-label {
+  margin: 0 0 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--bs-text-muted);
+}
+
+.bundlestack-widget__mix-piece select {
+  display: block;
+  width: 100%;
+  margin-top: 0.25rem;
+  font: inherit;
+}
+
+.bundlestack-widget__mix-price {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.bundlestack-widget__mix-add {
+  margin-top: 0.75rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--bs-emerald);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}

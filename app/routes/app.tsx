@@ -48,7 +48,7 @@ export default function App() {
   const { apiKey, privacyUrl, locale } = useLoaderData<typeof loader>();
 
   return (
-    <AppProvider embedded apiKey={apiKey}>
+    <AppProvider apiKey={apiKey}>
       <I18nProvider locale={locale}>
         <AppChrome privacyUrl={privacyUrl} />
       </I18nProvider>

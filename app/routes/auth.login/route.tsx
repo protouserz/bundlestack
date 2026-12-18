@@ -1,9 +1,9 @@
-import { AppProvider } from "@shopify/shopify-app-react-router/react";
 import { SButton, SPage } from "../../components/polaris";
 
 export default function Auth() {
   return (
-    <AppProvider embedded={false}>
+    <>
+      <script src="https://cdn.shopify.com/shopifycloud/polaris-2.js" />
       <SPage>
         <s-section heading="Open BundleStack from Shopify">
           <s-stack direction="block" gap="base">
@@ -16,6 +16,6 @@ export default function Auth() {
           </s-stack>
         </s-section>
       </SPage>
-    </AppProvider>
+    </>
   );
 }

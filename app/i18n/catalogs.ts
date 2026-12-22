@@ -112,6 +112,12 @@ const es: Catalog = {
   "offers.emptyHeading": "Aún no hay ofertas",
   "offers.emptyBody":
     "Crea una oferta por cantidad — p. ej. «Compra 2, ahorra 10%» — o un 2x1, y asígnala a productos.",
+  "offers.buyQty": "Compra {qty}+",
+  "offers.redemptionsCount": "{count} canjes",
+  "offers.synced": "Sincronizado con Shopify",
+  "offers.notSynced": "Aún no sincronizado",
+  "offers.deleteConfirm":
+    '¿Eliminar "{title}"? Se quitarán los descuentos sincronizados de Shopify.',
   "offers.edit": "Editar oferta",
   "offers.editTitle": "Editar oferta",
   "offers.createTitle": "Crear oferta",

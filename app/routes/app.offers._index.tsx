@@ -6,7 +6,6 @@ import type {
 import { redirect, useLoaderData, useSubmit } from "react-router";
 import { boundary } from "@shopify/shopify-app-react-router/server";
 import { authenticate } from "../shopify.server";
-import { EmptyState } from "../components/EmptyState";
 import { OfferCard } from "../components/OfferCard";
 import {
   deleteAllOffers,
@@ -17,6 +16,7 @@ import {
 import { deleteShopifyDiscounts } from "../models/discount.server";
 import { SButton, SPage } from "../components/polaris";
 import { useI18n } from "../i18n/I18nProvider";
+import styles from "../components/promotions/promotions.module.css";
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {
   const { session } = await authenticate.admin(request);
@@ -54,7 +54,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
 export default function OffersIndex() {
   const { offers } = useLoaderData<typeof loader>();
   const submit = useSubmit();
-  const { t, plural } = useI18n();
+  const { t } = useI18n();
 
   const handleDeleteAll = () => {
     submit({ intent: "delete-all" }, { method: "post" });
@@ -66,47 +66,44 @@ export default function OffersIndex() {
         {t("offers.create")}
       </SButton>
 
-      <s-stack direction="block" gap="large">
-        <s-box padding="large" borderWidth="base" borderRadius="base" background="subdued">
-          <s-stack direction="inline" gap="base">
-            <s-text tone="neutral">
-              {t("offers.intro")}
-            </s-text>
-            {offers.length > 0 && (
-              <SButton
-                variant="secondary"
-                tone="critical"
-                command="--show"
-                commandFor="delete-all-offers-modal"
-              >
-                {t("common.deleteAll")}
-              </SButton>
-            )}
-          </s-stack>
-        </s-box>
+      <div className={styles.page}>
+        <div className={styles.intro}>
+          <p className={styles.introCopy}>{t("offers.intro")}</p>
+          {offers.length > 0 ? (
+            <SButton
+              variant="tertiary"
+              tone="critical"
+              command="--show"
+              commandFor="delete-all-offers-modal"
+            >
+              {t("common.deleteAll")}
+            </SButton>
+          ) : (
+            <span className={styles.introCount}>{t("offers.emptyHeading")}</span>
+          )}
+        </div>
 
         {offers.length === 0 ? (
-          <EmptyState
-            heading={t("offers.emptyHeading")}
-            description={t("offers.emptyBody")}
-            actionLabel={t("offers.create")}
-            actionHref="/app/offers/new"
-          />
+          <div className={styles.empty}>
+            <p className={styles.emptyTitle}>{t("offers.emptyHeading")}</p>
+            <p className={styles.emptyBody}>{t("offers.emptyBody")}</p>
+            <SButton variant="primary" href="/app/offers/new">
+              {t("offers.create")}
+            </SButton>
+          </div>
         ) : (
-          <s-section heading={plural("offers.count", offers.length)}>
-            <s-stack direction="block" gap="base">
-              {offers.map((offer) => (
-                <OfferCard
-                  key={offer.id}
-                  offer={offer}
-                  showTiers
-                  showDelete
-                />
-              ))}
-            </s-stack>
-          </s-section>
+          <div className={styles.list}>
+            {offers.map((offer) => (
+              <OfferCard
+                key={offer.id}
+                offer={offer}
+                showTiers
+                showDelete
+              />
+            ))}
+          </div>
         )}
-      </s-stack>
+      </div>
 
       {offers.length > 0 && (
         <s-modal

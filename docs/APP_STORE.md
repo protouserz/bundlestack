@@ -105,7 +105,7 @@ Both compliance topics route to `/webhooks/compliance`.
 
 Go to **Partners → Apps → BundleStack → Distribution → Shopify App Store listing**.
 
-Use copy from [`docs/app-store-listing.md`](./app-store-listing.md).
+Use copy from [`docs/app-store-listing.md`](./app-store-listing.md). Other languages: [`docs/app-store-listing-i18n.md`](./app-store-listing-i18n.md).
 
 Required fields:
 

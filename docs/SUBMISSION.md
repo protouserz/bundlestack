@@ -2,9 +2,9 @@
 
 Use this document when filling out the Shopify Partners listing and App Store review form.
 
-**Production URL:** https://bundlestack-pfee.onrender.com  
-**Privacy policy:** https://bundlestack-pfee.onrender.com/privacy  
-**Support page:** https://bundlestack-pfee.onrender.com/support  
+**Production URL:** https://bundlestack.jitechnologysolutions.com  
+**Privacy policy:** https://bundlestack.jitechnologysolutions.com/privacy  
+**Support page:** https://bundlestack.jitechnologysolutions.com/support  
 **Dev test store:** bundlestack-dev.myshopify.com  
 **GitHub:** https://github.com/protouserz/bundlestack
 
@@ -52,9 +52,9 @@ These are **not** instant code scans. Shopify collects **telemetry** when a merc
 
 **Do this (in order):**
 
-1. **Confirm production is up** — open https://bundlestack-pfee.onrender.com/health; you should see `{"ok":true,"service":"bundlestack"}` immediately (Render Starter stays warm).
+1. **Confirm production is up** — open https://bundlestack.jitechnologysolutions.com/health; you should see `{"ok":true,"service":"bundlestack","database":"ok"}`.
 2. **Open the app in admin** — https://admin.shopify.com/store/bundlestack-dev/apps/bundlestack — then **reload** if you previously saw a blank or error page.
-3. **Use a normal browser window** with ad blockers and script blockers **disabled** for `*.myshopify.com` and `bundlestack-pfee.onrender.com`.
+3. **Use a normal browser window** with ad blockers and script blockers **disabled** for `*.myshopify.com` and `bundlestack.jitechnologysolutions.com`.
 4. **Click through the app** for 2–3 minutes: Dashboard → Offers → open an offer → Billing. Each navigation should hit your backend.
 5. **Verify session tokens** — DevTools → Network → **clear the filter** (embedded apps do **not** call `onrender.com` in the browser — Shopify proxies everything through `admin.shopify.com`). Filter by `apps/bundlestack` or `bundlestack`, click **Offers**, and open the `.data` or document request. Check **Request URL** for `id_token=eyJ...` on first load, or **Request Headers** for `Authorization: Bearer eyJ...` on navigations.
 6. **Verify App Bridge** — Network should show `app-bridge.js` from `cdn.shopify.com/shopifycloud/`.
@@ -147,13 +147,15 @@ Ship with `npm run deploy`, create an active offer, then wait for Partner’s da
 | Handle | bundlestack |
 | Primary language | English |
 | Category | Discounts / Sales / Store management |
-| App URL | https://bundlestack-pfee.onrender.com |
-| Privacy policy URL | https://bundlestack-pfee.onrender.com/privacy |
-| Support URL | https://bundlestack-pfee.onrender.com/support |
+| App URL | https://bundlestack.jitechnologysolutions.com |
+| Privacy policy URL | https://bundlestack.jitechnologysolutions.com/privacy |
+| Support URL | https://bundlestack.jitechnologysolutions.com/support |
 | Pricing model | Free to install + recurring paid plans |
 | Protected customer data | **No** — app does not access or store customer PII |
 
 Copy for tagline, description, keywords: [`app-store-listing.md`](./app-store-listing.md)
+
+Other languages (paste per language tab): [`app-store-listing-i18n.md`](./app-store-listing-i18n.md)
 
 ### Pricing plans (App Store form)
 
@@ -161,8 +163,8 @@ Paste feature bullets from [`app-store-listing.md`](./app-store-listing.md) into
 
 | Plan | Price | Notes |
 |------|-------|-------|
-| Free | $0/mo | Full product (offers, widget, BOGO, sync) |
-| Support | $2/mo | Email customer support |
+| Free | $0/mo | Quantity breaks, mix and match, upsells, coupons, widget |
+| Pro | $2/mo | Extra BOGO types, gifts, builders, and email support |
 
 Merchants choose a paid plan on the in-app Billing page and approve the charge in Shopify. Plans do not upgrade automatically.
 
@@ -190,8 +192,8 @@ Uninstall: Discounts, offer data, and shop records are removed automatically. Th
 
 Protected customer data: Not used. App stores shop session, offer config, and discount redemption counts only — no customer names, emails, or order line items.
 
-Privacy: https://bundlestack-pfee.onrender.com/privacy
-Support: https://bundlestack-pfee.onrender.com/support
+Privacy: https://bundlestack.jitechnologysolutions.com/privacy
+Support: https://bundlestack.jitechnologysolutions.com/support
 ```
 
 ---

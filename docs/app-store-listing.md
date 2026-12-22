@@ -4,12 +4,18 @@ Paste these into **Partners → Apps → BundleStack → Distribution → App St
 
 Keep the **app name** as `BundleStack` so it matches `shopify.app.toml` (name-mismatch check). Put keywords in the tagline and intro instead.
 
-**Production URLs (Render):**
+**Production URLs:**
 
 - App Store listing: https://apps.shopify.com/bundlestack
-- App URL: https://bundlestack-pfee.onrender.com
-- Privacy: https://bundlestack-pfee.onrender.com/privacy
-- Support: https://bundlestack-pfee.onrender.com/support
+- App URL: https://bundlestack.jitechnologysolutions.com
+- Privacy: https://bundlestack.jitechnologysolutions.com/privacy
+- Support: https://bundlestack.jitechnologysolutions.com/support
+
+## Other languages
+
+Shopify auto-translates this English listing into Brazilian Portuguese, Danish, Dutch, French, German, Simplified Chinese, Spanish, and Swedish unless you supply your own copy. Paste the translations in [`app-store-listing-i18n.md`](./app-store-listing-i18n.md) so those pages match **Free + Pro**, then add Italian, Japanese, Korean, and Traditional Chinese.
+
+Keep the **app name** `BundleStack` in every language.
 
 ## App name
 
@@ -27,7 +33,7 @@ Quantity breaks and volume discounts that grow order value. Buy 2 save 10%, Buy 
 
 Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on the product page, then the discount applies at checkout.
 
-Create an offer, pick products, set quantity tiers, and activate. BundleStack syncs Shopify discounts automatically, includes a product-page widget, a product picker with no manual IDs, store health checks, and a clean uninstall. Unlimited offers. Free to install.
+Create an offer, pick products, set quantity tiers, and activate. Mix and match, product-page upsells, and discount codes are included. Shopify discounts sync automatically. Unlimited offers. Free to install.
 
 ## Search keywords
 
@@ -35,8 +41,8 @@ quantity breaks, volume discount, volume discounts, bundle discounts, buy more s
 
 ## Support
 
-- Support URL: https://bundlestack-pfee.onrender.com/support
-- Support email: protouserz@proton.me (must not contain "Shopify")
+- Support URL: https://bundlestack.jitechnologysolutions.com/support
+- Support email: info@jitechnologysolutions.com (must not contain "Shopify")
 - GitHub issues: https://github.com/protouserz/bundlestack/issues
 
 ## Pricing plans (App Store form)
@@ -48,23 +54,38 @@ Each plan has a short description plus a **Features** list (one feature per line
 
 **Short description:** Full product included
 
-**Features:**
+**Features (max 40 characters each):**
 ```
-Unlimited quantity-break and BOGO offers
+Quantity-break and simple BOGO offers
+Mix and match with piece picker
+Product-page upsells and cross-sells
+Checkout discount codes (coupons)
 Product-page theme widget
 Automatic Shopify discount sync
 Product picker — no manual IDs
 Store health monitor
 ```
 
-### Support — $2 / month
+### Pro — $2 / month
 
-**Short description:** Email customer support
+**Short description:** Extra offer types and email support
 
-**Features:**
+**Features (max 40 characters each):**
 ```
 Everything in Free
+Buy X get Y on different products
+Free gifts and bundle builders
 Email customer support
+```
+
+## Feature list (max 5, 80 characters each)
+
+```
+Quantity breaks, mix and match, upsells, and coupons
+Theme widget for product pages
+Product picker — no manual IDs
+Store health monitor with one-click fixes
+Clean uninstall removes discounts and data
 ```
 
 ## Screenshot captions (suggested)

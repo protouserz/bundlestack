@@ -1,18 +1,18 @@
 # App Store listing — overwrite live copy
 
-The public listing at https://apps.shopify.com/bundlestack still has truncated and broken copy. Paste the fields below into **Partners → Apps → BundleStack → Distribution → App Store listing**, then **Save**.
+The public listing at https://apps.shopify.com/bundlestack now uses the copy below. Keep these fields in **Partners → Apps → BundleStack → Distribution → App Store listing** if a later edit truncates them.
 
-Canonical copy lives in [`docs/app-store-listing.md`](../app-store-listing.md).
+Canonical English copy lives in [`docs/app-store-listing.md`](../app-store-listing.md). Other languages: [`docs/app-store-listing-i18n.md`](../app-store-listing-i18n.md).
 
-## Fields to replace now
+## Current English fields
 
-| Field | Live today (wrong) | Paste this |
-|-------|--------------------|------------|
-| App name | BundleStack | **BundleStack** (keep — must match `shopify.app.toml`) |
-| Tagline | Tiered quantity-break offers with a product-page widget includ | **Quantity breaks & volume discounts that boost AOV** |
-| App introduction (max 100) | Cut off or over limit | See 100-character intro below |
-| App details (max 500) | Cut off mid-sentence | See 500-character details below |
-| Search keywords | (check Partners) | `quantity breaks, volume discount, volume discounts, bundle discounts, buy more save more, tiered pricing, AOV, upsell, bulk discount, quantity break` |
+| Field | Live copy |
+|-------|-----------|
+| App name | **BundleStack** (keep — must match `shopify.app.toml`) |
+| Tagline | **Quantity breaks & volume discounts that boost AOV** |
+| App introduction (max 100) | See 100-character intro below |
+| App details (max 500) | See 500-character details below |
+| Search keywords | `quantity breaks, volume discount, volume discounts, bundle discounts, buy more save more, tiered pricing, AOV, upsell, bulk discount, quantity break` |
 
 Do **not** rename the app to include “Quantity Breaks” unless you also change `name` in `shopify.app.toml` and deploy — Shopify fails a name-mismatch check otherwise.
 
@@ -37,7 +37,7 @@ Quantity breaks and volume discounts that grow order value. Buy 2 save 10%, Buy 
 ```
 Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on the product page, then the discount applies at checkout.
 
-Create an offer, pick products, set quantity tiers, and activate. BundleStack syncs Shopify discounts automatically, includes a product-page widget, a product picker with no manual IDs, store health checks, and a clean uninstall. Unlimited offers. Free to install.
+Create an offer, pick products, set quantity tiers, and activate. Mix and match, product-page upsells, and discount codes are included. Shopify discounts sync automatically. Unlimited offers. Free to install.
 ```
 
 ---

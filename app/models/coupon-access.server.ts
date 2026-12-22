@@ -1,8 +1,5 @@
 import type { BillingPlan } from "../billing.plans";
-import {
-  planAllowsAovFeatures,
-  resolveShopAccessPlan,
-} from "./plan-access.server";
+import { resolveShopAccessPlan } from "./plan-access.server";
 
 type BillingCheck = {
   check: () => Promise<{
@@ -10,14 +7,14 @@ type BillingCheck = {
   }>;
 };
 
-/** Discount codes require the paid Pro plan. */
+/** Discount codes are included on Free and Pro. */
 export async function assertCouponsPlanAccess(
   shop: string,
   billing?: BillingCheck,
 ): Promise<{ allowed: boolean; plan: BillingPlan }> {
   const plan = await resolveShopAccessPlan(shop, billing);
   return {
-    allowed: planAllowsAovFeatures(plan),
+    allowed: true,
     plan,
   };
 }

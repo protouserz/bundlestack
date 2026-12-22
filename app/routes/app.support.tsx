@@ -229,8 +229,8 @@ export default function AppSupport() {
               <s-stack direction="block" gap="base">
                 <s-text>
                   Email customer support is included with the Pro plan for
-                  $2/month, along with gifts, builders, and coupons. Quantity
-                  breaks, mix & match, and product-page upsells stay on Free.
+                  $2/month, along with gifts and builders. Quantity
+                  breaks, mix & match, product-page upsells, and coupons stay on Free.
                 </s-text>
                 <SButton variant="primary" href="/app/billing">
                   Upgrade to Pro

@@ -14,7 +14,6 @@ import { useAppBridge } from "@shopify/app-bridge-react";
 import { boundary } from "@shopify/shopify-app-react-router/server";
 import { authenticate } from "../shopify.server";
 import { getBillingSummary, isBillingPlan } from "../billing.server";
-import { isPaidPlan } from "../billing.plans";
 import { DashboardMetrics } from "../components/dashboard/DashboardMetrics";
 import { OffersTable } from "../components/dashboard/OffersTable";
 import { RevenueChart } from "../components/dashboard/RevenueChart";
@@ -499,23 +498,15 @@ export default function Dashboard() {
             <s-section heading={t("dashboard.promotionsAndCoupons")}>
               <s-stack direction="block" gap="base">
                 <s-paragraph>
-                  {isPaidPlan(billing.plan)
-                    ? t("dashboard.promotionsPaid")
-                    : t("dashboard.promotionsFree")}
+                  {t("dashboard.promotionsFree")}
                 </s-paragraph>
                 <s-stack direction="inline" gap="base">
                   <SButton href="/app/promotions" variant="primary">
                     {t("nav.promotions")}
                   </SButton>
-                  {isPaidPlan(billing.plan) ? (
-                    <SButton href="/app/coupons" variant="secondary">
-                      {t("nav.coupons")}
-                    </SButton>
-                  ) : (
-                    <SButton href="/app/billing" variant="secondary">
-                      {t("common.upgradeToPro")}
-                    </SButton>
-                  )}
+                  <SButton href="/app/coupons" variant="secondary">
+                    {t("nav.coupons")}
+                  </SButton>
                 </s-stack>
               </s-stack>
             </s-section>

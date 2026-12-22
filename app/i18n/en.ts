@@ -54,7 +54,7 @@ export const en = {
   "dashboard.promotionsPaid":
     "Free gifts, mix and match, bundle builders, frequently bought together, and checkout discount codes.",
   "dashboard.promotionsFree":
-    "Mix and match and frequently bought together are included. Shoppers pick each piece on the product page. Free gifts, builders, and coupons unlock on Pro.",
+    "Mix and match, frequently bought together, and checkout discount codes are included. Shoppers pick each mix-and-match piece on the product page. Free gifts, builders, and extra BOGO types unlock on Pro.",
   "dashboard.refreshStats": "Refresh redemption stats",
   "dashboard.planLine": "Current plan: ",
   "dashboard.perMonth": " · ${price}/mo",
@@ -394,12 +394,12 @@ export const en = {
   "billing.active": "Active: {name}",
   "billing.plans": "Pricing plans",
   "billing.plansIntro":
-    "Free includes quantity breaks, BOGO, mix & match, and product-page upsells. The Pro plan unlocks gifts, builders, coupons, and email help — approve the $2/month charge in Shopify. You can return to Free anytime without reinstalling.",
+    "Free includes quantity breaks, BOGO, mix & match, product-page upsells, and coupons. The Pro plan unlocks gifts, builders, and email help — approve the $2/month charge in Shopify. You can return to Free anytime without reinstalling.",
   "billing.how": "How billing works",
   "billing.howFree":
-    "Free includes unlimited quantity-break and simple BOGO offers, mix & match, product-page upsells, the theme widget and photo tags, and automatic Shopify discounts",
+    "Free includes unlimited quantity-break and simple BOGO offers, mix & match, product-page upsells, coupons, the theme widget and photo tags, and automatic Shopify discounts",
   "billing.howPro":
-    "Pro is $2/month and adds extra BOGO types, free gifts, bundle builders, coupons, and email customer support — approve the charge in Shopify (not billed automatically)",
+    "Pro is $2/month and adds extra BOGO types, free gifts, bundle builders, and email customer support — approve the charge in Shopify (not billed automatically)",
   "billing.howReturn": "Return to Free anytime from this page",
   "billing.howRedemptions":
     "Discount redemptions are counted from your synced Shopify automatic discounts",
@@ -415,19 +415,19 @@ export const en = {
   "billing.downgrade": "Return to Free",
   "billing.currentBadge": "Current plan",
   "billing.freeCap":
-    "Quantity breaks, simple BOGO, mix & match, and product-page upsells",
+    "Quantity breaks, simple BOGO, mix & match, product-page upsells, and coupons",
   "billing.proCap":
-    "Extra BOGO types, gifts, builders, coupons, and email support",
+    "Extra BOGO types, gifts, builders, and email support",
   "billing.freeF0": "Unlimited quantity-break and simple BOGO offers",
   "billing.freeF1": "Mix & match with a product-page piece picker",
-  "billing.freeF2": "Product-page theme widget and photo tags",
-  "billing.freeF3": "Automatic Shopify discount sync",
-  "billing.freeF4": "Product picker — no manual IDs",
+  "billing.freeF2": "Checkout discount codes (coupons)",
+  "billing.freeF3": "Product-page theme widget and photo tags",
+  "billing.freeF4": "Automatic Shopify discount sync",
   "billing.freeF5": "Store health monitor",
   "billing.proF0": "Everything in Free",
   "billing.proF1":
     "Extra BOGO types, free gifts, and bundle builders",
-  "billing.proF2": "Discount codes (coupons)",
+  "billing.proF2": "Email customer support",
   "billing.proF3": "Email customer support",
 
   "support.title": "Support",
@@ -448,7 +448,7 @@ export const en = {
     "Do not include customer names, emails, or order details. We use your Shopify login email for follow-up — no separate support address is needed.",
   "support.sendBtn": "Send message",
   "support.locked":
-    "Email customer support is included with the Pro plan for $2/month, along with gifts, builders, and coupons. Quantity breaks, mix & match, and product-page upsells stay on Free.",
+    "Email customer support is included with the Pro plan for $2/month, along with gifts and builders. Quantity breaks, mix & match, product-page upsells, and coupons stay on Free.",
   "support.faq": "Common questions",
   "support.faqDiscount": "Discount not at checkout?",
   "support.faqDiscountBody":

@@ -35,7 +35,7 @@ const FEATURES = [
   {
     icon: "🛒",
     title: "Product-page upsells",
-    text: "Mix and match and frequently bought together stay on Free. Shoppers pick each piece on the product page. Pro unlocks extra BOGO types, gifts, builders, and coupons.",
+    text: "Mix and match, frequently bought together, and coupons stay on Free. Shoppers pick each mix-and-match piece on the product page. Pro unlocks extra BOGO types, gifts, and builders.",
   },
 ];
 
@@ -86,7 +86,13 @@ const COMPARE_ROWS = [
     suites: "Usually included",
   },
   {
-    label: "Gifts, builders, coupons",
+    label: "Coupons",
+    us: "Included on Free",
+    specialists: "Varies by app",
+    suites: "Usually included",
+  },
+  {
+    label: "Gifts and builders",
     us: "Pro",
     specialists: "Varies by app",
     suites: "Usually included",
@@ -118,8 +124,8 @@ const COMPARE_ROWS = [
 ];
 
 const PROS = [
-  "No revenue cap on Free for quantity breaks, simple BOGO, mix & match, and product-page upsells.",
-  "Pro is $2/month for extra BOGO types, gifts, builders, coupons, and email support.",
+  "No revenue cap on Free for quantity breaks, simple BOGO, mix & match, product-page upsells, and coupons.",
+  "Pro is $2/month for extra BOGO types, gifts, builders, and email support.",
   "Discounts apply at checkout through a Shopify Function, not a code shoppers have to enter.",
   "Uninstall removes the discounts BundleStack created.",
   "Admin stays small: pick products, set tiers, go live.",
@@ -128,7 +134,7 @@ const PROS = [
 const CONS = [
   "Fewer public reviews and installs than Bundler, Kaching, Bold, or Rebuy, so social proof is weaker.",
   "The theme embed still needs a Save in the theme editor before the widget shows on the live store.",
-  "Extra BOGO types, free gifts, bundle builders, and coupons are Pro-only.",
+  "Extra BOGO types, free gifts, and bundle builders are Pro-only.",
   "Not a merchandising platform — no email flows, A/B tests, or cart-drawer ecosystem.",
   "Free-gift discounts only apply when the gift is already in the cart.",
 ];

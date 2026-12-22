@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  PLAN_FEATURES,
   PLAN_LABELS,
   PLAN_ORDER,
   PLAN_PRICES,
@@ -27,5 +28,15 @@ describe("billing plans", () => {
     expect(PLAN_LABELS[SUPPORT_PLAN]).toBe("Pro");
     expect(isPaidPlan("starter")).toBe(true);
     expect(isPaidPlan("free")).toBe(false);
+  });
+
+  it("includes coupons on Free and keeps Pro for gifts, builders, and support", () => {
+    expect(PLAN_FEATURES.free.some((feature) => /coupon/i.test(feature))).toBe(
+      true,
+    );
+    expect(PLAN_FEATURES.starter.some((feature) => /coupon/i.test(feature))).toBe(
+      false,
+    );
+    expect(PLAN_FEATURES.starter).toContain("Email customer support");
   });
 });

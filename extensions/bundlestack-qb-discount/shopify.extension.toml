@@ -20,3 +20,9 @@ description = "t:description"
   [extensions.build]
   command = ""
   path = "dist/function.wasm"
+
+# Without these paths Shopify opens the app home (`/`) from Create discount.
+# Create must land on the offer form so Built for Shopify 5.5.4 passes.
+[extensions.ui.paths]
+create = "/app/offers/new"
+details = "/app/discounts/:id"

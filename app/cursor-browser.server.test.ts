@@ -48,6 +48,7 @@ describe("requestWithoutCursorBotUa", () => {
     const rewritten = requestWithoutCursorBotUa(request);
 
     expect(await rewritten.text()).toBe("intent=dismiss-onboarding");
+    expect(await request.text()).toBe("intent=dismiss-onboarding");
   });
 
   it("returns the original request for normal browsers", () => {

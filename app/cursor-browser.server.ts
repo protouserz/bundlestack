@@ -20,5 +20,6 @@ export function requestWithoutCursorBotUa(request: Request): Request {
 
   const headers = new Headers(request.headers);
   headers.set("user-agent", CHROME_UA);
-  return new Request(request, { headers });
+  // Clone first so route actions can still read the original POST body.
+  return new Request(request.clone(), { headers });
 }

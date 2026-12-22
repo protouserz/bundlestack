@@ -92,6 +92,7 @@ export default function App() {
           <>
             <meta name="shopify-api-key" content={apiKey} />
             <script src="https://cdn.shopify.com/shopifycloud/app-bridge.js" />
+            <script src="https://cdn.shopify.com/shopifycloud/polaris-2.js" />
           </>
         ) : null}
         <Meta />

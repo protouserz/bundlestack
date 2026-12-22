@@ -10,6 +10,11 @@ import {
   getActivePromotionsForProduct,
 } from "../models/promotion.server";
 import { planIncludesPromotionType } from "../models/promotion-access.server";
+import {
+  PROXY_CACHE_CONTROL,
+  readProxyCache,
+  writeProxyCache,
+} from "../models/proxy-cache.server";
 
 type AdminClient = {
   graphql: (
@@ -26,6 +31,16 @@ async function resolveAdmin(shop: string, proxyAdmin?: AdminClient | null) {
   } catch {
     return null;
   }
+}
+
+function cachedJson(body: string) {
+  return new Response(body, {
+    headers: {
+      "Content-Type": "application/json",
+      "Cache-Control": PROXY_CACHE_CONTROL,
+      Vary: "Cookie",
+    },
+  });
 }
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {
@@ -59,18 +74,17 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
   }
 
   if (url.searchParams.get("badges") === "1") {
+    const cacheKey = `${shop}:badges`;
+    const cached = readProxyCache(cacheKey);
+    if (cached) return cachedJson(cached);
+
     try {
       const admin = await resolveAdmin(shop, proxyAdmin);
       const badges = admin ? await getActiveOfferBadges(shop, admin) : [];
       const catalog = badges.find((badge) => badge.catalog) ?? null;
-      return new Response(JSON.stringify({ badges, catalog }), {
-        headers: {
-          "Content-Type": "application/json",
-          // Shop-scoped config — avoid shared public caches that key poorly.
-          "Cache-Control": "private, no-store",
-          Vary: "Cookie",
-        },
-      });
+      const body = JSON.stringify({ badges, catalog });
+      writeProxyCache(cacheKey, body);
+      return cachedJson(body);
     } catch {
       return new Response(JSON.stringify({ badges: [], error: "badge_lookup_failed" }), {
         headers: {
@@ -90,6 +104,10 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
     });
   }
 
+  const cacheKey = `${shop}:product:${productId}`;
+  const cached = readProxyCache(cacheKey);
+  if (cached) return cachedJson(cached);
+
   const [offers, promotions] = await Promise.all([
     getActiveOffersForProduct(shop, productId),
     getShopBillingPlan(shop).then(async (shopPlan) => {
@@ -106,11 +124,7 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
     }),
   ]);
 
-  return new Response(JSON.stringify({ offers, promotions }), {
-    headers: {
-      "Content-Type": "application/json",
-      "Cache-Control": "private, no-store",
-      Vary: "Cookie",
-    },
-  });
+  const body = JSON.stringify({ offers, promotions });
+  writeProxyCache(cacheKey, body);
+  return cachedJson(body);
 };

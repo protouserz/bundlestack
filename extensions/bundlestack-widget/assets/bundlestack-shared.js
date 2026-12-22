@@ -143,7 +143,7 @@
   global.__bundlestackFetchJson = function (url, options) {
     if (cache[url]) return cache[url];
 
-    var promise = fetch(url, Object.assign({ cache: "no-store" }, options || {}))
+    var promise = fetch(url, options || {})
       .then(function (res) {
         if (!res.ok) throw new Error("HTTP " + res.status);
         return res.json();

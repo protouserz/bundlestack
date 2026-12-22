@@ -2,10 +2,12 @@
   BundleStack badge overlay — app embed that pins a savings pill on product
   images anywhere the product appears (collections, home page, search).
   Enable via Theme Editor → Theme settings → App embeds.
+  Load shared helpers before overlay JS so badge lookups reuse one request.
 {% endcomment %}
 
 {% render 'bundlestack-i18n' %}
 <script src="{{ 'bundlestack-shared.js' | asset_url }}" defer></script>
+<script src="{{ 'bundlestack-overlay.js' | asset_url }}" defer></script>
 
 <div
   class="bundlestack-overlay-config"
@@ -21,7 +23,6 @@
 {
   "name": "BundleStack badge overlay",
   "target": "body",
-  "javascript": "bundlestack-overlay.js",
   "stylesheet": "bundlestack-overlay.css",
   "settings": []
 }

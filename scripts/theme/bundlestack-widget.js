@@ -570,9 +570,9 @@
           return;
         }
 
-        showWidget(root);
         const offer = offers[0];
         window.__bundlestackApplyLook?.(root, offer.widgetLook);
+        showWidget(root);
         tiersEl.innerHTML = offer.tiers
           .map((tier) => {
             const minQty = Math.max(1, Math.floor(Number(tier.minQty)) || 1);

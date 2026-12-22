@@ -2,13 +2,14 @@
   App embed: quantity-break widget on product pages without placing a
   section block. Inactive until the merchant saves it in Theme settings.
   Deep-linked from the admin dashboard after install.
-  Look: apply saved offer colors from /apps/bundlestack/offers.
+  enabled_on keeps widget CSS/JS off home and collection pages.
 {% endcomment %}
 
 {% if request.page_type == 'product' and product %}
   {% render 'bundlestack-i18n' %}
   <script src="{{ 'bundlestack-shared.js' | asset_url }}" defer></script>
   <script src="{{ 'bundlestack-promos.js' | asset_url }}" defer></script>
+  <script src="{{ 'bundlestack-widget.js' | asset_url }}" defer></script>
 
   <div
     id="bundlestack-widget-embed"
@@ -49,54 +50,15 @@
       });
     })();
   </script>
-  <script>
-    (function () {
-      var root = document.getElementById("bundlestack-widget-embed");
-      if (!root || !root.dataset.productId || !root.dataset.proxyPath) return;
-      var url =
-        root.dataset.proxyPath +
-        "?product_id=" +
-        encodeURIComponent(root.dataset.productId);
-      var load =
-        window.__bundlestackFetchJson ||
-        function (path) {
-          return fetch(path).then(function (res) {
-            return res.json();
-          });
-        };
-      load(url)
-        .then(function (data) {
-          var offer = (data.offers || [])[0];
-          if (window.__bundlestackApplyLook) {
-            window.__bundlestackApplyLook(root, offer && offer.widgetLook);
-            return;
-          }
-          var look = offer && offer.widgetLook;
-          if (!look) return;
-          if (look.matchTheme === true || look.matchTheme === "true") return;
-          var title = root.querySelector(".bundlestack-widget__title");
-          if (title && look.heading && look.heading !== "Buy more, save more") title.textContent = look.heading;
-          if (look.textColor) root.style.setProperty("--bs-navy", look.textColor);
-          if (look.background)
-            root.style.setProperty("--bs-surface", look.background);
-          if (look.accent) {
-            root.style.setProperty("--bs-emerald", look.accent);
-            root.style.setProperty("--bs-emerald-border", look.accent);
-          }
-          if (look.selectedBackground) {
-            root.style.setProperty("--bs-emerald-soft", look.selectedBackground);
-          }
-        })
-        .catch(function () {});
-    })();
-  </script>
 {% endif %}
 
 {% schema %}
 {
   "name": "BundleStack qty breaks",
   "target": "body",
-  "javascript": "bundlestack-widget.js",
+  "enabled_on": {
+    "templates": ["product"]
+  },
   "stylesheet": "bundlestack-widget.css",
   "settings": [
     {

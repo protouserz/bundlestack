@@ -3,11 +3,14 @@
   Add to product page via Theme Editor → Apps → BundleStack widget.
   Starts fully hidden (inline + class) so empty "Loading offers" never flashes
   when a product has no active offers.
+  Scripts use defer, in order, so the shared fetch cache is ready before the
+  widget runs. Schema javascript is async and raced that cache.
 {% endcomment %}
 
 {% render 'bundlestack-i18n' %}
 <script src="{{ 'bundlestack-shared.js' | asset_url }}" defer></script>
 <script src="{{ 'bundlestack-promos.js' | asset_url }}" defer></script>
+<script src="{{ 'bundlestack-widget.js' | asset_url }}" defer></script>
 
 <div
   id="bundlestack-widget-{{ block.id }}"
@@ -30,62 +33,12 @@
   </div>
   <div class="bundlestack-widget__tiers" role="group" aria-label="{{ bs_heading }}" aria-live="polite"></div>
 </div>
-<script>
-  (function () {
-    var root = document.getElementById("bundlestack-widget-{{ block.id }}");
-    if (!root) return;
-    if (!root.closest(".product__info-wrapper, product-info")) {
-      var preferred = document.querySelector(
-        ".product__info-wrapper .bundlestack-widget, product-info .bundlestack-widget",
-      );
-      if (preferred && preferred !== root) {
-        root.remove();
-        return;
-      }
-    }
-    if (!root.dataset.productId || !root.dataset.proxyPath) return;
-    var load =
-      window.__bundlestackFetchJson ||
-      function (path) {
-        return fetch(path).then(function (res) {
-          return res.json();
-        });
-      };
-    load(
-      root.dataset.proxyPath +
-        "?product_id=" +
-        encodeURIComponent(root.dataset.productId),
-    )
-      .then(function (data) {
-        var look = ((data.offers || [])[0] || {}).widgetLook;
-        if (window.__bundlestackApplyLook) {
-          window.__bundlestackApplyLook(root, look);
-          return;
-        }
-        if (!look) return;
-        if (look.matchTheme === true || look.matchTheme === "true") return;
-        var title = root.querySelector(".bundlestack-widget__title");
-        if (title && look.heading && look.heading !== "Buy more, save more") title.textContent = look.heading;
-        if (look.textColor) root.style.setProperty("--bs-navy", look.textColor);
-        if (look.background) root.style.setProperty("--bs-surface", look.background);
-        if (look.accent) {
-          root.style.setProperty("--bs-emerald", look.accent);
-          root.style.setProperty("--bs-emerald-border", look.accent);
-        }
-        if (look.selectedBackground) {
-          root.style.setProperty("--bs-emerald-soft", look.selectedBackground);
-        }
-      })
-      .catch(function () {});
-  })();
-</script>
 
 {% schema %}
 {
   "name": "BundleStack offers",
   "target": "section",
   "templates": ["product"],
-  "javascript": "bundlestack-widget.js",
   "stylesheet": "bundlestack-widget.css",
   "settings": [
     {

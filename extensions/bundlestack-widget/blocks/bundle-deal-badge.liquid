@@ -1,10 +1,12 @@
 {% comment %}
   BundleStack deal badge — compact pill placed near the product price.
   Add via Theme Editor → Apps → BundleStack deal badge.
+  Load shared helpers before badge JS so the product offer request is reused.
 {% endcomment %}
 
 {% render 'bundlestack-i18n' %}
 <script src="{{ 'bundlestack-shared.js' | asset_url }}" defer></script>
+<script src="{{ 'bundlestack-badge.js' | asset_url }}" defer></script>
 
 <div
   id="bundlestack-badge-{{ block.id }}"
@@ -34,7 +36,6 @@
   "name": "BundleStack deal badge",
   "target": "section",
   "templates": ["product"],
-  "javascript": "bundlestack-badge.js",
   "stylesheet": "bundlestack-badge.css",
   "settings": []
 }

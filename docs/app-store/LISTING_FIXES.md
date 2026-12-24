@@ -37,7 +37,7 @@ Quantity breaks and volume discounts that grow order value. Buy 2 save 10%, Buy 
 ```
 Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on the product page, then the discount applies at checkout.
 
-Create an offer, pick products, set quantity tiers, and activate. Mix and match, product-page upsells, and discount codes are included. Shopify discounts sync automatically. Unlimited offers. Free to install.
+Create an offer, pick products, set quantity tiers, and activate. BOGO, free gifts, mix and match, product-page upsells, and discount codes are included. Shopify discounts sync automatically. Unlimited offers. Free to install.
 ```
 
 ---

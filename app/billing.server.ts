@@ -24,6 +24,7 @@ export {
 export function getSuggestedPlanForRedemptions(
   _discountRedemptions: number,
 ): BillingPlan {
+  void _discountRedemptions;
   return "free";
 }
 

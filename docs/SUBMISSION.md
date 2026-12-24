@@ -163,8 +163,8 @@ Paste feature bullets from [`app-store-listing.md`](./app-store-listing.md) into
 
 | Plan | Price | Notes |
 |------|-------|-------|
-| Free | $0/mo | Quantity breaks, mix and match, upsells, coupons, widget |
-| Pro | $2/mo | Extra BOGO types, gifts, builders, and email support |
+| Free | $0/mo | Quantity breaks, BOGO, free gifts, mix and match, upsells, coupons, widget |
+| Pro | $2/mo | Bundle builders and email support |
 
 Merchants choose a paid plan on the in-app Billing page and approve the charge in Shopify. Plans do not upgrade automatically.
 

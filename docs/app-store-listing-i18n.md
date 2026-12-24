@@ -64,7 +64,7 @@ paliers de quantité, remise volume, remises volume, réduction quantité, achet
 
 **Features:**
 ```
-Paliers et BOGO simple
+Paliers, BOGO et cadeaux
 Mix and match avec sélecteur
 Upsells sur la page produit
 Codes promo au paiement
@@ -81,8 +81,7 @@ Suivi santé de la boutique
 **Features:**
 ```
 Tout du plan Gratuit
-BOGO produits différents
-Cadeaux et packs à composer
+Packs à composer
 Assistance client par e-mail
 ```
 
@@ -126,7 +125,7 @@ Mengenstaffel, Mengenrabatt, Volumenrabatt, Staffelpreis, mehr kaufen mehr spare
 
 **Features:**
 ```
-Mengenstaffel und einfaches BOGO
+Mengenstaffel, BOGO und Geschenke
 Mix and Match mit Auswahl
 Upsells auf der Produktseite
 Rabattcodes an der Kasse
@@ -143,8 +142,7 @@ Store-Gesundheitsmonitor
 **Features:**
 ```
 Alles aus Kostenlos
-BOGO mit anderen Produkten
-Geschenke und Bundle-Builder
+Bundle-Builder
 E-Mail-Kundensupport
 ```
 
@@ -188,7 +186,7 @@ saltos de cantidad, descuento por volumen, descuentos por volumen, descuento por
 
 **Features:**
 ```
-Saltos de cantidad y BOGO simple
+Saltos, BOGO y regalos
 Mix and match con selector
 Upsells en ficha de producto
 Códigos de descuento
@@ -205,8 +203,7 @@ Monitor de salud de la tienda
 **Features:**
 ```
 Todo lo del plan Gratis
-BOGO con otros productos
-Regalos y packs armables
+Packs armables
 Atención al cliente por email
 ```
 
@@ -250,7 +247,7 @@ faixas de quantidade, desconto por volume, descontos por volume, desconto progre
 
 **Features:**
 ```
-Faixas de quantidade e BOGO simples
+Faixas, BOGO e brindes
 Mix and match com seletor
 Upsells na página do produto
 Códigos de desconto no checkout
@@ -267,8 +264,7 @@ Monitor de saúde da loja
 **Features:**
 ```
 Tudo do plano Grátis
-BOGO com outros produtos
-Brindes e montagem de kits
+Montagem de kits
 Atendimento por e-mail
 ```
 
@@ -312,7 +308,7 @@ staffelkorting, volumerabat, hoeveelheidskorting, bundelkorting, meer kopen meer
 
 **Features:**
 ```
-Staffel en eenvoudige BOGO
+Staffel, BOGO en cadeaus
 Mix and match met kiezer
 Upsells op de productpagina
 Kortingscodes bij checkout
@@ -329,8 +325,7 @@ Winkelgezondheidsmonitor
 **Features:**
 ```
 Alles uit Gratis
-BOGO met andere producten
-Cadeaus en bundelbouwers
+Bundelbouwers
 Klantensupport via e-mail
 ```
 
@@ -374,7 +369,7 @@ mængderabat, volumenrabat, mængderabatter, bundlerabat, køb mere spar mere, t
 
 **Features:**
 ```
-Mængderabat og simpel BOGO
+Mængderabat, BOGO og gaver
 Mix and match med vælger
 Upsells på produktsiden
 Rabatkoder ved checkout
@@ -391,8 +386,7 @@ Butiks-sundhedsmonitor
 **Features:**
 ```
 Alt fra Gratis
-BOGO med andre produkter
-Gaver og bundle-byggere
+Bundle-byggere
 Kundesupport via e-mail
 ```
 
@@ -436,7 +430,7 @@ mängdrabatt, volymrabatt, mängdrabatter, bundlerabatt, köp mer spara mer, tra
 
 **Features:**
 ```
-Mängdrabatt och enkel BOGO
+Mängdrabatt, BOGO och gåvor
 Mix and match med väljare
 Merförsäljning på produktsidan
 Rabattkoder i kassan
@@ -453,8 +447,7 @@ Butikshälsomonitor
 **Features:**
 ```
 Allt i Gratis
-BOGO med andra produkter
-Gåvor och paketbyggare
+Paketbyggare
 Kundsupport via e-post
 ```
 
@@ -498,7 +491,7 @@ BundleStack 在商品上设置数量阶梯和满量折扣。买2件省10%，买3
 
 **Features:**
 ```
-数量阶梯与简单买赠
+数量阶梯、买赠与赠品
 混搭组合与件数选择
 商品页加购推荐
 结账优惠码
@@ -515,8 +508,7 @@ BundleStack 在商品上设置数量阶梯和满量折扣。买2件省10%，买3
 **Features:**
 ```
 包含免费版全部功能
-不同商品买赠
-赠品与组合搭建
+组合搭建
 电子邮件客户支持
 ```
 
@@ -560,7 +552,7 @@ sconti quantità, sconto volume, sconti volume, sconto a scaglioni, compra di pi
 
 **Features:**
 ```
-Sconti quantità e BOGO semplice
+Quantità, BOGO e omaggi
 Mix and match con selettore
 Upsell sulla scheda prodotto
 Codici sconto al checkout
@@ -577,8 +569,7 @@ Monitor salute del negozio
 **Features:**
 ```
 Tutto del piano Gratis
-BOGO su prodotti diversi
-Omaggi e bundle builder
+Bundle builder
 Assistenza clienti via email
 ```
 
@@ -622,7 +613,7 @@ BundleStackは商品に数量割引とボリュームディスカウントを設
 
 **Features:**
 ```
-数量割引とシンプルなBOGO
+数量割引、BOGO、ギフト
 ミックス＆マッチと個数選択
 商品ページのアップセル
 チェックアウト割引コード
@@ -639,8 +630,7 @@ Shopify割引の自動同期
 **Features:**
 ```
 無料プランの全機能
-別商品のBOGO
-ギフトとバンドル作成
+バンドル作成
 メールのカスタマーサポート
 ```
 
@@ -684,7 +674,7 @@ BundleStack은 상품에 수량 할인과 볼륨 할인을 적용합니다. 2개
 
 **Features:**
 ```
-수량 할인과 기본 BOGO
+수량 할인, BOGO, 사은품
 믹스 앤 매치와 수량 선택
 상품 페이지 업셀
 결제 할인 코드
@@ -701,8 +691,7 @@ Shopify 할인 자동 동기화
 **Features:**
 ```
 무료 플랜의 모든 기능
-다른 상품 BOGO
-사은품과 번들 빌더
+번들 빌더
 이메일 고객 지원
 ```
 
@@ -746,7 +735,7 @@ BundleStack 在商品上設定數量階梯和滿量折扣。買2件省10%，買3
 
 **Features:**
 ```
-數量階梯與簡單買贈
+數量階梯、買贈與贈品
 混搭組合與件數選擇
 商品頁加購推薦
 結帳優惠碼
@@ -763,7 +752,6 @@ BundleStack 在商品上設定數量階梯和滿量折扣。買2件省10%，買3
 **Features:**
 ```
 包含免費版全部功能
-不同商品買贈
-贈品與組合建立
+組合建立
 電子郵件客戶支援
 ```

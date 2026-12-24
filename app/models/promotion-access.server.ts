@@ -11,10 +11,15 @@ type BillingCheck = {
   }>;
 };
 
-/** Product-page upsells and mix & match stay on Free. */
-export const FREE_PROMOTION_TYPES: readonly PromotionType[] = ["fbt", "mix_match"];
+/** BOGO, free gifts, product-page upsells, and mix & match stay on Free. */
+export const FREE_PROMOTION_TYPES: readonly PromotionType[] = [
+  "bogo",
+  "free_gift",
+  "fbt",
+  "mix_match",
+];
 
-/** FBT and mix & match are free; other AOV promotion types require Pro. */
+/** Bundle builders require Pro; other promotion types are free. */
 export function planIncludesPromotionType(
   plan: BillingPlan,
   type: PromotionType,

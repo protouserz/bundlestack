@@ -1,16 +1,16 @@
 # AOV promotions and coupons
 
-Offer types beyond quantity breaks. **Frequently bought together** (upsell and cross-sell), **mix & match**, and **coupons** are included on Free. Other promotion types require **Pro** ($2/month). Quantity breaks and simple BOGO also stay on Free. Mix & match shows a piece picker on the product page.
+Offer types beyond quantity breaks. **BOGO**, **free gifts**, **frequently bought together** (upsell and cross-sell), **mix & match**, and **coupons** are included on Free. **Bundle builders** require **Pro** ($2/month). Quantity breaks also stay on Free. Mix & match shows a piece picker on the product page.
 
-Admin create/edit for Pro-only types is blocked on Free. The storefront proxy only returns promotion types the shop's plan includes. Already-synced Shopify automatic discounts keep applying at checkout until they are deleted.
+Admin create/edit for bundle builders is blocked on Free. The storefront proxy only returns promotion types the shop's plan includes. Already-synced Shopify automatic discounts keep applying at checkout until they are deleted.
 
 ## Offer types
 
 | Type | Admin path | Plan |
 |------|------------|------|
 | Quantity breaks & simple BOGO | `/app/offers` | Free |
-| BOGO (incl. different product) | `/app/promotions/bogo` | Pro |
-| Free gifts | `/app/promotions/free-gifts` | Pro |
+| BOGO (incl. different product) | `/app/promotions/bogo` | Free |
+| Free gifts | `/app/promotions/free-gifts` | Free |
 | Mix & match | `/app/promotions/mix-match` | Free |
 | Bundle builder | `/app/promotions/builders` | Pro |
 | FBT / upsells | `/app/promotions/fbt` | Free |

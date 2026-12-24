@@ -52,9 +52,9 @@ export const en = {
   "dashboard.reportingPeriod": "Reporting period: {range}",
   "dashboard.promotionsAndCoupons": "Promotions and coupons",
   "dashboard.promotionsPaid":
-    "Free gifts, mix and match, bundle builders, frequently bought together, and checkout discount codes.",
+    "BOGO, free gifts, mix and match, bundle builders, frequently bought together, and checkout discount codes.",
   "dashboard.promotionsFree":
-    "Mix and match, frequently bought together, and checkout discount codes are included. Shoppers pick each mix-and-match piece on the product page. Free gifts, builders, and extra BOGO types unlock on Pro.",
+    "BOGO, free gifts, mix and match, frequently bought together, and checkout discount codes are included. Shoppers pick each mix-and-match piece on the product page. Bundle builders unlock on Pro.",
   "dashboard.refreshStats": "Refresh redemption stats",
   "dashboard.planLine": "Current plan: ",
   "dashboard.perMonth": " · ${price}/mo",
@@ -269,7 +269,7 @@ export const en = {
   "promotions.introPaid":
     "Grow order value beyond quantity breaks. Each type syncs to checkout automatically — shoppers see the deal on the product page after you save the theme embed.",
   "promotions.introFree":
-    "Mix and match and frequently bought together are included. Shoppers choose each piece on the product page. Free gifts, builders, and extra BOGO types unlock on Pro.",
+    "BOGO, free gifts, mix and match, and frequently bought together are included. Shoppers choose each mix-and-match piece on the product page. Bundle builders unlock on Pro.",
   "promotions.count": "{count} promotion",
   "promotions.count_other": "{count} promotions",
   "promotions.live": "{count} live",
@@ -400,12 +400,12 @@ export const en = {
   "billing.active": "Active: {name}",
   "billing.plans": "Pricing plans",
   "billing.plansIntro":
-    "Free includes quantity breaks, BOGO, mix & match, product-page upsells, and coupons. The Pro plan unlocks gifts, builders, and email help — approve the $2/month charge in Shopify. You can return to Free anytime without reinstalling.",
+    "Free includes quantity breaks, BOGO, free gifts, mix & match, product-page upsells, and coupons. The Pro plan unlocks builders and email help — approve the $2/month charge in Shopify. You can return to Free anytime without reinstalling.",
   "billing.how": "How billing works",
   "billing.howFree":
-    "Free includes unlimited quantity-break and simple BOGO offers, mix & match, product-page upsells, coupons, the theme widget and photo tags, and automatic Shopify discounts",
+    "Free includes unlimited quantity-break, BOGO, and free gift offers, mix & match, product-page upsells, coupons, the theme widget and photo tags, and automatic Shopify discounts",
   "billing.howPro":
-    "Pro is $2/month and adds extra BOGO types, free gifts, bundle builders, and email customer support — approve the charge in Shopify (not billed automatically)",
+    "Pro is $2/month and adds bundle builders and email customer support — approve the charge in Shopify (not billed automatically)",
   "billing.howReturn": "Return to Free anytime from this page",
   "billing.howRedemptions":
     "Discount redemptions are counted from your synced Shopify automatic discounts",
@@ -421,10 +421,10 @@ export const en = {
   "billing.downgrade": "Return to Free",
   "billing.currentBadge": "Current plan",
   "billing.freeCap":
-    "Quantity breaks, simple BOGO, mix & match, product-page upsells, and coupons",
+    "Quantity breaks, BOGO, free gifts, mix & match, product-page upsells, and coupons",
   "billing.proCap":
-    "Extra BOGO types, gifts, builders, and email support",
-  "billing.freeF0": "Unlimited quantity-break and simple BOGO offers",
+    "Bundle builders and email support",
+  "billing.freeF0": "Unlimited quantity-break, BOGO, and free gift offers",
   "billing.freeF1": "Mix & match with a product-page piece picker",
   "billing.freeF2": "Checkout discount codes (coupons)",
   "billing.freeF3": "Product-page theme widget and photo tags",
@@ -432,7 +432,7 @@ export const en = {
   "billing.freeF5": "Store health monitor",
   "billing.proF0": "Everything in Free",
   "billing.proF1":
-    "Extra BOGO types, free gifts, and bundle builders",
+    "Bundle builders",
   "billing.proF2": "Email customer support",
   "billing.proF3": "Email customer support",
 
@@ -454,7 +454,7 @@ export const en = {
     "Do not include customer names, emails, or order details. We use your Shopify login email for follow-up — no separate support address is needed.",
   "support.sendBtn": "Send message",
   "support.locked":
-    "Email customer support is included with the Pro plan for $2/month, along with gifts and builders. Quantity breaks, mix & match, product-page upsells, and coupons stay on Free.",
+    "Email customer support is included with the Pro plan for $2/month, along with bundle builders. Quantity breaks, BOGO, free gifts, mix & match, product-page upsells, and coupons stay on Free.",
   "support.faq": "Common questions",
   "support.faqDiscount": "Discount not at checkout?",
   "support.faqDiscountBody":

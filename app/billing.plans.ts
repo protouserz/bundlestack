@@ -26,15 +26,15 @@ export const PLAN_LABELS: Record<BillingPlan, string> = {
 };
 
 export const PLAN_REVENUE_CAPS: Record<BillingPlan, string> = {
-  free: "Quantity breaks, simple BOGO, mix & match, product-page upsells, and coupons",
-  starter: "Extra BOGO types, gifts, builders, and email support",
-  scale: "Extra BOGO types, gifts, builders, and email support",
-  pro: "Extra BOGO types, gifts, builders, and email support",
+  free: "Quantity breaks, BOGO, free gifts, mix & match, product-page upsells, and coupons",
+  starter: "Bundle builders and email support",
+  scale: "Bundle builders and email support",
+  pro: "Bundle builders and email support",
 };
 
 export const PLAN_FEATURES: Record<BillingPlan, string[]> = {
   free: [
-    "Unlimited quantity-break and simple BOGO offers",
+    "Unlimited quantity-break, BOGO, and free gift offers",
     "Product-page upsells (frequently bought together)",
     "Mix & match with a product-page piece picker",
     "Checkout discount codes (coupons)",
@@ -45,17 +45,17 @@ export const PLAN_FEATURES: Record<BillingPlan, string[]> = {
   ],
   starter: [
     "Everything in Free",
-    "Extra BOGO types, free gifts, and bundle builders",
+    "Bundle builders",
     "Email customer support",
   ],
   scale: [
     "Everything in Free",
-    "Extra BOGO types, free gifts, and bundle builders",
+    "Bundle builders",
     "Email customer support",
   ],
   pro: [
     "Everything in Free",
-    "Extra BOGO types, free gifts, and bundle builders",
+    "Bundle builders",
     "Email customer support",
   ],
 };

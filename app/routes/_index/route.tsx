@@ -24,8 +24,8 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
 const FEATURES = [
   {
     icon: "📦",
-    title: "Quantity breaks & simple BOGO",
-    text: "Tiered discounts like Buy 2 save 10% or Buy 1 get 1 — unlimited on Free, synced as Shopify Function discounts at checkout.",
+    title: "Quantity breaks, BOGO, and free gifts",
+    text: "Tiered discounts like Buy 2 save 10%, Buy 1 get 1, or a free gift — unlimited on Free, synced as Shopify Function discounts at checkout.",
   },
   {
     icon: "🎨",
@@ -35,7 +35,7 @@ const FEATURES = [
   {
     icon: "🛒",
     title: "Product-page upsells",
-    text: "Mix and match, frequently bought together, and coupons stay on Free. Shoppers pick each mix-and-match piece on the product page. Pro unlocks extra BOGO types, gifts, and builders.",
+    text: "BOGO, free gifts, mix and match, frequently bought together, and coupons stay on Free. Shoppers pick each mix-and-match piece on the product page. Pro unlocks bundle builders.",
   },
 ];
 
@@ -69,7 +69,7 @@ const COMPARE_ROWS = [
   },
   {
     label: "BOGO",
-    us: "Simple same-product BOGO on Free; extra BOGO types on Pro",
+    us: "Included on Free, including different-product BOGO",
     specialists: "Usually on a paid plan",
     suites: "Usually included",
   },
@@ -92,7 +92,13 @@ const COMPARE_ROWS = [
     suites: "Usually included",
   },
   {
-    label: "Gifts and builders",
+    label: "Free gifts",
+    us: "Included on Free",
+    specialists: "Varies by app",
+    suites: "Usually included",
+  },
+  {
+    label: "Bundle builders",
     us: "Pro",
     specialists: "Varies by app",
     suites: "Usually included",
@@ -124,8 +130,8 @@ const COMPARE_ROWS = [
 ];
 
 const PROS = [
-  "No revenue cap on Free for quantity breaks, simple BOGO, mix & match, product-page upsells, and coupons.",
-  "Pro is $2/month for extra BOGO types, gifts, builders, and email support.",
+  "No revenue cap on Free for quantity breaks, BOGO, free gifts, mix & match, product-page upsells, and coupons.",
+  "Pro is $2/month for bundle builders and email support.",
   "Discounts apply at checkout through a Shopify Function, not a code shoppers have to enter.",
   "Uninstall removes the discounts BundleStack created.",
   "Admin stays small: pick products, set tiers, go live.",
@@ -134,7 +140,7 @@ const PROS = [
 const CONS = [
   "Fewer public reviews and installs than Bundler, Kaching, Bold, or Rebuy, so social proof is weaker.",
   "The theme embed still needs a Save in the theme editor before the widget shows on the live store.",
-  "Extra BOGO types, free gifts, and bundle builders are Pro-only.",
+  "Bundle builders are Pro-only.",
   "Not a merchandising platform — no email flows, A/B tests, or cart-drawer ecosystem.",
   "Free-gift discounts only apply when the gift is already in the cart.",
 ];
@@ -166,7 +172,7 @@ export default function App() {
           </h1>
 
           <p className={styles.text}>
-            Quantity breaks, simple BOGO, mix and match, and product-page upsells on Free —
+            Quantity breaks, BOGO, free gifts, mix and match, and product-page upsells on Free —
             Buy 2 save 10%, Buy 3 save 15% — with a product-page widget, photo
             tags, and automatic Shopify discount sync. Pro is $2/month.
           </p>
@@ -178,7 +184,7 @@ export default function App() {
             </div>
             <div className={styles.stat}>
               <span className={styles.statValue}>Pro $2</span>
-              <span className={styles.statLabel}>gifts, builders, email</span>
+              <span className={styles.statLabel}>builders and email</span>
             </div>
             <div className={styles.stat}>
               <span className={styles.statValue}>Unlimited</span>
@@ -205,8 +211,8 @@ export default function App() {
             Everything you need to grow AOV
           </h2>
           <p className={styles.featuresSubheading}>
-            BundleStack keeps quantity breaks, simple BOGO, and frequently
-            bought together on Free. Extra AOV types are $2/month, not a
+            BundleStack keeps quantity breaks, BOGO, free gifts, and frequently
+            bought together on Free. Bundle builders are $2/month, not a
             revenue-capped plan.
           </p>
           <ul className={styles.featureGrid}>
@@ -261,7 +267,7 @@ export default function App() {
           <p className={styles.compareSubheading}>
             Most quantity-break apps charge $7–30/month or cap the free plan by
             revenue. All-in-one AOV suites cost more and take longer to set up.
-            BundleStack keeps quantity breaks, simple BOGO, and FBT free.
+            BundleStack keeps quantity breaks, BOGO, free gifts, and FBT free.
           </p>
 
           <div className={styles.tableWrap}>
@@ -330,7 +336,7 @@ export default function App() {
 
       <footer className={styles.footer}>
         <p>
-          <strong>BundleStack</strong> · Quantity breaks, simple BOGO, and
+          <strong>BundleStack</strong> · Quantity breaks, BOGO, free gifts, and
           upsells for Shopify · Free to start, Pro $2/month
         </p>
         <p>

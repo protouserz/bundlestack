@@ -46,9 +46,9 @@ const es: Catalog = {
   "dashboard.reportingPeriod": "Periodo del informe: {range}",
   "dashboard.promotionsAndCoupons": "Promociones y cupones",
   "dashboard.promotionsPaid":
-    "Regalos, mix and match, armadores de packs, comprados juntos y códigos de descuento en el pago.",
+    "2x1, regalos, mix and match, armadores de packs, comprados juntos y códigos de descuento en el pago.",
   "dashboard.promotionsFree":
-    "Mezcla y combina, comprados juntos y códigos de descuento en el pago están incluidos. Los compradores eligen cada pieza de mezcla y combina en la página de producto. Regalos, armadores y otros tipos de 2x1 se desbloquean en Pro.",
+    "2x1, regalos, mezcla y combina, comprados juntos y códigos de descuento en el pago están incluidos. Los compradores eligen cada pieza de mezcla y combina en la página de producto. Los armadores de packs se desbloquean en Pro.",
   "dashboard.refreshStats": "Actualizar canjes",
   "dashboard.planLine": "Plan actual: ",
   "dashboard.perMonth": " · ${price}/mes",

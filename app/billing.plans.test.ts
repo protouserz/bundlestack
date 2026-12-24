@@ -30,13 +30,23 @@ describe("billing plans", () => {
     expect(isPaidPlan("free")).toBe(false);
   });
 
-  it("includes coupons on Free and keeps Pro for gifts, builders, and support", () => {
+  it("includes BOGO, free gifts, and coupons on Free and keeps Pro for builders and support", () => {
+    expect(PLAN_FEATURES.free.some((feature) => /BOGO/i.test(feature))).toBe(
+      true,
+    );
+    expect(PLAN_FEATURES.free.some((feature) => /free gift/i.test(feature))).toBe(
+      true,
+    );
     expect(PLAN_FEATURES.free.some((feature) => /coupon/i.test(feature))).toBe(
       true,
     );
     expect(PLAN_FEATURES.starter.some((feature) => /coupon/i.test(feature))).toBe(
       false,
     );
+    expect(PLAN_FEATURES.starter).toContain("Bundle builders");
     expect(PLAN_FEATURES.starter).toContain("Email customer support");
+    expect(
+      PLAN_FEATURES.starter.some((feature) => /free gift/i.test(feature)),
+    ).toBe(false);
   });
 });

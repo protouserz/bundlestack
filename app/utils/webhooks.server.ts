@@ -1,6 +1,7 @@
 import type { ActionFunctionArgs, HeadersFunction } from "react-router";
 import { boundary } from "@shopify/shopify-app-react-router/server";
 import { authenticate } from "../shopify.server";
+import { authenticateSessionlessWebhook } from "./webhook-hmac.server";
 
 export const headers: HeadersFunction = (headersArgs) => {
   return boundary.headers(headersArgs);
@@ -22,5 +23,7 @@ export function webhookOk() {
 export async function authenticateWebhookRequest(request: Request) {
   return authenticate.webhook(request);
 }
+
+export { authenticateSessionlessWebhook };
 
 export type WebhookActionArgs = ActionFunctionArgs;

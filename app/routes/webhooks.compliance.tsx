@@ -1,7 +1,7 @@
 import type { ActionFunctionArgs } from "react-router";
 import { redactShopRecords } from "../models/bundle.server";
 import {
-  authenticateWebhookRequest,
+  authenticateSessionlessWebhook,
   headers,
   loader,
   webhookOk,
@@ -10,7 +10,7 @@ import {
 export { headers, loader };
 
 export const action = async ({ request }: ActionFunctionArgs) => {
-  const { topic, shop, payload } = await authenticateWebhookRequest(request);
+  const { topic, shop, payload } = await authenticateSessionlessWebhook(request);
 
   if (process.env.NODE_ENV !== "production") {
     console.log(`Received ${topic} webhook for ${shop}`);
@@ -26,12 +26,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
 
   if (topic === "shop/redact") {
     const shopDomain =
-      typeof payload === "object" &&
-      payload !== null &&
-      "shop_domain" in payload &&
-      typeof payload.shop_domain === "string"
-        ? payload.shop_domain
-        : shop;
+      typeof payload.shop_domain === "string" ? payload.shop_domain : shop;
 
     await redactShopRecords(shopDomain);
   }

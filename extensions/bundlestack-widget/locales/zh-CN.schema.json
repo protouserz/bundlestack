@@ -9,7 +9,8 @@
         "label": "档位布局",
         "options": {
           "stack": { "label": "纵向列表" },
-          "row": { "label": "横向排列" }
+          "row": { "label": "横向排列" },
+          "wrap": { "label": "横向换行" }
         }
       },
       "placement": {
@@ -44,7 +45,8 @@
         "label": "档位布局",
         "options": {
           "stack": { "label": "纵向列表" },
-          "row": { "label": "横向排列" }
+          "row": { "label": "横向排列" },
+          "wrap": { "label": "横向换行" }
         }
       },
       "placement": {

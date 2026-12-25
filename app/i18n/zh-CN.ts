@@ -223,9 +223,13 @@ export const zhCN: Messages = {
   "widget.selectedRow": "选中行",
   "widget.colorAria": "{label}颜色",
   "widget.layout": "档位布局",
-  "widget.layoutHelp": "将数量档位显示为纵向列表，或排成一行。",
+  "widget.layoutHelp":
+    "将数量档位显示为纵向列表、横向一行，或随屏幕宽度换行并缩放。",
   "widget.layoutStack": "纵向列表",
   "widget.layoutRow": "横向排列",
+  "widget.layoutWrap": "横向换行",
+  "widget.previewQty": "数量",
+  "widget.previewAtc": "加入购物车",
   "widget.placement": "位置",
   "widget.placementHelp":
     "小组件在商品页的位置。价格下方会把它放在数量选择器和“加入购物车”上方。",

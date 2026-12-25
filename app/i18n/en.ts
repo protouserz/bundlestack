@@ -238,9 +238,12 @@ export const en = {
   "widget.colorAria": "{label} color",
   "widget.layout": "Tier layout",
   "widget.layoutHelp":
-    "Show quantity breaks in a vertical list or in one horizontal row.",
+    "Show quantity breaks in a vertical list, one horizontal row, or a wrapping row that scales with the screen.",
   "widget.layoutStack": "Vertical list",
   "widget.layoutRow": "Horizontal row",
+  "widget.layoutWrap": "Horizontal wrap",
+  "widget.previewQty": "Quantity",
+  "widget.previewAtc": "Add to cart",
   "widget.placement": "Placement",
   "widget.placementHelp":
     "Where the widget sits on the product page. Below price keeps it above the quantity selector and Add to cart.",

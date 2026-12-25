@@ -123,11 +123,12 @@
 
   global.__bundlestackApplyLook = function (root, look) {
     if (!root || !look) return;
-    var layout =
-      look.layout === "row"
-        ? "row"
-        : root.getAttribute("data-layout") || look.layout || "stack";
+    var layout = look.layout;
+    if (layout !== "row" && layout !== "wrap") {
+      layout = root.getAttribute("data-layout") || layout || "stack";
+    }
     root.classList.toggle("bundlestack-widget--row", layout === "row");
+    root.classList.toggle("bundlestack-widget--wrap", layout === "wrap");
     var placement =
       look.placement && look.placement !== "theme"
         ? look.placement

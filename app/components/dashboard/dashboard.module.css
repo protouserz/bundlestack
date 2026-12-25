@@ -484,6 +484,59 @@
   grid-template-columns: minmax(140px, 200px) minmax(0, 1fr);
   gap: 1rem;
   align-items: stretch;
+  container-type: inline-size;
+}
+
+.storefrontPreviewDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.storefrontPreviewProductTitle {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--preview-text);
+}
+
+.storefrontPreviewProductPrice {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--preview-text);
+}
+
+.storefrontPreviewQty {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 7rem;
+  font-size: 0.8125rem;
+  color: var(--dash-muted);
+}
+
+.storefrontPreviewQty input {
+  width: 100%;
+  padding: 0.5rem 0.625rem;
+  border: 1px solid var(--dash-border);
+  border-radius: 8px;
+  font: inherit;
+  color: var(--preview-text);
+  background: #fff;
+}
+
+.storefrontPreviewAtc {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--preview-accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: default;
 }
 
 @media (max-width: 720px) {
@@ -568,23 +621,52 @@
   gap: 0.5rem;
 }
 
-.storefrontPreviewTiersRow {
+.storefrontPreviewTiersRow,
+.storefrontPreviewTiersWrap {
   flex-direction: row;
+}
+
+.storefrontPreviewTiersRow {
+  flex-wrap: nowrap;
+}
+
+.storefrontPreviewTiersWrap {
   flex-wrap: wrap;
 }
 
 .storefrontPreviewTiersRow .storefrontPreviewTier,
-.storefrontPreviewTiersRow .storefrontPreviewTierSelected {
-  flex: 1 1 7.5rem;
+.storefrontPreviewTiersRow .storefrontPreviewTierSelected,
+.storefrontPreviewTiersWrap .storefrontPreviewTier,
+.storefrontPreviewTiersWrap .storefrontPreviewTierSelected {
   width: auto;
-  min-width: 7.5rem;
   grid-template-columns: 1fr;
   justify-items: center;
   text-align: center;
 }
 
-.storefrontPreviewTiersRow .storefrontPreviewTierMeta {
+.storefrontPreviewTiersRow .storefrontPreviewTier,
+.storefrontPreviewTiersRow .storefrontPreviewTierSelected {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.storefrontPreviewTiersWrap .storefrontPreviewTier,
+.storefrontPreviewTiersWrap .storefrontPreviewTierSelected {
+  flex: 1 1 7.5rem;
+  min-width: min(100%, 7.5rem);
+}
+
+.storefrontPreviewTiersRow .storefrontPreviewTierMeta,
+.storefrontPreviewTiersWrap .storefrontPreviewTierMeta {
   align-items: center;
+}
+
+@container (max-width: 18rem) {
+  .storefrontPreviewTiersWrap .storefrontPreviewTier,
+  .storefrontPreviewTiersWrap .storefrontPreviewTierSelected {
+    flex-basis: 100%;
+    min-width: 100%;
+  }
 }
 
 .storefrontPreviewTier,

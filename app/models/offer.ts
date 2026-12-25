@@ -15,7 +15,7 @@ export type DiscountTier = {
   getQty?: number;
 };
 
-export type WidgetLayout = "stack" | "row";
+export type WidgetLayout = "stack" | "row" | "wrap";
 export type WidgetPlacement = "theme" | "after_price" | "before_atc";
 
 export type WidgetLook = {
@@ -149,8 +149,15 @@ function parseMatchTheme(data: Record<string, unknown>) {
   return true;
 }
 
-function parseLayout(value: unknown): WidgetLayout {
-  return value === "row" ? "row" : "stack";
+export function parseLayout(value: unknown): WidgetLayout {
+  if (value === "row" || value === "wrap") return value;
+  return "stack";
+}
+
+export function widgetLayoutClass(layout: WidgetLayout | string | undefined) {
+  if (layout === "row") return "bundlestack-widget--row";
+  if (layout === "wrap") return "bundlestack-widget--wrap";
+  return "";
 }
 
 function parsePlacement(value: unknown): WidgetPlacement {

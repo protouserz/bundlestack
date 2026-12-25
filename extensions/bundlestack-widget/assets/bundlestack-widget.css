@@ -27,6 +27,7 @@
   color: var(--bs-navy);
   content-visibility: auto;
   contain-intrinsic-size: auto 220px;
+  container-type: inline-size;
 }
 
 .bundlestack-widget__header {
@@ -55,15 +56,22 @@
   gap: 0.625rem;
 }
 
-.bundlestack-widget--row .bundlestack-widget__tiers {
+.bundlestack-widget--row .bundlestack-widget__tiers,
+.bundlestack-widget--wrap .bundlestack-widget__tiers {
   flex-direction: row;
+}
+
+.bundlestack-widget--row .bundlestack-widget__tiers {
+  flex-wrap: nowrap;
+}
+
+.bundlestack-widget--wrap .bundlestack-widget__tiers {
   flex-wrap: wrap;
 }
 
-.bundlestack-widget--row .bundlestack-widget__tier {
-  flex: 1 1 7.5rem;
+.bundlestack-widget--row .bundlestack-widget__tier,
+.bundlestack-widget--wrap .bundlestack-widget__tier {
   width: auto;
-  min-width: 7.5rem;
   grid-template-columns: 1fr;
   grid-template-rows: auto auto auto;
   justify-items: center;
@@ -72,21 +80,51 @@
   row-gap: 0.375rem;
 }
 
-.bundlestack-widget--row .bundlestack-widget__tier-radio {
+.bundlestack-widget--row .bundlestack-widget__tier {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.bundlestack-widget--wrap .bundlestack-widget__tier {
+  flex: 1 1 7.5rem;
+  min-width: min(100%, 7.5rem);
+  padding: 0.75rem 0.4rem;
+}
+
+.bundlestack-widget--wrap .bundlestack-widget__tier-badge,
+.bundlestack-widget--wrap .bundlestack-widget__tier-price {
+  white-space: normal;
+}
+
+.bundlestack-widget--row .bundlestack-widget__tier-radio,
+.bundlestack-widget--wrap .bundlestack-widget__tier-radio {
   grid-row: auto;
   grid-column: 1;
 }
 
-.bundlestack-widget--row .bundlestack-widget__tier-label {
+.bundlestack-widget--row .bundlestack-widget__tier-label,
+.bundlestack-widget--wrap .bundlestack-widget__tier-label {
   grid-column: 1;
   grid-row: auto;
 }
 
-.bundlestack-widget--row .bundlestack-widget__tier-meta {
+.bundlestack-widget--wrap .bundlestack-widget__tier-label {
+  font-size: clamp(0.875rem, 3.4cqi, 1.1875rem);
+}
+
+.bundlestack-widget--row .bundlestack-widget__tier-meta,
+.bundlestack-widget--wrap .bundlestack-widget__tier-meta {
   grid-column: 1;
   grid-row: auto;
   align-items: center;
   text-align: center;
+}
+
+@container (max-width: 18rem) {
+  .bundlestack-widget--wrap .bundlestack-widget__tier {
+    flex-basis: 100%;
+    min-width: 100%;
+  }
 }
 
 .bundlestack-widget__tier {

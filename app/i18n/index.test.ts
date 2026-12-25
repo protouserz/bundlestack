@@ -62,6 +62,7 @@ describe("translate", () => {
   it("translates the full admin catalog in Simplified Chinese", () => {
     expect(t("zh-CN", "nav.offers")).toBe("优惠");
     expect(t("zh-CN", "widget.layoutRow")).toBe("横向排列");
+    expect(t("zh-CN", "widget.layoutWrap")).toBe("横向换行");
     expect(t("zh-CN", "widget.placementAfterPrice")).toBe(
       "价格下方、加入购物车上方",
     );

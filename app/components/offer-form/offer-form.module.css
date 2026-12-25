@@ -415,3 +415,51 @@
 .colorRow .input {
   flex: 1;
 }
+
+.lookPreviewPage {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--offer-border);
+  border-radius: 12px;
+  background: var(--offer-bg);
+}
+
+.lookPreviewPrice {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--offer-text);
+}
+
+.lookPreviewQty {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 7rem;
+  font-size: 0.8125rem;
+  color: var(--offer-muted);
+}
+
+.lookPreviewQty input {
+  width: 100%;
+  padding: 0.5rem 0.625rem;
+  border: 1px solid var(--offer-border);
+  border-radius: 8px;
+  font: inherit;
+  color: var(--offer-text);
+  background: #fff;
+}
+
+.lookPreviewAtc {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #121212;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: default;
+}

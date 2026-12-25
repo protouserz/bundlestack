@@ -1,7 +1,10 @@
 import {
   DEFAULT_WIDGET_LOOK,
+  PREVIEW_EXAMPLE_AMOUNT,
   WIDGET_LOOK_PRESETS,
   isThemeLook,
+  parseLayout,
+  widgetLayoutClass,
   type DiscountTier,
   type WidgetLook,
 } from "../../models/offer";
@@ -45,8 +48,13 @@ export function WidgetLookCard({
   const rows = tiers;
   const selectedIndex = Math.min(1, Math.max(0, rows.length - 1));
   const matchingTheme = isThemeLook(look);
-  const layout = look.layout === "row" ? "row" : "stack";
+  const layout = parseLayout(look.layout);
   const placement = look.placement || "theme";
+  const layoutClass = widgetLayoutClass(layout);
+  const previewPrice = new Intl.NumberFormat(undefined, {
+    style: "currency",
+    currency: "USD",
+  }).format(PREVIEW_EXAMPLE_AMOUNT);
   const presetLabel = (id: string, fallback: string) => {
     if (id === "theme") return t("widget.matchTheme");
     if (id === "emerald") return t("widget.emerald");
@@ -120,12 +128,13 @@ export function WidgetLookCard({
           onChange={(event) =>
             onChange({
               ...look,
-              layout: event.target.value === "row" ? "row" : "stack",
+              layout: parseLayout(event.target.value),
             })
           }
         >
           <option value="stack">{t("widget.layoutStack")}</option>
           <option value="row">{t("widget.layoutRow")}</option>
+          <option value="wrap">{t("widget.layoutWrap")}</option>
         </select>
         <span className={styles.cardDescription}>{t("widget.layoutHelp")}</span>
       </label>
@@ -197,53 +206,97 @@ export function WidgetLookCard({
       )}
 
       <p className={styles.cardDescription}>{t("widget.preview")}</p>
-      <div
-        className={
-          layout === "row"
-            ? "bundlestack-widget bundlestack-widget--row"
-            : "bundlestack-widget"
-        }
-        style={{
-          ["--bs-navy" as string]: look.textColor,
-          ["--bs-surface" as string]: look.background,
-          ["--bs-emerald" as string]: look.accent,
-          ["--bs-emerald-soft" as string]: look.selectedBackground,
-          ["--bs-emerald-border" as string]: look.accent,
-          margin: 0,
-        }}
-      >
-        <div className="bundlestack-widget__header">
-          <p className="bundlestack-widget__title">
-            {widgetHeadingCopy(look.heading || DEFAULT_WIDGET_LOOK.heading, t)}
-          </p>
-        </div>
-        <div className="bundlestack-widget__tiers" role="group">
-          {rows.map((tier, index) => {
-            const selected = index === selectedIndex;
-            return (
-              <div
-                key={`${tier.minQty}-${index}`}
-                className={
-                  selected
-                    ? "bundlestack-widget__tier bundlestack-widget__tier--selected"
-                    : "bundlestack-widget__tier"
-                }
-                aria-pressed={selected}
-              >
-                <span className="bundlestack-widget__tier-radio" aria-hidden="true" />
-                <span className="bundlestack-widget__tier-label">
-                  {tierLabelCopy(tier, offerType, t)}
-                </span>
-                <span className="bundlestack-widget__tier-meta">
-                  <span className="bundlestack-widget__tier-badge">
-                    {tierBadgeCopy(tier, offerType, t)}
-                  </span>
-                </span>
-              </div>
-            );
-          })}
-        </div>
+      <div className={styles.lookPreviewPage} data-placement={placement}>
+        <p className={styles.lookPreviewPrice}>{previewPrice}</p>
+        {placement === "after_price" ? (
+          <WidgetPreview
+            look={look}
+            layoutClass={layoutClass}
+            offerType={offerType}
+            rows={rows}
+            selectedIndex={selectedIndex}
+          />
+        ) : null}
+        <label className={styles.lookPreviewQty}>
+          <span>{t("widget.previewQty")}</span>
+          <input type="number" value={1} readOnly tabIndex={-1} />
+        </label>
+        {placement !== "after_price" ? (
+          <WidgetPreview
+            look={look}
+            layoutClass={layoutClass}
+            offerType={offerType}
+            rows={rows}
+            selectedIndex={selectedIndex}
+          />
+        ) : null}
+        <button type="button" className={styles.lookPreviewAtc} tabIndex={-1}>
+          {t("widget.previewAtc")}
+        </button>
       </div>
     </section>
+  );
+}
+
+function WidgetPreview({
+  look,
+  layoutClass,
+  offerType,
+  rows,
+  selectedIndex,
+}: {
+  look: WidgetLook;
+  layoutClass: string;
+  offerType: string;
+  rows: DiscountTier[];
+  selectedIndex: number;
+}) {
+  const { t } = useI18n();
+  return (
+    <div
+      className={
+        layoutClass ? `bundlestack-widget ${layoutClass}` : "bundlestack-widget"
+      }
+      style={{
+        ["--bs-navy" as string]: look.textColor,
+        ["--bs-surface" as string]: look.background,
+        ["--bs-emerald" as string]: look.accent,
+        ["--bs-emerald-soft" as string]: look.selectedBackground,
+        ["--bs-emerald-border" as string]: look.accent,
+        margin: 0,
+      }}
+    >
+      <div className="bundlestack-widget__header">
+        <p className="bundlestack-widget__title">
+          {widgetHeadingCopy(look.heading || DEFAULT_WIDGET_LOOK.heading, t)}
+        </p>
+      </div>
+      <div className="bundlestack-widget__tiers" role="group">
+        {rows.map((tier, index) => {
+          const selected = index === selectedIndex;
+          return (
+            <div
+              key={`${tier.minQty}-${index}`}
+              className={
+                selected
+                  ? "bundlestack-widget__tier bundlestack-widget__tier--selected"
+                  : "bundlestack-widget__tier"
+              }
+              aria-pressed={selected}
+            >
+              <span className="bundlestack-widget__tier-radio" aria-hidden="true" />
+              <span className="bundlestack-widget__tier-label">
+                {tierLabelCopy(tier, offerType, t)}
+              </span>
+              <span className="bundlestack-widget__tier-meta">
+                <span className="bundlestack-widget__tier-badge">
+                  {tierBadgeCopy(tier, offerType, t)}
+                </span>
+              </span>
+            </div>
+          );
+        })}
+      </div>
+    </div>
   );
 }

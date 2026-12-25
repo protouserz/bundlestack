@@ -211,6 +211,24 @@ describe("parseOfferForm", () => {
     });
   });
 
+  it("parses wrapping horizontal layout", () => {
+    const result = parseOfferForm(
+      form({
+        title: "Styled",
+        status: "active",
+        allProducts: "true",
+        tiers: validTiers,
+        widgetLayout: "wrap",
+        widgetPlacement: "before_atc",
+      }),
+    );
+
+    expect(result.widgetLook).toMatchObject({
+      layout: "wrap",
+      placement: "before_atc",
+    });
+  });
+
   it("defaults widget look to match the live theme", () => {
     const result = parseOfferForm(
       form({

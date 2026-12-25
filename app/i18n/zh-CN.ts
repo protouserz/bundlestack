@@ -224,7 +224,7 @@ export const zhCN: Messages = {
   "widget.colorAria": "{label}颜色",
   "widget.layout": "档位布局",
   "widget.layoutHelp":
-    "将数量档位显示为纵向列表、横向一行，或随屏幕宽度换行并缩放。",
+    "将数量档位显示为纵向列表、横向一行，或横向排列并在商品页宽度不够时换行。",
   "widget.layoutStack": "纵向列表",
   "widget.layoutRow": "横向排列",
   "widget.layoutWrap": "横向换行",

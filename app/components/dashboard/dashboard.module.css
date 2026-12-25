@@ -606,6 +606,7 @@
   border: 1px solid var(--dash-border);
   border-radius: 12px;
   background: var(--preview-surface);
+  container-type: inline-size;
 }
 
 .storefrontPreviewWidgetTitle {
@@ -635,37 +636,65 @@
 }
 
 .storefrontPreviewTiersRow .storefrontPreviewTier,
-.storefrontPreviewTiersRow .storefrontPreviewTierSelected,
-.storefrontPreviewTiersWrap .storefrontPreviewTier,
-.storefrontPreviewTiersWrap .storefrontPreviewTierSelected {
+.storefrontPreviewTiersRow .storefrontPreviewTierSelected {
   width: auto;
+  flex: 1 1 0;
+  min-width: 0;
   grid-template-columns: 1fr;
   justify-items: center;
   text-align: center;
 }
 
-.storefrontPreviewTiersRow .storefrontPreviewTier,
-.storefrontPreviewTiersRow .storefrontPreviewTierSelected {
-  flex: 1 1 0;
-  min-width: 0;
-}
-
 .storefrontPreviewTiersWrap .storefrontPreviewTier,
 .storefrontPreviewTiersWrap .storefrontPreviewTierSelected {
-  flex: 1 1 7.5rem;
-  min-width: min(100%, 7.5rem);
+  width: max-content;
+  max-width: 100%;
+  flex: 1 1 auto;
+  min-width: min(100%, max-content);
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  justify-items: stretch;
+  text-align: left;
 }
 
-.storefrontPreviewTiersRow .storefrontPreviewTierMeta,
+.storefrontPreviewTiersWrap .storefrontPreviewRadio {
+  grid-column: 1;
+  grid-row: 1 / -1;
+}
+
+.storefrontPreviewTiersWrap .storefrontPreviewTierLabel {
+  grid-column: 2;
+}
+
 .storefrontPreviewTiersWrap .storefrontPreviewTierMeta {
+  grid-column: 3;
+}
+
+.storefrontPreviewTiersRow .storefrontPreviewTierMeta {
   align-items: center;
 }
 
-@container (max-width: 18rem) {
+.storefrontPreviewTiersWrap .storefrontPreviewTierMeta {
+  align-items: flex-end;
+}
+
+@container (max-width: 22rem) {
   .storefrontPreviewTiersWrap .storefrontPreviewTier,
   .storefrontPreviewTiersWrap .storefrontPreviewTierSelected {
+    width: 100%;
     flex-basis: 100%;
     min-width: 100%;
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .storefrontPreviewTiersWrap .storefrontPreviewRadio,
+  .storefrontPreviewTiersWrap .storefrontPreviewTierLabel {
+    grid-row: 1;
+  }
+
+  .storefrontPreviewTiersWrap .storefrontPreviewTierMeta {
+    grid-column: 2;
+    grid-row: 2;
+    align-items: flex-start;
   }
 }
 

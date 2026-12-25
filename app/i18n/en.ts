@@ -238,7 +238,7 @@ export const en = {
   "widget.colorAria": "{label} color",
   "widget.layout": "Tier layout",
   "widget.layoutHelp":
-    "Show quantity breaks in a vertical list, one horizontal row, or a wrapping row that scales with the screen.",
+    "Show quantity breaks in a vertical list, one horizontal row, or horizontal tiers that wrap to fit the product page.",
   "widget.layoutStack": "Vertical list",
   "widget.layoutRow": "Horizontal row",
   "widget.layoutWrap": "Horizontal wrap",

@@ -18,7 +18,18 @@ import { assertPromotionPlanAccess } from "../models/promotion-access.server";
 import { promotionTypeFromSlug } from "../models/promotion-routes";
 import { PROMOTION_TYPE_META } from "../models/promotion.types";
 import { SPage } from "../components/polaris";
+import { useI18n } from "../i18n/I18nProvider";
+import type { MessageKey } from "../i18n";
+import type { PromotionType } from "../models/promotion.types";
 import styles from "../components/offer-form/offer-form.module.css";
+
+const TYPE_LABEL: Record<PromotionType, MessageKey> = {
+  bogo: "promotions.bogo",
+  free_gift: "promotions.gifts",
+  mix_match: "promotions.mix",
+  bundle_builder: "promotions.builder",
+  fbt: "promotions.fbt",
+};
 
 export const loader = async ({ request, params }: LoaderFunctionArgs) => {
   const { session, billing } = await authenticate.admin(request);
@@ -81,9 +92,10 @@ export default function NewPromotion() {
   const [formKey, setFormKey] = useState(0);
   const meta = PROMOTION_TYPE_META[promotionType];
   const isSaving = navigation.state === "submitting";
+  const { t } = useI18n();
 
   return (
-    <SPage heading={`Create ${meta.label}`}>
+    <SPage heading={t("promotions.createTitle", { label: t(TYPE_LABEL[promotionType]) })}>
       <Form
         key={formKey}
         method="post"

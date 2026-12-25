@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import { isCatalogOffer, offerDiscountSummary } from "../../models/offer";
 import type { listOffers, OfferThumbnail } from "../../models/bundle.server";
+import { useI18n } from "../../i18n/I18nProvider";
 import styles from "./dashboard.module.css";
 
 type Offer = Awaited<ReturnType<typeof listOffers>>[number];
@@ -14,18 +15,17 @@ export function TopOffersList({
   offers,
   thumbnails = {},
 }: TopOffersListProps) {
+  const { t, plural } = useI18n();
   const topOffers = [...offers]
     .sort((a, b) => (b.discountUses ?? 0) - (a.discountUses ?? 0))
     .slice(0, 3);
 
   return (
     <div className={styles.panel}>
-      <h2 className={styles.panelTitle}>Top performing offers</h2>
+      <h2 className={styles.panelTitle}>{t("top.title")}</h2>
 
       {topOffers.length === 0 ? (
-        <p className={styles.metricSubtext}>
-          Create an offer to see performance here.
-        </p>
+        <p className={styles.metricSubtext}>{t("top.empty")}</p>
       ) : (
         <ul className={styles.topList}>
           {topOffers.map((offer) => {
@@ -48,15 +48,13 @@ export function TopOffersList({
                   <p className={styles.topName}>{offer.title}</p>
                   <p className={styles.topDetail}>
                     {isCatalogOffer(offer.productIds)
-                      ? "All products"
-                      : `${offer.productIds.length} product${
-                          offer.productIds.length === 1 ? "" : "s"
-                        }`}{" "}
+                      ? t("offers.allProducts")
+                      : plural("offers.productCount", offer.productIds.length)}{" "}
                     · {offerDiscountSummary(offer)}
                   </p>
                 </div>
                 <span className={styles.topRevenue}>
-                  {offer.discountUses ?? 0} uses
+                  {t("top.uses", { count: offer.discountUses ?? 0 })}
                 </span>
               </li>
             );
@@ -66,7 +64,7 @@ export function TopOffersList({
 
       <div className={styles.panelFooter}>
         <Link className={styles.panelLink} to="/app/offers">
-          View all offers
+          {t("table.viewAll")}
         </Link>
       </div>
     </div>

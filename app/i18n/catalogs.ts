@@ -1,4 +1,5 @@
 import type { Messages } from "./en";
+import { zhCN } from "./zh-CN";
 
 type Catalog = Partial<Messages>;
 
@@ -549,24 +550,7 @@ export const catalogs: Record<string, Catalog> = {
     "dashboard.offerLive": "Ưu đãi của bạn đang chạy",
     "offers.create": "Tạo ưu đãi",
   },
-  "zh-CN": {
-    ...nav("概览", "优惠", "促销", "优惠码", "账单", "支持"),
-    ...storefront("买 {qty} 件", "买 {buy} 送 {get}", "买 {qty} 件，省 {saving}", "免费", "省 {value}%", "每件", "标题"),
-    "footer.privacy": "隐私政策",
-    "common.save": "保存",
-    "common.cancel": "取消",
-    "common.delete": "删除",
-    "common.create": "创建",
-    "dashboard.offerLive": "优惠已生效",
-    "dashboard.customizeOffer": "自定义优惠",
-    "dashboard.createOffer": "创建优惠",
-    "dashboard.showOnProductPages": "在商品页显示",
-    "offers.create": "创建优惠",
-    "offers.allProducts": "全部商品",
-    "widget.matchTheme": "匹配主题",
-    "support.title": "支持",
-    "billing.title": "账单与卸载",
-  },
+  "zh-CN": zhCN,
   "zh-TW": {
     ...nav("總覽", "優惠", "促銷", "優惠碼", "帳單", "支援"),
     ...storefront("買 {qty} 件", "買 {buy} 送 {get}", "買 {qty} 件，省 {saving}", "免費", "省 {value}%", "每件", "標題"),

@@ -5,6 +5,21 @@
       "heading": {
         "label": "Heading"
       },
+      "layout": {
+        "label": "Tier layout",
+        "options": {
+          "stack": { "label": "Vertical list" },
+          "row": { "label": "Horizontal row" }
+        }
+      },
+      "placement": {
+        "label": "Placement",
+        "options": {
+          "theme": { "label": "Theme editor position" },
+          "after_price": { "label": "Below price, above Add to cart" },
+          "before_atc": { "label": "Just above Add to cart" }
+        }
+      },
       "accent": {
         "label": "Accent"
       },
@@ -24,6 +39,21 @@
     "settings": {
       "heading": {
         "label": "Heading"
+      },
+      "layout": {
+        "label": "Tier layout",
+        "options": {
+          "stack": { "label": "Vertical list" },
+          "row": { "label": "Horizontal row" }
+        }
+      },
+      "placement": {
+        "label": "Placement",
+        "options": {
+          "theme": { "label": "Theme editor position" },
+          "after_price": { "label": "Below price, above Add to cart" },
+          "before_atc": { "label": "Just above Add to cart" }
+        }
       },
       "accent": {
         "label": "Accent"

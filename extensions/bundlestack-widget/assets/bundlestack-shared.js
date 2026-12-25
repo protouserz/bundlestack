@@ -64,8 +64,75 @@
     return look && (look.matchTheme === true || look.matchTheme === "true");
   }
 
+  function productRoot(root) {
+    return (
+      root.closest("product-info") ||
+      root.closest(".product") ||
+      document
+    );
+  }
+
+  function findPrice(root) {
+    var ctx = productRoot(root);
+    return (
+      ctx.querySelector(".price") ||
+      ctx.querySelector(".product__price") ||
+      ctx.querySelector(".product-price") ||
+      ctx.querySelector('[id^="price-"]')
+    );
+  }
+
+  function findAddButton(root) {
+    var ctx = productRoot(root);
+    var form =
+      ctx.querySelector("product-form form") ||
+      ctx.querySelector('form[action*="/cart/add"]') ||
+      document.querySelector('form[action*="/cart/add"]');
+    if (!form) return null;
+    return (
+      form.querySelector('[name="add"]') ||
+      form.querySelector(".product-form__submit") ||
+      form.querySelector('button[type="submit"]')
+    );
+  }
+
+  function placeWidget(root, placement) {
+    if (!root || !placement || placement === "theme") return;
+    if (placement === "after_price") {
+      var price = findPrice(root);
+      if (price && price.parentNode) {
+        var node = price;
+        var parent = price.parentElement;
+        if (
+          parent &&
+          /price/i.test((parent.className || "") + " " + (parent.id || ""))
+        ) {
+          node = parent;
+        }
+        if (node.parentNode && node.nextSibling !== root) {
+          node.parentNode.insertBefore(root, node.nextSibling);
+        }
+        return;
+      }
+    }
+    var add = findAddButton(root);
+    if (add && add.parentNode && add.previousSibling !== root) {
+      add.parentNode.insertBefore(root, add);
+    }
+  }
+
   global.__bundlestackApplyLook = function (root, look) {
     if (!root || !look) return;
+    var layout =
+      look.layout === "row"
+        ? "row"
+        : root.getAttribute("data-layout") || look.layout || "stack";
+    root.classList.toggle("bundlestack-widget--row", layout === "row");
+    var placement =
+      look.placement && look.placement !== "theme"
+        ? look.placement
+        : root.getAttribute("data-placement") || look.placement || "theme";
+    placeWidget(root, placement);
     var title = root.querySelector(".bundlestack-widget__title");
     if (
       title &&

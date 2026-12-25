@@ -19,7 +19,34 @@ import { PROMOTION_TYPE_META } from "../models/promotion.types";
 import { PLAN_LABELS } from "../billing.plans";
 import { SButton, SPage } from "../components/polaris";
 import { PromotionCard } from "../components/PromotionCard";
+import { useI18n } from "../i18n/I18nProvider";
+import type { MessageKey } from "../i18n";
+import type { PromotionType } from "../models/promotion.types";
 import styles from "../components/promotions/promotions.module.css";
+
+const TYPE_LABEL: Record<PromotionType, MessageKey> = {
+  bogo: "promotions.bogo",
+  free_gift: "promotions.gifts",
+  mix_match: "promotions.mix",
+  bundle_builder: "promotions.builder",
+  fbt: "promotions.fbt",
+};
+
+const TYPE_SHORT: Record<PromotionType, MessageKey> = {
+  bogo: "promotions.bogoShort",
+  free_gift: "promotions.giftsShort",
+  mix_match: "promotions.mixShort",
+  bundle_builder: "promotions.builderShort",
+  fbt: "promotions.fbtShort",
+};
+
+const TYPE_DESC: Record<PromotionType, MessageKey> = {
+  bogo: "promotions.bogoDesc",
+  free_gift: "promotions.giftsDesc",
+  mix_match: "promotions.mixDesc",
+  bundle_builder: "promotions.builderDesc",
+  fbt: "promotions.fbtDesc",
+};
 
 export const loader = async ({ request, params }: LoaderFunctionArgs) => {
   const { session, billing } = await authenticate.admin(request);
@@ -103,19 +130,26 @@ export default function PromotionTypeIndex() {
   const { promotions, promotionType, access } = useLoaderData<typeof loader>();
   const params = useParams();
   const submit = useSubmit();
+  const { t } = useI18n();
   const meta = PROMOTION_TYPE_META[promotionType];
+  const label = t(TYPE_LABEL[promotionType]);
+  const shortLabel = t(TYPE_SHORT[promotionType]);
+  const description = t(TYPE_DESC[promotionType]);
 
   if (!access.allowed) {
     return (
-      <SPage heading={meta.label}>
+      <SPage heading={label}>
         <s-banner tone="warning">
           <s-stack direction="block" gap="base">
             <s-text>
-              {meta.label} is included on the <strong>Pro</strong> plan. Your
-              current plan is <strong>{access.planLabel}</strong>.
+              {t("promotions.locked", {
+                plan: t("common.pro"),
+                current:
+                  access.plan === "free" ? t("common.free") : t("common.pro"),
+              })}
             </s-text>
             <SButton variant="primary" href="/app/billing">
-              Upgrade to Pro
+              {t("common.upgradeToPro")}
             </SButton>
           </s-stack>
         </s-banner>
@@ -124,22 +158,22 @@ export default function PromotionTypeIndex() {
   }
 
   return (
-    <SPage heading={meta.label}>
+    <SPage heading={label}>
       <SButton
         slot="primary-action"
         variant="primary"
         href={`${meta.href}/new`}
       >
-        Create {meta.shortLabel}
+        {t("promotions.createTitle", { label: shortLabel })}
       </SButton>
 
       <div className={styles.page}>
         <a className={styles.backLink} href="/app/promotions">
-          ← All promotions
+          {t("promotions.allPromotions")}
         </a>
 
         <div className={styles.intro}>
-          <p className={styles.introCopy}>{meta.description}</p>
+          <p className={styles.introCopy}>{description}</p>
           {promotions.length > 0 ? (
             <SButton
               variant="tertiary"
@@ -147,19 +181,23 @@ export default function PromotionTypeIndex() {
               command="--show"
               commandFor="delete-all-promotions-modal"
             >
-              Delete all
+              {t("common.deleteAll")}
             </SButton>
           ) : (
-            <span className={styles.introCount}>0 live</span>
+            <span className={styles.introCount}>
+              {t("promotions.live", { count: 0 })}
+            </span>
           )}
         </div>
 
         {promotions.length === 0 ? (
           <div className={styles.empty}>
-            <p className={styles.emptyTitle}>No {meta.label.toLowerCase()} yet</p>
-            <p className={styles.emptyBody}>{meta.description}</p>
+            <p className={styles.emptyTitle}>
+              {t("promotions.emptyTitle", { label })}
+            </p>
+            <p className={styles.emptyBody}>{description}</p>
             <SButton variant="primary" href={`${meta.href}/new`}>
-              Create {meta.shortLabel}
+              {t("promotions.createTitle", { label: shortLabel })}
             </SButton>
           </div>
         ) : (
@@ -178,13 +216,12 @@ export default function PromotionTypeIndex() {
       {promotions.length > 0 ? (
         <s-modal
           id="delete-all-promotions-modal"
-          heading={`Delete all ${meta.label.toLowerCase()} offers?`}
-          accessibilityLabel={`Confirm deleting all ${meta.label} offers`}
+          heading={t("promotions.deleteAllTitle", { label })}
+          accessibilityLabel={t("promotions.deleteAllA11y", { label })}
         >
           <s-stack direction="block" gap="base">
             <s-paragraph>
-              This will permanently delete {promotions.length} offer
-              {promotions.length === 1 ? "" : "s"}.
+              {t("promotions.deleteAllBody", { count: promotions.length })}
             </s-paragraph>
           </s-stack>
           <SButton
@@ -193,7 +230,7 @@ export default function PromotionTypeIndex() {
             commandFor="delete-all-promotions-modal"
             command="--hide"
           >
-            Cancel
+            {t("common.cancel")}
           </SButton>
           <SButton
             slot="primary-action"
@@ -203,7 +240,7 @@ export default function PromotionTypeIndex() {
               submit({ intent: "delete-all" }, { method: "post" })
             }
           >
-            Delete all
+            {t("common.deleteAll")}
           </SButton>
         </s-modal>
       ) : null}

@@ -16,6 +16,7 @@ import { applyCouponDiscountSync } from "../models/discount-code.server";
 import { assertCouponsPlanAccess } from "../models/coupon-access.server";
 import { CouponForm } from "../components/coupon-form/CouponForm";
 import { SPage } from "../components/polaris";
+import { useI18n } from "../i18n/I18nProvider";
 import styles from "../components/offer-form/offer-form.module.css";
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {
@@ -57,9 +58,10 @@ export default function NewCoupon() {
   const navigation = useNavigation();
   const [formKey, setFormKey] = useState(0);
   const isSaving = navigation.state === "submitting";
+  const { t } = useI18n();
 
   return (
-    <SPage heading="Create coupon">
+    <SPage heading={t("coupons.createTitle")}>
       <Form
         key={formKey}
         method="post"
@@ -69,7 +71,7 @@ export default function NewCoupon() {
         <CouponForm
           key={formKey}
           mode="create"
-          defaultTitle="Welcome discount"
+          defaultTitle={t("coupons.defaultTitle")}
           defaultCode="SAVE10"
           defaultStatus="active"
           defaultDiscountType="percentage"

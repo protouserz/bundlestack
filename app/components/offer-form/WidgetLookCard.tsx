@@ -45,6 +45,8 @@ export function WidgetLookCard({
   const rows = tiers;
   const selectedIndex = Math.min(1, Math.max(0, rows.length - 1));
   const matchingTheme = isThemeLook(look);
+  const layout = look.layout === "row" ? "row" : "stack";
+  const placement = look.placement || "theme";
   const presetLabel = (id: string, fallback: string) => {
     if (id === "theme") return t("widget.matchTheme");
     if (id === "emerald") return t("widget.emerald");
@@ -78,6 +80,8 @@ export function WidgetLookCard({
                 onChange({
                   ...preset.look,
                   heading: look.heading || preset.look.heading,
+                  layout,
+                  placement,
                 })
               }
             >
@@ -105,6 +109,49 @@ export function WidgetLookCard({
         name="widgetMatchTheme"
         value={matchingTheme ? "true" : "false"}
       />
+      <input type="hidden" name="widgetLayout" value={layout} />
+      <input type="hidden" name="widgetPlacement" value={placement} />
+
+      <label className={styles.field}>
+        <span className={styles.fieldLabel}>{t("widget.layout")}</span>
+        <select
+          className={styles.select}
+          value={layout}
+          onChange={(event) =>
+            onChange({
+              ...look,
+              layout: event.target.value === "row" ? "row" : "stack",
+            })
+          }
+        >
+          <option value="stack">{t("widget.layoutStack")}</option>
+          <option value="row">{t("widget.layoutRow")}</option>
+        </select>
+        <span className={styles.cardDescription}>{t("widget.layoutHelp")}</span>
+      </label>
+
+      <label className={styles.field}>
+        <span className={styles.fieldLabel}>{t("widget.placement")}</span>
+        <select
+          className={styles.select}
+          value={placement}
+          onChange={(event) => {
+            const value = event.target.value;
+            onChange({
+              ...look,
+              placement:
+                value === "after_price" || value === "before_atc"
+                  ? value
+                  : "theme",
+            });
+          }}
+        >
+          <option value="theme">{t("widget.placementTheme")}</option>
+          <option value="after_price">{t("widget.placementAfterPrice")}</option>
+          <option value="before_atc">{t("widget.placementBeforeAtc")}</option>
+        </select>
+        <span className={styles.cardDescription}>{t("widget.placementHelp")}</span>
+      </label>
 
       {matchingTheme ? (
         <p className={styles.cardDescription}>
@@ -151,7 +198,11 @@ export function WidgetLookCard({
 
       <p className={styles.cardDescription}>{t("widget.preview")}</p>
       <div
-        className="bundlestack-widget"
+        className={
+          layout === "row"
+            ? "bundlestack-widget bundlestack-widget--row"
+            : "bundlestack-widget"
+        }
         style={{
           ["--bs-navy" as string]: look.textColor,
           ["--bs-surface" as string]: look.background,

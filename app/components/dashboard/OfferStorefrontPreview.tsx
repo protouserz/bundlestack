@@ -90,7 +90,11 @@ export function OfferStorefrontPreview({
           </p>
         ) : null}
         <div
-          className={styles.storefrontPreviewTiers}
+          className={
+            look.layout === "row"
+              ? `${styles.storefrontPreviewTiers} ${styles.storefrontPreviewTiersRow}`
+              : styles.storefrontPreviewTiers
+          }
           role="group"
           aria-label={t("theme.previewAria")}
         >

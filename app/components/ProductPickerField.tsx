@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useAppBridge } from "@shopify/app-bridge-react";
 import { SButton } from "./polaris";
+import { useI18n } from "../i18n/I18nProvider";
 import styles from "./offer-form/offer-form.module.css";
 
 export type SelectedProduct = {
@@ -22,10 +23,12 @@ export function ProductPickerField({
   name = "productIds",
   initialProducts = [],
   required = true,
-  browseLabel = "Browse products",
+  browseLabel,
   onProductsChange,
 }: ProductPickerFieldProps) {
+  const { t } = useI18n();
   const shopify = useAppBridge();
+  const resolvedBrowseLabel = browseLabel ?? t("offers.browse");
   const [products, setProducts] = useState<SelectedProduct[]>(initialProducts);
   const onProductsChangeRef = useRef(onProductsChange);
   const hiddenInputRef = useRef<HTMLInputElement>(null);
@@ -104,20 +107,18 @@ export function ProductPickerField({
         <input
           className={styles.searchInput}
           type="text"
-          placeholder="Search products"
+          placeholder={t("picker.search")}
           readOnly
           onFocus={openPicker}
-          aria-label="Search products"
+          aria-label={t("picker.search")}
         />
         <SButton type="button" variant="secondary" onClick={openPicker}>
-          {browseLabel}
+          {resolvedBrowseLabel}
         </SButton>
       </div>
 
       {products.length === 0 ? (
-        <p className={styles.emptyProducts}>
-          No products selected. Click browse to choose products for this offer.
-        </p>
+        <p className={styles.emptyProducts}>{t("picker.empty")}</p>
       ) : (
         <ul className={styles.productList}>
           {products.map((product) => (
@@ -136,13 +137,13 @@ export function ProductPickerField({
               </div>
               <div className={styles.productMeta}>
                 <p className={styles.productName}>{product.title}</p>
-                <p className={styles.productSubtext}>Included in offer</p>
+                <p className={styles.productSubtext}>{t("picker.included")}</p>
               </div>
               <button
                 type="button"
                 className={styles.removeButton}
                 onClick={() => removeProduct(product.id)}
-                aria-label={`Remove ${product.title}`}
+                aria-label={t("picker.remove", { title: product.title })}
               >
                 ×
               </button>

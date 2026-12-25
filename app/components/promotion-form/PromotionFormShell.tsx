@@ -9,28 +9,33 @@ import type {
   PromotionType,
   PromotionConfigMap,
 } from "../../models/promotion.types";
-import {
-  PROMOTION_TYPE_META,
-  defaultConfigForType,
-} from "../../models/promotion.types";
+import { defaultConfigForType } from "../../models/promotion.types";
+import { useI18n } from "../../i18n/I18nProvider";
+import type { MessageKey } from "../../i18n";
 
-const STATUS_OPTIONS = [
-  {
-    value: "active",
-    label: "Active",
-    help: "Offer is live for shoppers and syncs to the Shopify Discount Function.",
-  },
-  {
-    value: "draft",
-    label: "Draft",
-    help: "Saved in BundleStack but not offered to shoppers yet.",
-  },
-  {
-    value: "paused",
-    label: "Paused",
-    help: "Hidden from shoppers until you activate it again.",
-  },
-] as const;
+const TYPE_LABEL: Record<PromotionType, MessageKey> = {
+  bogo: "promotions.bogo",
+  free_gift: "promotions.gifts",
+  mix_match: "promotions.mix",
+  bundle_builder: "promotions.builder",
+  fbt: "promotions.fbt",
+};
+
+const TYPE_SHORT: Record<PromotionType, MessageKey> = {
+  bogo: "promotions.bogoShort",
+  free_gift: "promotions.giftsShort",
+  mix_match: "promotions.mixShort",
+  bundle_builder: "promotions.builderShort",
+  fbt: "promotions.fbtShort",
+};
+
+const TYPE_DESC: Record<PromotionType, MessageKey> = {
+  bogo: "promotions.bogoDesc",
+  free_gift: "promotions.giftsDesc",
+  mix_match: "promotions.mixDesc",
+  bundle_builder: "promotions.builderDesc",
+  fbt: "promotions.fbtDesc",
+};
 
 type PromotionFormProps = {
   mode: "create" | "edit";
@@ -67,8 +72,30 @@ export function PromotionFormShell({
   deleteButton,
   children,
 }: PromotionFormProps) {
-  const meta = PROMOTION_TYPE_META[promotionType];
-  const [title, setTitle] = useState(defaultTitle || `New ${meta.label}`);
+  const { t } = useI18n();
+  const label = t(TYPE_LABEL[promotionType]);
+  const shortLabel = t(TYPE_SHORT[promotionType]);
+  const description = t(TYPE_DESC[promotionType]);
+  const statusOptions = [
+    {
+      value: "active",
+      label: t("status.active"),
+      help: t("status.activeHelpPromo"),
+    },
+    {
+      value: "draft",
+      label: t("status.draft"),
+      help: t("status.draftHelpPromo"),
+    },
+    {
+      value: "paused",
+      label: t("status.paused"),
+      help: t("status.pausedHelpPromo"),
+    },
+  ] as const;
+  const [title, setTitle] = useState(
+    defaultTitle || t("promotions.newName", { label }),
+  );
   const [status, setStatus] = useState(defaultStatus);
   const [config, setConfig] = useState<PromotionConfigMap[PromotionType]>(
     defaultConfig ?? defaultConfigForType(promotionType),
@@ -90,17 +117,17 @@ export function PromotionFormShell({
   }, [config]);
 
   const statusHelp =
-    STATUS_OPTIONS.find((option) => option.value === status)?.help ?? "";
+    statusOptions.find((option) => option.value === status)?.help ?? "";
 
   return (
     <>
       <div className={styles.pageHeader}>
         <SButton variant="tertiary" href={listHref}>
-          ← Back to {meta.label.toLowerCase()}
+          {t("promotions.backTo", { label })}
         </SButton>
         <div className={styles.formActions}>
           <SButton variant="secondary" href={listHref}>
-            Cancel
+            {t("common.cancel")}
           </SButton>
           <button
             type="submit"
@@ -108,10 +135,10 @@ export function PromotionFormShell({
             disabled={isSaving}
           >
             {isSaving
-              ? "Saving…"
+              ? t("common.saving")
               : mode === "create"
-                ? `Create ${meta.shortLabel}`
-                : "Save"}
+                ? t("promotions.createTitle", { label: shortLabel })
+                : t("common.save")}
           </button>
         </div>
       </div>
@@ -124,9 +151,7 @@ export function PromotionFormShell({
 
       <s-banner tone="info">
         <s-text>
-          Active {meta.label} offers sync to Shopify via the BundleStack
-          Discount Function. Deploy the app (including the discount extension)
-          before testing at checkout. {meta.description}
+          {t("promotions.syncHelp", { label, description })}
         </s-text>
       </s-banner>
 
@@ -141,30 +166,32 @@ export function PromotionFormShell({
       <div className={styles.layout}>
         <div className={styles.main}>
           <section className={styles.card}>
-            <h2 className={styles.cardTitle}>Offer details</h2>
+            <h2 className={styles.cardTitle}>{t("promotions.details")}</h2>
             <label className={styles.field}>
-              <span className={styles.fieldLabel}>Name</span>
+              <span className={styles.fieldLabel}>{t("promotions.name")}</span>
               <input
                 className={styles.input}
                 name="title"
                 required
                 value={title}
                 onChange={(event) => setTitle(event.target.value)}
-                placeholder={meta.label}
+                placeholder={label}
               />
             </label>
           </section>
 
           <section className={styles.card}>
             <h2 className={styles.cardTitle}>
-              {promotionType === "fbt" ? "Anchor products" : "Products"}
+              {promotionType === "fbt"
+                ? t("promotions.anchorProducts")
+                : t("offers.products")}
             </h2>
             <p className={styles.cardDescription}>
               {promotionType === "free_gift"
-                ? "Optional qualifying products. Leave empty to apply storewide when thresholds are met."
+                ? t("promotions.productsHelpGift")
                 : promotionType === "fbt"
-                  ? "Products where the frequently-bought-together upsell should appear."
-                  : "Products included in this promotion."}
+                  ? t("promotions.productsHelpFbt")
+                  : t("promotions.productsHelp")}
             </p>
             <ProductPickerField
               name="productIds"
@@ -174,61 +201,59 @@ export function PromotionFormShell({
                 promotionType === "mix_match" ||
                 promotionType === "fbt"
               }
-              browseLabel="Browse products"
+              browseLabel={t("offers.browse")}
             />
           </section>
 
           {promotionType === "bogo" &&
           !(config as PromotionConfigMap["bogo"]).sameProduct ? (
             <section className={styles.card}>
-              <h2 className={styles.cardTitle}>Get products</h2>
+              <h2 className={styles.cardTitle}>{t("promotions.getProducts")}</h2>
               <p className={styles.cardDescription}>
-                Products the shopper receives discounted when the buy condition
-                is met.
+                {t("promotions.getProductsHelp")}
               </p>
               <ProductPickerField
                 name="getProductIds"
                 initialProducts={defaultGetProducts}
                 required
-                browseLabel="Browse get products"
+                browseLabel={t("promotions.browseGet")}
               />
             </section>
           ) : null}
 
           {promotionType === "free_gift" ? (
             <section className={styles.card}>
-              <h2 className={styles.cardTitle}>Gift products</h2>
+              <h2 className={styles.cardTitle}>{t("promotions.giftProducts")}</h2>
               <p className={styles.cardDescription}>
-                Products awarded when the cart meets the threshold.
+                {t("promotions.giftProductsHelp")}
               </p>
               <ProductPickerField
                 name="giftProductIds"
                 initialProducts={defaultGiftProducts}
                 required={false}
-                browseLabel="Browse gift products"
+                browseLabel={t("promotions.browseGift")}
               />
             </section>
           ) : null}
 
           {promotionType === "fbt" ? (
             <section className={styles.card}>
-              <h2 className={styles.cardTitle}>Recommended products</h2>
+              <h2 className={styles.cardTitle}>{t("promotions.recommended")}</h2>
               <p className={styles.cardDescription}>
-                Complementary items discounted when bought with an anchor
-                product.
+                {t("promotions.recommendedHelp")}
               </p>
               <ProductPickerField
                 name="recommendedProductIds"
                 initialProducts={defaultRecommendedProducts}
                 required
-                browseLabel="Browse recommended products"
+                browseLabel={t("promotions.browseRecommended")}
               />
             </section>
           ) : null}
 
           <section className={styles.card}>
-            <h2 className={styles.cardTitle}>Rules</h2>
-            <p className={styles.cardDescription}>{meta.description}</p>
+            <h2 className={styles.cardTitle}>{t("promotions.rules")}</h2>
+            <p className={styles.cardDescription}>{description}</p>
             {children ?? (
               <ConfigEditor
                 promotionType={promotionType}
@@ -241,7 +266,7 @@ export function PromotionFormShell({
 
         <aside className={styles.sidebar}>
           <section className={styles.card}>
-            <h2 className={styles.cardTitle}>Status</h2>
+            <h2 className={styles.cardTitle}>{t("offers.status")}</h2>
             <label className={styles.field}>
               <select
                 className={styles.select}
@@ -249,7 +274,7 @@ export function PromotionFormShell({
                 value={status}
                 onChange={(event) => setStatus(event.target.value)}
               >
-                {STATUS_OPTIONS.map((option) => (
+                {statusOptions.map((option) => (
                   <option key={option.value} value={option.value}>
                     {option.label}
                   </option>
@@ -261,9 +286,9 @@ export function PromotionFormShell({
 
           {deleteButton ? (
             <section className={`${styles.card} ${styles.dangerCard}`}>
-              <h2 className={styles.cardTitle}>Danger zone</h2>
+              <h2 className={styles.cardTitle}>{t("offers.danger")}</h2>
               <p className={styles.dangerText}>
-                Permanently delete this {meta.label.toLowerCase()} offer.
+                {t("promotions.dangerBody", { label })}
               </p>
               {deleteButton}
             </section>
@@ -283,12 +308,13 @@ function ConfigEditor({
   config: PromotionConfigMap[PromotionType];
   onChange: (next: PromotionConfigMap[PromotionType]) => void;
 }) {
+  const { t } = useI18n();
   if (promotionType === "bogo") {
     const c = config as PromotionConfigMap["bogo"];
     return (
       <div className={styles.fieldGrid}>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Buy quantity</span>
+          <span className={styles.fieldLabel}>{t("promotions.buyQty")}</span>
           <input
             className={styles.input}
             type="number"
@@ -303,7 +329,7 @@ function ConfigEditor({
           />
         </label>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Get quantity</span>
+          <span className={styles.fieldLabel}>{t("promotions.getQty")}</span>
           <input
             className={styles.input}
             type="number"
@@ -318,7 +344,7 @@ function ConfigEditor({
           />
         </label>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Get discount</span>
+          <span className={styles.fieldLabel}>{t("promotions.getDiscount")}</span>
           <select
             className={styles.select}
             value={c.getDiscountType}
@@ -332,14 +358,14 @@ function ConfigEditor({
               })
             }
           >
-            <option value="free">Free</option>
-            <option value="percentage">Percentage off</option>
-            <option value="fixed">Fixed amount off</option>
+            <option value="free">{t("promotions.free")}</option>
+            <option value="percentage">{t("promotions.pctOff")}</option>
+            <option value="fixed">{t("promotions.fixedOff")}</option>
           </select>
         </label>
         {c.getDiscountType !== "free" ? (
           <label className={styles.field}>
-            <span className={styles.fieldLabel}>Discount value</span>
+            <span className={styles.fieldLabel}>{t("promotions.discountValue")}</span>
             <input
               className={styles.input}
               type="number"
@@ -355,7 +381,7 @@ function ConfigEditor({
           </label>
         ) : null}
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Same product</span>
+          <span className={styles.fieldLabel}>{t("promotions.sameProduct")}</span>
           <select
             className={styles.select}
             value={c.sameProduct ? "true" : "false"}
@@ -363,8 +389,8 @@ function ConfigEditor({
               onChange({ ...c, sameProduct: event.target.value === "true" })
             }
           >
-            <option value="true">Yes</option>
-            <option value="false">No (different get products)</option>
+            <option value="true">{t("promotions.sameYes")}</option>
+            <option value="false">{t("promotions.sameNo")}</option>
           </select>
         </label>
       </div>
@@ -376,7 +402,7 @@ function ConfigEditor({
     return (
       <div className={styles.fieldGrid}>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Min subtotal (USD)</span>
+          <span className={styles.fieldLabel}>{t("promotions.minSubtotal")}</span>
           <input
             className={styles.input}
             type="number"
@@ -394,7 +420,7 @@ function ConfigEditor({
           />
         </label>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Min quantity</span>
+          <span className={styles.fieldLabel}>{t("promotions.minQty")}</span>
           <input
             className={styles.input}
             type="number"
@@ -412,7 +438,7 @@ function ConfigEditor({
           />
         </label>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Gift quantity</span>
+          <span className={styles.fieldLabel}>{t("promotions.giftQty")}</span>
           <input
             className={styles.input}
             type="number"
@@ -427,7 +453,7 @@ function ConfigEditor({
           />
         </label>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Auto-add gift</span>
+          <span className={styles.fieldLabel}>{t("promotions.autoAdd")}</span>
           <select
             className={styles.select}
             value={c.autoAdd ? "true" : "false"}
@@ -435,8 +461,8 @@ function ConfigEditor({
               onChange({ ...c, autoAdd: event.target.value === "true" })
             }
           >
-            <option value="false">No — customer chooses</option>
-            <option value="true">Yes — add automatically</option>
+            <option value="false">{t("promotions.autoNo")}</option>
+            <option value="true">{t("promotions.autoYes")}</option>
           </select>
         </label>
       </div>
@@ -448,7 +474,7 @@ function ConfigEditor({
     return (
       <div className={styles.fieldGrid}>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Minimum items</span>
+          <span className={styles.fieldLabel}>{t("promotions.minItems")}</span>
           <input
             className={styles.input}
             type="number"
@@ -463,7 +489,7 @@ function ConfigEditor({
           />
         </label>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Discount type</span>
+          <span className={styles.fieldLabel}>{t("promotions.discountType")}</span>
           <select
             className={styles.select}
             value={c.discountType}
@@ -474,12 +500,12 @@ function ConfigEditor({
               })
             }
           >
-            <option value="percentage">Percentage</option>
-            <option value="fixed">Fixed amount</option>
+            <option value="percentage">{t("promotions.percentage")}</option>
+            <option value="fixed">{t("promotions.fixedAmount")}</option>
           </select>
         </label>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Discount value</span>
+          <span className={styles.fieldLabel}>{t("promotions.discountValue")}</span>
           <input
             className={styles.input}
             type="number"
@@ -502,7 +528,7 @@ function ConfigEditor({
     return (
       <div className={styles.fieldGrid}>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Steps</span>
+          <span className={styles.fieldLabel}>{t("promotions.steps")}</span>
           <input
             className={styles.input}
             type="number"
@@ -512,7 +538,7 @@ function ConfigEditor({
           />
         </label>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Bundle discount type</span>
+          <span className={styles.fieldLabel}>{t("promotions.bundleDiscountType")}</span>
           <select
             className={styles.select}
             value={c.discountType}
@@ -523,12 +549,12 @@ function ConfigEditor({
               })
             }
           >
-            <option value="percentage">Percentage</option>
-            <option value="fixed">Fixed amount</option>
+            <option value="percentage">{t("promotions.percentage")}</option>
+            <option value="fixed">{t("promotions.fixedAmount")}</option>
           </select>
         </label>
         <label className={styles.field}>
-          <span className={styles.fieldLabel}>Discount value</span>
+          <span className={styles.fieldLabel}>{t("promotions.discountValue")}</span>
           <input
             className={styles.input}
             type="number"
@@ -543,8 +569,7 @@ function ConfigEditor({
           />
         </label>
         <p className={styles.cardDescription}>
-          Default steps: &quot;Choose your base&quot; and &quot;Add extras&quot;.
-          Per-step product pickers land in a follow-up.
+          {t("promotions.defaultSteps")}
         </p>
       </div>
     );
@@ -554,7 +579,7 @@ function ConfigEditor({
   return (
     <div className={styles.fieldGrid}>
       <label className={styles.field}>
-        <span className={styles.fieldLabel}>Headline</span>
+        <span className={styles.fieldLabel}>{t("promotions.headline")}</span>
         <input
           className={styles.input}
           value={c.headline}
@@ -564,7 +589,7 @@ function ConfigEditor({
         />
       </label>
       <label className={styles.field}>
-        <span className={styles.fieldLabel}>Discount type</span>
+        <span className={styles.fieldLabel}>{t("promotions.discountType")}</span>
         <select
           className={styles.select}
           value={c.discountType}
@@ -575,12 +600,12 @@ function ConfigEditor({
             })
           }
         >
-          <option value="percentage">Percentage</option>
-          <option value="fixed">Fixed amount</option>
+          <option value="percentage">{t("promotions.percentage")}</option>
+          <option value="fixed">{t("promotions.fixedAmount")}</option>
         </select>
       </label>
       <label className={styles.field}>
-        <span className={styles.fieldLabel}>Discount value</span>
+        <span className={styles.fieldLabel}>{t("promotions.discountValue")}</span>
         <input
           className={styles.input}
           type="number"
@@ -595,7 +620,7 @@ function ConfigEditor({
         />
       </label>
       <label className={styles.field}>
-        <span className={styles.fieldLabel}>Require all recommended</span>
+        <span className={styles.fieldLabel}>{t("promotions.requireAll")}</span>
         <select
           className={styles.select}
           value={c.requireAll ? "true" : "false"}
@@ -603,8 +628,8 @@ function ConfigEditor({
             onChange({ ...c, requireAll: event.target.value === "true" })
           }
         >
-          <option value="true">Yes</option>
-          <option value="false">No</option>
+          <option value="true">{t("common.yes")}</option>
+          <option value="false">{t("common.no")}</option>
         </select>
       </label>
     </div>

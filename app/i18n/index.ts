@@ -96,9 +96,15 @@ const ALIASES: Record<string, AppLocale> = {
 
 export function localeFromRequest(request: Request): AppLocale {
   const url = new URL(request.url);
-  return negotiateLocale(
-    url.searchParams.get("locale") || url.searchParams.get("lang") || "en",
-  );
+  const fromQuery =
+    url.searchParams.get("locale") || url.searchParams.get("lang");
+  if (fromQuery) return negotiateLocale(fromQuery);
+  const header = request.headers.get("accept-language");
+  if (header) {
+    const first = header.split(",")[0]?.split(";")[0];
+    if (first) return negotiateLocale(first);
+  }
+  return "en";
 }
 
 export function negotiateLocale(raw: string | null | undefined): AppLocale {

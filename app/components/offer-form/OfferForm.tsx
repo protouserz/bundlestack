@@ -345,7 +345,7 @@ export function OfferForm({
                 <tr>
                   <th>{t("offers.minQty")}</th>
                   <th>{t("offers.discount")}</th>
-                  <th aria-label="Actions" />
+                  <th aria-label={t("common.actions")} />
                 </tr>
               </thead>
               <tbody>

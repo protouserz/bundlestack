@@ -15,6 +15,9 @@ export type DiscountTier = {
   getQty?: number;
 };
 
+export type WidgetLayout = "stack" | "row";
+export type WidgetPlacement = "theme" | "after_price" | "before_atc";
+
 export type WidgetLook = {
   heading: string;
   matchTheme: boolean;
@@ -22,6 +25,8 @@ export type WidgetLook = {
   background: string;
   textColor: string;
   selectedBackground: string;
+  layout: WidgetLayout;
+  placement: WidgetPlacement;
 };
 
 export type BundleOfferInput = {
@@ -66,12 +71,16 @@ export const CUSTOM_EMERALD_LOOK: WidgetLook = {
   background: "#ffffff",
   textColor: "#0f172a",
   selectedBackground: "#ecfdf5",
+  layout: "stack",
+  placement: "theme",
 };
 
 export const DEFAULT_WIDGET_LOOK: WidgetLook = {
   heading: "Buy more, save more",
   matchTheme: true,
   ...THEME_LOOK_FALLBACK,
+  layout: "stack",
+  placement: "theme",
 };
 
 export const WIDGET_LOOK_PRESETS: { id: string; label: string; look: WidgetLook }[] = [
@@ -87,6 +96,8 @@ export const WIDGET_LOOK_PRESETS: { id: string; label: string; look: WidgetLook 
       background: "#f8fafc",
       textColor: "#0b1b3a",
       selectedBackground: "#fff7d6",
+      layout: "stack",
+      placement: "theme",
     },
   },
   {
@@ -99,6 +110,8 @@ export const WIDGET_LOOK_PRESETS: { id: string; label: string; look: WidgetLook 
       background: "#fff7f4",
       textColor: "#4a1025",
       selectedBackground: "#ffe4e6",
+      layout: "stack",
+      placement: "theme",
     },
   },
   {
@@ -111,6 +124,8 @@ export const WIDGET_LOOK_PRESETS: { id: string; label: string; look: WidgetLook 
       background: "#111827",
       textColor: "#f8fafc",
       selectedBackground: "#064e3b",
+      layout: "stack",
+      placement: "theme",
     },
   },
 ];
@@ -134,6 +149,15 @@ function parseMatchTheme(data: Record<string, unknown>) {
   return true;
 }
 
+function parseLayout(value: unknown): WidgetLayout {
+  return value === "row" ? "row" : "stack";
+}
+
+function parsePlacement(value: unknown): WidgetPlacement {
+  if (value === "after_price" || value === "before_atc") return value;
+  return "theme";
+}
+
 export function isThemeLook(look: WidgetLook | null | undefined) {
   return Boolean(look?.matchTheme);
 }
@@ -148,9 +172,11 @@ export function parseWidgetLook(raw: unknown): WidgetLook {
       ? data.heading.trim().slice(0, 80)
       : DEFAULT_WIDGET_LOOK.heading;
   const matchTheme = parseMatchTheme(data);
+  const layout = parseLayout(data.layout);
+  const placement = parsePlacement(data.placement);
 
   if (matchTheme) {
-    return { ...DEFAULT_WIDGET_LOOK, heading };
+    return { ...DEFAULT_WIDGET_LOOK, heading, layout, placement };
   }
 
   return {
@@ -163,6 +189,8 @@ export function parseWidgetLook(raw: unknown): WidgetLook {
       data.selectedBackground,
       CUSTOM_EMERALD_LOOK.selectedBackground,
     ),
+    layout,
+    placement,
   };
 }
 

@@ -1,3 +1,4 @@
+import { useI18n } from "../../i18n/I18nProvider";
 import styles from "./dashboard.module.css";
 
 type OfferPoint = {
@@ -50,6 +51,7 @@ function buildSeries(offers: OfferPoint[]) {
 }
 
 export function RevenueChart({ offers }: RevenueChartProps) {
+  const { t } = useI18n();
   const series = buildSeries(offers);
   const maxValue = Math.max(...series.map((point) => point.value), 1);
   const hasRevenue = series.some((point) => point.value > 0);
@@ -77,11 +79,9 @@ export function RevenueChart({ offers }: RevenueChartProps) {
 
   return (
     <div className={styles.panel}>
-      <h2 className={styles.panelTitle}>Discount redemptions over time</h2>
+      <h2 className={styles.panelTitle}>{t("chart.title")}</h2>
       {!hasRevenue ? (
-        <div className={styles.chartEmpty}>
-          Redemption counts appear here once shoppers use your bundle tiers.
-        </div>
+        <div className={styles.chartEmpty}>{t("chart.empty")}</div>
       ) : (
         <div className={styles.chartWrap}>
           <svg
@@ -89,7 +89,7 @@ export function RevenueChart({ offers }: RevenueChartProps) {
             width="100%"
             height="100%"
             role="img"
-            aria-label="Discount redemptions over the last 30 days"
+            aria-label={t("chart.aria")}
           >
             <defs>
               <linearGradient id="revenueFill" x1="0" y1="0" x2="0" y2="1">

@@ -27,6 +27,9 @@ export const en = {
   "common.upgradeToPro": "Upgrade to Pro",
   "common.deleteAll": "Delete all",
   "common.currentPlan": "Current plan",
+  "common.yes": "Yes",
+  "common.no": "No",
+  "common.actions": "Actions",
 
   "status.active": "Active",
   "status.draft": "Draft",
@@ -43,6 +46,12 @@ export const en = {
     "Saved in BundleStack but not offered to shoppers yet.",
   "status.pausedHelpPromo":
     "Hidden from shoppers until you activate it again.",
+  "status.activeHelpCoupon":
+    "Code is live in Shopify and customers can redeem it at checkout.",
+  "status.draftHelpCoupon":
+    "Saved in BundleStack but not synced to Shopify yet.",
+  "status.pausedHelpCoupon":
+    "Removes the Shopify discount code until you activate it again.",
 
   "dashboard.title": "Dashboard",
   "dashboard.offerLive": "Your offer is live",
@@ -227,6 +236,29 @@ export const en = {
   "widget.text": "Text",
   "widget.selectedRow": "Selected row",
   "widget.colorAria": "{label} color",
+  "widget.layout": "Tier layout",
+  "widget.layoutHelp":
+    "Show quantity breaks in a vertical list or in one horizontal row.",
+  "widget.layoutStack": "Vertical list",
+  "widget.layoutRow": "Horizontal row",
+  "widget.placement": "Placement",
+  "widget.placementHelp":
+    "Where the widget sits on the product page. Below price keeps it above the quantity selector and Add to cart.",
+  "widget.placementTheme": "Theme editor position",
+  "widget.placementAfterPrice": "Below price, above Add to cart",
+  "widget.placementBeforeAtc": "Just above Add to cart",
+  "billing.switchFree": "Switch to Free",
+  "billing.changeInShopify": "Change to {plan} in Shopify",
+  "billing.upgradeTo": "Upgrade to {plan}",
+  "billing.downgradeTo": "Downgrade to {plan}",
+  "billing.perMonth": "/ month",
+  "billing.cancelPaid": "Cancel paid subscription",
+  "billing.approvePending":
+    "Approve the {plan} plan ({price}/mo) in Shopify to activate billing. Your current plan stays {current} until approval is complete.",
+  "billing.approveInShopify": "Approve {plan} in Shopify",
+  "billing.testMode":
+    "Test billing mode is on for this store — charges appear as test subscriptions until you install on a live store.",
+  "billing.removeTheme": "Remove the theme block:",
 
   "storefront.heading": "Buy more, save more",
   "storefront.buy": "Buy {qty}",
@@ -348,6 +380,35 @@ export const en = {
   "promotions.dealFree": "free",
   "promotions.dealPct": "{value}% off",
   "promotions.dealAmt": "${value} off",
+  "promotions.backTo": "← Back to {label}",
+  "promotions.allPromotions": "← All promotions",
+  "promotions.syncHelp":
+    "Active {label} offers sync to Shopify via the BundleStack Discount Function. {description}",
+  "promotions.anchorProducts": "Anchor products",
+  "promotions.productsHelp": "Products included in this promotion.",
+  "promotions.productsHelpGift":
+    "Optional qualifying products. Leave empty to apply storewide when thresholds are met.",
+  "promotions.productsHelpFbt":
+    "Products where the frequently-bought-together upsell should appear.",
+  "promotions.getProductsHelp":
+    "Products the shopper receives discounted when the buy condition is met.",
+  "promotions.giftProductsHelp":
+    "Products awarded when the cart meets the threshold.",
+  "promotions.recommendedHelp":
+    "Complementary items discounted when bought with an anchor product.",
+  "promotions.browseGet": "Browse get products",
+  "promotions.browseGift": "Browse gift products",
+  "promotions.browseRecommended": "Browse recommended products",
+  "promotions.dangerBody": "Permanently delete this {label} offer.",
+  "promotions.deleteOffer": "Delete offer",
+  "promotions.emptyTitle": "No {label} yet",
+  "promotions.deleteAllTitle": "Delete all {label} offers?",
+  "promotions.deleteAllA11y": "Confirm deleting all {label} offers",
+  "promotions.deleteAllBody":
+    "This will permanently delete {count} offer(s).",
+  "promotions.defaultSteps":
+    "Default steps: \"Choose your base\" and \"Add extras\". Per-step product pickers land in a follow-up.",
+  "promotions.newName": "New {label}",
 
   "coupons.title": "Coupons",
   "coupons.locked":
@@ -386,6 +447,19 @@ export const en = {
   "coupons.back": "← Back to coupons",
   "coupons.createTitle": "Create coupon",
   "coupons.editTitle": "Edit coupon",
+  "coupons.discountHelp":
+    "Percentage coupons reduce the cart by a percent. Fixed-amount coupons work like a gift-card style checkout credit (synced as a Shopify discount code — not a Shopify Gift Card balance).",
+  "coupons.percent": "Percent",
+  "coupons.amountUsd": "Amount (USD)",
+  "coupons.unlimited": "Unlimited",
+  "coupons.usageTotal": "{count} total",
+  "coupons.oncePerSuffix": " · once per customer",
+  "coupons.dangerBody":
+    "Permanently delete this coupon and remove its Shopify discount code.",
+  "coupons.namePlaceholder": "Summer sale",
+  "coupons.defaultTitle": "Welcome discount",
+  "coupons.lockedBanner":
+    "Coupons are included on the {plan} plan. Your current plan is {current}.",
 
   "billing.title": "Billing & uninstall",
   "billing.hosted":

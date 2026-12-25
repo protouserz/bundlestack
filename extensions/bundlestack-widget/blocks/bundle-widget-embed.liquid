@@ -20,6 +20,8 @@
     data-price-cents="{{ product.selected_or_first_available_variant.price }}"
     data-currency="{{ cart.currency.iso_code }}"
     data-proxy-path="/apps/bundlestack/offers"
+    data-layout="{{ block.settings.layout | default: 'stack' }}"
+    data-placement="{{ block.settings.placement | default: 'theme' }}"
   >
     {% assign bs_heading = block.settings.heading | strip %}
     {% if bs_heading == blank or bs_heading == 'Buy more, save more' %}
@@ -66,6 +68,27 @@
       "id": "heading",
       "label": "Heading",
       "default": "Buy more, save more"
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "Tier layout",
+      "options": [
+        { "value": "stack", "label": "Vertical list" },
+        { "value": "row", "label": "Horizontal row" }
+      ],
+      "default": "stack"
+    },
+    {
+      "type": "select",
+      "id": "placement",
+      "label": "Placement",
+      "options": [
+        { "value": "theme", "label": "Theme editor position" },
+        { "value": "after_price", "label": "Below price, above Add to cart" },
+        { "value": "before_atc", "label": "Just above Add to cart" }
+      ],
+      "default": "theme"
     },
     {
       "type": "header",

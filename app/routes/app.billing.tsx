@@ -35,10 +35,7 @@ import {
 } from "../billing.shopify";
 import {
   formatPlanPrice,
-  PLAN_FEATURES,
-  PLAN_LABELS,
   PLAN_ORDER,
-  PLAN_REVENUE_CAPS,
   SUPPORT_PLAN,
   type BillingPlan,
 } from "../billing.plans";
@@ -283,7 +280,20 @@ function PlanCard({
   subscribeFetcher: ReturnType<typeof useFetcher<typeof action>>;
 }) {
   const navigation = useNavigation();
-  const features = PLAN_FEATURES[plan];
+  const { t } = useI18n();
+  const featureKeys =
+    plan === "free"
+      ? ([
+          "billing.freeF0",
+          "billing.freeF1",
+          "billing.freeF2",
+          "billing.freeF3",
+          "billing.freeF4",
+          "billing.freeF5",
+        ] as const)
+      : (["billing.proF0", "billing.proF1", "billing.proF2"] as const);
+  const features = featureKeys.map((key) => t(key));
+  const planLabel = plan === "free" ? t("common.free") : t("common.pro");
   const isCurrent =
     plan === currentPlan &&
     (plan === "free" || hasActiveSubscription);
@@ -295,12 +305,12 @@ function PlanCard({
 
   const buttonLabel =
     plan === "free"
-      ? "Switch to Free"
+      ? t("billing.switchFree")
       : usesShopifyAppPricing
-        ? `Change to ${PLAN_LABELS[plan]} in Shopify`
+        ? t("billing.changeInShopify", { plan: planLabel })
         : isUpgrade
-          ? `Upgrade to ${PLAN_LABELS[plan]}`
-          : `Downgrade to ${PLAN_LABELS[plan]}`;
+          ? t("billing.upgradeTo", { plan: planLabel })
+          : t("billing.downgradeTo", { plan: planLabel });
 
   return (
     <s-box
@@ -312,14 +322,18 @@ function PlanCard({
       <s-stack direction="block" gap="large">
         <s-stack direction="block" gap="base">
           <s-stack direction="inline" gap="base">
-            <s-heading>{PLAN_LABELS[plan]}</s-heading>
-            {isCurrent && <s-badge tone="success">Current plan</s-badge>}
+            <s-heading>{planLabel}</s-heading>
+            {isCurrent && (
+              <s-badge tone="success">{t("common.currentPlan")}</s-badge>
+            )}
           </s-stack>
           <s-stack direction="inline" gap="base">
             <span className={styles.priceLarge}>{formatPlanPrice(plan)}</span>
-            <s-text tone="neutral">/ month</s-text>
+            <s-text tone="neutral">{t("billing.perMonth")}</s-text>
           </s-stack>
-          <s-text tone="neutral">{PLAN_REVENUE_CAPS[plan]}</s-text>
+          <s-text tone="neutral">
+            {plan === "free" ? t("billing.freeCap") : t("billing.proCap")}
+          </s-text>
         </s-stack>
 
         <s-stack direction="block" gap="base">
@@ -364,7 +378,7 @@ function PlanCard({
               variant="tertiary"
               {...(isBusy ? { loading: true } : {})}
             >
-              Cancel paid subscription
+              {t("billing.cancelPaid")}
             </SButton>
           </subscribeFetcher.Form>
         )}
@@ -384,26 +398,28 @@ function PendingApprovalBanner({
   billingTestMode: boolean;
   subscribeFetcher: ReturnType<typeof useFetcher<typeof action>>;
 }) {
+  const { t } = useI18n();
+  const pendingLabel =
+    pendingPlan === "free" ? t("common.free") : t("common.pro");
   return (
     <s-banner tone="warning">
       <s-stack direction="block" gap="base">
         <s-text>
-          Approve the {PLAN_LABELS[pendingPlan]} plan (
-          {formatPlanPrice(pendingPlan)}/mo) in Shopify to activate billing. Your
-          current plan stays {currentPlanLabel} until approval is complete.
+          {t("billing.approvePending", {
+            plan: pendingLabel,
+            price: formatPlanPrice(pendingPlan),
+            current: currentPlanLabel,
+          })}
         </s-text>
         <subscribeFetcher.Form method="post">
           <input type="hidden" name="intent" value="subscribe" />
           <input type="hidden" name="plan" value={pendingPlan} />
           <SButton type="submit" variant="primary">
-            Approve {PLAN_LABELS[pendingPlan]} in Shopify
+            {t("billing.approveInShopify", { plan: pendingLabel })}
           </SButton>
         </subscribeFetcher.Form>
         {billingTestMode && (
-          <s-text tone="neutral">
-            Test billing mode is on for this store — charges appear as test
-            subscriptions until you install on a live store.
-          </s-text>
+          <s-text tone="neutral">{t("billing.testMode")}</s-text>
         )}
       </s-stack>
     </s-banner>
@@ -447,35 +463,36 @@ export default function BillingPage() {
 
         {usesShopifyAppPricing && (
           <s-banner tone="info">
-            <s-text>
-              Plan changes use Shopify&apos;s hosted plan page. Open Support
-              below to approve the $2/month charge in Shopify admin.
-            </s-text>
+            <s-text>{t("billing.hosted")}</s-text>
           </s-banner>
         )}
 
         <s-box padding="large" borderWidth="base" borderRadius="base" background="subdued">
-          <s-text tone="neutral">
-            The app is free. Add customer support for $2/month, billed through
-            Shopify on a 30-day cycle. Cancel anytime.
-          </s-text>
+          <s-text tone="neutral">{t("billing.intro")}</s-text>
         </s-box>
 
         {needsSubscriptionApproval && pendingPlan && pendingShopifyPlan && (
           <PendingApprovalBanner
             pendingPlan={pendingPlan}
-            currentPlanLabel={billing.planLabel}
+            currentPlanLabel={
+              billing.plan === "free" ? t("common.free") : t("common.pro")
+            }
             billingTestMode={billingTestMode}
             subscribeFetcher={subscribeFetcher}
           />
         )}
 
-        <s-section heading="Current plan">
+        <s-section heading={t("billing.current")}>
           <s-stack direction="block" gap="large">
             <div className={styles.gridStats}>
-              <StatCard label="Plan" value={billing.planLabel} />
               <StatCard
-                label="Monthly price"
+                label={t("billing.plan")}
+                value={
+                  billing.plan === "free" ? t("common.free") : t("common.pro")
+                }
+              />
+              <StatCard
+                label={t("billing.monthly")}
                 value={
                   billing.monthlyPrice === 0
                     ? "$0.00"
@@ -483,7 +500,7 @@ export default function BillingPage() {
                 }
               />
               <StatCard
-                label="Discount redemptions"
+                label={t("billing.redemptions")}
                 value={String(billing.discountRedemptions)}
               />
             </div>
@@ -491,10 +508,10 @@ export default function BillingPage() {
             {activeSubscriptionNames.length > 0 && (
               <s-box padding="large" borderWidth="base" borderRadius="base">
                 <s-stack direction="block" gap="base">
-                  <s-heading>Shopify subscription</s-heading>
+                  <s-heading>{t("billing.subscription")}</s-heading>
                   {activeSubscriptions.map((subscription) => (
                     <s-text key={subscription.id}>
-                      Active: {subscription.name}
+                      {t("billing.active", { name: subscription.name })}
                     </s-text>
                   ))}
                 </s-stack>
@@ -503,14 +520,9 @@ export default function BillingPage() {
           </s-stack>
         </s-section>
 
-        <s-section heading="Pricing plans">
+        <s-section heading={t("billing.plans")}>
           <s-stack direction="block" gap="large">
-            <s-paragraph>
-              Free includes quantity breaks, BOGO, free gifts, mix & match,
-              product-page upsells, and coupons. The Pro plan unlocks
-              builders and email help — approve the $2/month charge in
-              Shopify. You can return to Free anytime without reinstalling.
-            </s-paragraph>
+            <s-paragraph>{t("billing.plansIntro")}</s-paragraph>
 
             <div className={styles.gridCards}>
               {PLAN_ORDER.map((plan) => (
@@ -527,57 +539,35 @@ export default function BillingPage() {
 
             <s-box padding="large" borderWidth="base" borderRadius="base">
               <s-stack direction="block" gap="base">
-                <s-heading>How billing works</s-heading>
+                <s-heading>{t("billing.how")}</s-heading>
                 <s-unordered-list>
-                  <s-list-item>
-                    Free includes unlimited quantity-break, BOGO, and free
-                    gift offers, mix & match, product-page upsells, coupons, the
-                    theme widget and photo tags, and automatic Shopify discounts
-                  </s-list-item>
-                  <s-list-item>
-                    Pro is $2/month and adds bundle builders and email
-                    customer support —
-                    approve the charge in Shopify (not billed automatically)
-                  </s-list-item>
-                  <s-list-item>
-                    Return to Free anytime from this page
-                  </s-list-item>
-                  <s-list-item>
-                    Discount redemptions are counted from your synced Shopify
-                    automatic discounts
-                  </s-list-item>
-                  <s-list-item>
-                    Uninstalling stops new charges immediately
-                  </s-list-item>
+                  <s-list-item>{t("billing.howFree")}</s-list-item>
+                  <s-list-item>{t("billing.howPro")}</s-list-item>
+                  <s-list-item>{t("billing.howReturn")}</s-list-item>
+                  <s-list-item>{t("billing.howRedemptions")}</s-list-item>
+                  <s-list-item>{t("billing.howUninstall")}</s-list-item>
                 </s-unordered-list>
               </s-stack>
             </s-box>
           </s-stack>
         </s-section>
 
-        <s-section heading="Clean uninstall guarantee">
+        <s-section heading={t("billing.uninstall")}>
           <s-stack direction="block" gap="large">
-            <s-paragraph>
-              When you uninstall BundleStack, we automatically remove all
-              discount rules created by the app. Offer configuration is kept
-              briefly for a possible reinstall, then deleted when Shopify sends
-              the shop data erasure request (within 48 hours).
-            </s-paragraph>
+            <s-paragraph>{t("billing.uninstallBody")}</s-paragraph>
 
             <s-box padding="large" borderWidth="base" borderRadius="base" background="subdued">
               <s-stack direction="block" gap="base">
-                <s-text>✓ All BundleStack automatic discounts are deleted</s-text>
+                <s-text>{t("billing.deleted")}</s-text>
+                <s-text>{t("billing.erased")}</s-text>
                 <s-text>
-                  ✓ Offer data is erased on Shopify&apos;s shop/redact webhook
-                </s-text>
-                <s-text>
-                  ✓ Remove the theme block:{" "}
+                  {t("billing.removeTheme")}{" "}
                   <a
                     href={toShopifyAdminProtocol(themeEditorUrl)}
                     target="_top"
                     rel="noreferrer"
                   >
-                    Open theme editor
+                    {t("billing.openTheme")}
                   </a>
                 </s-text>
               </s-stack>

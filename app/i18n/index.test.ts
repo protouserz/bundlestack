@@ -12,6 +12,7 @@ describe("locale negotiation", () => {
     expect(negotiateLocale("es")).toBe("es");
     expect(negotiateLocale("es-MX")).toBe("es");
     expect(negotiateLocale("zh-CN")).toBe("zh-CN");
+    expect(negotiateLocale("zh-Hans")).toBe("zh-CN");
     expect(negotiateLocale("zh_TW")).toBe("zh-TW");
     expect(negotiateLocale("pt-BR")).toBe("pt-BR");
     expect(negotiateLocale("pt-PT")).toBe("pt-PT");
@@ -56,5 +57,17 @@ describe("translate", () => {
 
   it("falls back to English when a key is missing", () => {
     expect(t("lt", "offers.dangerBody")).toMatch(/Permanently delete/);
+  });
+
+  it("translates the full admin catalog in Simplified Chinese", () => {
+    expect(t("zh-CN", "nav.offers")).toBe("优惠");
+    expect(t("zh-CN", "widget.layoutRow")).toBe("横向排列");
+    expect(t("zh-CN", "widget.placementAfterPrice")).toBe(
+      "价格下方、加入购物车上方",
+    );
+    expect(t("zh-CN", "offers.tiersSection")).toBe("数量档位");
+    expect(t("zh-CN", "billing.title")).toBe("账单与卸载");
+    expect(t("zh-CN", "support.title")).toBe("支持");
+    expect(t("zh-CN", "offers.dangerBody")).not.toMatch(/Permanently delete/);
   });
 });

@@ -5,6 +5,21 @@
       "heading": {
         "label": "标题"
       },
+      "layout": {
+        "label": "档位布局",
+        "options": {
+          "stack": { "label": "纵向列表" },
+          "row": { "label": "横向排列" }
+        }
+      },
+      "placement": {
+        "label": "位置",
+        "options": {
+          "theme": { "label": "主题编辑器位置" },
+          "after_price": { "label": "价格下方、加入购物车上方" },
+          "before_atc": { "label": "紧挨加入购物车上方" }
+        }
+      },
       "accent": {
         "label": "强调色"
       },
@@ -24,6 +39,21 @@
     "settings": {
       "heading": {
         "label": "标题"
+      },
+      "layout": {
+        "label": "档位布局",
+        "options": {
+          "stack": { "label": "纵向列表" },
+          "row": { "label": "横向排列" }
+        }
+      },
+      "placement": {
+        "label": "位置",
+        "options": {
+          "theme": { "label": "主题编辑器位置" },
+          "after_price": { "label": "价格下方、加入购物车上方" },
+          "before_atc": { "label": "紧挨加入购物车上方" }
+        }
       },
       "accent": {
         "label": "强调色"

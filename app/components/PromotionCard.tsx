@@ -1,12 +1,23 @@
 import { useSubmit } from "react-router";
-import type { PromotionRecord } from "../models/promotion.types";
 import {
   PROMOTION_TYPE_META,
   summarizePromotionConfig,
+  type PromotionRecord,
+  type PromotionType,
 } from "../models/promotion.types";
 import { SButton } from "./polaris";
 import { PromotionTypeMark } from "./promotions/PromotionTypeMark";
+import { useI18n } from "../i18n/I18nProvider";
+import type { MessageKey } from "../i18n";
 import styles from "./promotions/promotions.module.css";
+
+const TYPE_SHORT: Record<PromotionType, MessageKey> = {
+  bogo: "promotions.bogoShort",
+  free_gift: "promotions.giftsShort",
+  mix_match: "promotions.mixShort",
+  bundle_builder: "promotions.builderShort",
+  fbt: "promotions.fbtShort",
+};
 
 type PromotionCardProps = {
   promotion: PromotionRecord;
@@ -18,12 +29,19 @@ export function PromotionCard({
   showDelete = false,
 }: PromotionCardProps) {
   const submit = useSubmit();
+  const { t } = useI18n();
   const meta = PROMOTION_TYPE_META[promotion.promotionType];
   const live = promotion.status === "active";
+  const statusKey =
+    promotion.status === "active"
+      ? "status.active"
+      : promotion.status === "paused"
+        ? "status.paused"
+        : "status.draft";
 
   const handleDelete = () => {
     const confirmed = window.confirm(
-      `Delete "${promotion.title}"? This cannot be undone.`,
+      t("promotions.deleteConfirm", { title: promotion.title }),
     );
     if (!confirmed) return;
 
@@ -40,20 +58,22 @@ export function PromotionCard({
           <PromotionTypeMark type={promotion.promotionType} />
           <h3 className={styles.rowTitle}>{promotion.title}</h3>
           <span className={`${styles.badge}${live ? ` ${styles.badgeLive}` : ""}`}>
-            {promotion.status}
+            {t(statusKey)}
           </span>
-          <span className={styles.badge}>{meta.shortLabel}</span>
+          <span className={styles.badge}>
+            {t(TYPE_SHORT[promotion.promotionType])}
+          </span>
         </div>
         <p className={styles.rowMeta}>
           {summarizePromotionConfig(promotion.promotionType, promotion.config)}
           {promotion.discountIds.length > 0
-            ? " · synced at checkout"
-            : " · checkout sync pending"}
+            ? t("promotions.synced")
+            : t("promotions.pending")}
         </p>
       </div>
       <div className={styles.rowActions}>
         <SButton variant="secondary" href={`${meta.href}/${promotion.id}`}>
-          Edit
+          {t("common.edit")}
         </SButton>
         {showDelete ? (
           <SButton
@@ -62,7 +82,7 @@ export function PromotionCard({
             variant="tertiary"
             onClick={handleDelete}
           >
-            Delete
+            {t("common.delete")}
           </SButton>
         ) : null}
       </div>

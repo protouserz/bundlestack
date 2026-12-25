@@ -55,6 +55,40 @@
   gap: 0.625rem;
 }
 
+.bundlestack-widget--row .bundlestack-widget__tiers {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.bundlestack-widget--row .bundlestack-widget__tier {
+  flex: 1 1 7.5rem;
+  width: auto;
+  min-width: 7.5rem;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto auto;
+  justify-items: center;
+  text-align: center;
+  padding: 0.875rem 0.625rem;
+  row-gap: 0.375rem;
+}
+
+.bundlestack-widget--row .bundlestack-widget__tier-radio {
+  grid-row: auto;
+  grid-column: 1;
+}
+
+.bundlestack-widget--row .bundlestack-widget__tier-label {
+  grid-column: 1;
+  grid-row: auto;
+}
+
+.bundlestack-widget--row .bundlestack-widget__tier-meta {
+  grid-column: 1;
+  grid-row: auto;
+  align-items: center;
+  text-align: center;
+}
+
 .bundlestack-widget__tier {
   display: grid;
   grid-template-columns: auto 1fr auto;

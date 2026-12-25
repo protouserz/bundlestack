@@ -31,9 +31,19 @@ import {
   type BogoConfig,
   type FreeGiftConfig,
   type FbtConfig,
+  type PromotionType,
 } from "../models/promotion.types";
 import { fetchProductTitles } from "../models/bundle.server";
 import { SButton, SPage } from "../components/polaris";
+import { useI18n } from "../i18n/I18nProvider";
+import type { MessageKey } from "../i18n";
+const TYPE_LABEL: Record<PromotionType, MessageKey> = {
+  bogo: "promotions.bogo",
+  free_gift: "promotions.gifts",
+  mix_match: "promotions.mix",
+  bundle_builder: "promotions.builder",
+  fbt: "promotions.fbt",
+};
 import styles from "../components/offer-form/offer-form.module.css";
 
 export const loader = async ({ request, params }: LoaderFunctionArgs) => {
@@ -173,9 +183,10 @@ export default function EditPromotion() {
   const meta = PROMOTION_TYPE_META[promotionType];
   const isDeleting = deleteFetcher.state !== "idle";
   const isSaving = navigation.state === "submitting";
+  const { t } = useI18n();
 
   return (
-    <SPage heading={`Edit ${meta.label}`}>
+    <SPage heading={t("promotions.editTitle", { label: t(TYPE_LABEL[promotionType]) })}>
       <Form
         key={formKey}
         method="post"
@@ -206,7 +217,7 @@ export default function EditPromotion() {
                 deleteFetcher.submit({ intent: "delete" }, { method: "post" })
               }
             >
-              Delete offer
+              {t("promotions.deleteOffer")}
             </SButton>
           }
         />

@@ -1,24 +1,7 @@
 import { useState, type ReactNode } from "react";
 import { SButton } from "../polaris";
+import { useI18n } from "../../i18n/I18nProvider";
 import styles from "../offer-form/offer-form.module.css";
-
-const STATUS_OPTIONS = [
-  {
-    value: "active",
-    label: "Active",
-    help: "Code is live in Shopify and customers can redeem it at checkout.",
-  },
-  {
-    value: "draft",
-    label: "Draft",
-    help: "Saved in BundleStack but not synced to Shopify yet.",
-  },
-  {
-    value: "paused",
-    label: "Paused",
-    help: "Removes the Shopify discount code until you activate it again.",
-  },
-] as const;
 
 type CouponFormProps = {
   mode: "create" | "edit";
@@ -58,6 +41,24 @@ export function CouponForm({
   isSaving = false,
   deleteButton,
 }: CouponFormProps) {
+  const { t } = useI18n();
+  const statusOptions = [
+    {
+      value: "active",
+      label: t("status.active"),
+      help: t("status.activeHelpCoupon"),
+    },
+    {
+      value: "draft",
+      label: t("status.draft"),
+      help: t("status.draftHelpCoupon"),
+    },
+    {
+      value: "paused",
+      label: t("status.paused"),
+      help: t("status.pausedHelpCoupon"),
+    },
+  ] as const;
   const [title, setTitle] = useState(defaultTitle);
   const [code, setCode] = useState(defaultCode);
   const [status, setStatus] = useState(defaultStatus);
@@ -73,17 +74,17 @@ export function CouponForm({
   const [endsAt, setEndsAt] = useState(toDateInputValue(defaultEndsAt));
 
   const statusHelp =
-    STATUS_OPTIONS.find((option) => option.value === status)?.help ?? "";
+    statusOptions.find((option) => option.value === status)?.help ?? "";
 
   return (
     <>
       <div className={styles.pageHeader}>
         <SButton variant="tertiary" href="/app/coupons">
-          ← Back to coupons
+          {t("coupons.back")}
         </SButton>
         <div className={styles.formActions}>
           <SButton variant="secondary" href="/app/coupons">
-            Cancel
+            {t("common.cancel")}
           </SButton>
           <button
             type="submit"
@@ -91,10 +92,10 @@ export function CouponForm({
             disabled={isSaving}
           >
             {isSaving
-              ? "Saving…"
+              ? t("common.saving")
               : mode === "create"
-                ? "Create coupon"
-                : "Save"}
+                ? t("coupons.create")
+                : t("common.save")}
           </button>
         </div>
       </div>
@@ -108,21 +109,21 @@ export function CouponForm({
       <div className={styles.layout}>
         <div className={styles.main}>
           <section className={styles.card}>
-            <h2 className={styles.cardTitle}>Coupon details</h2>
+            <h2 className={styles.cardTitle}>{t("coupons.details")}</h2>
             <div className={styles.fieldGrid}>
               <label className={styles.field}>
-                <span className={styles.fieldLabel}>Name</span>
+                <span className={styles.fieldLabel}>{t("coupons.name")}</span>
                 <input
                   className={styles.input}
                   name="title"
                   required
                   value={title}
                   onChange={(event) => setTitle(event.target.value)}
-                  placeholder="Summer sale"
+                  placeholder={t("coupons.namePlaceholder")}
                 />
               </label>
               <label className={styles.field}>
-                <span className={styles.fieldLabel}>Code</span>
+                <span className={styles.fieldLabel}>{t("coupons.code")}</span>
                 <input
                   className={styles.input}
                   name="code"
@@ -138,15 +139,11 @@ export function CouponForm({
           </section>
 
           <section className={styles.card}>
-            <h2 className={styles.cardTitle}>Discount</h2>
-            <p className={styles.cardDescription}>
-              Percentage coupons reduce the cart by a percent. Fixed-amount
-              coupons work like a gift-card style checkout credit (synced as a
-              Shopify discount code — not a Shopify Gift Card balance).
-            </p>
+            <h2 className={styles.cardTitle}>{t("coupons.discount")}</h2>
+            <p className={styles.cardDescription}>{t("coupons.discountHelp")}</p>
             <div className={styles.fieldGrid}>
               <label className={styles.field}>
-                <span className={styles.fieldLabel}>Type</span>
+                <span className={styles.fieldLabel}>{t("coupons.type")}</span>
                 <select
                   className={styles.select}
                   name="discountType"
@@ -157,13 +154,15 @@ export function CouponForm({
                     )
                   }
                 >
-                  <option value="percentage">Percentage off</option>
-                  <option value="fixed">Fixed amount off</option>
+                  <option value="percentage">{t("coupons.pctOff")}</option>
+                  <option value="fixed">{t("coupons.fixedOff")}</option>
                 </select>
               </label>
               <label className={styles.field}>
                 <span className={styles.fieldLabel}>
-                  {discountType === "percentage" ? "Percent" : "Amount (USD)"}
+                  {discountType === "percentage"
+                    ? t("coupons.percent")
+                    : t("coupons.amountUsd")}
                 </span>
                 <input
                   className={styles.input}
@@ -183,10 +182,10 @@ export function CouponForm({
           </section>
 
           <section className={styles.card}>
-            <h2 className={styles.cardTitle}>Limits & schedule</h2>
+            <h2 className={styles.cardTitle}>{t("coupons.limits")}</h2>
             <div className={styles.fieldGrid}>
               <label className={styles.field}>
-                <span className={styles.fieldLabel}>Total usage limit</span>
+                <span className={styles.fieldLabel}>{t("coupons.usageLimit")}</span>
                 <input
                   className={styles.input}
                   name="usageLimit"
@@ -194,11 +193,11 @@ export function CouponForm({
                   min={1}
                   value={usageLimit}
                   onChange={(event) => setUsageLimit(event.target.value)}
-                  placeholder="Unlimited"
+                  placeholder={t("coupons.unlimited")}
                 />
               </label>
               <label className={styles.field}>
-                <span className={styles.fieldLabel}>Once per customer</span>
+                <span className={styles.fieldLabel}>{t("coupons.oncePer")}</span>
                 <select
                   className={styles.select}
                   name="appliesOncePerCustomer"
@@ -207,12 +206,12 @@ export function CouponForm({
                     setAppliesOncePerCustomer(event.target.value === "true")
                   }
                 >
-                  <option value="true">Yes</option>
-                  <option value="false">No</option>
+                  <option value="true">{t("common.yes")}</option>
+                  <option value="false">{t("common.no")}</option>
                 </select>
               </label>
               <label className={styles.field}>
-                <span className={styles.fieldLabel}>Starts at</span>
+                <span className={styles.fieldLabel}>{t("coupons.starts")}</span>
                 <input
                   className={styles.input}
                   name="startsAt"
@@ -222,7 +221,7 @@ export function CouponForm({
                 />
               </label>
               <label className={styles.field}>
-                <span className={styles.fieldLabel}>Ends at</span>
+                <span className={styles.fieldLabel}>{t("coupons.ends")}</span>
                 <input
                   className={styles.input}
                   name="endsAt"
@@ -237,32 +236,34 @@ export function CouponForm({
 
         <aside className={styles.sidebar}>
           <section className={styles.card}>
-            <h2 className={styles.cardTitle}>Summary</h2>
+            <h2 className={styles.cardTitle}>{t("coupons.summary")}</h2>
             <ul className={styles.summaryList}>
               <li className={styles.summaryItem}>
-                <span className={styles.summaryLabel}>Code</span>
+                <span className={styles.summaryLabel}>{t("coupons.code")}</span>
                 <span className={styles.summaryValue}>{code || "—"}</span>
               </li>
               <li className={styles.summaryItem}>
-                <span className={styles.summaryLabel}>Discount</span>
+                <span className={styles.summaryLabel}>{t("coupons.discount")}</span>
                 <span className={styles.summaryValue}>
                   {discountType === "percentage"
-                    ? `${discountValue}% off`
-                    : `$${Number(discountValue).toFixed(2)} off`}
+                    ? t("offers.pctOff", { value: discountValue })
+                    : t("offers.amtOff", { value: Number(discountValue).toFixed(2) })}
                 </span>
               </li>
               <li className={styles.summaryItem}>
-                <span className={styles.summaryLabel}>Usage</span>
+                <span className={styles.summaryLabel}>{t("coupons.usage")}</span>
                 <span className={styles.summaryValue}>
-                  {usageLimit ? `${usageLimit} total` : "Unlimited"}
-                  {appliesOncePerCustomer ? " · once per customer" : ""}
+                  {usageLimit
+                    ? t("coupons.usageTotal", { count: usageLimit })
+                    : t("coupons.unlimited")}
+                  {appliesOncePerCustomer ? t("coupons.oncePerSuffix") : ""}
                 </span>
               </li>
             </ul>
           </section>
 
           <section className={styles.card}>
-            <h2 className={styles.cardTitle}>Status</h2>
+            <h2 className={styles.cardTitle}>{t("coupons.status")}</h2>
             <label className={styles.field}>
               <select
                 className={styles.select}
@@ -270,7 +271,7 @@ export function CouponForm({
                 value={status}
                 onChange={(event) => setStatus(event.target.value)}
               >
-                {STATUS_OPTIONS.map((option) => (
+                {statusOptions.map((option) => (
                   <option key={option.value} value={option.value}>
                     {option.label}
                   </option>
@@ -282,11 +283,8 @@ export function CouponForm({
 
           {deleteButton ? (
             <section className={`${styles.card} ${styles.dangerCard}`}>
-              <h2 className={styles.cardTitle}>Danger zone</h2>
-              <p className={styles.dangerText}>
-                Permanently delete this coupon and remove its Shopify discount
-                code.
-              </p>
+              <h2 className={styles.cardTitle}>{t("coupons.danger")}</h2>
+              <p className={styles.dangerText}>{t("coupons.dangerBody")}</p>
               {deleteButton}
             </section>
           ) : null}

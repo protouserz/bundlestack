@@ -29,6 +29,7 @@ import {
 } from "../models/discount-code.server";
 import { CouponForm } from "../components/coupon-form/CouponForm";
 import { SButton, SPage } from "../components/polaris";
+import { useI18n } from "../i18n/I18nProvider";
 import styles from "../components/offer-form/offer-form.module.css";
 
 export const loader = async ({ request, params }: LoaderFunctionArgs) => {
@@ -100,9 +101,10 @@ export default function EditCoupon() {
   const [formKey, setFormKey] = useState(0);
   const isDeleting = deleteFetcher.state !== "idle";
   const isSaving = navigation.state === "submitting";
+  const { t } = useI18n();
 
   return (
-    <SPage heading="Edit coupon">
+    <SPage heading={t("coupons.editTitle")}>
       <Form
         key={formKey}
         method="post"
@@ -137,7 +139,7 @@ export default function EditCoupon() {
                 deleteFetcher.submit({ intent: "delete" }, { method: "post" })
               }
             >
-              Delete coupon
+              {t("common.delete")}
             </SButton>
           }
         />

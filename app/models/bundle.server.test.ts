@@ -188,6 +188,26 @@ describe("parseOfferForm", () => {
       background: "#f8fafc",
       textColor: "#0b1b3a",
       selectedBackground: "#fff7d6",
+      layout: "stack",
+      placement: "theme",
+    });
+  });
+
+  it("parses horizontal layout and below-price placement", () => {
+    const result = parseOfferForm(
+      form({
+        title: "Styled",
+        status: "active",
+        allProducts: "true",
+        tiers: validTiers,
+        widgetLayout: "row",
+        widgetPlacement: "after_price",
+      }),
+    );
+
+    expect(result.widgetLook).toMatchObject({
+      layout: "row",
+      placement: "after_price",
     });
   });
 
@@ -333,6 +353,8 @@ describe("selectStorefrontBadges", () => {
       background: "#fff7f4",
       textColor: "#4a1025",
       selectedBackground: "#ffe4e6",
+      layout: "stack" as const,
+      placement: "theme" as const,
     };
     const { catalog } = selectStorefrontBadges([{ ...bogo, widgetLook }]);
     expect(catalog?.widgetLook).toEqual(widgetLook);

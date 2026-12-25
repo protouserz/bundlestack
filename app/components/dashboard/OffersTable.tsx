@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import { isCatalogOffer } from "../../models/offer";
 import type { listOffers, OfferThumbnail } from "../../models/bundle.server";
+import { useI18n } from "../../i18n/I18nProvider";
 import styles from "./dashboard.module.css";
 
 type Offer = Awaited<ReturnType<typeof listOffers>>[number];
@@ -10,11 +11,14 @@ type OffersTableProps = {
   thumbnails?: Record<string, OfferThumbnail>;
 };
 
-function discountTypeLabel(offer: Offer) {
-  if (offer.offerType === "bogo") return "BOGO";
+function discountTypeLabel(
+  offer: Offer,
+  t: ReturnType<typeof useI18n>["t"],
+) {
+  if (offer.offerType === "bogo") return t("offers.bogo");
   const types = new Set(offer.tiers.map((tier) => tier.discountType));
-  if (types.size > 1) return "Mixed";
-  return types.has("fixed") ? "Fixed amount" : "Percentage";
+  if (types.size > 1) return t("offers.mixed");
+  return types.has("fixed") ? t("offers.fixedAmount") : t("offers.percentage");
 }
 
 function formatDate(value: string | Date) {
@@ -29,6 +33,7 @@ export function OffersTable({
   offers,
   thumbnails = {},
 }: OffersTableProps) {
+  const { t } = useI18n();
   const recentOffers = [...offers]
     .sort(
       (a, b) =>
@@ -38,13 +43,13 @@ export function OffersTable({
 
   return (
     <div className={styles.panel}>
-      <h2 className={styles.panelTitle}>Recent offers</h2>
+      <h2 className={styles.panelTitle}>{t("table.recent")}</h2>
 
       {recentOffers.length === 0 ? (
         <p className={styles.metricSubtext}>
-          No offers yet.{" "}
+          {t("table.empty")}
           <Link className={styles.panelLink} to="/app/offers/new">
-            Create your first offer
+            {t("table.createFirst")}
           </Link>
         </p>
       ) : (
@@ -53,13 +58,13 @@ export function OffersTable({
             <table className={styles.table}>
               <thead>
                 <tr>
-                  <th>Offer name</th>
-                  <th>Status</th>
-                  <th>Products</th>
-                  <th>Discount type</th>
-                  <th>Created</th>
-                  <th>Redemptions</th>
-                  <th aria-label="Actions" />
+                  <th>{t("table.offerName")}</th>
+                  <th>{t("table.status")}</th>
+                  <th>{t("table.products")}</th>
+                  <th>{t("table.discountType")}</th>
+                  <th>{t("table.created")}</th>
+                  <th>{t("table.redemptions")}</th>
+                  <th aria-label={t("common.actions")} />
                 </tr>
               </thead>
               <tbody>
@@ -92,15 +97,19 @@ export function OffersTable({
                               : styles.statusDraft
                           }`}
                         >
-                          {offer.status}
+                          {offer.status === "active"
+                            ? t("status.active")
+                            : offer.status === "paused"
+                              ? t("status.paused")
+                              : t("status.draft")}
                         </span>
                       </td>
                       <td>
                         {isCatalogOffer(offer.productIds)
-                          ? "All products"
+                          ? t("offers.allProducts")
                           : offer.productIds.length}
                       </td>
-                      <td>{discountTypeLabel(offer)}</td>
+                      <td>{discountTypeLabel(offer, t)}</td>
                       <td>{formatDate(offer.createdAt)}</td>
                       <td>{offer.discountUses ?? 0}</td>
                       <td>
@@ -108,7 +117,7 @@ export function OffersTable({
                           className={styles.panelLink}
                           to={`/app/offers/${offer.id}`}
                         >
-                          Edit
+                          {t("table.edit")}
                         </Link>
                       </td>
                     </tr>
@@ -120,7 +129,7 @@ export function OffersTable({
 
           <div className={styles.panelFooter}>
             <Link className={styles.panelLink} to="/app/offers">
-              View all offers
+              {t("table.viewAll")}
             </Link>
           </div>
         </>

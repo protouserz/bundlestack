@@ -156,38 +156,43 @@ export default function AppSupport() {
       <s-stack direction="block" gap="large">
         {actionData?.ok ? (
           <s-banner tone="success">
-            Thanks — your message was received. If a reply is needed, we will use
-            the email on your Shopify staff account.
+            {t("support.thanks")}
           </s-banner>
         ) : null}
 
         {actionData && !actionData.ok ? (
-          <s-banner tone="critical">{actionData.error}</s-banner>
+          <s-banner tone="critical">
+            {actionData.error === "Subject and message are required."
+              ? t("support.required")
+              : actionData.error ===
+                  "Customer support is included with the Pro plan ($2/month)."
+                ? t("support.proOnly")
+                : actionData.error}
+          </s-banner>
         ) : null}
 
         <s-box padding="large" borderWidth="base" borderRadius="base" background="subdued">
           <s-stack direction="block" gap="base">
-            <s-heading>Your Shopify account</s-heading>
-            <s-text>Store: {shop}</s-text>
-            {userName ? <s-text>Signed in as: {userName}</s-text> : null}
-            <s-text>
-              Replies go to the email on your Shopify staff account — the same one
-              you use to sign in to Shopify admin.
-            </s-text>
+            <s-heading>{t("support.account")}</s-heading>
+            <s-text>{t("support.store", { shop })}</s-text>
+            {userName ? (
+              <s-text>{t("support.signedIn", { name: userName })}</s-text>
+            ) : null}
+            <s-text>{t("support.replies")}</s-text>
           </s-stack>
         </s-box>
 
-        <s-section heading="Send a message">
+        <s-section heading={t("support.send")}>
           {hasSupport ? (
           <Form method="post">
             <s-stack direction="block" gap="base">
               <label>
-                <s-text>Subject</s-text>
+                <s-text>{t("support.subject")}</s-text>
                 <input
                   name="subject"
                   required
                   maxLength={120}
-                  placeholder="Brief summary of your issue"
+                  placeholder={t("support.subjectPh")}
                   style={{
                     width: "100%",
                     marginTop: "8px",
@@ -197,13 +202,13 @@ export default function AppSupport() {
                 />
               </label>
               <label>
-                <s-text>Message</s-text>
+                <s-text>{t("support.message")}</s-text>
                 <textarea
                   name="message"
                   required
                   rows={6}
                   maxLength={4000}
-                  placeholder="Include steps to reproduce, offer name, and what you expected to happen."
+                  placeholder={t("support.messagePh")}
                   style={{
                     width: "100%",
                     marginTop: "8px",
@@ -212,14 +217,10 @@ export default function AppSupport() {
                   }}
                 />
               </label>
-              <s-text tone="neutral">
-                Do not include customer names, emails, or order details. We use your
-                Shopify login email for follow-up — no separate support address is
-                needed.
-              </s-text>
+              <s-text tone="neutral">{t("support.privacyNote")}</s-text>
               <div>
                 <s-button type="submit" variant="primary">
-                  Send message
+                  {t("support.sendBtn")}
                 </s-button>
               </div>
             </s-stack>
@@ -227,32 +228,28 @@ export default function AppSupport() {
           ) : (
             <s-box padding="large" borderWidth="base" borderRadius="base">
               <s-stack direction="block" gap="base">
-                <s-text>
-                  Email customer support is included with the Pro plan for
-                  $2/month, along with bundle builders. Quantity
-                  breaks, BOGO, free gifts, mix & match, product-page upsells, and coupons stay on Free.
-                </s-text>
+                <s-text>{t("support.locked")}</s-text>
                 <SButton variant="primary" href="/app/billing">
-                  Upgrade to Pro
+                  {t("common.upgradeToPro")}
                 </SButton>
               </s-stack>
             </s-box>
           )}
         </s-section>
 
-        <s-section heading="Common questions">
+        <s-section heading={t("support.faq")}>
           <s-stack direction="block" gap="base">
             <s-text>
-              <strong>Discount not at checkout?</strong> Confirm the offer is Active,
-              the product is included, and cart quantity meets the tier minimum.
+              <strong>{t("support.faqDiscount")}</strong>
+              {t("support.faqDiscountBody")}
             </s-text>
             <s-text>
-              <strong>Widget missing?</strong> Theme editor → product template → add
-              the BundleStack block. Check Store health on the Dashboard.
+              <strong>{t("support.faqWidget")}</strong>
+              {t("support.faqWidgetBody")}
             </s-text>
             <s-text>
-              <strong>Uninstalling?</strong> Discounts and offer data are removed
-              automatically when you uninstall the app.
+              <strong>{t("support.faqUninstall")}</strong>
+              {t("support.faqUninstallBody")}
             </s-text>
           </s-stack>
         </s-section>

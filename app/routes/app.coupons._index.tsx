@@ -91,8 +91,11 @@ export default function CouponsIndex() {
         <s-banner tone="warning">
           <s-stack direction="block" gap="base">
             <s-text>
-              Coupons are included on the <strong>Pro</strong> plan. Your
-              current plan is <strong>{access.planLabel}</strong>.
+              {t("coupons.lockedBanner", {
+                plan: t("common.pro"),
+                current:
+                  access.plan === "free" ? t("common.free") : t("common.pro"),
+              })}
             </s-text>
             <SButton variant="primary" href="/app/billing">
               {t("common.upgradeToPro")}
@@ -115,11 +118,7 @@ export default function CouponsIndex() {
 
       <div className={styles.page}>
         <div className={styles.intro}>
-          <p className={styles.introCopy}>
-            Checkout codes for a percentage or a fixed amount off. Shoppers
-            enter the code at checkout — these are Shopify discount codes, not
-            gift-card balances.
-          </p>
+          <p className={styles.introCopy}>{t("coupons.intro")}</p>
           {coupons.length > 0 ? (
             <SButton
               variant="tertiary"
@@ -127,23 +126,20 @@ export default function CouponsIndex() {
               command="--show"
               commandFor="delete-all-coupons-modal"
             >
-              Delete all
+              {t("common.deleteAll")}
             </SButton>
           ) : (
-            <span className={styles.introCount}>No codes yet</span>
+            <span className={styles.introCount}>{t("coupons.noCodes")}</span>
           )}
         </div>
 
         {coupons.length === 0 ? (
           <div className={styles.empty}>
-            <p className={styles.emptyTitle}>Create your first code</p>
-            <p className={styles.emptyBody}>
-              Try something shoppers will remember, like SAVE10 for 10% off, or
-              a fixed amount for a gift-style credit at checkout.
-            </p>
+            <p className={styles.emptyTitle}>{t("coupons.emptyTitle")}</p>
+            <p className={styles.emptyBody}>{t("coupons.emptyBody")}</p>
             <span className={styles.ticket}>SAVE10</span>
             <SButton variant="primary" href="/app/coupons/new">
-              Create coupon
+              {t("coupons.create")}
             </SButton>
           </div>
         ) : (
@@ -158,14 +154,12 @@ export default function CouponsIndex() {
       {coupons.length > 0 ? (
         <s-modal
           id="delete-all-coupons-modal"
-          heading="Delete all coupons?"
-          accessibilityLabel="Confirm deleting all coupons"
+          heading={t("coupons.deleteAllTitle")}
+          accessibilityLabel={t("coupons.deleteAllA11y")}
         >
           <s-stack direction="block" gap="base">
             <s-paragraph>
-              This will permanently delete {coupons.length} coupon
-              {coupons.length === 1 ? "" : "s"} and remove synced Shopify
-              discount codes.
+              {t("coupons.deleteAllBody", { count: coupons.length })}
             </s-paragraph>
           </s-stack>
 
@@ -175,7 +169,7 @@ export default function CouponsIndex() {
             commandFor="delete-all-coupons-modal"
             command="--hide"
           >
-            Cancel
+            {t("common.cancel")}
           </SButton>
           <SButton
             slot="primary-action"
@@ -183,7 +177,7 @@ export default function CouponsIndex() {
             tone="critical"
             onClick={handleDeleteAll}
           >
-            Delete all
+            {t("common.deleteAll")}
           </SButton>
         </s-modal>
       ) : null}

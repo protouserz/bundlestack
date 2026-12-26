@@ -4,7 +4,7 @@ export default function PrivacyPolicy() {
   return (
     <PublicPageLayout
       title="Privacy Policy"
-      subtitle="Last updated: July 2026 · BundleStack Shopify App"
+      subtitle="Last updated: December 2026 · BundleStack Shopify App"
     >
       <section>
         <h2>Overview</h2>
@@ -22,6 +22,10 @@ export default function PrivacyPolicy() {
           <li>Offer configuration (titles, product IDs, discount tiers, status)</li>
           <li>Discount redemption counts from synced Shopify automatic discounts</li>
           <li>Shopify discount IDs created by the app</li>
+          <li>
+            MCP connection tokens, hashed, so a merchant can let an AI assistant
+            manage offers for that shop
+          </li>
         </ul>
       </section>
 

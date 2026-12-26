@@ -45,7 +45,8 @@ embedded = false
 [auth]
 redirect_urls = [
   "https://bundlestack.jitechnologysolutions.com/auth/callback",
-  "https://bundlestack.jitechnologysolutions.com/auth/shopify/callback"
+  "https://bundlestack.jitechnologysolutions.com/auth/shopify/callback",
+  "https://bundlestack.jitechnologysolutions.com/mcp/oauth/shopify-callback"
 ]
 
 [app_proxy]

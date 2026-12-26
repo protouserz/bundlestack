@@ -8,6 +8,7 @@ const es: Catalog = {
   "nav.offers": "Ofertas",
   "nav.promotions": "Promociones",
   "nav.coupons": "Cupones",
+  "nav.connect": "Conectar",
   "nav.billing": "Facturación",
   "nav.support": "Soporte",
   "footer.helpTrust": "Ayuda y confianza",
@@ -185,6 +186,40 @@ const es: Catalog = {
   "billing.title": "Facturación y desinstalación",
   "promotions.title": "Promociones",
   "coupons.title": "Cupones",
+  "connect.title": "Conectar asistentes de IA",
+  "connect.planNote":
+    "MCP está incluido en Gratis para ofertas por cantidad, 2x1, regalos, mezcla y combina, comprados juntos y cupones. Los armadores de packs siguen en Pro.",
+  "connect.urlHeading": "URL del servidor MCP",
+  "connect.urlBody":
+    "Añade esta URL MCP remota en Claude, ChatGPT o Cursor. La conexión queda limitada a esta tienda y usa el inicio de sesión de Shopify o un token de esta página.",
+  "connect.shop": "Tienda conectada: {shop}",
+  "connect.tokenHeading": "Token de conexión",
+  "connect.tokenBody":
+    "Crea un token para apps que usan un encabezado Bearer. Cópialo ahora: BundleStack solo guarda un hash.",
+  "connect.tokenOnce": "Copia este token ahora. No se volverá a mostrar.",
+  "connect.tokenName": "Nombre del token",
+  "connect.tokenNamePlaceholder": "Claude en mi portátil",
+  "connect.createToken": "Crear token",
+  "connect.oauthHeading": "Conectar con el inicio de sesión de Shopify",
+  "connect.oauthBody":
+    "Las apps que admiten OAuth de MCP remoto pueden abrir la URL de arriba e iniciar sesión con Shopify. No hace falta pegar un token.",
+  "connect.stepClaude":
+    "Claude: Ajustes → Conectores → Añadir conector personalizado → pega la URL MCP y completa el inicio de sesión de Shopify.",
+  "connect.stepChatgpt":
+    "ChatGPT: Ajustes → Conectores → añade un servidor MCP remoto con la URL de arriba.",
+  "connect.stepCursor":
+    "Cursor: añade un servidor MCP con la URL y el token Authorization Bearer de esta página.",
+  "connect.toolsHeading": "Qué pueden hacer los asistentes",
+  "connect.toolsBody":
+    "Los asistentes pueden listar y editar las ofertas de BundleStack de esta tienda. Los cambios que afectan a descuentos en vivo piden confirmación primero.",
+  "connect.toolsRead":
+    "Lectura: listar y ver ofertas, promociones y cupones; plan; estado de la tienda; estado de sincronización.",
+  "connect.toolsWrite":
+    "Escritura: crear o actualizar ofertas por cantidad, 2x1, mezcla y combina, regalos, comprados juntos y cupones; pausarlos o activarlos.",
+  "connect.toolsPro": "Las herramientas de armador de packs requieren el plan Pro.",
+  "connect.connectedHeading": "Conexiones activas",
+  "connect.connectedEmpty": "Todavía no hay asistentes de IA conectados.",
+  "connect.revoke": "Revocar",
 };
 
 function nav(

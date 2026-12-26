@@ -37,7 +37,48 @@ export type BundleOfferInput = {
   collectionIds?: string[];
   tiers: DiscountTier[];
   widgetLook?: WidgetLook;
+  startsAt?: Date | string | null;
+  endsAt?: Date | string | null;
 };
+
+function asScheduleDate(value?: Date | string | null): Date | null {
+  if (!value) return null;
+  const date = value instanceof Date ? value : new Date(value);
+  return Number.isNaN(date.getTime()) ? null : date;
+}
+
+/** Active and currently inside the optional start/end window. */
+export function isOfferLive(
+  offer: {
+    status: string;
+    startsAt?: Date | string | null;
+    endsAt?: Date | string | null;
+  },
+  now = new Date(),
+): boolean {
+  if (offer.status !== "active") return false;
+  const startsAt = asScheduleDate(offer.startsAt);
+  const endsAt = asScheduleDate(offer.endsAt);
+  if (startsAt && startsAt > now) return false;
+  if (endsAt && endsAt <= now) return false;
+  return true;
+}
+
+export function offerScheduleState(
+  offer: {
+    status: string;
+    startsAt?: Date | string | null;
+    endsAt?: Date | string | null;
+  },
+  now = new Date(),
+): "draft" | "paused" | "scheduled" | "expired" | "live" | string {
+  if (offer.status !== "active") return offer.status;
+  const startsAt = asScheduleDate(offer.startsAt);
+  const endsAt = asScheduleDate(offer.endsAt);
+  if (startsAt && startsAt > now) return "scheduled";
+  if (endsAt && endsAt <= now) return "expired";
+  return "live";
+}
 
 export type OfferTargeting = "all" | "products" | "collections";
 

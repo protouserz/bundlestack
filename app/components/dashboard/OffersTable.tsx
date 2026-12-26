@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { isCatalogOffer, offerTargeting } from "../../models/offer";
+import { isCatalogOffer, offerScheduleState, offerTargeting } from "../../models/offer";
 import type { listOffers, OfferThumbnail } from "../../models/bundle.server";
 import { useI18n } from "../../i18n/I18nProvider";
 import styles from "./dashboard.module.css";
@@ -92,16 +92,20 @@ export function OffersTable({
                       <td>
                         <span
                           className={`${styles.statusBadge} ${
-                            offer.status === "active"
+                            offerScheduleState(offer) === "live"
                               ? styles.statusActive
                               : styles.statusDraft
                           }`}
                         >
-                          {offer.status === "active"
+                          {offerScheduleState(offer) === "live"
                             ? t("status.active")
-                            : offer.status === "paused"
-                              ? t("status.paused")
-                              : t("status.draft")}
+                            : offerScheduleState(offer) === "scheduled"
+                              ? t("offers.scheduled")
+                              : offerScheduleState(offer) === "expired"
+                                ? t("offers.expired")
+                                : offer.status === "paused"
+                                  ? t("status.paused")
+                                  : t("status.draft")}
                         </span>
                       </td>
                       <td>

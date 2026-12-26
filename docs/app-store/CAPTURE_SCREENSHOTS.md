@@ -24,9 +24,9 @@ Resize browser window to ~1600×900 before capturing (Chrome DevTools → Toggle
 
 These are live at production URL — capture anytime:
 
-- Landing: https://bundlestack-pfee.onrender.com/
-- Privacy: https://bundlestack-pfee.onrender.com/privacy
-- Support: https://bundlestack-pfee.onrender.com/support
+- Landing: https://bundlestack.jitechnologysolutions.com/
+- Privacy: https://bundlestack.jitechnologysolutions.com/privacy
+- Support: https://bundlestack.jitechnologysolutions.com/support
 
 Save captures to this folder: `docs/app-store/screenshots/`
 

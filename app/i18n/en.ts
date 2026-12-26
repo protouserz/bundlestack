@@ -197,6 +197,12 @@ export const en = {
   "offers.redemptions": "Redemptions",
   "offers.discountsSynced": "Discounts synced",
   "offers.status": "Status",
+  "offers.starts": "Starts at",
+  "offers.ends": "Ends at",
+  "offers.scheduleHelp":
+    "Leave blank to start immediately and run with no end date.",
+  "offers.scheduled": "Scheduled",
+  "offers.expired": "Expired",
   "offers.danger": "Danger zone",
   "offers.dangerBody":
     "Permanently delete this offer and remove its Shopify discounts.",

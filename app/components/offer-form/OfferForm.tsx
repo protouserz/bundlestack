@@ -16,6 +16,13 @@ import { WidgetLookCard } from "./WidgetLookCard";
 import { useI18n } from "../../i18n/I18nProvider";
 import styles from "./offer-form.module.css";
 
+function toDateInputValue(value?: string | null) {
+  if (!value) return "";
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return "";
+  return date.toISOString().slice(0, 16);
+}
+
 export const DEFAULT_TIERS: DiscountTier[] = [
   { minQty: 2, discountType: "percentage", discountValue: 10, label: "Save 10%" },
   { minQty: 3, discountType: "percentage", discountValue: 15, label: "Save 15%" },
@@ -31,6 +38,8 @@ type OfferFormProps = {
   initialCollections?: SelectedProduct[];
   initialTiers?: DiscountTier[];
   defaultWidgetLook?: WidgetLook;
+  defaultStartsAt?: string | null;
+  defaultEndsAt?: string | null;
   error?: string;
   discountUses?: number;
   discountCount?: number;
@@ -48,6 +57,8 @@ export function OfferForm({
   initialCollections = [],
   initialTiers = DEFAULT_TIERS,
   defaultWidgetLook,
+  defaultStartsAt = null,
+  defaultEndsAt = null,
   error,
   discountUses,
   discountCount,
@@ -57,6 +68,8 @@ export function OfferForm({
   const [tiers, setTiers] = useState<DiscountTier[]>(initialTiers);
   const [title, setTitle] = useState(defaultTitle);
   const [status, setStatus] = useState(defaultStatus);
+  const [startsAt, setStartsAt] = useState(toDateInputValue(defaultStartsAt));
+  const [endsAt, setEndsAt] = useState(toDateInputValue(defaultEndsAt));
   const [offerType, setOfferType] = useState(defaultOfferType);
   const [targeting, setTargeting] = useState<"all" | "products" | "collections">(
     initialCollections.length > 0
@@ -537,6 +550,27 @@ export function OfferForm({
               </select>
             </label>
             <p className={styles.statusHelp}>{statusHelp}</p>
+            <label className={styles.field}>
+              <span className={styles.fieldLabel}>{t("offers.starts")}</span>
+              <input
+                className={styles.input}
+                name="startsAt"
+                type="datetime-local"
+                value={startsAt}
+                onChange={(event) => setStartsAt(event.target.value)}
+              />
+            </label>
+            <label className={styles.field}>
+              <span className={styles.fieldLabel}>{t("offers.ends")}</span>
+              <input
+                className={styles.input}
+                name="endsAt"
+                type="datetime-local"
+                value={endsAt}
+                onChange={(event) => setEndsAt(event.target.value)}
+              />
+            </label>
+            <p className={styles.statusHelp}>{t("offers.scheduleHelp")}</p>
           </section>
 
           {deleteButton && (

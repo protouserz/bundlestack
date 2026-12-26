@@ -121,6 +121,8 @@ export default function EditOffer() {
           initialCollections={collections}
           initialTiers={offer.tiers}
           defaultWidgetLook={offer.widgetLook}
+          defaultStartsAt={offer.startsAt}
+          defaultEndsAt={offer.endsAt}
           error={actionData?.error}
           discountUses={offer.discountUses}
           discountCount={offer.discountIds.length}

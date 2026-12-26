@@ -19,7 +19,24 @@ type SerializedOffer = {
   collectionIds?: string[];
   tiers: DiscountTier[];
   discountIds?: string[];
+  startsAt?: Date | string | null;
+  endsAt?: Date | string | null;
 };
+
+function discountSchedule(offer: SerializedOffer) {
+  const now = new Date();
+  const requestedStart = offer.startsAt ? new Date(offer.startsAt) : now;
+  const startsAt =
+    Number.isNaN(requestedStart.getTime()) || requestedStart < now
+      ? now
+      : requestedStart;
+  const requestedEnd = offer.endsAt ? new Date(offer.endsAt) : null;
+  const endsAt =
+    requestedEnd && !Number.isNaN(requestedEnd.getTime())
+      ? requestedEnd.toISOString()
+      : null;
+  return { startsAt: startsAt.toISOString(), endsAt };
+}
 
 type GraphqlResponse = {
   errors?: Array<{ message: string }>;
@@ -233,7 +250,7 @@ async function createAppAutomaticDiscount(
   offer: SerializedOffer,
 ): Promise<string> {
   const title = appDiscountTitle(offer);
-  const startsAt = new Date().toISOString();
+  const { startsAt, endsAt } = discountSchedule(offer);
   await ensureQuantityBreakFunctionAvailable(admin);
 
   const response = await admin.graphql(
@@ -258,6 +275,7 @@ async function createAppAutomaticDiscount(
           functionHandle: FUNCTION_HANDLE,
           discountClasses: ["PRODUCT"],
           startsAt,
+          endsAt,
           combinesWith: combinesWithForOffer(offer),
           metafields: [
             {
@@ -300,6 +318,7 @@ async function updateAppAutomaticDiscount(
   offer: SerializedOffer,
 ): Promise<string> {
   const title = appDiscountTitle(offer);
+  const { startsAt, endsAt } = discountSchedule(offer);
 
   const response = await admin.graphql(
     `#graphql
@@ -326,6 +345,8 @@ async function updateAppAutomaticDiscount(
         automaticAppDiscount: {
           title,
           discountClasses: ["PRODUCT"],
+          startsAt,
+          endsAt,
           combinesWith: combinesWithForOffer(offer),
           metafields: [
             {

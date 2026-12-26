@@ -32,6 +32,7 @@ import {
   setOnboardingDone,
   setShopBillingPlan,
 } from "../models/bundle.server";
+import { isOfferLive } from "../models/offer";
 import {
   getShopHealth,
   syncAllActiveOfferDiscounts,
@@ -128,7 +129,7 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
 
   const offers = await listOffers(shop);
   const previewOffer =
-    offers.find((offer) => offer.status === "active") ?? offers[0] ?? null;
+    offers.find((offer) => isOfferLive(offer)) ?? offers[0] ?? null;
 
   // Skip health GraphQL on first run so the live-at-checkout screen paints
   // before merchants bounce. Streaming these requests left Suspense pending.
@@ -393,7 +394,7 @@ export default function Dashboard() {
   const fixResult = syncFeedback;
   const showSetupGuide = !onboardingDone;
   const seededOffer =
-    offers.find((offer) => offer.status === "active") ?? offers[0] ?? null;
+    offers.find((offer) => isOfferLive(offer)) ?? offers[0] ?? null;
   const customizeOfferHref = seededOffer
     ? `/app/offers/${seededOffer.id}`
     : "/app/offers/new";

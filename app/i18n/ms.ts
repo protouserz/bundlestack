@@ -197,6 +197,11 @@ export const ms: Messages = {
   "offers.redemptions": "Penebusan",
   "offers.discountsSynced": "Diskaun disegerakkan",
   "offers.status": "Status",
+  "offers.starts": "Bermula pada",
+  "offers.ends": "Tamat pada",
+  "offers.scheduleHelp": "Biarkan kosong untuk bermula serta-merta dan tanpa tarikh tamat.",
+  "offers.scheduled": "Dijadualkan",
+  "offers.expired": "Tamat tempoh",
   "offers.danger": "Zon bahaya",
   "offers.dangerBody":
     "Padam tawaran ini secara kekal dan alih keluar diskaun Shopify-nya.",

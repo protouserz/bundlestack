@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { useSubmit } from "react-router";
-import { isBogoOffer, offerDiscountSummary } from "../models/offer";
+import { isBogoOffer, offerDiscountSummary, offerScheduleState } from "../models/offer";
 import type { listOffers } from "../models/bundle.server";
 import { useI18n } from "../i18n/I18nProvider";
 import { SButton } from "./polaris";
@@ -21,7 +21,18 @@ export function OfferCard({
 }: OfferCardProps) {
   const submit = useSubmit();
   const { t } = useI18n();
-  const live = offer.status === "active";
+  const schedule = offerScheduleState(offer);
+  const live = schedule === "live";
+  const statusLabel =
+    schedule === "live"
+      ? t("status.active")
+      : schedule === "scheduled"
+        ? t("offers.scheduled")
+        : schedule === "expired"
+          ? t("offers.expired")
+          : schedule === "paused"
+            ? t("status.paused")
+            : t("status.draft");
   const synced = offer.discountIds.length > 0;
   const typeLabel = isBogoOffer(offer.offerType)
     ? t("offers.bogo")
@@ -45,7 +56,7 @@ export function OfferCard({
         <div className={styles.rowTitleRow}>
           <h3 className={styles.rowTitle}>{offer.title}</h3>
           <span className={`${styles.badge}${live ? ` ${styles.badgeLive}` : ""}`}>
-            {offer.status}
+            {statusLabel}
           </span>
           <span className={styles.badge}>{typeLabel}</span>
         </div>

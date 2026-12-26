@@ -197,6 +197,11 @@ export const tr: Messages = {
   "offers.redemptions": "Kullanımlar",
   "offers.discountsSynced": "İndirimler senkronize edildi",
   "offers.status": "Durum",
+  "offers.starts": "Başlangıç",
+  "offers.ends": "Bitiş",
+  "offers.scheduleHelp": "Hemen başlamak ve bitiş tarihi olmadan çalışmak için boş bırakın.",
+  "offers.scheduled": "Planlandı",
+  "offers.expired": "Süresi doldu",
   "offers.danger": "Tehlikeli bölge",
   "offers.dangerBody":
     "Bu teklifi kalıcı olarak silin ve Shopify indirimlerini kaldırın.",

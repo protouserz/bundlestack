@@ -195,6 +195,11 @@ export const lt: Messages = {
   "offers.redemptions": "Panaudojimai",
   "offers.discountsSynced": "Nuolaidos sinchronizuotos",
   "offers.status": "Būsena",
+  "offers.starts": "Prasideda",
+  "offers.ends": "Baigiasi",
+  "offers.scheduleHelp": "Palikite tuščią, kad prasidėtų iškart ir neturėtų pabaigos datos.",
+  "offers.scheduled": "Suplanuota",
+  "offers.expired": "Pasibaigusi",
   "offers.danger": "Pavojinga zona",
   "offers.dangerBody":
     "Visam laikui ištrinti šį pasiūlymą ir pašalinti jo Shopify nuolaidas.",

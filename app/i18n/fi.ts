@@ -197,6 +197,11 @@ export const fi: Messages = {
   "offers.redemptions": "Lunastukset",
   "offers.discountsSynced": "Alennukset synkronoitu",
   "offers.status": "Tila",
+  "offers.starts": "Alkaa",
+  "offers.ends": "Päättyy",
+  "offers.scheduleHelp": "Jätä tyhjäksi, jotta tarjous alkaa heti eikä sillä ole päättymispäivää.",
+  "offers.scheduled": "Ajastettu",
+  "offers.expired": "Vanhentunut",
   "offers.danger": "Vaaravyöhyke",
   "offers.dangerBody":
     "Poista tämä tarjous pysyvästi ja poista sen Shopify-alennukset.",

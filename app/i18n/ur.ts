@@ -194,6 +194,11 @@ export const ur: Messages = {
   "offers.redemptions": "استعمال",
   "offers.discountsSynced": "رعایتیں ہم آہنگ",
   "offers.status": "حالت",
+  "offers.starts": "شروع ہوتا ہے",
+  "offers.ends": "ختم ہوتا ہے",
+  "offers.scheduleHelp": "فوری آغاز اور بغیر اختتامی تاریخ کے چلانے کے لیے خالی چھوڑ دیں۔",
+  "offers.scheduled": "شیڈول شدہ",
+  "offers.expired": "میعاد ختم",
   "offers.danger": "خطرناک علاقہ",
   "offers.dangerBody":
     "اس آفر کو مستقل طور پر حذف کریں اور اس کی Shopify رعایتیں ہٹائیں۔",

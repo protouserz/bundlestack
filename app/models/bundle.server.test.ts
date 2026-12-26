@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { parseOfferForm, isCatalogOffer, offerDiscountSummary, orderCollectionPieces, previewProductFromNode, selectStorefrontBadges } from "./bundle.server";
-import { offerAppliesToProduct, storefrontBadgeText, storefrontPreviewModel } from "./offer";
+import { isOfferLive, offerAppliesToProduct, offerScheduleState, storefrontBadgeText, storefrontPreviewModel } from "./offer";
 
 function form(entries: Record<string, string>) {
   const data = new FormData();
@@ -313,6 +313,40 @@ describe("parseOfferForm", () => {
     expect(result.widgetLook?.accent).toBe("#059669");
   });
 
+  it("parses optional offer schedule dates", () => {
+    const result = parseOfferForm(
+      form({
+        title: "Weekend sale",
+        status: "active",
+        allProducts: "true",
+        tiers: validTiers,
+        startsAt: "2026-12-27T09:00",
+        endsAt: "2026-12-28T09:00",
+      }),
+    );
+
+    expect(result.startsAt).toBeInstanceOf(Date);
+    expect(result.endsAt).toBeInstanceOf(Date);
+    expect(new Date(result.endsAt!).getTime()).toBeGreaterThan(
+      new Date(result.startsAt!).getTime(),
+    );
+  });
+
+  it("rejects an end date that is not after the start date", () => {
+    expect(() =>
+      parseOfferForm(
+        form({
+          title: "Weekend sale",
+          status: "active",
+          allProducts: "true",
+          tiers: validTiers,
+          startsAt: "2026-12-28T09:00",
+          endsAt: "2026-12-27T09:00",
+        }),
+      ),
+    ).toThrow(Response);
+  });
+
   it("still rejects unknown offer types", () => {
     expect(() =>
       parseOfferForm(
@@ -575,5 +609,37 @@ describe("previewProductFromNode", () => {
         "pawnest-2272.myshopify.com",
       )?.storefrontUrl,
     ).toBe("https://pawnest-2272.myshopify.com/products/forest-bed");
+  });
+});
+
+describe("offer schedule", () => {
+  const now = new Date("2026-12-26T12:00:00.000Z");
+
+  it("treats an active offer inside its window as live", () => {
+    expect(
+      isOfferLive(
+        {
+          status: "active",
+          startsAt: "2026-12-26T10:00:00.000Z",
+          endsAt: "2026-12-27T10:00:00.000Z",
+        },
+        now,
+      ),
+    ).toBe(true);
+  });
+
+  it("hides scheduled and expired offers from the storefront window", () => {
+    expect(
+      offerScheduleState(
+        { status: "active", startsAt: "2026-12-27T10:00:00.000Z" },
+        now,
+      ),
+    ).toBe("scheduled");
+    expect(
+      isOfferLive(
+        { status: "active", endsAt: "2026-12-26T11:00:00.000Z" },
+        now,
+      ),
+    ).toBe(false);
   });
 });

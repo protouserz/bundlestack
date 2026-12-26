@@ -195,6 +195,11 @@ export const id: Messages = {
   "offers.redemptions": "Penukaran",
   "offers.discountsSynced": "Diskon tersinkron",
   "offers.status": "Status",
+  "offers.starts": "Mulai pada",
+  "offers.ends": "Berakhir pada",
+  "offers.scheduleHelp": "Biarkan kosong agar mulai segera dan berjalan tanpa tanggal berakhir.",
+  "offers.scheduled": "Terjadwal",
+  "offers.expired": "Kedaluwarsa",
   "offers.danger": "Zona berbahaya",
   "offers.dangerBody":
     "Hapus penawaran ini secara permanen dan hapus diskon Shopify-nya.",

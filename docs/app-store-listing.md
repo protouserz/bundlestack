@@ -95,6 +95,12 @@ Clean uninstall removes discounts and data
 4. Billing page — transparent performance pricing
 5. Checkout showing quantity discount applied
 
+## Feature video
+
+Hosted listing video (1600×900, ~3 min): https://bundlestack.jitechnologysolutions.com/bundlestack-listing.mp4
+
+Shopify’s listing form prefers a YouTube URL. Use that hosted file if YouTube upload is unavailable, with thumbnail `docs/app-store/screenshots/listing-feature-1600x900.png`.
+
 ## Demo screencast script (~3 min)
 
 1. Install app from dev store (OAuth grant)

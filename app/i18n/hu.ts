@@ -199,6 +199,11 @@ export const hu: Messages = {
   "offers.redemptions": "Beváltások",
   "offers.discountsSynced": "Kedvezmények szinkronizálva",
   "offers.status": "Állapot",
+  "offers.starts": "Kezdete",
+  "offers.ends": "Vége",
+  "offers.scheduleHelp": "Hagyja üresen az azonnali induláshoz és a végdátum nélküli futáshoz.",
+  "offers.scheduled": "Ütemezett",
+  "offers.expired": "Lejárt",
   "offers.danger": "Veszélyzóna",
   "offers.dangerBody":
     "Az ajánlat végleges törlése és a Shopify kedvezményeinek eltávolítása.",

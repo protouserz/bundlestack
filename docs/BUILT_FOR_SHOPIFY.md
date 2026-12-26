@@ -77,6 +77,21 @@ Follow Shopify’s [storefront performance testing procedure](https://shopify.de
 5. Re-run the three URLs; compute ending weighted average. Ending − starting should stay within about **−10 points** (prefer near zero on home/collection).
 6. Average a few consecutive runs — Lighthouse scores vary between runs.
 
+### Latest bundlestack-dev measurement (26 Dec 2026)
+
+App already installed, product-page widget live. Uninstalling for a clean baseline would disrupt the demo store, so these are current with-app scores rather than a before/after delta.
+
+Mobile Lighthouse, two consecutive runs:
+
+| Page | Run 1 | Run 2 | Average |
+|------|-------|-------|---------|
+| Home | 94 | 94 | 94 |
+| Product | 91 | 96 | 93.5 |
+| Collection | 98 | 98 | 98 |
+| Weighted (17/40/43) | 94.5 | 96.5 | 95.5 |
+
+Home and collection stayed high, which matches the product-only widget block.
+
 ### Code evidence
 
 - Theme app extension only ([`extensions/bundlestack-widget`](../extensions/bundlestack-widget)); no Asset API / theme code edits.

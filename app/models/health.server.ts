@@ -1,5 +1,6 @@
 import type { AdminApiContext } from "@shopify/shopify-app-react-router/server";
 import { listOffers, type DiscountTier } from "./bundle.server";
+import { isOfferLive } from "./offer";
 import { parseDiscountIds } from "./discount.server";
 import { countExistingDiscountIds } from "../utils/graphql.server";
 
@@ -33,6 +34,8 @@ type SerializedOffer = {
   collectionIds?: string[];
   tiers: DiscountTier[];
   discountIds: string[];
+  startsAt?: Date | string | null;
+  endsAt?: Date | string | null;
 };
 
 /** One Automatic App Function discount per active quantity-break offer. */
@@ -50,7 +53,7 @@ export async function getShopHealth(
 ): Promise<ShopHealth> {
   const checks: HealthCheck[] = [];
   const offers = offersInput ?? (await listOffers(shop));
-  const activeOffers = offers.filter((o) => o.status === "active");
+  const activeOffers = offers.filter((o) => isOfferLive(o));
 
   if (activeOffers.length === 0) {
     checks.push({

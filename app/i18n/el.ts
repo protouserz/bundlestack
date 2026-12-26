@@ -201,6 +201,11 @@ export const el: Messages = {
   "offers.redemptions": "Εξαργυρώσεις",
   "offers.discountsSynced": "Οι εκπτώσεις συγχρονίστηκαν",
   "offers.status": "Κατάσταση",
+  "offers.starts": "Έναρξη",
+  "offers.ends": "Λήξη",
+  "offers.scheduleHelp": "Αφήστε κενό για άμεση έναρξη και χωρίς ημερομηνία λήξης.",
+  "offers.scheduled": "Προγραμματισμένη",
+  "offers.expired": "Έληξε",
   "offers.danger": "Ζώνη κινδύνου",
   "offers.dangerBody":
     "Οριστική διαγραφή αυτής της προσφοράς και αφαίρεση των εκπτώσεων Shopify της.",

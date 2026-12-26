@@ -10,6 +10,7 @@ import {
   bogoLabel,
   isBogoOffer,
   isCatalogOffer,
+  isOfferLive,
   isOfferType,
   offerAppliesToProduct,
   parseWidgetLook,
@@ -35,9 +36,11 @@ export {
   bogoLabel,
   isBogoOffer,
   isCatalogOffer,
+  isOfferLive,
   isOfferType,
   offerAppliesToProduct,
   offerDiscountSummary,
+  offerScheduleState,
   offerTargeting,
   parseWidgetLook,
 } from "./offer";
@@ -72,6 +75,8 @@ export function serializeOffer(offer: {
   discountUses?: number;
   revenueGenerated: number;
   widgetLook?: string;
+  startsAt?: Date | null;
+  endsAt?: Date | null;
   createdAt: Date;
   updatedAt: Date;
 }) {
@@ -84,6 +89,8 @@ export function serializeOffer(offer: {
       ? safeJsonParse<string[]>(offer.discountIds, [])
       : [],
     widgetLook: parseWidgetLook(safeJsonParse(offer.widgetLook ?? "{}", {})),
+    startsAt: offer.startsAt ? offer.startsAt.toISOString() : null,
+    endsAt: offer.endsAt ? offer.endsAt.toISOString() : null,
   };
 }
 
@@ -115,6 +122,8 @@ export async function createOffer(shop: string, input: BundleOfferInput) {
       collectionIds: JSON.stringify(input.collectionIds ?? []),
       tiers: JSON.stringify(input.tiers),
       widgetLook: JSON.stringify(parseWidgetLook(input.widgetLook)),
+      startsAt: input.startsAt ? new Date(input.startsAt) : null,
+      endsAt: input.endsAt ? new Date(input.endsAt) : null,
       discountIds: "[]",
     },
   });
@@ -156,6 +165,12 @@ export async function updateOffer(
       ...(input.tiers !== undefined ? { tiers: JSON.stringify(input.tiers) } : {}),
       ...(input.widgetLook !== undefined
         ? { widgetLook: JSON.stringify(parseWidgetLook(input.widgetLook)) }
+        : {}),
+      ...(input.startsAt !== undefined
+        ? { startsAt: input.startsAt ? new Date(input.startsAt) : null }
+        : {}),
+      ...(input.endsAt !== undefined
+        ? { endsAt: input.endsAt ? new Date(input.endsAt) : null }
         : {}),
     },
   });
@@ -251,8 +266,10 @@ export async function getActiveOffersForProduct(
 
   return offers
     .map(serializeOffer)
-    .filter((offer) =>
-      offerAppliesToProduct(offer, productId, productCollectionIds),
+    .filter(
+      (offer) =>
+        isOfferLive(offer) &&
+        offerAppliesToProduct(offer, productId, productCollectionIds),
     );
 }
 
@@ -615,7 +632,9 @@ export async function getActiveOfferBadges(
     catalog,
     byProductId: bestByProduct,
     byCollectionId,
-  } = selectStorefrontBadges(offers.map(serializeOffer));
+  } = selectStorefrontBadges(
+    offers.map(serializeOffer).filter((offer) => isOfferLive(offer)),
+  );
 
   for (const [collectionId, entry] of byCollectionId) {
     const products = await fetchCollectionProductBadges(admin, collectionId);
@@ -685,7 +704,7 @@ export async function getShopStats(
     offersInput ??
     (await prisma.bundleOffer.findMany({ where: { shop } }));
 
-  const activeOffers = offers.filter((o) => o.status === "active").length;
+  const activeOffers = offers.filter((o) => isOfferLive(o)).length;
   const totalDiscountUses = offers.reduce(
     (sum, o) => sum + (o.discountUses ?? 0),
     0,
@@ -809,6 +828,8 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
   const collectionIdsRaw = String(formData.get("collectionIds") ?? "");
   const tiersRaw = String(formData.get("tiers") ?? "[]");
   const targeting = String(formData.get("targeting") ?? "").trim();
+  const startsAtRaw = String(formData.get("startsAt") ?? "").trim();
+  const endsAtRaw = String(formData.get("endsAt") ?? "").trim();
   const allProducts =
     targeting === "all" ||
     formData.get("allProducts") === "on" ||
@@ -994,7 +1015,29 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
     };
   });
 
-  return { title, status, offerType, productIds, collectionIds, tiers, widgetLook };
+  const startsAt = startsAtRaw ? new Date(startsAtRaw) : null;
+  const endsAt = endsAtRaw ? new Date(endsAtRaw) : null;
+  if (startsAt && Number.isNaN(startsAt.getTime())) {
+    throw new Response("Invalid start date", { status: 400 });
+  }
+  if (endsAt && Number.isNaN(endsAt.getTime())) {
+    throw new Response("Invalid end date", { status: 400 });
+  }
+  if (startsAt && endsAt && endsAt <= startsAt) {
+    throw new Response("End date must be after start date", { status: 400 });
+  }
+
+  return {
+    title,
+    status,
+    offerType,
+    productIds,
+    collectionIds,
+    tiers,
+    widgetLook,
+    startsAt,
+    endsAt,
+  };
 }
 
 export async function cleanupShopData(shop: string) {

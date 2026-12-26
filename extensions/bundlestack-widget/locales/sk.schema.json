@@ -5,6 +5,22 @@
       "heading": {
         "label": "Nadpis"
       },
+      "layout": {
+        "label": "Rozloženie úrovní",
+        "options": {
+          "stack": { "label": "Zvislý zoznam" },
+          "row": { "label": "Vodorovný riadok" },
+          "wrap": { "label": "Vodorovné zalomenie" }
+        }
+      },
+      "placement": {
+        "label": "Umiestnenie",
+        "options": {
+          "theme": { "label": "Pozícia v editore šablóny" },
+          "after_price": { "label": "Pod cenou, nad Pridať do košíka" },
+          "before_atc": { "label": "Tesne nad Pridať do košíka" }
+        }
+      },
       "accent": {
         "label": "Akcent"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "Nadpis"
+      },
+      "layout": {
+        "label": "Rozloženie úrovní",
+        "options": {
+          "stack": { "label": "Zvislý zoznam" },
+          "row": { "label": "Vodorovný riadok" },
+          "wrap": { "label": "Vodorovné zalomenie" }
+        }
+      },
+      "placement": {
+        "label": "Umiestnenie",
+        "options": {
+          "theme": { "label": "Pozícia v editore šablóny" },
+          "after_price": { "label": "Pod cenou, nad Pridať do košíka" },
+          "before_atc": { "label": "Tesne nad Pridať do košíka" }
+        }
       },
       "accent": {
         "label": "Akcent"

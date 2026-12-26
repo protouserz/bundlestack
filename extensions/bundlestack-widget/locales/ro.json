@@ -12,6 +12,13 @@
     "clear": "Șterge selecția",
     "preview": "Previzualizează magazinul live.",
     "view_offers": "Vezi ofertele pe cantitate",
+    "mix_match": "Combină",
+    "collection": "Colecție",
+    "mix_hint": "Combină oricare {count} articole. Alege un produs pentru fiecare piesă.",
+    "piece": "Piesa {n}",
+    "add_mix": "Adaugă combinația în coș",
+    "mix_empty": "Alege un produs disponibil pentru fiecare piesă.",
+    "mix_error": "Combinația nu a putut fi adăugată. Încearcă din nou.",
     "widget": {
       "heading": "Cumpără mai mult, economisește mai mult",
       "loading": "Se încarcă ofertele...",

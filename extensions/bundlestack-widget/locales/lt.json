@@ -12,6 +12,13 @@
     "clear": "Išvalyti pasirinkimą",
     "preview": "Peržiūrėti veikiančią parduotuvę.",
     "view_offers": "Peržiūrėti kiekio nuolaidas",
+    "mix_match": "Derinkite",
+    "collection": "Kolekcija",
+    "mix_hint": "Derinkite bet kuriuos {count} gaminius. Pasirinkite gaminį kiekvienai daliai.",
+    "piece": "Dalis {n}",
+    "add_mix": "Įdėti derinį į krepšelį",
+    "mix_empty": "Kiekvienai daliai pasirinkite prieinamą gaminį.",
+    "mix_error": "Nepavyko pridėti šio derinio. Bandykite dar kartą.",
     "widget": {
       "heading": "Pirkite daugiau, sutaupykite daugiau",
       "loading": "Įkeliami pasiūlymai...",

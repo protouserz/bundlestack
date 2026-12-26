@@ -12,6 +12,13 @@
     "clear": "Hapus pilihan",
     "preview": "Pratinjau toko live.",
     "view_offers": "Lihat penawaran diskon volume",
+    "mix_match": "Campur dan cocokkan",
+    "collection": "Koleksi",
+    "mix_hint": "Campur dan cocokkan {count} item apa pun. Pilih produk untuk setiap bagian.",
+    "piece": "Bagian {n}",
+    "add_mix": "Tambahkan campuran ke keranjang",
+    "mix_empty": "Pilih produk yang tersedia untuk setiap bagian.",
+    "mix_error": "Campuran ini tidak dapat ditambahkan. Coba lagi.",
     "widget": {
       "heading": "Beli lebih banyak, hemat lebih banyak",
       "loading": "Memuat penawaran...",

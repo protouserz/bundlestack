@@ -12,6 +12,13 @@
     "clear": "Rensa val",
     "preview": "Förhandsgranska den livebutiken.",
     "view_offers": "Visa volymrabatter",
+    "mix_match": "Mixa och matcha",
+    "collection": "Kollektion",
+    "mix_hint": "Mixa och matcha vilka {count} varor som helst. Välj en produkt för varje del.",
+    "piece": "Del {n}",
+    "add_mix": "Lägg mixen i varukorgen",
+    "mix_empty": "Välj en tillgänglig produkt för varje del.",
+    "mix_error": "Det gick inte att lägga till mixen. Försök igen.",
     "widget": {
       "heading": "Köp mer, spara mer",
       "loading": "Laddar erbjudanden...",

@@ -12,6 +12,13 @@
     "clear": "Selectie wissen",
     "preview": "Voorbeeld van de live winkel.",
     "view_offers": "Bekijk staffelkortingen",
+    "mix_match": "Mix and match",
+    "collection": "Collectie",
+    "mix_hint": "Combineer {count} artikelen naar keuze. Kies een product voor elk onderdeel.",
+    "piece": "Onderdeel {n}",
+    "add_mix": "Mix aan winkelwagen toevoegen",
+    "mix_empty": "Kies een beschikbaar product voor elk onderdeel.",
+    "mix_error": "Deze mix kon niet worden toegevoegd. Probeer het opnieuw.",
     "widget": {
       "heading": "Koop meer, bespaar meer",
       "loading": "Aanbiedingen laden...",

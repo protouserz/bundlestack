@@ -12,6 +12,13 @@
     "clear": "Kijelölés törlése",
     "preview": "Az élő bolt előnézete.",
     "view_offers": "Mennyiségi kedvezmények megtekintése",
+    "mix_match": "Kombináld",
+    "collection": "Kollekció",
+    "mix_hint": "Kombináljon bármilyen {count} terméket. Válasszon terméket minden részhez.",
+    "piece": "{n}. rész",
+    "add_mix": "Kombináció kosárba",
+    "mix_empty": "Válasszon elérhető terméket minden részhez.",
+    "mix_error": "A kombinációt nem sikerült hozzáadni. Próbálja újra.",
     "widget": {
       "heading": "Vásároljon többet, spóroljon többet",
       "loading": "Ajánlatok betöltése...",

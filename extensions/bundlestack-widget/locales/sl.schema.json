@@ -5,6 +5,22 @@
       "heading": {
         "label": "Naslov"
       },
+      "layout": {
+        "label": "Postavitev ravni",
+        "options": {
+          "stack": { "label": "Navpični seznam" },
+          "row": { "label": "Vodoravna vrstica" },
+          "wrap": { "label": "Vodoravni prelom" }
+        }
+      },
+      "placement": {
+        "label": "Položaj",
+        "options": {
+          "theme": { "label": "Položaj v urejevalniku teme" },
+          "after_price": { "label": "Pod ceno, nad Dodaj v košarico" },
+          "before_atc": { "label": "Tik nad Dodaj v košarico" }
+        }
+      },
       "accent": {
         "label": "Poudarek"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "Naslov"
+      },
+      "layout": {
+        "label": "Postavitev ravni",
+        "options": {
+          "stack": { "label": "Navpični seznam" },
+          "row": { "label": "Vodoravna vrstica" },
+          "wrap": { "label": "Vodoravni prelom" }
+        }
+      },
+      "placement": {
+        "label": "Položaj",
+        "options": {
+          "theme": { "label": "Položaj v urejevalniku teme" },
+          "after_price": { "label": "Pod ceno, nad Dodaj v košarico" },
+          "before_atc": { "label": "Tik nad Dodaj v košarico" }
+        }
       },
       "accent": {
         "label": "Poudarek"

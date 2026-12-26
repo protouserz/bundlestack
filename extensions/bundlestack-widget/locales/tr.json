@@ -12,6 +12,13 @@
     "clear": "Seçimi temizle",
     "preview": "Canlı mağazayı önizleyin.",
     "view_offers": "Hacim indirimlerini görüntüle",
+    "mix_match": "Karıştır ve eşleştir",
+    "collection": "Koleksiyon",
+    "mix_hint": "İstediğiniz {count} ürünü karıştırın. Her parça için bir ürün seçin.",
+    "piece": "Parça {n}",
+    "add_mix": "Karışımı sepete ekle",
+    "mix_empty": "Her parça için mevcut bir ürün seçin.",
+    "mix_error": "Bu karışım eklenemedi. Yeniden deneyin.",
     "widget": {
       "heading": "Daha çok alın, daha çok kazanın",
       "loading": "Teklifler yükleniyor...",

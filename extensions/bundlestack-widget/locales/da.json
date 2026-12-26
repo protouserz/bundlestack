@@ -12,6 +12,13 @@
     "clear": "Ryd valg",
     "preview": "Forhåndsvis den live butik.",
     "view_offers": "Se mængderabatter",
+    "mix_match": "Mix og match",
+    "collection": "Kollektion",
+    "mix_hint": "Mix og match vilkårlige {count} varer. Vælg et produkt til hver del.",
+    "piece": "Del {n}",
+    "add_mix": "Tilføj mix til kurven",
+    "mix_empty": "Vælg et tilgængeligt produkt til hver del.",
+    "mix_error": "Mixet kunne ikke tilføjes. Prøv igen.",
     "widget": {
       "heading": "Køb mere, spar mere",
       "loading": "Indlæser tilbud...",

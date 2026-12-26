@@ -5,6 +5,22 @@
       "heading": {
         "label": "Overskrift"
       },
+      "layout": {
+        "label": "Nivåoppsett",
+        "options": {
+          "stack": { "label": "Vertikal liste" },
+          "row": { "label": "Horisontal rad" },
+          "wrap": { "label": "Horisontal bryting" }
+        }
+      },
+      "placement": {
+        "label": "Plassering",
+        "options": {
+          "theme": { "label": "Plassering i temaredigereren" },
+          "after_price": { "label": "Under prisen, over Legg i handlekurv" },
+          "before_atc": { "label": "Rett over Legg i handlekurv" }
+        }
+      },
       "accent": {
         "label": "Aksent"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "Overskrift"
+      },
+      "layout": {
+        "label": "Nivåoppsett",
+        "options": {
+          "stack": { "label": "Vertikal liste" },
+          "row": { "label": "Horisontal rad" },
+          "wrap": { "label": "Horisontal bryting" }
+        }
+      },
+      "placement": {
+        "label": "Plassering",
+        "options": {
+          "theme": { "label": "Plassering i temaredigereren" },
+          "after_price": { "label": "Under prisen, over Legg i handlekurv" },
+          "before_atc": { "label": "Rett over Legg i handlekurv" }
+        }
       },
       "accent": {
         "label": "Aksent"

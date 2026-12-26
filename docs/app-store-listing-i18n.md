@@ -43,13 +43,9 @@ Paliers de quantité et remises volume pour le panier. 2 achetés −10 %, 3 ach
 ### App details
 
 ```
-BundleStack pose des paliers de quantité et des remises volume sur vos produits. Achetez 2, économisez 10 %. Achetez 3, économisez 15 %. Le widget s'affiche sur la page produit et se met à jour au changement de variante.
+BundleStack pose des paliers de quantité et des remises volume sur vos produits. Achetez 2, économisez 10 %. Achetez 3, économisez 15 %. Le widget s'affiche sur la page produit.
 
-Les remises se synchronisent avec Shopify. Choisissez les produits dans l'app — pas d'IDs manuels.
-
-Un suivi de santé signale les problèmes. La désinstallation retire les remises Shopify.
-
-Offres illimitées. Installation gratuite.
+Créez une offre pour des produits ou des collections. Dès 2 articles, l'acheteur peut mélanger ces articles. Les remises se synchronisent. La désinstallation les retire. Offres illimitées. Installation gratuite.
 ```
 
 ### Search keywords
@@ -104,13 +100,9 @@ Mengenstaffeln und Volumenrabatte für mehr Bestellwert. 2 kaufen −10 %, 3 kau
 ### App details
 
 ```
-BundleStack setzt Mengenstaffeln und Volumenrabatte auf Ihre Produkte. 2 kaufen, 10 % sparen. 3 kaufen, 15 % sparen. Das Widget erscheint auf der Produktseite und aktualisiert sich beim Variantenwechsel.
+BundleStack setzt Mengenstaffeln und Volumenrabatte auf Ihre Produkte. 2 kaufen, 10 % sparen. 3 kaufen, 15 % sparen. Das Widget erscheint auf der Produktseite.
 
-Rabatte synchronisieren mit Shopify. Produkte in der App wählen — keine manuellen IDs.
-
-Ein Gesundheitsmonitor zeigt Probleme. Nach der Deinstallation entfernt BundleStack die Shopify-Rabatte.
-
-Unbegrenzte Angebote. Kostenlos installierbar.
+Legen Sie ein Angebot für Produkte oder Kollektionen an. Ab 2 Stück können Käufer diese Artikel mischen. Rabatte synchronisieren automatisch und werden bei der Deinstallation entfernt. Unbegrenzte Angebote. Kostenlos installierbar.
 ```
 
 ### Search keywords
@@ -165,13 +157,9 @@ Saltos de cantidad y descuentos por volumen. Compra 2 ahorra 10 %, compra 3 ahor
 ### App details
 
 ```
-BundleStack pone saltos de cantidad y descuentos por volumen en tus productos. Compra 2, ahorra 10 %. Compra 3, ahorra 15 %. El widget aparece en la ficha de producto y se actualiza al cambiar la variante.
+BundleStack pone tramos de cantidad y descuentos por volumen en tus productos. Compra 2, ahorra 10 %. Compra 3, ahorra 15 %. El widget aparece en la ficha de producto.
 
-Los descuentos se sincronizan con Shopify. Elige productos en la app — sin IDs manuales.
-
-Un monitor de salud avisa si algo falla. Al desinstalar, BundleStack quita los descuentos de Shopify.
-
-Ofertas ilimitadas. Instalación gratuita.
+Crea una oferta para productos o colecciones. Desde Compra 2, el comprador puede mezclar esos artículos. Los descuentos se sincronizan y se quitan al desinstalar. Ofertas ilimitadas. Instalación gratuita.
 ```
 
 ### Search keywords
@@ -226,13 +214,9 @@ Faixas de quantidade e descontos por volume. Leve 2 economize 10 %, leve 3 econo
 ### App details
 
 ```
-O BundleStack aplica faixas de quantidade e descontos por volume nos seus produtos. Leve 2, economize 10 %. Leve 3, economize 15 %. O widget aparece na página do produto e atualiza ao trocar a variante.
+O BundleStack aplica faixas de quantidade e descontos por volume nos seus produtos. Leve 2, economize 10 %. Leve 3, economize 15 %. O widget aparece na página do produto.
 
-Os descontos sincronizam com a Shopify. Escolha os produtos no app — sem IDs manuais.
-
-Um monitor de saúde avisa se algo falhar. Na desinstalação, o BundleStack remove os descontos da Shopify.
-
-Ofertas ilimitadas. Instalação grátis.
+Crie uma oferta para produtos ou coleções. A partir de Leve 2, o cliente pode misturar esses itens. Os descontos sincronizam e são removidos na desinstalação. Ofertas ilimitadas. Instalação grátis.
 ```
 
 ### Search keywords
@@ -287,13 +271,9 @@ Staffelkortingen en volumerabatten voor hogere orderwaarde. Koop 2 −10 %, koop
 ### App details
 
 ```
-BundleStack zet staffelkortingen en volumerabatten op je producten. Koop 2, bespaar 10 %. Koop 3, bespaar 15 %. De widget staat op de productpagina en werkt mee bij een andere variant.
+BundleStack zet staffelkortingen en volumerabatten op je producten. Koop 2, bespaar 10 %. Koop 3, bespaar 15 %. De widget staat op de productpagina.
 
-Kortingen synchroniseren met Shopify. Kies producten in de app — geen handmatige IDs.
-
-Een gezondheidsmonitor signaleert problemen. Bij verwijderen ruimt BundleStack de Shopify-kortingen op.
-
-Onbeperkte aanbiedingen. Gratis te installeren.
+Maak een aanbieding voor producten of collecties. Vanaf Koop 2 kan de koper die artikelen mixen. Kortingen synchroniseren en verdwijnen bij verwijderen. Onbeperkte aanbiedingen. Gratis te installeren.
 ```
 
 ### Search keywords
@@ -348,13 +328,9 @@ Mængderabatter og volumenrabatter der øger ordreværdien. Køb 2 spar 10 %, k�
 ### App details
 
 ```
-BundleStack sætter mængderabatter og volumenrabatter på dine produkter. Køb 2, spar 10 %. Køb 3, spar 15 %. Widgeten vises på produktsiden og opdateres ved variantskift.
+BundleStack sætter mængderabatter og volumenrabatter på dine produkter. Køb 2, spar 10 %. Køb 3, spar 15 %. Widgeten vises på produktsiden.
 
-Rabatter synkroniseres med Shopify. Vælg produkter i appen — ingen manuelle ID'er.
-
-En sundhedsmonitor viser problemer. Ved afinstallation fjerner BundleStack Shopify-rabatterne.
-
-Ubegrænsede tilbud. Gratis at installere.
+Opret et tilbud til produkter eller kollektioner. Fra Køb 2 kan kunden blande disse varer. Rabatter synkroniseres og fjernes ved afinstallation. Ubegrænsede tilbud. Gratis at installere.
 ```
 
 ### Search keywords
@@ -409,13 +385,9 @@ Mängdrabatter och volymrabatter som höjer ordervärdet. Köp 2 spara 10 %, kö
 ### App details
 
 ```
-BundleStack sätter mängdrabatter och volymrabatter på dina produkter. Köp 2, spara 10 %. Köp 3, spara 15 %. Widgeten visas på produktsidan och uppdateras vid variantbyte.
+BundleStack sätter mängdrabatter och volymrabatter på dina produkter. Köp 2, spara 10 %. Köp 3, spara 15 %. Widgeten visas på produktsidan.
 
-Rabatter synkas med Shopify. Välj produkter i appen — inga manuella ID:n.
-
-En hälsomonitor visar problem. Vid avinstallation tar BundleStack bort Shopify-rabatterna.
-
-Obegränsade erbjudanden. Gratis att installera.
+Skapa ett erbjudande för produkter eller kollektioner. Från Köp 2 kan kunden blanda dessa varor. Rabatter synkas och tas bort vid avinstallation. Obegränsade erbjudanden. Gratis att installera.
 ```
 
 ### Search keywords
@@ -470,13 +442,9 @@ Partners label: **Chinese (Simplified)**. Overrides Shopify auto-translation.
 ### App details
 
 ```
-BundleStack 在商品上设置数量阶梯和满量折扣。买2件省10%，买3件省15%。商品页展示优惠组件，切换规格时自动更新。
+BundleStack 在商品上设置数量阶梯和满量折扣。买2件省10%，买3件省15%。商品页会显示优惠组件。
 
-折扣会同步到 Shopify。在应用内选择商品，无需手动填写 ID。
-
-健康检查会提示问题。卸载时 BundleStack 会移除 Shopify 折扣。
-
-不限优惠数量。可免费安装。
+可为商品或商品系列创建优惠。选择买2件或以上后，顾客可以混搭这些商品。折扣会同步到 Shopify，卸载时移除。不限优惠数量。可免费安装。
 ```
 
 ### Search keywords
@@ -531,13 +499,9 @@ Sconti per quantità e volume che aumentano l'ordine. Compra 2 −10 %, compra 3
 ### App details
 
 ```
-BundleStack applica sconti per quantità e volume sui tuoi prodotti. Compra 2, risparmia 10 %. Compra 3, risparmia 15 %. Il widget compare nella scheda prodotto e si aggiorna al cambio variante.
+BundleStack applica sconti per quantità e volume sui tuoi prodotti. Compra 2, risparmia 10 %. Compra 3, risparmia 15 %. Il widget compare nella scheda prodotto.
 
-Gli sconti si sincronizzano con Shopify. Scegli i prodotti nell'app — niente ID manuali.
-
-Un monitor di salute segnala i problemi. Alla disinstallazione BundleStack rimuove gli sconti Shopify.
-
-Offerte illimitate. Installazione gratuita.
+Crea un'offerta per prodotti o collezioni. Da Compra 2, il cliente può combinare quegli articoli. Gli sconti si sincronizzano e vengono rimossi alla disinstallazione. Offerte illimitate. Installazione gratuita.
 ```
 
 ### Search keywords
@@ -592,13 +556,9 @@ Partners label: **Japanese**. Add this language in the listing dropdown if it is
 ### App details
 
 ```
-BundleStackは商品に数量割引とボリュームディスカウントを設定します。2点購入で10%オフ、3点で15%オフ。ウィジェットは商品ページに表示され、バリエーション変更時に更新されます。
+BundleStackは商品に数量割引とボリュームディスカウントを設定します。2点購入で10%オフ、3点で15%オフ。ウィジェットは商品ページに表示されます。
 
-割引はShopifyと同期します。アプリ内で商品を選ぶだけで、IDの手入力は不要です。
-
-ヘルスモニターが問題を知らせます。アンインストール時にBundleStackはShopifyの割引を削除します。
-
-オファー数は無制限。無料でインストールできます。
+商品またはコレクション向けにオファーを作成できます。2点以上を選ぶと、それらの商品を組み合わせられます。割引は同期され、アンインストール時に削除されます。オファー数は無制限。無料でインストールできます。
 ```
 
 ### Search keywords
@@ -653,13 +613,9 @@ Partners label: **Korean**. Add this language in the listing dropdown if it is n
 ### App details
 
 ```
-BundleStack은 상품에 수량 할인과 볼륨 할인을 적용합니다. 2개 구매 시 10% 할인, 3개 구매 시 15% 할인. 위젯은 상품 페이지에 표시되며 옵션 변경 시 업데이트됩니다.
+BundleStack은 상품에 수량 할인과 볼륨 할인을 적용합니다. 2개 구매 시 10% 할인, 3개 구매 시 15% 할인. 위젯은 상품 페이지에 표시됩니다.
 
-할인은 Shopify와 동기화됩니다. 앱에서 상품을 선택하면 되며 수동 ID 입력이 필요 없습니다.
-
-상태 모니터가 문제를 알려 줍니다. 앱을 삭제하면 BundleStack이 Shopify 할인을 제거합니다.
-
-오퍼 수 제한 없음. 무료로 설치할 수 있습니다.
+상품 또는 컬렉션용 오퍼를 만들 수 있습니다. 2개 이상 구매를 선택하면 해당 상품을 조합할 수 있습니다. 할인은 동기화되며 앱 삭제 시 제거됩니다. 오퍼 수 제한 없음. 무료로 설치할 수 있습니다.
 ```
 
 ### Search keywords
@@ -714,13 +670,9 @@ Partners label: **Chinese (Traditional)**. Add this language in the listing drop
 ### App details
 
 ```
-BundleStack 在商品上設定數量階梯和滿量折扣。買2件省10%，買3件省15%。商品頁展示優惠元件，切換規格時自動更新。
+BundleStack 在商品上設定數量階梯和滿量折扣。買2件省10%，買3件省15%。商品頁會顯示優惠元件。
 
-折扣會同步到 Shopify。在應用程式內選擇商品，無需手動填寫 ID。
-
-健康檢查會提示問題。解除安裝時 BundleStack 會移除 Shopify 折扣。
-
-不限優惠數量。可免費安裝。
+可為商品或商品系列建立優惠。選擇買2件或以上後，顧客可以混搭這些商品。折扣會同步到 Shopify，解除安裝時移除。不限優惠數量。可免費安裝。
 ```
 
 ### Search keywords

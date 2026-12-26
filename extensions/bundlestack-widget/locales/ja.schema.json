@@ -5,6 +5,22 @@
       "heading": {
         "label": "見出し"
       },
+      "layout": {
+        "label": "段階のレイアウト",
+        "options": {
+          "stack": { "label": "縦リスト" },
+          "row": { "label": "横一列" },
+          "wrap": { "label": "横並びで折り返し" }
+        }
+      },
+      "placement": {
+        "label": "配置",
+        "options": {
+          "theme": { "label": "テーマエディタの位置" },
+          "after_price": { "label": "価格の下、カートに追加の上" },
+          "before_atc": { "label": "カートに追加のすぐ上" }
+        }
+      },
       "accent": {
         "label": "アクセント"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "見出し"
+      },
+      "layout": {
+        "label": "段階のレイアウト",
+        "options": {
+          "stack": { "label": "縦リスト" },
+          "row": { "label": "横一列" },
+          "wrap": { "label": "横並びで折り返し" }
+        }
+      },
+      "placement": {
+        "label": "配置",
+        "options": {
+          "theme": { "label": "テーマエディタの位置" },
+          "after_price": { "label": "価格の下、カートに追加の上" },
+          "before_atc": { "label": "カートに追加のすぐ上" }
+        }
       },
       "accent": {
         "label": "アクセント"

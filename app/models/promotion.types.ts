@@ -103,7 +103,7 @@ export const PROMOTION_TYPE_META: Record<
   mix_match: {
     label: "Mix & match",
     shortLabel: "Mix",
-    description: "Let shoppers pick any N items from a set and unlock a discount.",
+    description: "After Buy 2 or more, shoppers pick each piece from the selected products or collections.",
     href: "/app/promotions/mix-match",
   },
   bundle_builder: {

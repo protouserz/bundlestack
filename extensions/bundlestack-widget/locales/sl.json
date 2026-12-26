@@ -12,6 +12,13 @@
     "clear": "Počisti izbor",
     "preview": "Predogled trgovine v živo.",
     "view_offers": "Ogled količinskih popustov",
+    "mix_match": "Kombiniraj",
+    "collection": "Kolekcija",
+    "mix_hint": "Kombinirajte katerih koli {count} izdelkov. Izberite izdelek za vsak del.",
+    "piece": "Del {n}",
+    "add_mix": "Dodaj kombinacijo v košarico",
+    "mix_empty": "Za vsak del izberite razpoložljiv izdelek.",
+    "mix_error": "Kombinacije ni bilo mogoče dodati. Poskusite znova.",
     "widget": {
       "heading": "Kupite več, prihranite več",
       "loading": "Nalaganje ponudb...",

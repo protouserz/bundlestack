@@ -12,6 +12,13 @@
     "clear": "Wyczyść wybór",
     "preview": "Podgląd sklepu na żywo.",
     "view_offers": "Zobacz rabaty ilościowe",
+    "mix_match": "Mieszaj i łącz",
+    "collection": "Kolekcja",
+    "mix_hint": "Połącz dowolne {count} produkty. Wybierz produkt dla każdej części.",
+    "piece": "Część {n}",
+    "add_mix": "Dodaj zestaw do koszyka",
+    "mix_empty": "Wybierz dostępny produkt dla każdej części.",
+    "mix_error": "Nie udało się dodać tego zestawu. Spróbuj ponownie.",
     "widget": {
       "heading": "Kup więcej, zaoszczędź więcej",
       "loading": "Ładowanie ofert...",

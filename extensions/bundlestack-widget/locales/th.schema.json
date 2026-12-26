@@ -5,6 +5,22 @@
       "heading": {
         "label": "หัวข้อ"
       },
+      "layout": {
+        "label": "เลย์เอาต์ระดับ",
+        "options": {
+          "stack": { "label": "รายการแนวตั้ง" },
+          "row": { "label": "แถวแนวนอน" },
+          "wrap": { "label": "ตัดบรรทัดแนวนอน" }
+        }
+      },
+      "placement": {
+        "label": "ตำแหน่ง",
+        "options": {
+          "theme": { "label": "ตำแหน่งในตัวแก้ไขธีม" },
+          "after_price": { "label": "ใต้ราคา เหนือเพิ่มลงตะกร้า" },
+          "before_atc": { "label": "เหนือเพิ่มลงตะกร้าทันที" }
+        }
+      },
       "accent": {
         "label": "สีเน้น"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "หัวข้อ"
+      },
+      "layout": {
+        "label": "เลย์เอาต์ระดับ",
+        "options": {
+          "stack": { "label": "รายการแนวตั้ง" },
+          "row": { "label": "แถวแนวนอน" },
+          "wrap": { "label": "ตัดบรรทัดแนวนอน" }
+        }
+      },
+      "placement": {
+        "label": "ตำแหน่ง",
+        "options": {
+          "theme": { "label": "ตำแหน่งในตัวแก้ไขธีม" },
+          "after_price": { "label": "ใต้ราคา เหนือเพิ่มลงตะกร้า" },
+          "before_atc": { "label": "เหนือเพิ่มลงตะกร้าทันที" }
+        }
       },
       "accent": {
         "label": "สีเน้น"

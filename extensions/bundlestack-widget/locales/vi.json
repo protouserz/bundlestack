@@ -12,6 +12,13 @@
     "clear": "Xóa lựa chọn",
     "preview": "Xem trước cửa hàng trực tiếp.",
     "view_offers": "Xem ưu đãi theo số lượng",
+    "mix_match": "Phối hợp",
+    "collection": "Bộ sưu tập",
+    "mix_hint": "Phối hợp bất kỳ {count} món. Chọn sản phẩm cho từng phần.",
+    "piece": "Phần {n}",
+    "add_mix": "Thêm bộ phối vào giỏ",
+    "mix_empty": "Chọn sản phẩm còn hàng cho từng phần.",
+    "mix_error": "Không thêm được bộ phối này. Hãy thử lại.",
     "widget": {
       "heading": "Mua nhiều, tiết kiệm nhiều",
       "loading": "Đang tải ưu đãi...",

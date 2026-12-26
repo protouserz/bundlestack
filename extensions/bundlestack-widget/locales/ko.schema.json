@@ -5,6 +5,22 @@
       "heading": {
         "label": "제목"
       },
+      "layout": {
+        "label": "단계 레이아웃",
+        "options": {
+          "stack": { "label": "세로 목록" },
+          "row": { "label": "가로 행" },
+          "wrap": { "label": "가로 줄바꿈" }
+        }
+      },
+      "placement": {
+        "label": "위치",
+        "options": {
+          "theme": { "label": "테마 편집기 위치" },
+          "after_price": { "label": "가격 아래, 장바구니 담기 위" },
+          "before_atc": { "label": "장바구니 담기 바로 위" }
+        }
+      },
       "accent": {
         "label": "강조색"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "제목"
+      },
+      "layout": {
+        "label": "단계 레이아웃",
+        "options": {
+          "stack": { "label": "세로 목록" },
+          "row": { "label": "가로 행" },
+          "wrap": { "label": "가로 줄바꿈" }
+        }
+      },
+      "placement": {
+        "label": "위치",
+        "options": {
+          "theme": { "label": "테마 편집기 위치" },
+          "after_price": { "label": "가격 아래, 장바구니 담기 위" },
+          "before_atc": { "label": "장바구니 담기 바로 위" }
+        }
       },
       "accent": {
         "label": "강조색"

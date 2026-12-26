@@ -5,6 +5,22 @@
       "heading": {
         "label": "כותרת"
       },
+      "layout": {
+        "label": "פריסת מדרגות",
+        "options": {
+          "stack": { "label": "רשימה אנכית" },
+          "row": { "label": "שורה אופקית" },
+          "wrap": { "label": "גלישה אופקית" }
+        }
+      },
+      "placement": {
+        "label": "מיקום",
+        "options": {
+          "theme": { "label": "מיקום בעורך התבנית" },
+          "after_price": { "label": "מתחת למחיר, מעל הוספה לעגלה" },
+          "before_atc": { "label": "מיד מעל הוספה לעגלה" }
+        }
+      },
       "accent": {
         "label": "הדגשה"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "כותרת"
+      },
+      "layout": {
+        "label": "פריסת מדרגות",
+        "options": {
+          "stack": { "label": "רשימה אנכית" },
+          "row": { "label": "שורה אופקית" },
+          "wrap": { "label": "גלישה אופקית" }
+        }
+      },
+      "placement": {
+        "label": "מיקום",
+        "options": {
+          "theme": { "label": "מיקום בעורך התבנית" },
+          "after_price": { "label": "מתחת למחיר, מעל הוספה לעגלה" },
+          "before_atc": { "label": "מיד מעל הוספה לעגלה" }
+        }
       },
       "accent": {
         "label": "הדגשה"

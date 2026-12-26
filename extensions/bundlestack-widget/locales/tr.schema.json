@@ -5,6 +5,22 @@
       "heading": {
         "label": "Başlık"
       },
+      "layout": {
+        "label": "Kademe düzeni",
+        "options": {
+          "stack": { "label": "Dikey liste" },
+          "row": { "label": "Yatay satır" },
+          "wrap": { "label": "Yatay kaydırma" }
+        }
+      },
+      "placement": {
+        "label": "Yerleşim",
+        "options": {
+          "theme": { "label": "Tema düzenleyici konumu" },
+          "after_price": { "label": "Fiyatın altında, Sepete ekle’nin üstünde" },
+          "before_atc": { "label": "Sepete ekle’nin hemen üstünde" }
+        }
+      },
       "accent": {
         "label": "Vurgu"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "Başlık"
+      },
+      "layout": {
+        "label": "Kademe düzeni",
+        "options": {
+          "stack": { "label": "Dikey liste" },
+          "row": { "label": "Yatay satır" },
+          "wrap": { "label": "Yatay kaydırma" }
+        }
+      },
+      "placement": {
+        "label": "Yerleşim",
+        "options": {
+          "theme": { "label": "Tema düzenleyici konumu" },
+          "after_price": { "label": "Fiyatın altında, Sepete ekle’nin üstünde" },
+          "before_atc": { "label": "Sepete ekle’nin hemen üstünde" }
+        }
       },
       "accent": {
         "label": "Vurgu"

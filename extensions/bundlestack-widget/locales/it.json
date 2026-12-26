@@ -12,6 +12,13 @@
     "clear": "Cancella selezione",
     "preview": "Anteprima del negozio live.",
     "view_offers": "Vedi le offerte a volume",
+    "mix_match": "Mix and match",
+    "collection": "Collezione",
+    "mix_hint": "Combina {count} articoli a scelta. Scegli un prodotto per ogni pezzo.",
+    "piece": "Pezzo {n}",
+    "add_mix": "Aggiungi il mix al carrello",
+    "mix_empty": "Scegli un prodotto disponibile per ogni pezzo.",
+    "mix_error": "Impossibile aggiungere questo mix. Riprova.",
     "widget": {
       "heading": "Compra di più, risparmia di più",
       "loading": "Caricamento offerte...",

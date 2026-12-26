@@ -140,7 +140,7 @@ export const zhCN: Messages = {
     "数量优惠和买一送一可鼓励顾客多买 — 结账时会自动同步为 Shopify 折扣。",
   "offers.emptyHeading": "还没有优惠",
   "offers.emptyBody":
-    "创建一个数量优惠，例如“买 2 件省 10%”，或买一送一，然后指定商品。",
+    "创建一个数量优惠，例如“买 2 件省 10%”，或买一送一，然后指定商品或商品系列。",
   "offers.count": "{count} 个优惠",
   "offers.count_other": "{count} 个优惠",
   "offers.deleteAllTitle": "删除全部优惠？",
@@ -232,7 +232,7 @@ export const zhCN: Messages = {
   "widget.colorAria": "{label}颜色",
   "widget.layout": "档位布局",
   "widget.layoutHelp":
-    "将数量档位显示为纵向列表、可换行的紧凑列，或横向排列并在商品页宽度不够时换行。",
+    "将数量档位显示为纵向列表、可换行的横向排列，或等宽换行网格。",
   "widget.layoutStack": "纵向列表",
   "widget.layoutRow": "横向排列",
   "widget.layoutWrap": "横向换行",
@@ -313,7 +313,7 @@ export const zhCN: Messages = {
   "promotions.mix": "混搭",
   "promotions.mixShort": "混搭",
   "promotions.mixDesc":
-    "顾客在商品页的件数选择器中混搭商品和规格，结账时解锁折扣。",
+    "顾客选择买 2 件或以上后，从指定商品或商品系列中挑选每一件，结账时应用折扣。",
   "promotions.mixExample": "任选 3 件，减 15%",
   "promotions.builder": "套装组合",
   "promotions.builderShort": "组合",

@@ -12,6 +12,13 @@
     "clear": "清除選取",
     "preview": "預覽線上商店。",
     "view_offers": "查看滿量優惠",
+    "mix_match": "混搭",
+    "collection": "商品系列",
+    "mix_hint": "任選 {count} 件進行混搭。請為每一件選擇商品。",
+    "piece": "第 {n} 件",
+    "add_mix": "將混搭加入購物車",
+    "mix_empty": "請為每一件選擇有貨的商品。",
+    "mix_error": "無法加入此混搭，請再試一次。",
     "widget": {
       "heading": "買越多，省越多",
       "loading": "正在載入優惠...",

@@ -5,6 +5,22 @@
       "heading": {
         "label": "Titre"
       },
+      "layout": {
+        "label": "Disposition des paliers",
+        "options": {
+          "stack": { "label": "Liste verticale" },
+          "row": { "label": "Rangée horizontale" },
+          "wrap": { "label": "Retour à la ligne horizontal" }
+        }
+      },
+      "placement": {
+        "label": "Emplacement",
+        "options": {
+          "theme": { "label": "Position de l’éditeur de thème" },
+          "after_price": { "label": "Sous le prix, au-dessus de Ajouter au panier" },
+          "before_atc": { "label": "Juste au-dessus de Ajouter au panier" }
+        }
+      },
       "accent": {
         "label": "Accent"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "Titre"
+      },
+      "layout": {
+        "label": "Disposition des paliers",
+        "options": {
+          "stack": { "label": "Liste verticale" },
+          "row": { "label": "Rangée horizontale" },
+          "wrap": { "label": "Retour à la ligne horizontal" }
+        }
+      },
+      "placement": {
+        "label": "Emplacement",
+        "options": {
+          "theme": { "label": "Position de l’éditeur de thème" },
+          "after_price": { "label": "Sous le prix, au-dessus de Ajouter au panier" },
+          "before_atc": { "label": "Juste au-dessus de Ajouter au panier" }
+        }
       },
       "accent": {
         "label": "Accent"

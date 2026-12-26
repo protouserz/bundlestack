@@ -112,7 +112,7 @@ const es: Catalog = {
     "Las ofertas por cantidad y 2x1 animan a comprar más — se sincronizan solas como descuentos de Shopify en el pago.",
   "offers.emptyHeading": "Aún no hay ofertas",
   "offers.emptyBody":
-    "Crea una oferta por cantidad — p. ej. «Compra 2, ahorra 10%» — o un 2x1, y asígnala a productos.",
+    "Crea una oferta por cantidad — p. ej. «Compra 2, ahorra 10%» — o un 2x1, y asígnala a productos o colecciones.",
   "offers.buyQty": "Compra {qty}+",
   "offers.redemptionsCount": "{count} canjes",
   "offers.synced": "Sincronizado con Shopify",
@@ -129,8 +129,39 @@ const es: Catalog = {
   "offers.typeQuantity": "Descuento por cantidad",
   "offers.typeBogo": "2x1",
   "offers.products": "Productos",
+  "offers.productsHelp":
+    "Aplica esta oferta a todo el catálogo, a productos concretos o a colecciones. Las ofertas de colección incluyen los productos que se añadan después.",
   "offers.allProducts": "Todos los productos",
+  "offers.specificProducts": "Productos concretos",
+  "offers.collections": "Colecciones",
+  "offers.collectionsHelp":
+    "Los compradores ven esta oferta en cada producto de las colecciones elegidas. Pueden mezclar productos distintos de esas colecciones para llegar a Compra 2 o más. Los productos nuevos se incluyen solos.",
   "offers.browse": "Explorar productos",
+  "offers.browseCollections": "Explorar colecciones",
+  "offers.collectionCount": "{count} colección",
+  "offers.collectionCount_other": "{count} colecciones",
+  "widget.layout": "Diseño de niveles",
+  "widget.layoutHelp":
+    "Muestra los tramos como lista vertical, fila horizontal que se ajusta o cuadrícula de tarjetas del mismo ancho.",
+  "widget.layoutStack": "Lista vertical",
+  "widget.layoutRow": "Fila horizontal",
+  "widget.layoutWrap": "Ajuste horizontal",
+  "widget.placement": "Ubicación",
+  "widget.placementHelp":
+    "Dónde aparece el widget en la página de producto. Debajo del precio lo deja encima del selector de cantidad y de Añadir al carrito.",
+  "widget.placementTheme": "Posición del editor de temas",
+  "widget.placementAfterPrice": "Debajo del precio, encima de Añadir al carrito",
+  "widget.placementBeforeAtc": "Justo encima de Añadir al carrito",
+  "promotions.mix": "Mezcla y combina",
+  "promotions.mixShort": "Mezcla",
+  "promotions.mixDesc":
+    "Cuando el comprador elige Compra 2 o más, selecciona cada pieza entre los productos o colecciones elegidos. El descuento se aplica al pagar.",
+  "promotions.mixTargeting": "Artículos para mezclar",
+  "promotions.mixTargetingHelp":
+    "Los compradores eligen cada pieza entre productos concretos, cualquier colección o las colecciones que selecciones.",
+  "promotions.anyCollection": "Cualquier colección",
+  "promotions.anyCollectionHelp":
+    "El comprador elige una colección a la que pertenece este producto y luego productos de esa colección.",
   "widget.look": "Apariencia del widget",
   "widget.heading": "Título",
   "widget.matchTheme": "Igualar tema",

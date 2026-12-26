@@ -5,6 +5,22 @@
       "heading": {
         "label": "Rubrik"
       },
+      "layout": {
+        "label": "Nivålayout",
+        "options": {
+          "stack": { "label": "Vertikal lista" },
+          "row": { "label": "Horisontell rad" },
+          "wrap": { "label": "Horisontell radbrytning" }
+        }
+      },
+      "placement": {
+        "label": "Placering",
+        "options": {
+          "theme": { "label": "Position i temaredigeraren" },
+          "after_price": { "label": "Under priset, ovanför Lägg i varukorgen" },
+          "before_atc": { "label": "Precis ovanför Lägg i varukorgen" }
+        }
+      },
       "accent": {
         "label": "Accent"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "Rubrik"
+      },
+      "layout": {
+        "label": "Nivålayout",
+        "options": {
+          "stack": { "label": "Vertikal lista" },
+          "row": { "label": "Horisontell rad" },
+          "wrap": { "label": "Horisontell radbrytning" }
+        }
+      },
+      "placement": {
+        "label": "Placering",
+        "options": {
+          "theme": { "label": "Position i temaredigeraren" },
+          "after_price": { "label": "Under priset, ovanför Lägg i varukorgen" },
+          "before_atc": { "label": "Precis ovanför Lägg i varukorgen" }
+        }
       },
       "accent": {
         "label": "Accent"

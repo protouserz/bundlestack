@@ -149,7 +149,7 @@ export const en = {
     "Quantity-break and buy-one-get-one offers encourage shoppers to buy more — synced automatically as Shopify discounts at checkout.",
   "offers.emptyHeading": "No offers yet",
   "offers.emptyBody":
-    'Create a quantity-break offer — e.g. "Buy 2, save 10%" — or a buy-one-get-one-free deal, then assign it to products.',
+    'Create a quantity-break offer — e.g. "Buy 2, save 10%" — or a buy-one-get-one-free deal, then assign it to products or collections.',
   "offers.count": "{count} offer",
   "offers.count_other": "{count} offers",
   "offers.deleteAllTitle": "Delete all offers?",
@@ -245,7 +245,7 @@ export const en = {
   "widget.colorAria": "{label} color",
   "widget.layout": "Tier layout",
   "widget.layoutHelp":
-    "Show quantity breaks in a vertical list, compact columns that wrap, or horizontal tiers that wrap to fit the product page.",
+    "Show quantity breaks as a vertical list, a horizontal row that wraps, or a wrapping grid of equal-width tiers.",
   "widget.layoutStack": "Vertical list",
   "widget.layoutRow": "Horizontal row",
   "widget.layoutWrap": "Horizontal wrap",
@@ -331,7 +331,7 @@ export const en = {
   "promotions.mix": "Mix & match",
   "promotions.mixShort": "Mix",
   "promotions.mixDesc":
-    "Shoppers mix products and variants in a piece picker on the product page, then unlock a discount at checkout.",
+    "After shoppers choose Buy 2 or more, they pick each piece from the selected products or collections. The discount applies at checkout.",
   "promotions.mixExample": "Any 3, 15% off",
   "promotions.builder": "Bundle builder",
   "promotions.builderShort": "Builder",

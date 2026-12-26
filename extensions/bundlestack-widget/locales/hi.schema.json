@@ -5,6 +5,22 @@
       "heading": {
         "label": "शीर्षक"
       },
+      "layout": {
+        "label": "स्तर लेआउट",
+        "options": {
+          "stack": { "label": "लंबवत सूची" },
+          "row": { "label": "क्षैतिज पंक्ति" },
+          "wrap": { "label": "क्षैतिज रैप" }
+        }
+      },
+      "placement": {
+        "label": "स्थान",
+        "options": {
+          "theme": { "label": "थीम संपादक स्थिति" },
+          "after_price": { "label": "कीमत के नीचे, कार्ट में जोड़ें के ऊपर" },
+          "before_atc": { "label": "कार्ट में जोड़ें के ठीक ऊपर" }
+        }
+      },
       "accent": {
         "label": "एक्सेंट"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "शीर्षक"
+      },
+      "layout": {
+        "label": "स्तर लेआउट",
+        "options": {
+          "stack": { "label": "लंबवत सूची" },
+          "row": { "label": "क्षैतिज पंक्ति" },
+          "wrap": { "label": "क्षैतिज रैप" }
+        }
+      },
+      "placement": {
+        "label": "स्थान",
+        "options": {
+          "theme": { "label": "थीम संपादक स्थिति" },
+          "after_price": { "label": "कीमत के नीचे, कार्ट में जोड़ें के ऊपर" },
+          "before_atc": { "label": "कार्ट में जोड़ें के ठीक ऊपर" }
+        }
       },
       "accent": {
         "label": "एक्सेंट"

@@ -12,6 +12,13 @@
     "clear": "Auswahl aufheben",
     "preview": "Live-Shop vorschauen.",
     "view_offers": "Mengenrabatte anzeigen",
+    "mix_match": "Mix and Match",
+    "collection": "Kollektion",
+    "mix_hint": "Kombinieren Sie beliebige {count} Artikel. Wählen Sie für jedes Teil ein Produkt.",
+    "piece": "Teil {n}",
+    "add_mix": "Mix in den Warenkorb",
+    "mix_empty": "Wählen Sie für jedes Teil ein verfügbares Produkt.",
+    "mix_error": "Dieser Mix konnte nicht hinzugefügt werden. Bitte erneut versuchen.",
     "widget": {
       "heading": "Mehr kaufen, mehr sparen",
       "loading": "Angebote werden geladen...",

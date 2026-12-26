@@ -12,6 +12,13 @@
     "clear": "Zrušiť výber",
     "preview": "Náhľad živého obchodu.",
     "view_offers": "Zobraziť množstevné zľavy",
+    "mix_match": "Kombinujte",
+    "collection": "Kolekcia",
+    "mix_hint": "Skombinujte ľubovoľných {count} položiek. Pri každej časti vyberte produkt.",
+    "piece": "Časť {n}",
+    "add_mix": "Pridať kombináciu do košíka",
+    "mix_empty": "Pri každej časti vyberte dostupný produkt.",
+    "mix_error": "Kombináciu sa nepodarilo pridať. Skúste to znova.",
     "widget": {
       "heading": "Kúpte viac, ušetrite viac",
       "loading": "Načítavajú sa ponuky...",

@@ -5,6 +5,22 @@
       "heading": {
         "label": "Antraštė"
       },
+      "layout": {
+        "label": "Lygių išdėstymas",
+        "options": {
+          "stack": { "label": "Vertikalus sąrašas" },
+          "row": { "label": "Horizontali eilutė" },
+          "wrap": { "label": "Horizontalus perkėlimas" }
+        }
+      },
+      "placement": {
+        "label": "Vieta",
+        "options": {
+          "theme": { "label": "Temos rengyklės vieta" },
+          "after_price": { "label": "Po kaina, virš Į krepšelį" },
+          "before_atc": { "label": "Iškart virš Į krepšelį" }
+        }
+      },
       "accent": {
         "label": "Akcentas"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "Antraštė"
+      },
+      "layout": {
+        "label": "Lygių išdėstymas",
+        "options": {
+          "stack": { "label": "Vertikalus sąrašas" },
+          "row": { "label": "Horizontali eilutė" },
+          "wrap": { "label": "Horizontalus perkėlimas" }
+        }
+      },
+      "placement": {
+        "label": "Vieta",
+        "options": {
+          "theme": { "label": "Temos rengyklės vieta" },
+          "after_price": { "label": "Po kaina, virš Į krepšelį" },
+          "before_atc": { "label": "Iškart virš Į krepšelį" }
+        }
       },
       "accent": {
         "label": "Akcentas"

@@ -5,6 +5,22 @@
       "heading": {
         "label": "سرخی"
       },
+      "layout": {
+        "label": "درجوں کی ترتیب",
+        "options": {
+          "stack": { "label": "عمودی فہرست" },
+          "row": { "label": "افقی قطار" },
+          "wrap": { "label": "افقی لپیٹ" }
+        }
+      },
+      "placement": {
+        "label": "جگہ",
+        "options": {
+          "theme": { "label": "تھیم ایڈیٹر کی جگہ" },
+          "after_price": { "label": "قیمت کے نیچے، کارٹ میں شامل کریں کے اوپر" },
+          "before_atc": { "label": "کارٹ میں شامل کریں کے بالکل اوپر" }
+        }
+      },
       "accent": {
         "label": "ایکسنٹ"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "سرخی"
+      },
+      "layout": {
+        "label": "درجوں کی ترتیب",
+        "options": {
+          "stack": { "label": "عمودی فہرست" },
+          "row": { "label": "افقی قطار" },
+          "wrap": { "label": "افقی لپیٹ" }
+        }
+      },
+      "placement": {
+        "label": "جگہ",
+        "options": {
+          "theme": { "label": "تھیم ایڈیٹر کی جگہ" },
+          "after_price": { "label": "قیمت کے نیچے، کارٹ میں شامل کریں کے اوپر" },
+          "before_atc": { "label": "کارٹ میں شامل کریں کے بالکل اوپر" }
+        }
       },
       "accent": {
         "label": "ایکسنٹ"

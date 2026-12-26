@@ -5,6 +5,22 @@
       "heading": {
         "label": "Naslov"
       },
+      "layout": {
+        "label": "Raspored razina",
+        "options": {
+          "stack": { "label": "Okomiti popis" },
+          "row": { "label": "Vodoravni red" },
+          "wrap": { "label": "Vodoravno prelamanje" }
+        }
+      },
+      "placement": {
+        "label": "Položaj",
+        "options": {
+          "theme": { "label": "Položaj u uređivaču teme" },
+          "after_price": { "label": "Ispod cijene, iznad Dodaj u košaricu" },
+          "before_atc": { "label": "Odmah iznad Dodaj u košaricu" }
+        }
+      },
       "accent": {
         "label": "Naglasak"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "Naslov"
+      },
+      "layout": {
+        "label": "Raspored razina",
+        "options": {
+          "stack": { "label": "Okomiti popis" },
+          "row": { "label": "Vodoravni red" },
+          "wrap": { "label": "Vodoravno prelamanje" }
+        }
+      },
+      "placement": {
+        "label": "Položaj",
+        "options": {
+          "theme": { "label": "Položaj u uređivaču teme" },
+          "after_price": { "label": "Ispod cijene, iznad Dodaj u košaricu" },
+          "before_atc": { "label": "Odmah iznad Dodaj u košaricu" }
+        }
       },
       "accent": {
         "label": "Naglasak"

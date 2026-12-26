@@ -12,6 +12,13 @@
     "clear": "Tyhjennä valinta",
     "preview": "Esikatsele live-kauppaa.",
     "view_offers": "Näytä määräalennukset",
+    "mix_match": "Yhdistele",
+    "collection": "Kokoelma",
+    "mix_hint": "Yhdistele mitkä tahansa {count} tuotetta. Valitse tuote jokaiselle osalle.",
+    "piece": "Osa {n}",
+    "add_mix": "Lisää yhdistelmä ostoskoriin",
+    "mix_empty": "Valitse saatavilla oleva tuote jokaiselle osalle.",
+    "mix_error": "Yhdistelmää ei voitu lisätä. Yritä uudelleen.",
     "widget": {
       "heading": "Osta enemmän, säästä enemmän",
       "loading": "Ladataan tarjouksia...",

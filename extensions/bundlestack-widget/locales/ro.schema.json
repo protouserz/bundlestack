@@ -5,6 +5,22 @@
       "heading": {
         "label": "Titlu"
       },
+      "layout": {
+        "label": "Aspectul nivelurilor",
+        "options": {
+          "stack": { "label": "Listă verticală" },
+          "row": { "label": "Rând orizontal" },
+          "wrap": { "label": "Încadrare orizontală" }
+        }
+      },
+      "placement": {
+        "label": "Poziție",
+        "options": {
+          "theme": { "label": "Poziția din editorul de temă" },
+          "after_price": { "label": "Sub preț, deasupra Adaugă în coș" },
+          "before_atc": { "label": "Imediat deasupra Adaugă în coș" }
+        }
+      },
       "accent": {
         "label": "Accent"
       },
@@ -24,6 +40,22 @@
     "settings": {
       "heading": {
         "label": "Titlu"
+      },
+      "layout": {
+        "label": "Aspectul nivelurilor",
+        "options": {
+          "stack": { "label": "Listă verticală" },
+          "row": { "label": "Rând orizontal" },
+          "wrap": { "label": "Încadrare orizontală" }
+        }
+      },
+      "placement": {
+        "label": "Poziție",
+        "options": {
+          "theme": { "label": "Poziția din editorul de temă" },
+          "after_price": { "label": "Sub preț, deasupra Adaugă în coș" },
+          "before_atc": { "label": "Imediat deasupra Adaugă în coș" }
+        }
       },
       "accent": {
         "label": "Accent"

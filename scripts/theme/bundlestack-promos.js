@@ -160,6 +160,35 @@
     if (price) price.textContent = chosen ? money(chosen.price, currency) : "";
   }
 
+  function isVertical(root) {
+    return (
+      !root.classList.contains("bundlestack-widget--row") &&
+      !root.classList.contains("bundlestack-widget--wrap")
+    );
+  }
+
+  function placeMix(root, host) {
+    const selected = root.querySelector(".bundlestack-widget__tier--selected");
+    const nest = isVertical(root) && selected;
+    host.classList.toggle("bundlestack-widget__mix--in-tier", Boolean(nest));
+    if (nest) {
+      if (host.previousElementSibling !== selected) {
+        selected.insertAdjacentElement("afterend", host);
+      }
+      return;
+    }
+    const promos = root.querySelector(".bundlestack-widget__promos");
+    if (promos && host.parentElement !== promos) promos.appendChild(host);
+  }
+
+  function setVariantPickerHidden(root, hidden) {
+    const scope =
+      root.closest("product-info") ||
+      root.closest(".product") ||
+      root.parentElement;
+    if (scope) scope.classList.toggle("bundlestack-mix-active", hidden);
+  }
+
   function renderMix(root, promo) {
     const pieces = promo.pieces || [];
     const minItems = Math.max(
@@ -206,6 +235,7 @@
       }
       markTiers(root, minItems);
       paintSlots(host, pieces, count, currency);
+      placeMix(root, host);
     }
     root.addEventListener("click", function (event) {
       if (!event.target.closest(".bundlestack-widget__tier")) return;
@@ -215,8 +245,15 @@
     if (tiers) {
       new MutationObserver(function () {
         markTiers(root, minItems);
-      }).observe(tiers, { childList: true, subtree: true });
+        placeMix(root, host);
+      }).observe(tiers, {
+        childList: true,
+        subtree: true,
+        attributes: true,
+        attributeFilter: ["class"],
+      });
     }
+    setVariantPickerHidden(root, true);
     syncMixCount();
     return host;
   }
@@ -280,10 +317,14 @@
     }
     host.innerHTML = "";
     const collectionMix = collectionMixPromo(offer);
-    if (collectionMix) host.appendChild(renderMix(root, collectionMix));
+    if (collectionMix) {
+      const mix = renderMix(root, collectionMix);
+      if (!mix.parentNode) host.appendChild(mix);
+    }
     promotions.forEach(function (promo) {
       if (promo.promotionType === "mix_match" && promo.pieces && promo.pieces.length) {
-        host.appendChild(renderMix(root, promo));
+        const mix = renderMix(root, promo);
+        if (!mix.parentNode) host.appendChild(mix);
         return;
       }
       host.insertAdjacentHTML("beforeend", renderTextPromo(promo));

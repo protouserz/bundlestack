@@ -172,6 +172,13 @@
     }
   };
 
+  function decodeHtml(value) {
+    if (!value || value.indexOf("&") < 0) return value;
+    var el = document.createElement("textarea");
+    el.innerHTML = value;
+    return el.value;
+  }
+
   global.__bsT = function (key, vars) {
     var fallback = {
       heading: "Buy more, save more",
@@ -193,7 +200,9 @@
       mixEmpty: "Choose an available product for each piece.",
       mixError: "Could not add this mix. Try again.",
     };
-    var s = (global.__bsI18n && global.__bsI18n[key]) || fallback[key] || "";
+    var s = decodeHtml(
+      (global.__bsI18n && global.__bsI18n[key]) || fallback[key] || "",
+    );
     if (vars) {
       for (var k in vars) {
         if (Object.prototype.hasOwnProperty.call(vars, k)) {

@@ -97,9 +97,11 @@ Clean uninstall removes discounts and data
 
 ## Feature video
 
-Hosted listing video (1600×900, ~3 min): https://bundlestack.jitechnologysolutions.com/bundlestack-listing.mp4
+Promotional listing video (1600×900, ~1:59): `docs/app-store/bundlestack-listing-promo.mp4`
 
-Shopify’s listing form prefers a YouTube URL. Use that hosted file if YouTube upload is unavailable, with thumbnail `docs/app-store/screenshots/listing-feature-1600x900.png`.
+Hosted copy: https://bundlestack.jitechnologysolutions.com/bundlestack-listing.mp4
+
+The video is narration-only with a natural female voice, timed to actual product usage: a shopper clicking quantity breaks and mix-and-match on the product page, then admin setup for offers, promotions, coupons, and the free plan with $2 Pro. Shopify’s listing Video field requires a YouTube URL. Upload the file as unlisted, then paste that URL with thumbnail `docs/app-store/screenshots/listing-video-thumb-1600x900.png`.
 
 ## Demo screencast script (~3 min)
 

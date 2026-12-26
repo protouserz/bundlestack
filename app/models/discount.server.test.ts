@@ -79,8 +79,24 @@ describe("functionConfigurationValue", () => {
     ).toEqual({
       type: "bogo",
       productIds: ["gid://shopify/Product/1"],
+      collectionIds: [],
       buyQuantity: 1,
       getQuantity: 1,
+    });
+  });
+
+  it("includes collection IDs for collection-targeted quantity breaks", () => {
+    expect(
+      JSON.parse(
+        functionConfigurationValue({
+          ...offer,
+          productIds: [],
+          collectionIds: ["gid://shopify/Collection/55"],
+        }),
+      ),
+    ).toMatchObject({
+      productIds: [],
+      collectionIds: ["gid://shopify/Collection/55"],
     });
   });
 });

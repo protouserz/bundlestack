@@ -30,6 +30,7 @@ type SerializedOffer = {
   title: string;
   status: string;
   productIds: string[];
+  collectionIds?: string[];
   tiers: DiscountTier[];
   discountIds: string[];
 };

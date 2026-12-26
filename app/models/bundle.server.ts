@@ -11,6 +11,7 @@ import {
   isBogoOffer,
   isCatalogOffer,
   isOfferType,
+  offerAppliesToProduct,
   parseWidgetLook,
   type BundleOfferInput,
   type DiscountTier,
@@ -30,7 +31,9 @@ export {
   isBogoOffer,
   isCatalogOffer,
   isOfferType,
+  offerAppliesToProduct,
   offerDiscountSummary,
+  offerTargeting,
   parseWidgetLook,
 } from "./offer";
 export type { BundleOfferInput, DiscountTier, OfferType, WidgetLook } from "./offer";
@@ -43,6 +46,14 @@ function parseProductIds(raw: string): string[] {
   return safeJsonParse<string[]>(raw, []);
 }
 
+function parseCollectionIds(raw: string | undefined): string[] {
+  return safeJsonParse<string[]>(raw ?? "[]", []);
+}
+
+const COLLECTION_GID = /^gid:\/\/shopify\/Collection\/\d+$/;
+const PRODUCT_GID = /^gid:\/\/shopify\/Product\/\d+$/;
+const MAX_COLLECTION_IDS = 100;
+
 export function serializeOffer(offer: {
   id: string;
   shop: string;
@@ -50,6 +61,7 @@ export function serializeOffer(offer: {
   offerType: string;
   status: string;
   productIds: string;
+  collectionIds?: string;
   tiers: string;
   discountIds?: string;
   discountUses?: number;
@@ -61,6 +73,7 @@ export function serializeOffer(offer: {
   return {
     ...offer,
     productIds: parseProductIds(offer.productIds),
+    collectionIds: parseCollectionIds(offer.collectionIds),
     tiers: parseTiers(offer.tiers),
     discountIds: offer.discountIds
       ? safeJsonParse<string[]>(offer.discountIds, [])
@@ -94,6 +107,7 @@ export async function createOffer(shop: string, input: BundleOfferInput) {
       offerType: input.offerType ?? OFFER_TYPE_QUANTITY_BREAK,
       status: input.status ?? "draft",
       productIds: JSON.stringify(input.productIds),
+      collectionIds: JSON.stringify(input.collectionIds ?? []),
       tiers: JSON.stringify(input.tiers),
       widgetLook: JSON.stringify(parseWidgetLook(input.widgetLook)),
       discountIds: "[]",
@@ -131,6 +145,9 @@ export async function updateOffer(
       ...(input.productIds !== undefined
         ? { productIds: JSON.stringify(input.productIds) }
         : {}),
+      ...(input.collectionIds !== undefined
+        ? { collectionIds: JSON.stringify(input.collectionIds) }
+        : {}),
       ...(input.tiers !== undefined ? { tiers: JSON.stringify(input.tiers) } : {}),
       ...(input.widgetLook !== undefined
         ? { widgetLook: JSON.stringify(parseWidgetLook(input.widgetLook)) }
@@ -160,7 +177,68 @@ export async function removeOfferRecord(id: string) {
   await prisma.bundleOffer.delete({ where: { id } });
 }
 
-export async function getActiveOffersForProduct(shop: string, productId: string) {
+type AdminGraphql = {
+  graphql: (
+    query: string,
+    options?: { variables?: Record<string, unknown> },
+  ) => Promise<Response>;
+};
+
+export async function fetchProductCollectionIds(
+  admin: AdminGraphql,
+  productId: string,
+): Promise<string[]> {
+  const ids: string[] = [];
+  let cursor: string | null = null;
+
+  for (let page = 0; page < 8; page += 1) {
+    const response = await admin.graphql(
+      `#graphql
+        query productCollectionIds($id: ID!, $cursor: String) {
+          product(id: $id) {
+            collections(first: 100, after: $cursor) {
+              nodes {
+                id
+              }
+              pageInfo {
+                hasNextPage
+                endCursor
+              }
+            }
+          }
+        }`,
+      { variables: { id: productId, cursor } },
+    );
+    const json = await response.json();
+    if (json.errors?.length) {
+      throw new Error(
+        json.errors.map((error: { message: string }) => error.message).join("; "),
+      );
+    }
+
+    const connection = json.data?.product?.collections as
+      | {
+          nodes?: Array<{ id?: string } | null>;
+          pageInfo?: { hasNextPage?: boolean; endCursor?: string | null };
+        }
+      | undefined;
+    for (const node of connection?.nodes ?? []) {
+      if (node?.id) ids.push(node.id);
+    }
+    if (!connection?.pageInfo?.hasNextPage || !connection.pageInfo.endCursor) {
+      break;
+    }
+    cursor = connection.pageInfo.endCursor;
+  }
+
+  return ids;
+}
+
+export async function getActiveOffersForProduct(
+  shop: string,
+  productId: string,
+  productCollectionIds: string[] = [],
+) {
   const offers = await prisma.bundleOffer.findMany({
     where: { shop, status: "active" },
     orderBy: { updatedAt: "desc" },
@@ -168,10 +246,8 @@ export async function getActiveOffersForProduct(shop: string, productId: string)
 
   return offers
     .map(serializeOffer)
-    .filter(
-      (offer) =>
-        isCatalogOffer(offer.productIds) ||
-        offer.productIds.includes(productId),
+    .filter((offer) =>
+      offerAppliesToProduct(offer, productId, productCollectionIds),
     );
 }
 
@@ -243,19 +319,36 @@ export function selectStorefrontBadges(
   offers: Array<{
     offerType: string;
     productIds: string[];
+    collectionIds?: string[];
     tiers: DiscountTier[];
     widgetLook?: WidgetLook;
   }>,
-): { catalog: OfferBadgeFields | null; byProductId: Map<string, OfferBadgeFields> } {
+): {
+  catalog: OfferBadgeFields | null;
+  byProductId: Map<string, OfferBadgeFields>;
+  byCollectionId: Map<string, OfferBadgeFields>;
+} {
   let catalog: OfferBadgeFields | null = null;
   const byProductId = new Map<string, OfferBadgeFields>();
+  const byCollectionId = new Map<string, OfferBadgeFields>();
 
   for (const offer of offers) {
     const entry = badgeFieldsFromOffer(offer);
     if (!entry) continue;
 
-    if (isCatalogOffer(offer.productIds)) {
+    const collectionIds = offer.collectionIds ?? [];
+    if (isCatalogOffer(offer.productIds, collectionIds)) {
       catalog = preferBadge(catalog ?? undefined, entry);
+      continue;
+    }
+
+    if (collectionIds.length > 0) {
+      for (const collectionId of collectionIds) {
+        byCollectionId.set(
+          collectionId,
+          preferBadge(byCollectionId.get(collectionId), entry),
+        );
+      }
       continue;
     }
 
@@ -264,7 +357,60 @@ export function selectStorefrontBadges(
     }
   }
 
-  return { catalog, byProductId };
+  return { catalog, byProductId, byCollectionId };
+}
+
+async function fetchCollectionProductBadges(
+  admin: AdminGraphql,
+  collectionId: string,
+): Promise<Array<{ id: string; handle: string }>> {
+  const products: Array<{ id: string; handle: string }> = [];
+  let cursor: string | null = null;
+
+  for (let page = 0; page < 8; page += 1) {
+    const response = await admin.graphql(
+      `#graphql
+        query collectionProductBadges($id: ID!, $cursor: String) {
+          collection(id: $id) {
+            products(first: 100, after: $cursor) {
+              nodes {
+                id
+                handle
+              }
+              pageInfo {
+                hasNextPage
+                endCursor
+              }
+            }
+          }
+        }`,
+      { variables: { id: collectionId, cursor } },
+    );
+    const json = await response.json();
+    if (json.errors?.length) {
+      throw new Error(
+        json.errors.map((error: { message: string }) => error.message).join("; "),
+      );
+    }
+
+    const connection = json.data?.collection?.products as
+      | {
+          nodes?: Array<{ id?: string; handle?: string } | null>;
+          pageInfo?: { hasNextPage?: boolean; endCursor?: string | null };
+        }
+      | undefined;
+    for (const node of connection?.nodes ?? []) {
+      if (node?.id && node.handle) {
+        products.push({ id: node.id, handle: node.handle });
+      }
+    }
+    if (!connection?.pageInfo?.hasNextPage || !connection.pageInfo.endCursor) {
+      break;
+    }
+    cursor = connection.pageInfo.endCursor;
+  }
+
+  return products;
 }
 
 /**
@@ -280,9 +426,21 @@ export async function getActiveOfferBadges(
     orderBy: { updatedAt: "desc" },
   });
 
-  const { catalog, byProductId: bestByProduct } = selectStorefrontBadges(
-    offers.map(serializeOffer),
-  );
+  const {
+    catalog,
+    byProductId: bestByProduct,
+    byCollectionId,
+  } = selectStorefrontBadges(offers.map(serializeOffer));
+
+  for (const [collectionId, entry] of byCollectionId) {
+    const products = await fetchCollectionProductBadges(admin, collectionId);
+    for (const product of products) {
+      bestByProduct.set(
+        product.id,
+        preferBadge(bestByProduct.get(product.id), entry),
+      );
+    }
+  }
 
   const productIds = [...bestByProduct.keys()];
   if (productIds.length === 0 && !catalog) return [];
@@ -463,18 +621,29 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
   const status = String(formData.get("status") ?? "draft");
   const offerType = String(formData.get("offerType") ?? OFFER_TYPE_QUANTITY_BREAK);
   const productIdsRaw = String(formData.get("productIds") ?? "");
+  const collectionIdsRaw = String(formData.get("collectionIds") ?? "");
   const tiersRaw = String(formData.get("tiers") ?? "[]");
+  const targeting = String(formData.get("targeting") ?? "").trim();
   const allProducts =
+    targeting === "all" ||
     formData.get("allProducts") === "on" ||
     formData.get("allProducts") === "true" ||
     formData.get("allProducts") === "1";
+  const collectionsOnly = targeting === "collections";
 
-  const productIds = allProducts
-    ? []
-    : productIdsRaw
+  const productIds =
+    allProducts || collectionsOnly
+      ? []
+      : productIdsRaw
+          .split(/[\n,]/)
+          .map((id) => id.trim())
+          .filter(Boolean);
+  const collectionIds = collectionsOnly
+    ? collectionIdsRaw
         .split(/[\n,]/)
         .map((id) => id.trim())
-        .filter(Boolean);
+        .filter(Boolean)
+    : [];
 
   let rawTiers: unknown;
   try {
@@ -495,14 +664,31 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
     throw new Response("Invalid offer type", { status: 400 });
   }
 
-  if (!allProducts && productIds.length === 0) {
+  if (collectionsOnly && collectionIds.length === 0) {
+    throw new Response("Select at least one collection", { status: 400 });
+  }
+
+  if (!allProducts && !collectionsOnly && productIds.length === 0) {
     throw new Response("Select at least one product", { status: 400 });
   }
 
+  if (collectionIds.length > MAX_COLLECTION_IDS) {
+    throw new Response("Select at most 100 collections", { status: 400 });
+  }
+
   for (const id of productIds) {
-    if (!/^gid:\/\/shopify\/Product\/\d+$/.test(id)) {
+    if (!PRODUCT_GID.test(id)) {
       throw new Response(
         `Invalid product ID "${id}". Use the product picker — theme or collection IDs are not supported.`,
+        { status: 400 },
+      );
+    }
+  }
+
+  for (const id of collectionIds) {
+    if (!COLLECTION_GID.test(id)) {
+      throw new Response(
+        `Invalid collection ID "${id}". Use the collection picker.`,
         { status: 400 },
       );
     }
@@ -554,6 +740,7 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
       status,
       offerType,
       productIds,
+      collectionIds,
       widgetLook,
       tiers: [
         {
@@ -622,7 +809,7 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
     };
   });
 
-  return { title, status, offerType, productIds, tiers, widgetLook };
+  return { title, status, offerType, productIds, collectionIds, tiers, widgetLook };
 }
 
 export async function cleanupShopData(shop: string) {
@@ -717,6 +904,60 @@ export async function fetchProductTitles(
   );
 }
 
+export async function fetchCollectionTitles(
+  admin: AdminGraphql,
+  collectionIds: string[],
+) {
+  if (collectionIds.length === 0) return [];
+
+  const response = await admin.graphql(
+    `#graphql
+      query collectionTitles($ids: [ID!]!) {
+        nodes(ids: $ids) {
+          ... on Collection {
+            id
+            title
+            image {
+              url
+              altText
+            }
+          }
+        }
+      }`,
+    { variables: { ids: collectionIds } },
+  );
+
+  const json = await response.json();
+  const nodes = json.data?.nodes ?? [];
+
+  type CollectionNode = {
+    id?: string;
+    title?: string;
+    image?: { url?: string; altText?: string | null } | null;
+  } | null;
+
+  const byId = new Map<
+    string,
+    { id: string; title: string; imageUrl?: string; imageAlt?: string }
+  >();
+
+  for (const node of nodes as CollectionNode[]) {
+    if (!node?.id) continue;
+    byId.set(node.id, {
+      id: node.id,
+      title: node.title || node.id,
+      ...(node.image?.url
+        ? {
+            imageUrl: node.image.url,
+            ...(node.image.altText ? { imageAlt: node.image.altText } : {}),
+          }
+        : {}),
+    });
+  }
+
+  return collectionIds.map((id) => byId.get(id) ?? { id, title: id });
+}
+
 export type OfferThumbnail = {
   imageUrl: string;
   imageAlt: string;
@@ -733,7 +974,7 @@ export async function fetchOfferThumbnails(
       options?: { variables?: Record<string, unknown> },
     ) => Promise<Response>;
   },
-  offers: Array<{ id: string; productIds: string[] }>,
+  offers: Array<{ id: string; productIds: string[]; collectionIds?: string[] }>,
 ): Promise<Record<string, OfferThumbnail>> {
   const firstProductIds = [
     ...new Set(
@@ -742,22 +983,48 @@ export async function fetchOfferThumbnails(
         .filter((id): id is string => Boolean(id)),
     ),
   ];
-
-  if (firstProductIds.length === 0) return {};
-
-  const products = await fetchProductTitles(admin, firstProductIds);
-  const byProductId = new Map(products.map((product) => [product.id, product]));
+  const firstCollectionIds = [
+    ...new Set(
+      offers
+        .filter((offer) => offer.productIds.length === 0)
+        .map((offer) => offer.collectionIds?.[0])
+        .filter((id): id is string => Boolean(id)),
+    ),
+  ];
 
   const thumbnails: Record<string, OfferThumbnail> = {};
-  for (const offer of offers) {
-    const product = offer.productIds[0]
-      ? byProductId.get(offer.productIds[0])
-      : undefined;
-    if (!product?.imageUrl) continue;
-    thumbnails[offer.id] = {
-      imageUrl: product.imageUrl,
-      imageAlt: product.imageAlt || product.title,
-    };
+
+  if (firstProductIds.length > 0) {
+    const products = await fetchProductTitles(admin, firstProductIds);
+    const byProductId = new Map(products.map((product) => [product.id, product]));
+    for (const offer of offers) {
+      const product = offer.productIds[0]
+        ? byProductId.get(offer.productIds[0])
+        : undefined;
+      if (!product?.imageUrl) continue;
+      thumbnails[offer.id] = {
+        imageUrl: product.imageUrl,
+        imageAlt: product.imageAlt || product.title,
+      };
+    }
+  }
+
+  if (firstCollectionIds.length > 0) {
+    const collections = await fetchCollectionTitles(admin, firstCollectionIds);
+    const byCollectionId = new Map(
+      collections.map((collection) => [collection.id, collection]),
+    );
+    for (const offer of offers) {
+      if (thumbnails[offer.id] || offer.productIds.length > 0) continue;
+      const collection = offer.collectionIds?.[0]
+        ? byCollectionId.get(offer.collectionIds[0])
+        : undefined;
+      if (!collection?.imageUrl) continue;
+      thumbnails[offer.id] = {
+        imageUrl: collection.imageUrl,
+        imageAlt: collection.imageAlt || collection.title,
+      };
+    }
   }
 
   return thumbnails;
@@ -855,6 +1122,7 @@ export async function fetchPreviewProduct(
   },
   shop: string,
   productIds: string[] = [],
+  collectionIds: string[] = [],
 ): Promise<StorefrontPreviewProduct | null> {
   try {
     const assignedId = productIds.find(Boolean);
@@ -871,6 +1139,29 @@ export async function fetchPreviewProduct(
       const json = await response.json();
       const assigned = previewProductFromNode(json.data?.product, shop);
       if (assigned) return assigned;
+    }
+
+    const collectionId = collectionIds.find(Boolean);
+    if (collectionId) {
+      const response = await admin.graphql(
+        `#graphql
+          query previewCollectionProduct($id: ID!) {
+            collection(id: $id) {
+              products(first: 12) {
+                nodes {
+                  ${PREVIEW_PRODUCT_FIELDS}
+                }
+              }
+            }
+          }`,
+        { variables: { id: collectionId } },
+      );
+      const json = await response.json();
+      const fromCollection = pickPreviewProduct(
+        json.data?.collection?.products?.nodes ?? [],
+        shop,
+      );
+      if (fromCollection) return fromCollection;
     }
 
     const response = await admin.graphql(

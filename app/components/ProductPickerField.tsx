@@ -16,6 +16,7 @@ type ProductPickerFieldProps = {
   initialProducts?: SelectedProduct[];
   required?: boolean;
   browseLabel?: string;
+  resourceType?: "product" | "collection";
   onProductsChange?: (count: number) => void;
 };
 
@@ -24,11 +25,16 @@ export function ProductPickerField({
   initialProducts = [],
   required = true,
   browseLabel,
+  resourceType = "product",
   onProductsChange,
 }: ProductPickerFieldProps) {
   const { t } = useI18n();
   const shopify = useAppBridge();
-  const resolvedBrowseLabel = browseLabel ?? t("offers.browse");
+  const resolvedBrowseLabel =
+    browseLabel ??
+    (resourceType === "collection"
+      ? t("offers.browseCollections")
+      : t("offers.browse"));
   const [products, setProducts] = useState<SelectedProduct[]>(initialProducts);
   const onProductsChangeRef = useRef(onProductsChange);
   const hiddenInputRef = useRef<HTMLInputElement>(null);
@@ -55,7 +61,7 @@ export function ProductPickerField({
 
   const openPicker = useCallback(async () => {
     const selected = await shopify.resourcePicker({
-      type: "product",
+      type: resourceType,
       multiple: true,
       selectionIds: products.map((product) => ({ id: product.id })),
     });
@@ -71,7 +77,12 @@ export function ProductPickerField({
         const firstImage = images[0] as
           | { originalSrc?: string; altText?: string }
           | undefined;
-        const imageUrl = firstImage?.originalSrc;
+        const collectionImage =
+          "image" in item && item.image && typeof item.image === "object"
+            ? (item.image as { originalSrc?: string; altText?: string })
+            : undefined;
+        const imageUrl = firstImage?.originalSrc ?? collectionImage?.originalSrc;
+        const imageAlt = firstImage?.altText ?? collectionImage?.altText;
 
         return {
           id: item.id,
@@ -79,15 +90,13 @@ export function ProductPickerField({
           ...(imageUrl
             ? {
                 imageUrl,
-                ...(firstImage?.altText
-                  ? { imageAlt: firstImage.altText }
-                  : {}),
+                ...(imageAlt ? { imageAlt } : {}),
               }
             : {}),
         };
       }),
     );
-  }, [shopify, products]);
+  }, [shopify, products, resourceType]);
 
   const removeProduct = (id: string) => {
     setProducts((current) => current.filter((product) => product.id !== id));
@@ -107,10 +116,18 @@ export function ProductPickerField({
         <input
           className={styles.searchInput}
           type="text"
-          placeholder={t("picker.search")}
+          placeholder={
+            resourceType === "collection"
+              ? t("picker.searchCollections")
+              : t("picker.search")
+          }
           readOnly
           onFocus={openPicker}
-          aria-label={t("picker.search")}
+          aria-label={
+            resourceType === "collection"
+              ? t("picker.searchCollections")
+              : t("picker.search")
+          }
         />
         <SButton type="button" variant="secondary" onClick={openPicker}>
           {resolvedBrowseLabel}
@@ -118,7 +135,11 @@ export function ProductPickerField({
       </div>
 
       {products.length === 0 ? (
-        <p className={styles.emptyProducts}>{t("picker.empty")}</p>
+        <p className={styles.emptyProducts}>
+          {resourceType === "collection"
+            ? t("picker.emptyCollections")
+            : t("picker.empty")}
+        </p>
       ) : (
         <ul className={styles.productList}>
           {products.map((product) => (

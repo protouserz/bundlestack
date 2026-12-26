@@ -1,5 +1,9 @@
 import { Link } from "react-router";
-import { isCatalogOffer, offerDiscountSummary } from "../../models/offer";
+import {
+  isCatalogOffer,
+  offerDiscountSummary,
+  offerTargeting,
+} from "../../models/offer";
 import type { listOffers, OfferThumbnail } from "../../models/bundle.server";
 import { useI18n } from "../../i18n/I18nProvider";
 import styles from "./dashboard.module.css";
@@ -47,9 +51,15 @@ export function TopOffersList({
                 <div className={styles.topMeta}>
                   <p className={styles.topName}>{offer.title}</p>
                   <p className={styles.topDetail}>
-                    {isCatalogOffer(offer.productIds)
+                    {isCatalogOffer(offer.productIds, offer.collectionIds)
                       ? t("offers.allProducts")
-                      : plural("offers.productCount", offer.productIds.length)}{" "}
+                      : offerTargeting(offer.productIds, offer.collectionIds) ===
+                          "collections"
+                        ? plural(
+                            "offers.collectionCount",
+                            offer.collectionIds.length,
+                          )
+                        : plural("offers.productCount", offer.productIds.length)}{" "}
                     · {offerDiscountSummary(offer)}
                   </p>
                 </div>

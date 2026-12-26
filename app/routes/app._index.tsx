@@ -142,7 +142,12 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
         })
       : getShopHealth(admin, shop, offers),
     firstRun ? Promise.resolve({}) : fetchOfferThumbnails(admin, offers),
-    fetchPreviewProduct(admin, shop, previewOffer?.productIds ?? []),
+    fetchPreviewProduct(
+      admin,
+      shop,
+      previewOffer?.productIds ?? [],
+      previewOffer?.collectionIds ?? [],
+    ),
   ]);
 
   const requestUrl = new URL(request.url);

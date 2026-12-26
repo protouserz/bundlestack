@@ -28,6 +28,7 @@ type OfferFormProps = {
   defaultOfferType?: string;
   defaultAllProducts?: boolean;
   initialProducts?: SelectedProduct[];
+  initialCollections?: SelectedProduct[];
   initialTiers?: DiscountTier[];
   defaultWidgetLook?: WidgetLook;
   error?: string;
@@ -44,6 +45,7 @@ export function OfferForm({
   defaultOfferType = "quantity_break",
   defaultAllProducts,
   initialProducts = [],
+  initialCollections = [],
   initialTiers = DEFAULT_TIERS,
   defaultWidgetLook,
   error,
@@ -56,10 +58,17 @@ export function OfferForm({
   const [title, setTitle] = useState(defaultTitle);
   const [status, setStatus] = useState(defaultStatus);
   const [offerType, setOfferType] = useState(defaultOfferType);
-  const [allProducts, setAllProducts] = useState(
-    defaultAllProducts ?? (mode === "create" || initialProducts.length === 0),
+  const [targeting, setTargeting] = useState<"all" | "products" | "collections">(
+    initialCollections.length > 0
+      ? "collections"
+      : defaultAllProducts ?? (mode === "create" || initialProducts.length === 0)
+        ? "all"
+        : "products",
   );
   const [productCount, setProductCount] = useState(initialProducts.length);
+  const [collectionCount, setCollectionCount] = useState(
+    initialCollections.length,
+  );
   const [widgetLook, setWidgetLook] = useState<WidgetLook>(
     defaultWidgetLook ?? DEFAULT_WIDGET_LOOK,
   );
@@ -161,6 +170,10 @@ export function OfferForm({
     setProductCount(count);
   }, []);
 
+  const handleCollectionsChange = useCallback((count: number) => {
+    setCollectionCount(count);
+  }, []);
+
   const leaveWithSaveBar = useLeaveWithSaveBar();
   const { t, plural } = useI18n();
   const offerTypes = [
@@ -235,6 +248,10 @@ export function OfferForm({
         defaultValue={JSON.stringify(tiers)}
       />
       <input type="hidden" name="offerType" value={offerType} />
+      <input type="hidden" name="targeting" value={targeting} />
+      {targeting === "all" ? (
+        <input type="hidden" name="allProducts" value="true" />
+      ) : null}
 
       <div className={styles.layout}>
         <div className={styles.main}>
@@ -274,22 +291,58 @@ export function OfferForm({
             <p className={styles.cardDescription}>
               {t("offers.productsHelp")}
             </p>
-            <label className={styles.checkboxRow}>
-              <input
-                type="checkbox"
-                name="allProducts"
-                value="true"
-                checked={allProducts}
-                onChange={(event) => setAllProducts(event.target.checked)}
-              />
-              <span>{t("offers.allProducts")}</span>
-            </label>
-            {allProducts ? (
+            <div className={styles.choiceList} role="radiogroup" aria-label={t("offers.products")}>
+              <label className={styles.checkboxRow}>
+                <input
+                  type="radio"
+                  name="targetingChoice"
+                  value="all"
+                  checked={targeting === "all"}
+                  onChange={() => setTargeting("all")}
+                />
+                <span>{t("offers.allProducts")}</span>
+              </label>
+              <label className={styles.checkboxRow}>
+                <input
+                  type="radio"
+                  name="targetingChoice"
+                  value="products"
+                  checked={targeting === "products"}
+                  onChange={() => setTargeting("products")}
+                />
+                <span>{t("offers.specificProducts")}</span>
+              </label>
+              <label className={styles.checkboxRow}>
+                <input
+                  type="radio"
+                  name="targetingChoice"
+                  value="collections"
+                  checked={targeting === "collections"}
+                  onChange={() => setTargeting("collections")}
+                />
+                <span>{t("offers.collections")}</span>
+              </label>
+            </div>
+            {targeting === "all" ? (
               <p className={styles.cardDescription}>
                 {isBogoOffer(offerType)
                   ? t("offers.allProductsBogo")
                   : t("offers.allProductsQty")}
               </p>
+            ) : targeting === "collections" ? (
+              <>
+                <p className={styles.cardDescription}>
+                  {t("offers.collectionsHelp")}
+                </p>
+                <ProductPickerField
+                  name="collectionIds"
+                  resourceType="collection"
+                  initialProducts={initialCollections}
+                  onProductsChange={handleCollectionsChange}
+                  browseLabel={t("offers.browseCollections")}
+                  required
+                />
+              </>
             ) : (
               <ProductPickerField
                 initialProducts={initialProducts}
@@ -431,9 +484,11 @@ export function OfferForm({
               <li className={styles.summaryItem}>
                 <span className={styles.summaryLabel}>{t("offers.products")}</span>
                 <span className={styles.summaryValue}>
-                  {allProducts
+                  {targeting === "all"
                     ? t("offers.allProducts")
-                    : plural("offers.productCount", productCount)}
+                    : targeting === "collections"
+                      ? plural("offers.collectionCount", collectionCount)
+                      : plural("offers.productCount", productCount)}
                 </span>
               </li>
               <li className={styles.summaryItem}>

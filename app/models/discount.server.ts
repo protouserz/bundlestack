@@ -16,6 +16,7 @@ type SerializedOffer = {
   status: string;
   offerType?: string;
   productIds: string[];
+  collectionIds?: string[];
   tiers: DiscountTier[];
   discountIds?: string[];
 };
@@ -93,6 +94,7 @@ export function functionConfigurationValue(offer: SerializedOffer) {
     return JSON.stringify({
       type: "bogo",
       productIds: offer.productIds,
+      collectionIds: offer.collectionIds ?? [],
       buyQuantity,
       getQuantity,
     });
@@ -105,6 +107,7 @@ export function functionConfigurationValue(offer: SerializedOffer) {
 
   return JSON.stringify({
     productIds: offer.productIds,
+    collectionIds: offer.collectionIds ?? [],
     tiers,
   });
 }

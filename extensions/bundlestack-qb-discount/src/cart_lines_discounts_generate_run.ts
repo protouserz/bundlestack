@@ -19,6 +19,7 @@ type QuantityTier = {
 type FunctionConfig = {
   type?: string;
   productIds?: string[];
+  collectionIds?: string[];
   tiers?: QuantityTier[];
   buyQuantity?: number;
   getQuantity?: number;
@@ -91,14 +92,22 @@ function bestTier(tiers: QuantityTier[], quantity: number): QuantityTier | null 
   return eligible[0] ?? null;
 }
 
-function matchingLines(input: CartInput, productIds: string[]): MatchingLine[] {
-  const restrictToProducts = productIds.length > 0;
+function matchingLines(
+  input: CartInput,
+  productIds: string[],
+  collectionIds: string[] = [],
+): MatchingLine[] {
+  const restrictToCollections = collectionIds.length > 0;
+  const restrictToProducts = !restrictToCollections && productIds.length > 0;
   const allowedProducts = new Set(productIds);
 
   const lines: MatchingLine[] = [];
   for (const line of input.cart.lines) {
     if (line.merchandise.__typename !== "ProductVariant") continue;
     const productId = line.merchandise.product.id;
+    if (restrictToCollections && !line.merchandise.product.inAnyCollection) {
+      continue;
+    }
     if (restrictToProducts && !allowedProducts.has(productId)) continue;
     lines.push({
       id: line.id,
@@ -543,7 +552,8 @@ export function cartLinesDiscountsGenerateRun(
   }
 
   const productIds = config?.productIds ?? [];
-  const lines = matchingLines(input, productIds);
+  const collectionIds = config?.collectionIds ?? [];
+  const lines = matchingLines(input, productIds, collectionIds);
   if (lines.length === 0) {
     return { operations: [] };
   }

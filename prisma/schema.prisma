@@ -39,6 +39,7 @@ model BundleOffer {
   offerType        String   @default("quantity_break")
   status           String   @default("draft")
   productIds       String
+  collectionIds    String   @default("[]")
   tiers            String
   discountIds      String   @default("[]")
   discountUses     Int      @default(0)

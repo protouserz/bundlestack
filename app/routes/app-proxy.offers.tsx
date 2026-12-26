@@ -1,9 +1,11 @@
 import type { LoaderFunctionArgs } from "react-router";
 import { authenticate, unauthenticated } from "../shopify.server";
 import {
+  fetchProductCollectionIds,
   getActiveOfferBadges,
   getActiveOffersForProduct,
   getShopBillingPlan,
+  listOffers,
 } from "../models/bundle.server";
 import {
   attachMixMatchPieces,
@@ -109,7 +111,34 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
   if (cached) return cachedJson(cached);
 
   const [offers, promotions] = await Promise.all([
-    getActiveOffersForProduct(shop, productId),
+    (async () => {
+      const active = await listOffers(shop);
+      const needsCollections = active.some(
+        (offer) =>
+          offer.status === "active" && (offer.collectionIds?.length ?? 0) > 0,
+      );
+      let productCollectionIds: string[] = [];
+      if (needsCollections) {
+        const admin = await resolveAdmin(shop, proxyAdmin);
+        if (admin) {
+          try {
+            productCollectionIds = await fetchProductCollectionIds(
+              admin,
+              productId.startsWith("gid://")
+                ? productId
+                : `gid://shopify/Product/${productId}`,
+            );
+          } catch {
+            productCollectionIds = [];
+          }
+        }
+      }
+      return getActiveOffersForProduct(
+        shop,
+        productId,
+        productCollectionIds,
+      );
+    })(),
     getShopBillingPlan(shop).then(async (shopPlan) => {
       const active = await getActivePromotionsForProduct(shop, productId);
       const allowed = active.filter((promotion) =>

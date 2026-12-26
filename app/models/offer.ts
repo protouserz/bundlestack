@@ -34,9 +34,12 @@ export type BundleOfferInput = {
   offerType?: string;
   status?: string;
   productIds: string[];
+  collectionIds?: string[];
   tiers: DiscountTier[];
   widgetLook?: WidgetLook;
 };
+
+export type OfferTargeting = "all" | "products" | "collections";
 
 export const DEFAULT_OFFER_TITLE = "Buy more, save more";
 export const DEFAULT_BOGO_TITLE = "Buy 1 get 1 free";
@@ -231,9 +234,36 @@ export function offerDiscountSummary(offer: {
     : `Up to $${topTier.discountValue} off`;
 }
 
-/** Empty product list means the offer applies to the whole catalog. */
-export function isCatalogOffer(productIds: string[]) {
-  return productIds.length === 0;
+/** Empty product and collection lists means the offer applies to the whole catalog. */
+export function isCatalogOffer(
+  productIds: string[],
+  collectionIds: string[] = [],
+) {
+  return productIds.length === 0 && collectionIds.length === 0;
+}
+
+export function offerTargeting(
+  productIds: string[],
+  collectionIds: string[] = [],
+): OfferTargeting {
+  if (collectionIds.length > 0) return "collections";
+  if (productIds.length === 0) return "all";
+  return "products";
+}
+
+export function offerAppliesToProduct(
+  offer: { productIds: string[]; collectionIds?: string[] },
+  productId: string,
+  productCollectionIds: string[] = [],
+) {
+  const collectionIds = offer.collectionIds ?? [];
+  if (collectionIds.length > 0) {
+    return collectionIds.some((id) => productCollectionIds.includes(id));
+  }
+  if (isCatalogOffer(offer.productIds, collectionIds)) return true;
+  if (offer.productIds.includes(productId)) return true;
+  const numeric = /Product\/(\d+)/.exec(productId)?.[1] ?? productId;
+  return offer.productIds.some((id) => id.endsWith(`/${numeric}`));
 }
 
 export const PREVIEW_EXAMPLE_AMOUNT = 40;

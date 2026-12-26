@@ -17,6 +17,7 @@
               "__typename": "ProductVariant",
               "id": "gid://shopify/ProductVariant/9",
               "product": {
+                "inAnyCollection": false,
                 "id": "gid://shopify/Product/999"
               }
             }

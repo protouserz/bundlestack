@@ -158,11 +158,17 @@ export const zhCN: Messages = {
   "offers.typeQuantity": "数量折扣",
   "offers.typeBogo": "买一送一",
   "offers.products": "商品",
-  "offers.productsHelp": "将此优惠应用到全部商品，或选择指定商品。",
+  "offers.productsHelp":
+    "将此优惠应用到全部商品、指定商品或商品系列。系列优惠会自动包含之后加入的商品。",
   "offers.allProducts": "全部商品",
   "offers.allProductsBogo": "顾客购买所需数量后，每个商品都可获得赠品。",
   "offers.allProductsQty": "顾客会在每个商品页看到买 2 / 买 3 档位。",
+  "offers.specificProducts": "指定商品",
+  "offers.collections": "商品系列",
+  "offers.collectionsHelp":
+    "顾客会在所选商品系列中的每个商品页看到此优惠。之后加入这些系列的商品会自动包含。",
   "offers.browse": "浏览商品",
+  "offers.browseCollections": "浏览商品系列",
   "offers.bogoSection": "买一送一",
   "offers.tiersSection": "数量档位",
   "offers.bogoHelp":
@@ -184,6 +190,8 @@ export const zhCN: Messages = {
   "offers.dangerBody": "永久删除此优惠并移除其 Shopify 折扣。",
   "offers.productCount": "{count} 个商品",
   "offers.productCount_other": "{count} 个商品",
+  "offers.collectionCount": "{count} 个商品系列",
+  "offers.collectionCount_other": "{count} 个商品系列",
   "offers.tierCount": "{count} 个档位",
   "offers.tierCount_other": "{count} 个档位",
   "offers.tiersRedemptions": "{tiers} 个档位 · {uses} 次兑换",
@@ -260,7 +268,9 @@ export const zhCN: Messages = {
   "storefront.unitEach": "每件 {price}",
 
   "picker.search": "搜索商品",
+  "picker.searchCollections": "搜索商品系列",
   "picker.empty": "尚未选择商品。点击浏览以为此优惠选择商品。",
+  "picker.emptyCollections": "尚未选择商品系列。点击浏览以为此优惠选择商品系列。",
   "picker.included": "已包含在优惠中",
   "picker.remove": "移除 {title}",
 

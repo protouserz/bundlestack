@@ -168,13 +168,18 @@ export const en = {
   "offers.typeBogo": "Buy one get one free",
   "offers.products": "Products",
   "offers.productsHelp":
-    "Apply this offer to the whole catalog, or pick specific products.",
+    "Apply this offer to the whole catalog, specific products, or collections. Collection offers include products added later.",
   "offers.allProducts": "All products",
   "offers.allProductsBogo":
     "Shoppers get the free item on every product when they buy the required quantity.",
   "offers.allProductsQty":
     "Shoppers see Buy 2 / Buy 3 tiers on every product page.",
+  "offers.specificProducts": "Specific products",
+  "offers.collections": "Collections",
+  "offers.collectionsHelp":
+    "Shoppers see this offer on every product in the selected collections. New products added to those collections are included automatically.",
   "offers.browse": "Browse products",
+  "offers.browseCollections": "Browse collections",
   "offers.bogoSection": "Buy one get one",
   "offers.tiersSection": "Quantity tiers",
   "offers.bogoHelp":
@@ -197,6 +202,8 @@ export const en = {
     "Permanently delete this offer and remove its Shopify discounts.",
   "offers.productCount": "{count} product",
   "offers.productCount_other": "{count} products",
+  "offers.collectionCount": "{count} collection",
+  "offers.collectionCount_other": "{count} collections",
   "offers.tierCount": "{count} tier",
   "offers.tierCount_other": "{count} tiers",
   "offers.tiersRedemptions":
@@ -274,8 +281,11 @@ export const en = {
   "storefront.unitEach": "{price} each",
 
   "picker.search": "Search products",
+  "picker.searchCollections": "Search collections",
   "picker.empty":
     "No products selected. Click browse to choose products for this offer.",
+  "picker.emptyCollections":
+    "No collections selected. Click browse to choose collections for this offer.",
   "picker.included": "Included in offer",
   "picker.remove": "Remove {title}",
 

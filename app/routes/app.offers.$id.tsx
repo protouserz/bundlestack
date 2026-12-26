@@ -16,6 +16,7 @@ import { boundary } from "@shopify/shopify-app-react-router/server";
 import { authenticate } from "../shopify.server";
 import {
   deleteOffer,
+  fetchCollectionTitles,
   fetchProductTitles,
   getOffer,
   parseOfferForm,
@@ -37,9 +38,12 @@ export const loader = async ({ request, params }: LoaderFunctionArgs) => {
     throw new Response("Not found", { status: 404 });
   }
 
-  const products = await fetchProductTitles(admin, offer.productIds);
+  const [products, collections] = await Promise.all([
+    fetchProductTitles(admin, offer.productIds),
+    fetchCollectionTitles(admin, offer.collectionIds ?? []),
+  ]);
 
-  return { offer, products };
+  return { offer, products, collections };
 };
 
 export const action = async ({ request, params }: ActionFunctionArgs) => {
@@ -81,7 +85,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
 };
 
 export default function EditOffer() {
-  const { offer, products } = useLoaderData<typeof loader>();
+  const { offer, products, collections } = useLoaderData<typeof loader>();
   const actionData = useActionData<typeof action>();
   const deleteFetcher = useFetcher<typeof action>();
   const navigation = useNavigation();
@@ -108,8 +112,12 @@ export default function EditOffer() {
           defaultTitle={offer.title}
           defaultStatus={offer.status}
           defaultOfferType={offer.offerType}
-          defaultAllProducts={offer.productIds.length === 0}
+          defaultAllProducts={
+            offer.productIds.length === 0 &&
+            (offer.collectionIds?.length ?? 0) === 0
+          }
           initialProducts={products}
+          initialCollections={collections}
           initialTiers={offer.tiers}
           defaultWidgetLook={offer.widgetLook}
           error={actionData?.error}

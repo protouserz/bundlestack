@@ -102,6 +102,17 @@
   color: var(--offer-text);
 }
 
+.choiceList {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0 0 0.25rem;
+}
+
+.choiceList .checkboxRow {
+  margin-bottom: 0.65rem;
+}
+
 .fieldGrid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

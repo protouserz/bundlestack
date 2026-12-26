@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { parseOfferForm, isCatalogOffer, offerDiscountSummary, previewProductFromNode, selectStorefrontBadges } from "./bundle.server";
-import { storefrontBadgeText, storefrontPreviewModel } from "./offer";
+import { offerAppliesToProduct, storefrontBadgeText, storefrontPreviewModel } from "./offer";
 
 function form(entries: Record<string, string>) {
   const data = new FormData();
@@ -107,7 +107,37 @@ describe("parseOfferForm", () => {
     );
 
     expect(result.productIds).toEqual([]);
-    expect(isCatalogOffer(result.productIds)).toBe(true);
+    expect(result.collectionIds).toEqual([]);
+    expect(isCatalogOffer(result.productIds, result.collectionIds)).toBe(true);
+  });
+
+  it("accepts a collection-targeted offer", () => {
+    const result = parseOfferForm(
+      form({
+        title: "Laptop batteries",
+        status: "active",
+        targeting: "collections",
+        collectionIds: "gid://shopify/Collection/55",
+        tiers: validTiers,
+      }),
+    );
+
+    expect(result.productIds).toEqual([]);
+    expect(result.collectionIds).toEqual(["gid://shopify/Collection/55"]);
+    expect(isCatalogOffer(result.productIds, result.collectionIds)).toBe(false);
+  });
+
+  it("rejects a collection offer with no collections selected", () => {
+    expect(() =>
+      parseOfferForm(
+        form({
+          title: "Laptop batteries",
+          status: "active",
+          targeting: "collections",
+          tiers: validTiers,
+        }),
+      ),
+    ).toThrow(Response);
   });
 
   it("rejects an offer with no products and no allProducts flag", () => {
@@ -363,6 +393,21 @@ describe("selectStorefrontBadges", () => {
     expect(byProductId.get("gid://shopify/Product/1")?.offerType).toBe("bogo");
   });
 
+  it("does not treat a collection offer as catalog-wide", () => {
+    const { catalog, byProductId, byCollectionId } = selectStorefrontBadges([
+      {
+        ...qb,
+        productIds: [],
+        collectionIds: ["gid://shopify/Collection/55"],
+      },
+    ]);
+    expect(catalog).toBeNull();
+    expect(byProductId.size).toBe(0);
+    expect(byCollectionId.get("gid://shopify/Collection/55")?.offerType).toBe(
+      "quantity_break",
+    );
+  });
+
   it("carries widgetLook onto overlay badge copy", () => {
     const widgetLook = {
       heading: "Buy more, save more",
@@ -376,6 +421,34 @@ describe("selectStorefrontBadges", () => {
     };
     const { catalog } = selectStorefrontBadges([{ ...bogo, widgetLook }]);
     expect(catalog?.widgetLook).toEqual(widgetLook);
+  });
+});
+
+describe("offerAppliesToProduct", () => {
+  it("matches products in a targeted collection", () => {
+    expect(
+      offerAppliesToProduct(
+        {
+          productIds: [],
+          collectionIds: ["gid://shopify/Collection/55"],
+        },
+        "gid://shopify/Product/1",
+        ["gid://shopify/Collection/55"],
+      ),
+    ).toBe(true);
+  });
+
+  it("does not match products outside the targeted collection", () => {
+    expect(
+      offerAppliesToProduct(
+        {
+          productIds: [],
+          collectionIds: ["gid://shopify/Collection/55"],
+        },
+        "gid://shopify/Product/1",
+        ["gid://shopify/Collection/99"],
+      ),
+    ).toBe(false);
   });
 });
 

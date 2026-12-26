@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { isCatalogOffer } from "../../models/offer";
+import { isCatalogOffer, offerTargeting } from "../../models/offer";
 import type { listOffers, OfferThumbnail } from "../../models/bundle.server";
 import { useI18n } from "../../i18n/I18nProvider";
 import styles from "./dashboard.module.css";
@@ -33,7 +33,7 @@ export function OffersTable({
   offers,
   thumbnails = {},
 }: OffersTableProps) {
-  const { t } = useI18n();
+  const { t, plural } = useI18n();
   const recentOffers = [...offers]
     .sort(
       (a, b) =>
@@ -105,9 +105,20 @@ export function OffersTable({
                         </span>
                       </td>
                       <td>
-                        {isCatalogOffer(offer.productIds)
+                        {isCatalogOffer(
+                          offer.productIds,
+                          offer.collectionIds,
+                        )
                           ? t("offers.allProducts")
-                          : offer.productIds.length}
+                          : offerTargeting(
+                                offer.productIds,
+                                offer.collectionIds,
+                              ) === "collections"
+                            ? plural(
+                                "offers.collectionCount",
+                                offer.collectionIds.length,
+                              )
+                            : offer.productIds.length}
                       </td>
                       <td>{discountTypeLabel(offer, t)}</td>
                       <td>{formatDate(offer.createdAt)}</td>

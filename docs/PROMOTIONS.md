@@ -1,6 +1,6 @@
 # AOV promotions and coupons
 
-Offer types beyond quantity breaks. **BOGO**, **free gifts**, **frequently bought together** (upsell and cross-sell), **mix & match**, **bundle builders**, and **coupons** are included on Free. Quantity breaks also stay on Free. Mix & match shows a piece picker on the product page. Pro ($2/month) adds email support.
+Offer types beyond quantity breaks. **BOGO**, **free gifts**, **frequently bought together** (upsell and cross-sell), **mix & match**, **bundle builders**, and **coupons** are included on Free. Quantity breaks also stay on Free. Mix & match shows a piece picker on the product page. Frequently bought together offers also appear in the cart drawer and on the cart page. Pro ($2/month) adds email support.
 
 The storefront proxy returns every active promotion type. Already-synced Shopify automatic discounts keep applying at checkout until they are deleted.
 

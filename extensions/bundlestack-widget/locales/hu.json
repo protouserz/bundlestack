@@ -23,6 +23,8 @@
       "heading": "Vásároljon többet, spóroljon többet",
       "loading": "Ajánlatok betöltése...",
       "powered_by": "A BundleStack működteti"
-    }
+    },
+    "cart_title": "Gyakran együtt vásárolt",
+    "cart_add": "Hozzáadás"
   }
 }

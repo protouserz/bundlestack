@@ -495,3 +495,69 @@
   font-weight: 700;
   cursor: pointer;
 }
+
+.bundlestack-cart-offers {
+  margin: 0.75rem 0 1rem;
+  padding: 0.85rem 0.9rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #fff;
+  color: #0f172a;
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+
+.bundlestack-cart-offers__title {
+  margin: 0 0 0.65rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.bundlestack-cart-offers__item {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.bundlestack-cart-offers__item + .bundlestack-cart-offers__item {
+  margin-top: 0.65rem;
+}
+
+.bundlestack-cart-offers__item img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.bundlestack-cart-offers__name,
+.bundlestack-cart-offers__price {
+  margin: 0;
+}
+
+.bundlestack-cart-offers__name {
+  font-weight: 600;
+}
+
+.bundlestack-cart-offers__price {
+  color: #64748b;
+  font-size: 0.75rem;
+}
+
+.bundlestack-cart-offers__item button {
+  padding: 0.4rem 0.7rem;
+  border: 0;
+  border-radius: 8px;
+  background: #059669;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bundlestack-cart-offers__item button[disabled] {
+  opacity: 0.6;
+  cursor: wait;
+}

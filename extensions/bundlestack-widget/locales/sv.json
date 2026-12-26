@@ -23,6 +23,8 @@
       "heading": "Köp mer, spara mer",
       "loading": "Laddar erbjudanden...",
       "powered_by": "Drivs av BundleStack"
-    }
+    },
+    "cart_title": "Köps ofta tillsammans",
+    "cart_add": "Lägg till"
   }
 }

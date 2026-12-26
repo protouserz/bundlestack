@@ -23,6 +23,8 @@
       "heading": "Kjøp mer, spar mer",
       "loading": "Laster tilbud...",
       "powered_by": "Drevet av BundleStack"
-    }
+    },
+    "cart_title": "Ofte kjøpt sammen",
+    "cart_add": "Legg til"
   }
 }

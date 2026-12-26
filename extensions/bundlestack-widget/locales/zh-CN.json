@@ -23,6 +23,8 @@
       "heading": "买得越多，省得越多",
       "loading": "正在加载优惠...",
       "powered_by": "由 BundleStack 提供支持"
-    }
+    },
+    "cart_title": "经常一起购买",
+    "cart_add": "添加"
   }
 }

@@ -13,7 +13,7 @@ const APP_STORE_URL = "https://apps.shopify.com/bundlestack";
 const SITE_URL = "https://bundlestack.jitechnologysolutions.com";
 const PAGE_TITLE = "BundleStack: Quantity breaks and volume discounts";
 const PAGE_DESCRIPTION =
-  "Quantity breaks, BOGO, free gifts, mix and match, bundle builders, and product-page upsells on Free. Buy 2 save 10%, Buy 3 save 15%. Pro is $2/month for email support.";
+  "Quantity breaks, BOGO, free gifts, mix and match, bundle builders, and cart upsells on Free. Buy 2 save 10%, Buy 3 save 15%. Pro is $2/month for email support.";
 
 export const meta: MetaFunction = () => [
   { title: PAGE_TITLE },
@@ -55,7 +55,7 @@ const FEATURES = [
   {
     icon: "🛒",
     title: "Mix, match, builders, and upsells",
-    text: "BOGO, free gifts, mix and match, bundle builders, frequently bought together, and coupons stay on Free. Shoppers pick each mix-and-match piece on the product page.",
+    text: "BOGO, free gifts, mix and match, bundle builders, frequently bought together, and coupons stay on Free. Shoppers can add the matching upsell from the product page or the cart.",
   },
 ];
 
@@ -94,7 +94,7 @@ const COMPARE_ROWS = [
     suites: "Usually included",
   },
   {
-    label: "Product-page upsell / FBT",
+    label: "Product-page and cart upsells",
     us: "Included on Free",
     specialists: "Sometimes",
     suites: "Usually a flagship feature",
@@ -150,7 +150,7 @@ const COMPARE_ROWS = [
 ];
 
 const PROS = [
-  "No revenue cap on Free for quantity breaks, BOGO, free gifts, mix and match, bundle builders, product-page upsells, and coupons.",
+  "No revenue cap on Free for quantity breaks, BOGO, free gifts, mix and match, bundle builders, cart upsells, and coupons.",
   "Pro is $2/month for email support.",
   "Discounts apply at checkout through a Shopify Function, not a code shoppers have to enter.",
   "Uninstall removes the discounts BundleStack created.",
@@ -159,8 +159,7 @@ const PROS = [
 
 const CONS = [
   "The listing is new, so public reviews and install counts are still catching up with Bundler, Kaching, Bold, and Rebuy.",
-  "Shopify still asks merchants to click Save in the theme editor before the widget shows on the live store.",
-  "BundleStack is an offer app, not a merchandising suite with email flows, A/B tests, or a cart-drawer ecosystem.",
+  "BundleStack is an offer app, not a merchandising suite with email flows or A/B tests.",
 ];
 
 const PRICING_PLANS = [
@@ -191,7 +190,7 @@ export default function App() {
 
           <p className={styles.text}>
             Quantity breaks, BOGO, free gifts, mix and match, bundle builders,
-            and product-page upsells on Free — Buy 2 save 10%, Buy 3 save 15% —
+            and cart upsells on Free — Buy 2 save 10%, Buy 3 save 15% —
             with a product-page widget, photo tags, and automatic Shopify
             discount sync. Pro is $2/month for email support.
           </p>

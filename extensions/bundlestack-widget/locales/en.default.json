@@ -19,6 +19,8 @@
     "add_mix": "Add mix to cart",
     "mix_empty": "Choose an available product for each piece.",
     "mix_error": "Could not add this mix. Try again.",
+    "cart_title": "Frequently bought together",
+    "cart_add": "Add",
     "widget": {
       "heading": "Buy more, save more",
       "loading": "Loading offers...",

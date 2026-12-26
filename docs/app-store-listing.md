@@ -59,7 +59,7 @@ Each plan has a short description plus a **Features** list (one feature per line
 Quantity breaks, BOGO, and free gifts
 Mix and match with piece picker
 Bundle builders
-Product-page upsells and cross-sells
+Upsells on product pages and cart
 Checkout discount codes (coupons)
 Product-page theme widget
 Automatic Shopify discount sync

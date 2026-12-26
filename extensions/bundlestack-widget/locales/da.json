@@ -23,6 +23,8 @@
       "heading": "Køb mere, spar mere",
       "loading": "Indlæser tilbud...",
       "powered_by": "Drevet af BundleStack"
-    }
+    },
+    "cart_title": "Ofte købt sammen",
+    "cart_add": "Tilføj"
   }
 }

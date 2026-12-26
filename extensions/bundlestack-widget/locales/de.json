@@ -23,6 +23,8 @@
       "heading": "Mehr kaufen, mehr sparen",
       "loading": "Angebote werden geladen...",
       "powered_by": "Bereitgestellt von BundleStack"
-    }
+    },
+    "cart_title": "Oft zusammen gekauft",
+    "cart_add": "Hinzufügen"
   }
 }

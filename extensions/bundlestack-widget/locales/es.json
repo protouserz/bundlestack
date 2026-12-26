@@ -23,6 +23,8 @@
       "heading": "Compra más, ahorra más",
       "loading": "Cargando ofertas...",
       "powered_by": "Con tecnología de BundleStack"
-    }
+    },
+    "cart_title": "Comprados juntos a menudo",
+    "cart_add": "Añadir"
   }
 }

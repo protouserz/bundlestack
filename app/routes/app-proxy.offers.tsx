@@ -9,9 +9,12 @@ import {
 } from "../models/bundle.server";
 import { isBogoOffer } from "../models/offer";
 import {
+  attachFbtRecommendations,
   attachFreeGiftVariants,
   attachMixMatchPieces,
+  getActiveFbtPromotionsForCart,
   getActivePromotionsForProduct,
+  parseCartProductIds,
 } from "../models/promotion.server";
 import type { FreeGiftConfig } from "../models/promotion.types";
 import { planIncludesPromotionType } from "../models/promotion-access.server";
@@ -92,6 +95,35 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
       return cachedJson(body);
     } catch {
       return new Response(JSON.stringify({ badges: [], error: "badge_lookup_failed" }), {
+        headers: {
+          "Content-Type": "application/json",
+          "Cache-Control": "no-store",
+        },
+      });
+    }
+  }
+
+  if (url.searchParams.get("cart") === "1") {
+    const productIds = parseCartProductIds(url.searchParams.get("product_ids"));
+    const cacheKey = `${shop}:cart:${productIds.join(",")}`;
+    const cached = readProxyCache(cacheKey);
+    if (cached) return cachedJson(cached);
+
+    try {
+      const shopPlan = await getShopBillingPlan(shop);
+      const active = (await getActiveFbtPromotionsForCart(shop, productIds)).filter(
+        (promotion) =>
+          planIncludesPromotionType(shopPlan, promotion.promotionType),
+      );
+      const admin = await resolveAdmin(shop, proxyAdmin);
+      const promotions = admin
+        ? await attachFbtRecommendations(admin, active)
+        : active;
+      const body = JSON.stringify({ promotions });
+      writeProxyCache(cacheKey, body);
+      return cachedJson(body);
+    } catch {
+      return new Response(JSON.stringify({ promotions: [] }), {
         headers: {
           "Content-Type": "application/json",
           "Cache-Control": "no-store",

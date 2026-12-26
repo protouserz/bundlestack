@@ -23,6 +23,8 @@
       "heading": "Kupite več, prihranite več",
       "loading": "Nalaganje ponudb...",
       "powered_by": "Poganja BundleStack"
-    }
+    },
+    "cart_title": "Pogosto kupljeno skupaj",
+    "cart_add": "Dodaj"
   }
 }

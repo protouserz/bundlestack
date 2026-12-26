@@ -23,6 +23,8 @@
       "heading": "Pirkite daugiau, sutaupykite daugiau",
       "loading": "Įkeliami pasiūlymai...",
       "powered_by": "Veikia su BundleStack"
-    }
+    },
+    "cart_title": "Dažnai perkama kartu",
+    "cart_add": "Pridėti"
   }
 }

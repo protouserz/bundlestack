@@ -200,6 +200,8 @@
       addMix: "Add mix to cart",
       mixEmpty: "Choose an available product for each piece.",
       mixError: "Could not add this mix. Try again.",
+      cartTitle: "Frequently bought together",
+      cartAdd: "Add",
     };
     var s = decodeHtml(
       (global.__bsI18n && global.__bsI18n[key]) || fallback[key] || "",

@@ -23,6 +23,8 @@
       "heading": "Kúpte viac, ušetrite viac",
       "loading": "Načítavajú sa ponuky...",
       "powered_by": "Používa BundleStack"
-    }
+    },
+    "cart_title": "Často kupované spolu",
+    "cart_add": "Pridať"
   }
 }

@@ -108,6 +108,14 @@ export type StorefrontPromotion = {
   giftProductIds?: string[];
   giftVariants?: Array<{ id: string; productId: string; available: boolean }>;
   recommendedProductIds?: string[];
+  recommended?: Array<{
+    productId: string;
+    title: string;
+    imageUrl?: string;
+    priceCents: number;
+    variantId: string;
+    available: boolean;
+  }>;
   steps?: BundleBuilderConfig["steps"];
   pieces?: MixPiece[];
 };
@@ -171,6 +179,64 @@ function promotionAppliesToProduct(
     default:
       return false;
   }
+}
+
+function toProductGid(productId: string) {
+  return productId.startsWith("gid://")
+    ? productId
+    : `gid://shopify/Product/${productId}`;
+}
+
+function fbtAnchorIds(promotion: PromotionRecord) {
+  const fbt = promotion.config as FbtConfig;
+  return fbt.anchorProductIds?.length > 0
+    ? fbt.anchorProductIds
+    : promotion.productIds;
+}
+
+/** Active FBT promotions whose anchors are already in the cart. */
+export async function getActiveFbtPromotionsForCart(
+  shop: string,
+  productIds: string[],
+): Promise<StorefrontPromotion[]> {
+  const cartIds = new Set(productIds.map(toProductGid));
+  if (cartIds.size === 0) return [];
+  const promotions = await listPromotions(shop, "fbt");
+  return promotions
+    .filter((promotion) => {
+      if (promotion.status !== "active") return false;
+      return fbtAnchorIds(promotion).some((id) => cartIds.has(id));
+    })
+    .map((promotion) => {
+      const fbt = promotion.config as FbtConfig;
+      return {
+        id: promotion.id,
+        title: promotion.title,
+        promotionType: promotion.promotionType,
+        summary: summarizePromotionConfig(
+          promotion.promotionType,
+          promotion.config,
+        ),
+        config: promotion.config,
+        productIds: promotion.productIds,
+        collectionIds: promotion.collectionIds,
+        recommendedProductIds: fbt.recommendedProductIds ?? [],
+      };
+    });
+}
+
+export function parseCartProductIds(raw: string | null, limit = 20) {
+  if (!raw) return [];
+  const ids: string[] = [];
+  for (const part of raw.split(",")) {
+    const trimmed = part.trim();
+    if (!trimmed) continue;
+    const gid = toProductGid(trimmed);
+    if (!/^gid:\/\/shopify\/Product\/\d+$/.test(gid)) continue;
+    if (!ids.includes(gid)) ids.push(gid);
+    if (ids.length >= limit) break;
+  }
+  return ids;
 }
 
 /** Active promotions that apply to a storefront product (app proxy). */
@@ -762,6 +828,114 @@ export async function attachFreeGiftVariants(
             Boolean(variant),
         );
       return giftVariants.length > 0 ? { ...promotion, giftVariants } : promotion;
+    });
+  } catch {
+    return promotions;
+  }
+}
+
+/** Attach recommended FBT products so the cart drawer can offer one-click adds. */
+export async function attachFbtRecommendations(
+  admin: AdminGraphql,
+  promotions: StorefrontPromotion[],
+): Promise<StorefrontPromotion[]> {
+  const productIds: string[] = [];
+  for (const promotion of promotions) {
+    if (promotion.promotionType !== "fbt") continue;
+    for (const id of promotion.recommendedProductIds ?? []) {
+      if (id && !productIds.includes(id) && productIds.length < 16) {
+        productIds.push(id);
+      }
+    }
+  }
+  if (productIds.length === 0) return promotions;
+
+  try {
+    const response = await admin.graphql(
+      `#graphql
+        query fbtRecommendations($ids: [ID!]!) {
+          nodes(ids: $ids) {
+            ... on Product {
+              id
+              title
+              featuredImage {
+                url
+              }
+              variants(first: 10) {
+                nodes {
+                  id
+                  availableForSale
+                  price
+                }
+              }
+            }
+          }
+        }`,
+      { variables: { ids: productIds } },
+    );
+    const json = (await response.json()) as {
+      data?: {
+        nodes?: Array<{
+          id?: string | null;
+          title?: string | null;
+          featuredImage?: { url?: string | null } | null;
+          variants?: {
+            nodes?: Array<{
+              id?: string | null;
+              availableForSale?: boolean | null;
+              price?: string | null;
+            } | null> | null;
+          } | null;
+        } | null>;
+      };
+    };
+    const byProduct = new Map<
+      string,
+      {
+        productId: string;
+        title: string;
+        imageUrl?: string;
+        priceCents: number;
+        variantId: string;
+        available: boolean;
+      }
+    >();
+    for (const node of json.data?.nodes ?? []) {
+      if (!node?.id || !node.title) continue;
+      const variants = node.variants?.nodes ?? [];
+      const chosen =
+        variants.find((variant) => variant?.availableForSale !== false) ??
+        variants[0];
+      const variantId = variantNumericId(chosen?.id ?? "");
+      if (!variantId) continue;
+      const priceCents = Math.round(Number(chosen?.price ?? 0) * 100);
+      byProduct.set(node.id, {
+        productId: node.id,
+        title: node.title,
+        imageUrl: node.featuredImage?.url ?? undefined,
+        priceCents: Number.isFinite(priceCents) ? priceCents : 0,
+        variantId,
+        available: chosen?.availableForSale !== false,
+      });
+    }
+
+    return promotions.map((promotion) => {
+      if (promotion.promotionType !== "fbt") return promotion;
+      const recommended = (promotion.recommendedProductIds ?? [])
+        .map((id) => byProduct.get(id))
+        .filter(
+          (
+            item,
+          ): item is {
+            productId: string;
+            title: string;
+            imageUrl?: string;
+            priceCents: number;
+            variantId: string;
+            available: boolean;
+          } => Boolean(item),
+        );
+      return recommended.length > 0 ? { ...promotion, recommended } : promotion;
     });
   } catch {
     return promotions;

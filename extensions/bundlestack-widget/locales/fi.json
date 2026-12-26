@@ -23,6 +23,8 @@
       "heading": "Osta enemmän, säästä enemmän",
       "loading": "Ladataan tarjouksia...",
       "powered_by": "Palvelun tarjoaa BundleStack"
-    }
+    },
+    "cart_title": "Usein ostettu yhdessä",
+    "cart_add": "Lisää"
   }
 }

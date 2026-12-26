@@ -347,7 +347,7 @@ export const en = {
   "promotions.fbt": "Frequently bought together",
   "promotions.fbtShort": "FBT",
   "promotions.fbtDesc":
-    "Product-page upsells that discount complementary items bought together.",
+    "Upsells that discount complementary items on the product page and in the cart.",
   "promotions.fbtExample": "Add-on 10% off",
   "promotions.locked":
     "This promotion type is included on the {plan} plan. Your current plan is {current}.",

@@ -1,13 +1,16 @@
 {% comment %}
-  App embed: quantity-break widget on product pages without placing a
-  section block. Inactive until the merchant saves it in Theme settings.
-  Deep-linked from the admin dashboard after install.
-  enabled_on keeps widget CSS/JS off home and collection pages.
+  App embed: quantity-break widget on product pages, plus cart-drawer
+  upsells on every template. Inactive until the merchant saves it in
+  Theme settings. Deep-linked from the admin dashboard after install.
+  Widget markup stays product-only so home and collection pages do not
+  render quantity tiers.
 {% endcomment %}
 
+{% render 'bundlestack-i18n' %}
+<script src="{{ 'bundlestack-shared.js' | asset_url }}" defer></script>
+<script src="{{ 'bundlestack-cart.js' | asset_url }}" defer></script>
+
 {% if request.page_type == 'product' and product %}
-  {% render 'bundlestack-i18n' %}
-  <script src="{{ 'bundlestack-shared.js' | asset_url }}" defer></script>
   <script src="{{ 'bundlestack-promos.js' | asset_url }}" defer></script>
   <script src="{{ 'bundlestack-gifts.js' | asset_url }}" defer></script>
   <script src="{{ 'bundlestack-widget.js' | asset_url }}" defer></script>
@@ -59,9 +62,6 @@
 {
   "name": "BundleStack qty breaks",
   "target": "body",
-  "enabled_on": {
-    "templates": ["product"]
-  },
   "stylesheet": "bundlestack-widget.css",
   "settings": [
     {

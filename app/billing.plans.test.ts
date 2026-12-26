@@ -41,6 +41,9 @@ describe("billing plans", () => {
       true,
     );
     expect(PLAN_FEATURES.free).toContain("Bundle builders");
+    expect(
+      PLAN_FEATURES.free.some((feature) => /cart/i.test(feature)),
+    ).toBe(true);
     expect(PLAN_FEATURES.starter.some((feature) => /coupon/i.test(feature))).toBe(
       false,
     );

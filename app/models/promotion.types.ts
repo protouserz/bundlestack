@@ -115,7 +115,7 @@ export const PROMOTION_TYPE_META: Record<
   fbt: {
     label: "Frequently bought together",
     shortLabel: "FBT",
-    description: "Product-page upsells that discount complementary items bought together.",
+    description: "Upsells that discount complementary items on the product page and in the cart.",
     href: "/app/promotions/fbt",
   },
 };

@@ -3,7 +3,11 @@ import {
   defaultConfigForType,
   summarizePromotionConfig,
 } from "./promotion.types";
-import { mixPiecesFromNodes, parsePromotionForm } from "./promotion.server";
+import {
+  mixPiecesFromNodes,
+  parseCartProductIds,
+  parsePromotionForm,
+} from "./promotion.server";
 
 describe("defaultConfigForType", () => {
   it("returns sensible BOGO defaults", () => {
@@ -139,5 +143,18 @@ describe("parsePromotionForm", () => {
       collectionIds: [],
       config: { allowCollections: true },
     });
+  });
+});
+
+describe("parseCartProductIds", () => {
+  it("normalizes numeric ids, drops junk, and caps the list", () => {
+    expect(parseCartProductIds("11, gid://shopify/Product/22, nope, 11")).toEqual([
+      "gid://shopify/Product/11",
+      "gid://shopify/Product/22",
+    ]);
+    expect(parseCartProductIds("1,2,3", 2)).toEqual([
+      "gid://shopify/Product/1",
+      "gid://shopify/Product/2",
+    ]);
   });
 });

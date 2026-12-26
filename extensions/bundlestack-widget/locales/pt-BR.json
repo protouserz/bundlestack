@@ -23,6 +23,8 @@
       "heading": "Compre mais, economize mais",
       "loading": "Carregando ofertas...",
       "powered_by": "Desenvolvido por BundleStack"
-    }
+    },
+    "cart_title": "Frequentemente comprados juntos",
+    "cart_add": "Adicionar"
   }
 }

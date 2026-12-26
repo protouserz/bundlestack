@@ -1082,6 +1082,8 @@ export async function cleanupShopData(shop: string) {
 /** Drop OAuth sessions only — keep offers/settings for a possible reinstall. */
 export async function clearShopSessions(shop: string) {
   await prisma.session.deleteMany({ where: { shop } });
+  const { revokeAllShopMcpTokens } = await import("../mcp/auth.server");
+  await revokeAllShopMcpTokens(shop);
 }
 
 /**
@@ -1093,6 +1095,8 @@ export async function clearShopSessions(shop: string) {
 export async function redactShopRecords(shop: string) {
   await cleanupShopData(shop);
   await clearShopSessions(shop);
+  const { deleteShopMcpRecords } = await import("../mcp/auth.server");
+  await deleteShopMcpRecords(shop);
 }
 
 export async function listOffersRaw(shop: string) {

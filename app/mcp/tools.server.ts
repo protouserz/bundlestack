@@ -1,0 +1,535 @@
+import { unauthenticated } from "../shopify.server";
+import {
+  createOffer,
+  getOffer,
+  getShopBillingPlan,
+  listOffers,
+  updateOffer,
+  updateOfferDiscountIds,
+} from "../models/bundle.server";
+import { applyOfferDiscountSync } from "../models/discount.server";
+import {
+  createPromotion,
+  getPromotion,
+  listPromotions,
+  updatePromotion,
+  updatePromotionDiscountIds,
+} from "../models/promotion.server";
+import { applyPromotionDiscountSync } from "../models/promotion-sync.server";
+import {
+  createCoupon,
+  getCoupon,
+  listCoupons,
+  updateCoupon,
+  updateCouponDiscountId,
+} from "../models/coupon.server";
+import { applyCouponDiscountSync } from "../models/discount-code.server";
+import { getShopHealth } from "../models/health.server";
+import { planIncludesPromotionType } from "../models/promotion-access.server";
+import { PROMOTION_TYPES, type PromotionType } from "../models/promotion.types";
+import prisma from "../db.server";
+import {
+  asRecord,
+  asString,
+  parseBogoOfferInput,
+  parseCouponInput,
+  parseMixMatchInput,
+  parseOfferUpdateInput,
+  parsePromotionCreateInput,
+  parseQuantityOfferInput,
+  requireConfirm,
+} from "./input.server";
+
+export type McpToolDefinition = {
+  name: string;
+  description: string;
+  inputSchema: Record<string, unknown>;
+};
+
+const confirmProp = {
+  confirm: {
+    type: "boolean",
+    description:
+      "Must be true to apply a write. First call without confirm to preview.",
+  },
+};
+
+export const MCP_TOOLS: McpToolDefinition[] = [
+  {
+    name: "list_offers",
+    description: "List quantity-break and BOGO offers for this shop.",
+    inputSchema: { type: "object", properties: {} },
+  },
+  {
+    name: "get_offer",
+    description: "Get one offer by ID.",
+    inputSchema: {
+      type: "object",
+      properties: { id: { type: "string" } },
+      required: ["id"],
+    },
+  },
+  {
+    name: "create_quantity_offer",
+    description:
+      "Create a quantity-break offer. Defaults to draft. Requires confirm: true.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        title: { type: "string" },
+        status: { type: "string", enum: ["draft", "active", "paused"] },
+        productIds: { type: "array", items: { type: "string" } },
+        collectionIds: { type: "array", items: { type: "string" } },
+        allProducts: { type: "boolean" },
+        tiers: { type: "array" },
+        ...confirmProp,
+      },
+      required: ["title"],
+    },
+  },
+  {
+    name: "create_bogo_offer",
+    description: "Create a BOGO offer. Requires confirm: true.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        title: { type: "string" },
+        buyQuantity: { type: "number" },
+        getQuantity: { type: "number" },
+        productIds: { type: "array", items: { type: "string" } },
+        collectionIds: { type: "array", items: { type: "string" } },
+        allProducts: { type: "boolean" },
+        status: { type: "string" },
+        ...confirmProp,
+      },
+    },
+  },
+  {
+    name: "update_offer",
+    description: "Update an existing offer. Requires confirm: true.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        id: { type: "string" },
+        title: { type: "string" },
+        status: { type: "string" },
+        productIds: { type: "array", items: { type: "string" } },
+        collectionIds: { type: "array", items: { type: "string" } },
+        tiers: { type: "array" },
+        ...confirmProp,
+      },
+      required: ["id"],
+    },
+  },
+  {
+    name: "set_offer_status",
+    description: "Set an offer to draft, active, or paused. Requires confirm: true.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        id: { type: "string" },
+        status: { type: "string", enum: ["draft", "active", "paused"] },
+        ...confirmProp,
+      },
+      required: ["id", "status"],
+    },
+  },
+  {
+    name: "list_promotions",
+    description: "List promotions. Optional type filter.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        type: { type: "string", enum: [...PROMOTION_TYPES] },
+      },
+    },
+  },
+  {
+    name: "get_promotion",
+    description: "Get one promotion by ID.",
+    inputSchema: {
+      type: "object",
+      properties: { id: { type: "string" } },
+      required: ["id"],
+    },
+  },
+  {
+    name: "create_mix_match",
+    description:
+      "Create a mix & match promotion. targeting: products, collections, or any. Requires confirm: true.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        title: { type: "string" },
+        targeting: { type: "string", enum: ["products", "collections", "any"] },
+        productIds: { type: "array", items: { type: "string" } },
+        collectionIds: { type: "array", items: { type: "string" } },
+        minItems: { type: "number" },
+        discountType: { type: "string" },
+        discountValue: { type: "number" },
+        status: { type: "string" },
+        ...confirmProp,
+      },
+      required: ["title"],
+    },
+  },
+  {
+    name: "create_promotion",
+    description:
+      "Create a BOGO, free gift, FBT, mix & match, or bundle builder promotion. Bundle builders need Pro. Requires confirm: true.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        type: { type: "string", enum: [...PROMOTION_TYPES] },
+        title: { type: "string" },
+        status: { type: "string" },
+        productIds: { type: "array", items: { type: "string" } },
+        collectionIds: { type: "array", items: { type: "string" } },
+        ...confirmProp,
+      },
+      required: ["type", "title"],
+    },
+  },
+  {
+    name: "set_promotion_status",
+    description: "Set a promotion to draft, active, or paused. Requires confirm: true.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        id: { type: "string" },
+        status: { type: "string", enum: ["draft", "active", "paused"] },
+        ...confirmProp,
+      },
+      required: ["id", "status"],
+    },
+  },
+  {
+    name: "list_coupons",
+    description: "List discount-code coupons for this shop.",
+    inputSchema: { type: "object", properties: {} },
+  },
+  {
+    name: "get_coupon",
+    description: "Get one coupon by ID.",
+    inputSchema: {
+      type: "object",
+      properties: { id: { type: "string" } },
+      required: ["id"],
+    },
+  },
+  {
+    name: "create_coupon",
+    description: "Create a checkout discount code. Requires confirm: true.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        title: { type: "string" },
+        code: { type: "string" },
+        discountType: { type: "string", enum: ["percentage", "fixed"] },
+        discountValue: { type: "number" },
+        status: { type: "string" },
+        ...confirmProp,
+      },
+      required: ["title", "code", "discountValue"],
+    },
+  },
+  {
+    name: "set_coupon_status",
+    description: "Set a coupon to draft, active, or paused. Requires confirm: true.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        id: { type: "string" },
+        status: { type: "string", enum: ["draft", "active", "paused"] },
+        ...confirmProp,
+      },
+      required: ["id", "status"],
+    },
+  },
+  {
+    name: "get_plan",
+    description: "Return the shop billing plan and which MCP writes are allowed.",
+    inputSchema: { type: "object", properties: {} },
+  },
+  {
+    name: "store_health",
+    description: "Run BundleStack store health checks for this shop.",
+    inputSchema: { type: "object", properties: {} },
+  },
+  {
+    name: "sync_status",
+    description: "Summarize offer, promotion, and coupon discount sync state.",
+    inputSchema: { type: "object", properties: {} },
+  },
+];
+
+const WRITE_TOOLS = new Set([
+  "create_quantity_offer",
+  "create_bogo_offer",
+  "update_offer",
+  "set_offer_status",
+  "create_mix_match",
+  "create_promotion",
+  "set_promotion_status",
+  "create_coupon",
+  "set_coupon_status",
+]);
+
+async function adminForShop(shop: string) {
+  const { admin } = await unauthenticated.admin(shop);
+  return admin;
+}
+
+async function syncOffer(shop: string, offerId: string, previousDiscountIds: string[]) {
+  const offer = await getOffer(shop, offerId);
+  if (!offer) {
+    throw new Error("Offer not found");
+  }
+  const admin = await adminForShop(shop);
+  const discountIds = await applyOfferDiscountSync(
+    admin,
+    offer,
+    previousDiscountIds,
+  );
+  return updateOfferDiscountIds(offer.id, discountIds);
+}
+
+async function syncPromotion(
+  shop: string,
+  promotionId: string,
+  previousDiscountIds: string[],
+) {
+  const promotion = await getPromotion(shop, promotionId);
+  if (!promotion) {
+    throw new Error("Promotion not found");
+  }
+  const admin = await adminForShop(shop);
+  const discountIds = await applyPromotionDiscountSync(
+    admin,
+    promotion,
+    previousDiscountIds,
+  );
+  return updatePromotionDiscountIds(promotion.id, discountIds);
+}
+
+async function syncCoupon(
+  shop: string,
+  couponId: string,
+  previousDiscountId: string | null,
+) {
+  const coupon = await getCoupon(shop, couponId);
+  if (!coupon) {
+    throw new Error("Coupon not found");
+  }
+  const admin = await adminForShop(shop);
+  const discountId = await applyCouponDiscountSync(
+    admin,
+    coupon,
+    previousDiscountId,
+  );
+  return updateCouponDiscountId(coupon.id, discountId);
+}
+
+async function assertPromotionAllowed(shop: string, type: PromotionType) {
+  const plan = await getShopBillingPlan(shop);
+  if (!planIncludesPromotionType(plan, type)) {
+    throw new Error(
+      "Bundle builders are included with the Pro plan ($2/month). Other MCP tools stay on Free.",
+    );
+  }
+}
+
+function publicOffer(offer: Awaited<ReturnType<typeof getOffer>>) {
+  if (!offer) return null;
+  return {
+    id: offer.id,
+    title: offer.title,
+    offerType: offer.offerType,
+    status: offer.status,
+    productIds: offer.productIds,
+    collectionIds: offer.collectionIds,
+    tiers: offer.tiers,
+    discountIds: offer.discountIds,
+    updatedAt: offer.updatedAt,
+  };
+}
+
+export async function callMcpTool(
+  shop: string,
+  name: string,
+  rawArgs: unknown,
+): Promise<{ ok: boolean; result: unknown }> {
+  const args = asRecord(rawArgs);
+  if (WRITE_TOOLS.has(name)) {
+    const pending = requireConfirm(args);
+    if (pending) {
+      return {
+        ok: true,
+        result: {
+          ...pending,
+          preview: { tool: name, arguments: { ...args, confirm: undefined } },
+        },
+      };
+    }
+  }
+
+  try {
+    const result = await runTool(shop, name, args);
+    await audit(shop, name, true);
+    return { ok: true, result };
+  } catch (error) {
+    await audit(shop, name, false);
+    const message =
+      error instanceof Response
+        ? await error.text()
+        : error instanceof Error
+          ? error.message
+          : "Tool failed";
+    return { ok: false, result: { error: message } };
+  }
+}
+
+async function audit(shop: string, tool: string, ok: boolean) {
+  try {
+    await prisma.mcpAuditLog.create({ data: { shop, tool, ok } });
+  } catch {
+    // Audit must not fail the tool call.
+  }
+}
+
+async function runTool(
+  shop: string,
+  name: string,
+  args: Record<string, unknown>,
+) {
+  switch (name) {
+    case "list_offers":
+      return (await listOffers(shop)).map((offer) => publicOffer(offer));
+    case "get_offer": {
+      const offer = publicOffer(await getOffer(shop, asString(args.id)));
+      if (!offer) throw new Error("Offer not found");
+      return offer;
+    }
+    case "create_quantity_offer": {
+      const input = parseQuantityOfferInput(args);
+      const offer = await createOffer(shop, input);
+      return publicOffer(await syncOffer(shop, offer.id, []));
+    }
+    case "create_bogo_offer": {
+      const input = parseBogoOfferInput(args);
+      const offer = await createOffer(shop, input);
+      return publicOffer(await syncOffer(shop, offer.id, []));
+    }
+    case "update_offer": {
+      const id = asString(args.id);
+      const existing = await getOffer(shop, id);
+      if (!existing) throw new Error("Offer not found");
+      await updateOffer(shop, id, parseOfferUpdateInput(args));
+      return publicOffer(await syncOffer(shop, id, existing.discountIds));
+    }
+    case "set_offer_status": {
+      const id = asString(args.id);
+      const existing = await getOffer(shop, id);
+      if (!existing) throw new Error("Offer not found");
+      await updateOffer(shop, id, { status: asString(args.status) });
+      return publicOffer(await syncOffer(shop, id, existing.discountIds));
+    }
+    case "list_promotions": {
+      const type = asString(args.type);
+      const filter = (PROMOTION_TYPES as readonly string[]).includes(type)
+        ? (type as PromotionType)
+        : undefined;
+      return listPromotions(shop, filter);
+    }
+    case "get_promotion": {
+      const promotion = await getPromotion(shop, asString(args.id));
+      if (!promotion) throw new Error("Promotion not found");
+      return promotion;
+    }
+    case "create_mix_match": {
+      await assertPromotionAllowed(shop, "mix_match");
+      const promotion = await createPromotion(shop, parseMixMatchInput(args));
+      return syncPromotion(shop, promotion.id, []);
+    }
+    case "create_promotion": {
+      const type = asString(args.type) as PromotionType;
+      if (!(PROMOTION_TYPES as readonly string[]).includes(type)) {
+        throw new Error("Unknown promotion type");
+      }
+      await assertPromotionAllowed(shop, type);
+      const promotion = await createPromotion(
+        shop,
+        parsePromotionCreateInput(args, type),
+      );
+      return syncPromotion(shop, promotion.id, []);
+    }
+    case "set_promotion_status": {
+      const id = asString(args.id);
+      const existing = await getPromotion(shop, id);
+      if (!existing) throw new Error("Promotion not found");
+      await assertPromotionAllowed(shop, existing.promotionType);
+      await updatePromotion(shop, id, { status: asString(args.status) });
+      return syncPromotion(shop, id, existing.discountIds);
+    }
+    case "list_coupons":
+      return listCoupons(shop);
+    case "get_coupon": {
+      const coupon = await getCoupon(shop, asString(args.id));
+      if (!coupon) throw new Error("Coupon not found");
+      return coupon;
+    }
+    case "create_coupon": {
+      const coupon = await createCoupon(shop, parseCouponInput(args));
+      return syncCoupon(shop, coupon.id, null);
+    }
+    case "set_coupon_status": {
+      const id = asString(args.id);
+      const existing = await getCoupon(shop, id);
+      if (!existing) throw new Error("Coupon not found");
+      await updateCoupon(shop, id, { status: asString(args.status) });
+      return syncCoupon(shop, id, existing.discountId);
+    }
+    case "get_plan": {
+      const plan = await getShopBillingPlan(shop);
+      return {
+        plan,
+        mcp: "included",
+        bundleBuilders: planIncludesPromotionType(plan, "bundle_builder"),
+      };
+    }
+    case "store_health": {
+      const admin = await adminForShop(shop);
+      return getShopHealth(admin, shop);
+    }
+    case "sync_status": {
+      const [offers, promotions, coupons] = await Promise.all([
+        listOffers(shop),
+        listPromotions(shop),
+        listCoupons(shop),
+      ]);
+      return {
+        offers: offers.map((offer) => ({
+          id: offer.id,
+          title: offer.title,
+          status: offer.status,
+          discountCount: offer.discountIds.length,
+        })),
+        promotions: promotions.map((promotion) => ({
+          id: promotion.id,
+          title: promotion.title,
+          type: promotion.promotionType,
+          status: promotion.status,
+          discountCount: promotion.discountIds.length,
+        })),
+        coupons: coupons.map((coupon) => ({
+          id: coupon.id,
+          code: coupon.code,
+          status: coupon.status,
+          synced: Boolean(coupon.discountId),
+        })),
+      };
+    }
+    default:
+      throw new Error(`Unknown tool: ${name}`);
+  }
+}

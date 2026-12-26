@@ -5,6 +5,7 @@ export const zhCN: Messages = {
   "nav.offers": "优惠",
   "nav.promotions": "促销",
   "nav.coupons": "优惠码",
+  "nav.connect": "连接",
   "nav.billing": "账单",
   "nav.support": "支持",
   "footer.helpTrust": "帮助与信任",

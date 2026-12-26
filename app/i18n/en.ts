@@ -3,6 +3,7 @@ export const en = {
   "nav.offers": "Offers",
   "nav.promotions": "Promotions",
   "nav.coupons": "Coupons",
+  "nav.connect": "Connect",
   "nav.billing": "Billing",
   "nav.support": "Support",
 
@@ -607,6 +608,41 @@ export const en = {
   "support.required": "Subject and message are required.",
   "support.proOnly":
     "Customer support is included with the Pro plan ($2/month).",
+
+  "connect.title": "Connect AI assistants",
+  "connect.planNote":
+    "MCP is included on Free for quantity breaks, BOGO, free gifts, mix & match, FBT, and coupons. Bundle builders stay on Pro.",
+  "connect.urlHeading": "MCP server URL",
+  "connect.urlBody":
+    "Add this remote MCP URL in Claude, ChatGPT, or Cursor. The connection is shop-scoped and uses Shopify login or a token from this page.",
+  "connect.shop": "Connected shop: {shop}",
+  "connect.tokenHeading": "Connection token",
+  "connect.tokenBody":
+    "Create a token for apps that use a Bearer header. Copy it now — BundleStack stores only a hash.",
+  "connect.tokenOnce": "Copy this token now. It will not be shown again.",
+  "connect.tokenName": "Token name",
+  "connect.tokenNamePlaceholder": "Claude on my laptop",
+  "connect.createToken": "Create token",
+  "connect.oauthHeading": "Connect with Shopify login",
+  "connect.oauthBody":
+    "Apps that support remote MCP OAuth can open the URL above, then sign in with Shopify. No token paste is required.",
+  "connect.stepClaude":
+    "Claude: Settings → Connectors → Add custom connector → paste the MCP URL and complete Shopify login.",
+  "connect.stepChatgpt":
+    "ChatGPT: Settings → Connectors → add a remote MCP server with the URL above.",
+  "connect.stepCursor":
+    "Cursor: add an MCP server with the URL and Authorization Bearer token from this page.",
+  "connect.toolsHeading": "What assistants can do",
+  "connect.toolsBody":
+    "Assistants can list and edit this shop’s BundleStack offers. Writes that change live discounts ask for confirmation first.",
+  "connect.toolsRead":
+    "Read: list and get offers, promotions, and coupons; plan; store health; sync status.",
+  "connect.toolsWrite":
+    "Write: create or update quantity offers, BOGO, mix & match, free gifts, FBT, and coupons; pause or activate them.",
+  "connect.toolsPro": "Bundle builder tools require the Pro plan.",
+  "connect.connectedHeading": "Active connections",
+  "connect.connectedEmpty": "No AI assistants are connected yet.",
+  "connect.revoke": "Revoke",
 } as const;
 
 export type MessageKey = keyof typeof en;

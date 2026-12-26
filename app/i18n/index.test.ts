@@ -132,6 +132,7 @@ describe("translate", () => {
 
   it("uses Spanish catalog strings for nav and storefront copy", () => {
     expect(t("es", "nav.offers")).toBe("Ofertas");
+    expect(t("es", "nav.connect")).toBe("Conectar");
     expect(t("es", "storefront.heading")).toBe("Compra más, ahorra más");
     expect(t("es", "storefront.buyGetFree", { buy: 1, get: 1 })).toBe(
       "Compra 1 y llévate 1 gratis",
@@ -217,6 +218,8 @@ describe("translate", () => {
 
   it("translates the full admin catalog in Simplified Chinese", () => {
     expect(t("zh-CN", "nav.offers")).toBe("优惠");
+    expect(t("zh-CN", "nav.connect")).toBe("连接");
+    expect(t("zh-CN", "connect.title")).toBe("连接 AI 助手");
     expect(t("zh-CN", "widget.layoutRow")).toBe("横向排列");
     expect(t("zh-CN", "widget.layoutWrap")).toBe("横向换行");
     expect(t("zh-CN", "widget.placementAfterPrice")).toBe(

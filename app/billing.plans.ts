@@ -43,6 +43,7 @@ export const PLAN_FEATURES: Record<BillingPlan, string[]> = {
     "Automatic Shopify discount sync",
     "Product picker — no manual IDs",
     "Store health monitor",
+    "MCP connect for AI assistants",
   ],
   starter: [
     "Everything in Free",

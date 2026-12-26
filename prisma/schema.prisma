@@ -107,3 +107,67 @@ model Promotion {
   @@index([shop, promotionType, status])
   @@index([shop, status])
 }
+
+/// Dynamically registered MCP OAuth clients (Claude, ChatGPT, Cursor, etc.).
+model McpClient {
+  id           String   @id
+  clientName   String
+  redirectUris String
+  createdAt    DateTime @default(now())
+}
+
+/// In-flight MCP authorization, bound to a Shopify OAuth nonce.
+model McpAuthRequest {
+  id            String   @id @default(cuid())
+  clientId      String
+  redirectUri   String
+  state         String
+  codeChallenge String
+  resource      String   @default("")
+  shopifyState  String   @unique
+  shop          String?
+  createdAt     DateTime @default(now())
+  expiresAt     DateTime
+
+  @@index([expiresAt])
+}
+
+/// One-time MCP authorization code issued after Shopify login.
+model McpAuthCode {
+  id            String    @id @default(cuid())
+  codeHash      String    @unique
+  clientId      String
+  shop          String
+  redirectUri   String
+  codeChallenge String
+  expiresAt     DateTime
+  usedAt        DateTime?
+}
+
+/// Shop-scoped MCP access: OAuth tokens or Connect-page personal tokens.
+model McpToken {
+  id               String    @id @default(cuid())
+  shop             String
+  kind             String
+  name             String
+  tokenHash        String    @unique
+  refreshHash      String?   @unique
+  clientId         String?
+  expiresAt        DateTime?
+  refreshExpiresAt DateTime?
+  lastUsedAt       DateTime?
+  revokedAt        DateTime?
+  createdAt        DateTime  @default(now())
+
+  @@index([shop])
+}
+
+model McpAuditLog {
+  id        String   @id @default(cuid())
+  shop      String
+  tool      String
+  ok        Boolean
+  createdAt DateTime @default(now())
+
+  @@index([shop, createdAt])
+}

@@ -1,4 +1,4 @@
-import type { LoaderFunctionArgs } from "react-router";
+import type { LoaderFunctionArgs, MetaFunction } from "react-router";
 import { redirect } from "react-router";
 
 import {
@@ -10,6 +10,26 @@ import {
 import styles from "./styles.module.css";
 
 const APP_STORE_URL = "https://apps.shopify.com/bundlestack";
+const SITE_URL = "https://bundlestack.jitechnologysolutions.com";
+const PAGE_TITLE = "BundleStack: Quantity breaks and volume discounts";
+const PAGE_DESCRIPTION =
+  "Quantity breaks, BOGO, free gifts, mix and match, bundle builders, and product-page upsells on Free. Buy 2 save 10%, Buy 3 save 15%. Pro is $2/month for email support.";
+
+export const meta: MetaFunction = () => [
+  { title: PAGE_TITLE },
+  { name: "description", content: PAGE_DESCRIPTION },
+  { tagName: "link", rel: "canonical", href: `${SITE_URL}/` },
+  { property: "og:type", content: "website" },
+  { property: "og:site_name", content: "BundleStack" },
+  { property: "og:title", content: PAGE_TITLE },
+  { property: "og:description", content: PAGE_DESCRIPTION },
+  { property: "og:url", content: `${SITE_URL}/` },
+  { property: "og:image", content: `${SITE_URL}/marketing/og.jpg` },
+  { name: "twitter:card", content: "summary_large_image" },
+  { name: "twitter:title", content: PAGE_TITLE },
+  { name: "twitter:description", content: PAGE_DESCRIPTION },
+  { name: "twitter:image", content: `${SITE_URL}/marketing/og.jpg` },
+];
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {
   const url = new URL(request.url);
@@ -25,32 +45,32 @@ const FEATURES = [
   {
     icon: "📦",
     title: "Quantity breaks, BOGO, and free gifts",
-    text: "Tiered discounts like Buy 2 save 10%, Buy 1 get 1, or a free gift — unlimited on Free, synced as Shopify Function discounts at checkout.",
+    text: "Tiered discounts like Buy 2 save 10%, Buy 1 get 1, or a free gift. Target products or collections, schedule a start and end date, and sync Shopify Function discounts at checkout.",
   },
   {
     icon: "🎨",
-    title: "Widget and photo tags",
-    text: "Drop the BundleStack block on the product page. Shoppers pick a tier in one click; collection and PDP photos can show offer tags.",
+    title: "Widget, layouts, and photo tags",
+    text: "Drop the BundleStack block on the product page. Shoppers pick a tier in one click. Choose stacked, row, or wrap layouts, and show offer tags on collection and product photos.",
   },
   {
     icon: "🛒",
-    title: "Product-page upsells",
-    text: "BOGO, free gifts, mix and match, frequently bought together, and coupons stay on Free. Shoppers pick each mix-and-match piece on the product page. Pro unlocks bundle builders.",
+    title: "Mix, match, builders, and upsells",
+    text: "BOGO, free gifts, mix and match, bundle builders, frequently bought together, and coupons stay on Free. Shoppers pick each mix-and-match piece on the product page.",
   },
 ];
 
 const STEPS = [
   {
-    title: "Install & connect",
+    title: "Install and connect",
     text: "Add BundleStack from the Shopify App Store and authorize access through Shopify.",
   },
   {
     title: "Create an offer",
-    text: "Pick products, set quantity tiers, and activate — discounts sync to Shopify automatically.",
+    text: "Pick products or collections, set quantity tiers, and activate. Discounts sync to Shopify automatically.",
   },
   {
-    title: "Add the widget",
-    text: "Enable the theme block on your product template and start boosting average order value.",
+    title: "Save the widget",
+    text: "Open the theme editor, enable the BundleStack block or app embed, then click Save. Store health in the app checks that the widget is live.",
   },
 ];
 
@@ -80,7 +100,7 @@ const COMPARE_ROWS = [
     suites: "Usually a flagship feature",
   },
   {
-    label: "Mix & match",
+    label: "Mix and match",
     us: "Included on Free, with a product-page piece picker",
     specialists: "Usually on a paid plan",
     suites: "Usually included",
@@ -93,13 +113,13 @@ const COMPARE_ROWS = [
   },
   {
     label: "Free gifts",
-    us: "Included on Free",
+    us: "Included on Free, with optional auto-add",
     specialists: "Varies by app",
     suites: "Usually included",
   },
   {
     label: "Bundle builders",
-    us: "Pro",
+    us: "Included on Free",
     specialists: "Varies by app",
     suites: "Usually included",
   },
@@ -123,26 +143,24 @@ const COMPARE_ROWS = [
   },
   {
     label: "Reviews and installs",
-    us: "Newer app",
+    us: "New listing — reviews live on the App Store",
     specialists: "Often thousands of reviews",
     suites: "Often thousands of reviews",
   },
 ];
 
 const PROS = [
-  "No revenue cap on Free for quantity breaks, BOGO, free gifts, mix & match, product-page upsells, and coupons.",
-  "Pro is $2/month for bundle builders and email support.",
+  "No revenue cap on Free for quantity breaks, BOGO, free gifts, mix and match, bundle builders, product-page upsells, and coupons.",
+  "Pro is $2/month for email support.",
   "Discounts apply at checkout through a Shopify Function, not a code shoppers have to enter.",
   "Uninstall removes the discounts BundleStack created.",
   "Admin stays small: pick products, set tiers, go live.",
 ];
 
 const CONS = [
-  "Fewer public reviews and installs than Bundler, Kaching, Bold, or Rebuy, so social proof is weaker.",
-  "The theme embed still needs a Save in the theme editor before the widget shows on the live store.",
-  "Bundle builders are Pro-only.",
-  "Not a merchandising platform — no email flows, A/B tests, or cart-drawer ecosystem.",
-  "Free-gift discounts only apply when the gift is already in the cart.",
+  "The listing is new, so public reviews and install counts are still catching up with Bundler, Kaching, Bold, and Rebuy.",
+  "Shopify still asks merchants to click Save in the theme editor before the widget shows on the live store.",
+  "BundleStack is an offer app, not a merchandising suite with email flows, A/B tests, or a cart-drawer ecosystem.",
 ];
 
 const PRICING_PLANS = [
@@ -152,7 +170,7 @@ const PRICING_PLANS = [
   },
   {
     id: SUPPORT_PLAN,
-    blurb: "Unlock extra AOV tools and email support.",
+    blurb: "Keep every Free feature and add email support.",
   },
 ];
 
@@ -172,9 +190,10 @@ export default function App() {
           </h1>
 
           <p className={styles.text}>
-            Quantity breaks, BOGO, free gifts, mix and match, and product-page upsells on Free —
-            Buy 2 save 10%, Buy 3 save 15% — with a product-page widget, photo
-            tags, and automatic Shopify discount sync. Pro is $2/month.
+            Quantity breaks, BOGO, free gifts, mix and match, bundle builders,
+            and product-page upsells on Free — Buy 2 save 10%, Buy 3 save 15% —
+            with a product-page widget, photo tags, and automatic Shopify
+            discount sync. Pro is $2/month for email support.
           </p>
 
           <div className={styles.stats}>
@@ -184,7 +203,7 @@ export default function App() {
             </div>
             <div className={styles.stat}>
               <span className={styles.statValue}>Pro $2</span>
-              <span className={styles.statLabel}>builders and email</span>
+              <span className={styles.statLabel}>email support</span>
             </div>
             <div className={styles.stat}>
               <span className={styles.statValue}>Unlimited</span>
@@ -193,15 +212,58 @@ export default function App() {
           </div>
         </div>
 
-        <div className={styles.loginCard}>
-          <h2 className={styles.loginTitle}>Install on Shopify</h2>
-          <p className={styles.loginSubtitle}>
-            Add BundleStack from the Shopify App Store, then open it from Apps
-            in your admin. Installation and authentication stay on Shopify.
+        <div className={styles.heroMedia}>
+          <img
+            className={styles.heroImage}
+            src="/marketing/storefront.jpg"
+            alt="Product page with Buy 2 and Buy 3 quantity-break tiers and a mix-and-match picker"
+            width={1400}
+            height={788}
+          />
+          <div className={styles.loginCard}>
+            <h2 className={styles.loginTitle}>Install on Shopify</h2>
+            <p className={styles.loginSubtitle}>
+              Add BundleStack from the Shopify App Store, then open it from Apps
+              in your admin. Installation and authentication stay on Shopify.
+            </p>
+            <a className={styles.button} href={APP_STORE_URL}>
+              Install on Shopify App Store
+            </a>
+            <a className={styles.secondaryLink} href="#demo">
+              Watch the product walkthrough
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section className={styles.demo} id="demo" aria-labelledby="demo-heading">
+        <div className={styles.demoInner}>
+          <h2 id="demo-heading" className={styles.featuresHeading}>
+            See the offer on a real product page
+          </h2>
+          <p className={styles.featuresSubheading}>
+            Shoppers choose a quantity tier, mix pieces after Buy 2, and the
+            discount applies at checkout. The walkthrough is the same flow
+            merchants set up in admin.
           </p>
-          <a className={styles.button} href={APP_STORE_URL}>
-            Install on Shopify App Store
-          </a>
+          <video
+            className={styles.demoVideo}
+            controls
+            playsInline
+            preload="metadata"
+            poster="/marketing/og.jpg"
+            width={1600}
+            height={900}
+          >
+            <source src="/bundlestack-listing.mp4" type="video/mp4" />
+            <track
+              kind="captions"
+              src="/bundlestack-listing.vtt"
+              srcLang="en"
+              label="English"
+              default
+            />
+          </video>
         </div>
       </section>
 
@@ -211,9 +273,9 @@ export default function App() {
             Everything you need to grow AOV
           </h2>
           <p className={styles.featuresSubheading}>
-            BundleStack keeps quantity breaks, BOGO, free gifts, and frequently
-            bought together on Free. Bundle builders are $2/month, not a
-            revenue-capped plan.
+            BundleStack keeps quantity breaks, BOGO, free gifts, mix and match,
+            bundle builders, and frequently bought together on Free. Pro is
+            $2/month for email support.
           </p>
           <ul className={styles.featureGrid}>
             {FEATURES.map((feature) => (
@@ -224,6 +286,26 @@ export default function App() {
               </li>
             ))}
           </ul>
+          <div className={styles.shotGrid}>
+            <figure className={styles.shot}>
+              <img
+                src="/marketing/dashboard.jpg"
+                alt="BundleStack dashboard with store health and a live offer preview"
+                width={1400}
+                height={788}
+              />
+              <figcaption>Dashboard, store health, and offer preview</figcaption>
+            </figure>
+            <figure className={styles.shot}>
+              <img
+                src="/marketing/offers.jpg"
+                alt="Offers list with collection targeting and layout options"
+                width={1400}
+                height={788}
+              />
+              <figcaption>Collection targeting and layout options</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
@@ -234,7 +316,7 @@ export default function App() {
           </h2>
           <p className={styles.featuresSubheading}>
             Start on Free. Upgrade to {PLAN_LABELS[SUPPORT_PLAN]} only if you
-            need extra offer types or email support.
+            want email support.
           </p>
           <ul className={styles.pricingGrid}>
             {PRICING_PLANS.map((plan) => {
@@ -252,6 +334,9 @@ export default function App() {
                       <li key={feature}>{feature}</li>
                     ))}
                   </ul>
+                  <a className={styles.pricingCta} href={APP_STORE_URL}>
+                    Install on Shopify App Store
+                  </a>
                 </li>
               );
             })}
@@ -267,7 +352,8 @@ export default function App() {
           <p className={styles.compareSubheading}>
             Most quantity-break apps charge $7–30/month or cap the free plan by
             revenue. All-in-one AOV suites cost more and take longer to set up.
-            BundleStack keeps quantity breaks, BOGO, free gifts, and FBT free.
+            BundleStack keeps quantity breaks, BOGO, free gifts, mix and match,
+            and bundle builders free.
           </p>
 
           <div className={styles.tableWrap}>
@@ -284,18 +370,38 @@ export default function App() {
                 {COMPARE_ROWS.map((row) => (
                   <tr key={row.label}>
                     <th scope="row">{row.label}</th>
-                    <td className={styles.usCell}>{row.us}</td>
-                    <td>{row.specialists}</td>
-                    <td>{row.suites}</td>
+                    <td className={styles.usCell} data-label="BundleStack">
+                      {row.us}
+                    </td>
+                    <td data-label="Quantity-break apps">{row.specialists}</td>
+                    <td data-label="AOV suites">{row.suites}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
+          <div className={styles.compareCards}>
+            {COMPARE_ROWS.map((row) => (
+              <article key={row.label} className={styles.compareCard}>
+                <h3>{row.label}</h3>
+                <p>
+                  <strong>BundleStack:</strong> {row.us}
+                </p>
+                <p>
+                  <strong>Quantity-break apps:</strong> {row.specialists}
+                </p>
+                <p>
+                  <strong>AOV suites:</strong> {row.suites}
+                </p>
+              </article>
+            ))}
+          </div>
           <p className={styles.compareNote}>
-            Specialist apps include listings like Bundler and Kaching.
-            AOV suites include broader tools like Bold, Pumper, and Rebuy.
-            Competitor prices and features change — check each App Store listing.
+            Specialist apps include listings like Bundler and Kaching. AOV suites
+            include broader tools like Bold, Pumper, and Rebuy. Competitor prices
+            and features change — check each App Store listing. BundleStack
+            reviews are on the{" "}
+            <a href={APP_STORE_URL}>Shopify App Store listing</a>.
           </p>
 
           <div className={styles.prosCons}>

@@ -11,15 +11,16 @@ type BillingCheck = {
   }>;
 };
 
-/** BOGO, free gifts, product-page upsells, and mix & match stay on Free. */
+/** All promotion types, including bundle builders, stay on Free. */
 export const FREE_PROMOTION_TYPES: readonly PromotionType[] = [
   "bogo",
   "free_gift",
   "fbt",
   "mix_match",
+  "bundle_builder",
 ];
 
-/** Bundle builders require Pro; other promotion types are free. */
+/** Every promotion type is included on Free; Pro adds email support. */
 export function planIncludesPromotionType(
   plan: BillingPlan,
   type: PromotionType,

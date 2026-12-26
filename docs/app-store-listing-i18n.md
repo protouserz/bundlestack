@@ -62,11 +62,11 @@ paliers de quantité, remise volume, remises volume, réduction quantité, achet
 ```
 Paliers, BOGO et cadeaux
 Mix and match avec sélecteur
+Packs à composer
 Upsells sur la page produit
 Codes promo au paiement
 Widget sur la page produit
 Sync auto des remises Shopify
-Sélecteur produits, sans IDs
 Suivi santé de la boutique
 ```
 
@@ -77,7 +77,6 @@ Suivi santé de la boutique
 **Features:**
 ```
 Tout du plan Gratuit
-Packs à composer
 Assistance client par e-mail
 ```
 
@@ -119,11 +118,11 @@ Mengenstaffel, Mengenrabatt, Volumenrabatt, Staffelpreis, mehr kaufen mehr spare
 ```
 Mengenstaffel, BOGO und Geschenke
 Mix and Match mit Auswahl
+Bundle-Builder
 Upsells auf der Produktseite
 Rabattcodes an der Kasse
 Widget auf der Produktseite
 Auto-Sync der Shopify-Rabatte
-Produktauswahl ohne IDs
 Store-Gesundheitsmonitor
 ```
 
@@ -134,7 +133,6 @@ Store-Gesundheitsmonitor
 **Features:**
 ```
 Alles aus Kostenlos
-Bundle-Builder
 E-Mail-Kundensupport
 ```
 
@@ -176,11 +174,11 @@ saltos de cantidad, descuento por volumen, descuentos por volumen, descuento por
 ```
 Saltos, BOGO y regalos
 Mix and match con selector
+Packs armables
 Upsells en ficha de producto
 Códigos de descuento
 Widget en ficha de producto
 Sync auto descuentos Shopify
-Selector de productos sin IDs
 Monitor de salud de la tienda
 ```
 
@@ -191,7 +189,6 @@ Monitor de salud de la tienda
 **Features:**
 ```
 Todo lo del plan Gratis
-Packs armables
 Atención al cliente por email
 ```
 
@@ -233,11 +230,11 @@ faixas de quantidade, desconto por volume, descontos por volume, desconto progre
 ```
 Faixas, BOGO e brindes
 Mix and match com seletor
+Montagem de kits
 Upsells na página do produto
 Códigos de desconto no checkout
 Widget na página do produto
 Sync automático com a Shopify
-Seletor de produtos sem IDs
 Monitor de saúde da loja
 ```
 
@@ -248,7 +245,6 @@ Monitor de saúde da loja
 **Features:**
 ```
 Tudo do plano Grátis
-Montagem de kits
 Atendimento por e-mail
 ```
 
@@ -290,11 +286,11 @@ staffelkorting, volumerabat, hoeveelheidskorting, bundelkorting, meer kopen meer
 ```
 Staffel, BOGO en cadeaus
 Mix and match met kiezer
+Bundelbouwers
 Upsells op de productpagina
 Kortingscodes bij checkout
 Widget op de productpagina
 Auto-sync van Shopify-kortingen
-Productkiezer zonder IDs
 Winkelgezondheidsmonitor
 ```
 
@@ -305,7 +301,6 @@ Winkelgezondheidsmonitor
 **Features:**
 ```
 Alles uit Gratis
-Bundelbouwers
 Klantensupport via e-mail
 ```
 
@@ -347,11 +342,11 @@ mængderabat, volumenrabat, mængderabatter, bundlerabat, køb mere spar mere, t
 ```
 Mængderabat, BOGO og gaver
 Mix and match med vælger
+Bundle-byggere
 Upsells på produktsiden
 Rabatkoder ved checkout
 Widget på produktsiden
 Automatisk Shopify-rabatsync
-Produktvælger uden ID'er
 Butiks-sundhedsmonitor
 ```
 
@@ -362,7 +357,6 @@ Butiks-sundhedsmonitor
 **Features:**
 ```
 Alt fra Gratis
-Bundle-byggere
 Kundesupport via e-mail
 ```
 
@@ -404,11 +398,11 @@ mängdrabatt, volymrabatt, mängdrabatter, bundlerabatt, köp mer spara mer, tra
 ```
 Mängdrabatt, BOGO och gåvor
 Mix and match med väljare
+Paketbyggare
 Merförsäljning på produktsidan
 Rabattkoder i kassan
 Widget på produktsidan
 Automatisk Shopify-rabatt-sync
-Produktväljare utan ID:n
 Butikshälsomonitor
 ```
 
@@ -419,7 +413,6 @@ Butikshälsomonitor
 **Features:**
 ```
 Allt i Gratis
-Paketbyggare
 Kundsupport via e-post
 ```
 
@@ -461,11 +454,11 @@ BundleStack 在商品上设置数量阶梯和满量折扣。买2件省10%，买3
 ```
 数量阶梯、买赠与赠品
 混搭组合与件数选择
+组合搭建
 商品页加购推荐
 结账优惠码
 商品页主题组件
 自动同步 Shopify 折扣
-商品选择器无需填 ID
 店铺健康检查
 ```
 
@@ -476,7 +469,6 @@ BundleStack 在商品上设置数量阶梯和满量折扣。买2件省10%，买3
 **Features:**
 ```
 包含免费版全部功能
-组合搭建
 电子邮件客户支持
 ```
 
@@ -518,11 +510,11 @@ sconti quantità, sconto volume, sconti volume, sconto a scaglioni, compra di pi
 ```
 Quantità, BOGO e omaggi
 Mix and match con selettore
+Bundle builder
 Upsell sulla scheda prodotto
 Codici sconto al checkout
 Widget sulla scheda prodotto
 Sync auto sconti Shopify
-Selettore prodotti senza ID
 Monitor salute del negozio
 ```
 
@@ -533,7 +525,6 @@ Monitor salute del negozio
 **Features:**
 ```
 Tutto del piano Gratis
-Bundle builder
 Assistenza clienti via email
 ```
 
@@ -575,11 +566,11 @@ BundleStackは商品に数量割引とボリュームディスカウントを設
 ```
 数量割引、BOGO、ギフト
 ミックス＆マッチと個数選択
+バンドル作成
 商品ページのアップセル
 チェックアウト割引コード
 商品ページのウィジェット
 Shopify割引の自動同期
-商品ピッカー（ID不要）
 ストア健全性モニター
 ```
 
@@ -590,7 +581,6 @@ Shopify割引の自動同期
 **Features:**
 ```
 無料プランの全機能
-バンドル作成
 メールのカスタマーサポート
 ```
 
@@ -632,11 +622,11 @@ BundleStack은 상품에 수량 할인과 볼륨 할인을 적용합니다. 2개
 ```
 수량 할인, BOGO, 사은품
 믹스 앤 매치와 수량 선택
+번들 빌더
 상품 페이지 업셀
 결제 할인 코드
 상품 페이지 위젯
 Shopify 할인 자동 동기화
-상품 선택기, ID 불필요
 스토어 상태 모니터
 ```
 
@@ -647,7 +637,6 @@ Shopify 할인 자동 동기화
 **Features:**
 ```
 무료 플랜의 모든 기능
-번들 빌더
 이메일 고객 지원
 ```
 
@@ -689,11 +678,11 @@ BundleStack 在商品上設定數量階梯和滿量折扣。買2件省10%，買3
 ```
 數量階梯、買贈與贈品
 混搭組合與件數選擇
+組合建立
 商品頁加購推薦
 結帳優惠碼
 商品頁主題元件
 自動同步 Shopify 折扣
-商品選擇器無需填 ID
 店鋪健康檢查
 ```
 
@@ -704,6 +693,5 @@ BundleStack 在商品上設定數量階梯和滿量折扣。買2件省10%，買3
 **Features:**
 ```
 包含免費版全部功能
-組合建立
 電子郵件客戶支援
 ```

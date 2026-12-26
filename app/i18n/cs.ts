@@ -52,7 +52,7 @@ export const cs: Messages = {
   "dashboard.promotionsPaid":
     "Kupte jeden, druhý zdarma, dárky, mix and match, sestavovače balíčků, často kupované spolu a slevové kódy u pokladny.",
   "dashboard.promotionsFree":
-    "Zahrnuto je kupte jeden, druhý zdarma, dárky, mix and match, často kupované spolu a slevové kódy u pokladny. Nakupující vybírají každý díl mix and match na stránce produktu. Sestavovače balíčků se odemykají v plánu Pro.",
+    "BOGO, dárky zdarma, mix and match, sestavovače balíčků, často kupované spolu a slevové kódy v pokladně jsou v ceně. Kupující vybírají každý díl mix and match na stránce produktu.",
   "dashboard.refreshStats": "Obnovit statistiky uplatnění",
   "dashboard.planLine": "Aktuální plán: ",
   "dashboard.perMonth": " · ${price}/měs.",
@@ -286,7 +286,7 @@ export const cs: Messages = {
   "promotions.introPaid":
     "Zvyšte hodnotu objednávky nad rámec množstevních slev. Každý typ se automaticky synchronizuje s pokladnou — nakupující uvidí nabídku na stránce produktu po uložení vložení šablony.",
   "promotions.introFree":
-    "Zahrnuto je kupte jeden, druhý zdarma, dárky, mix and match a často kupované spolu. Nakupující vybírají každý díl mix and match na stránce produktu. Sestavovače balíčků se odemykají v plánu Pro.",
+    "BOGO, dárky zdarma, mix and match, sestavovače balíčků a často kupované spolu jsou v ceně. Kupující vybírají každý díl mix and match na stránce produktu.",
   "promotions.count": "{count} akce",
   "promotions.count_other": "{count} akcí",
   "promotions.live": "{count} aktivních",
@@ -447,12 +447,12 @@ export const cs: Messages = {
   "billing.active": "Aktivní: {name}",
   "billing.plans": "Cenové plány",
   "billing.plansIntro":
-    "Zdarma zahrnuje množstevní slevy, kupte jeden druhý zdarma, dárky, mix and match, upselly na stránce produktu a kupony. Plán Pro odemyká sestavovače balíčků a e-mailovou pomoc — schvalte poplatek $2/měsíc v Shopify. Na Zdarma se můžete kdykoli vrátit bez nové instalace.",
+    "Zdarma zahrnuje množstevní slevy, BOGO, dárky, mix and match, sestavovače balíčků, upselly na stránce produktu a kupóny. Pro přidává e-mailovou pomoc — schvalte poplatek 2 $/měsíc v Shopify. Ke Zdarma se můžete vrátit bez reinstalace.",
   "billing.how": "Jak funguje fakturace",
   "billing.howFree":
-    "Zdarma zahrnuje neomezené množstevní nabídky, kupte jeden druhý zdarma a dárky, mix and match, upselly na stránce produktu, kupony, widget šablony a štítky na fotkách a automatické slevy Shopify",
+    "Zdarma zahrnuje neomezené nabídky množstevních slev, BOGO, dárků a sestavovačů balíčků, mix and match, upselly, kupóny, widget šablony, fotoštítky a automatické slevy Shopify",
   "billing.howPro":
-    "Pro stojí $2/měsíc a přidává sestavovače balíčků a e-mailovou zákaznickou podporu — schvalte poplatek v Shopify (neúčtuje se automaticky)",
+    "Pro stojí 2 $/měsíc a přidává e-mailovou zákaznickou podporu — schvalte poplatek v Shopify (bez automatického účtování)",
   "billing.howReturn": "Na Zdarma se můžete kdykoli vrátit z této stránky",
   "billing.howRedemptions": "Uplatnění slev se počítají ze synchronizovaných automatických slev Shopify",
   "billing.howUninstall": "Odinstalace okamžitě zastaví nové poplatky",
@@ -466,17 +466,17 @@ export const cs: Messages = {
   "billing.downgrade": "Vrátit se na Zdarma",
   "billing.currentBadge": "Aktuální plán",
   "billing.freeCap":
-    "Množstevní slevy, kupte jeden druhý zdarma, dárky, mix and match, upselly na stránce produktu a kupony",
-  "billing.proCap": "Sestavovače balíčků a e-mailová podpora",
-  "billing.freeF0": "Neomezené množstevní nabídky, kupte jeden druhý zdarma a dárky",
+    "Množstevní slevy, BOGO, dárky, mix and match, sestavovače balíčků, upselly na stránce produktu a kupóny",
+  "billing.proCap": "E-mailová podpora",
+  "billing.freeF0": "Neomezené nabídky množstevních slev, BOGO, dárků a sestavovačů balíčků",
   "billing.freeF1": "Mix and match s výběrem dílů na stránce produktu",
   "billing.freeF2": "Slevové kódy u pokladny (kupony)",
   "billing.freeF3": "Widget šablony na stránce produktu a štítky na fotkách",
   "billing.freeF4": "Automatická synchronizace slev Shopify",
   "billing.freeF5": "Monitor stavu obchodu",
   "billing.proF0": "Vše ze Zdarma",
-  "billing.proF1": "Sestavovače balíčků",
-  "billing.proF2": "E-mailová zákaznická podpora",
+  "billing.proF1": "E-mailová zákaznická podpora",
+  "billing.proF2": "Pomoc s otázkami k nastavení nabídek",
   "billing.proF3": "E-mailová zákaznická podpora",
   "support.title": "Podpora",
   "support.thanks":
@@ -495,7 +495,7 @@ export const cs: Messages = {
     "Neuvádějte jména zákazníků, e-maily ani podrobnosti objednávek. Pro další komunikaci používáme váš přihlašovací e-mail Shopify — samostatná adresa podpory není potřeba.",
   "support.sendBtn": "Odeslat zprávu",
   "support.locked":
-    "E-mailová zákaznická podpora je součástí plánu Pro za $2/měsíc spolu se sestavovači balíčků. Množstevní slevy, kupte jeden druhý zdarma, dárky, mix and match, upselly na stránce produktu a kupony zůstávají ve Zdarma.",
+    "E-mailová zákaznická podpora je součástí plánu Pro za 2 $/měsíc. Množstevní slevy, BOGO, dárky, mix and match, sestavovače balíčků, upselly a kupóny zůstávají ve Zdarma.",
   "support.faq": "Časté otázky",
   "support.faqDiscount": "Sleva není u pokladny?",
   "support.faqDiscountBody":

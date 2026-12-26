@@ -52,7 +52,7 @@ export const hr: Messages = {
   "dashboard.promotionsPaid":
     "Kupi jedan, drugi besplatno, pokloni, miješaj i kombiniraj, sastavljači paketa, često kupovano zajedno i kodovi za popust pri naplati.",
   "dashboard.promotionsFree":
-    "Uključeno je kupi jedan, drugi besplatno, pokloni, miješaj i kombiniraj, često kupovano zajedno i kodovi za popust pri naplati. Kupci biraju svaki dio kombinacije na stranici proizvoda. Sastavljači paketa otključavaju se u planu Pro.",
+    "BOGO, besplatni pokloni, mix and match, sastavljači paketa, često kupovano zajedno i kodovi za popust na blagajni uključeni su. Kupci biraju svaki mix and match komad na stranici proizvoda.",
   "dashboard.refreshStats": "Osvježi statistiku iskorištenja",
   "dashboard.planLine": "Trenutačni plan: ",
   "dashboard.perMonth": " · ${price}/mj.",
@@ -286,7 +286,7 @@ export const hr: Messages = {
   "promotions.introPaid":
     "Povećajte vrijednost narudžbe izvan količinskih razina. Svaka se vrsta automatski sinkronizira s naplatom — kupci vide ponudu na stranici proizvoda nakon spremanja ugradnje teme.",
   "promotions.introFree":
-    "Uključeno je kupi jedan, drugi besplatno, pokloni, miješaj i kombiniraj te često kupovano zajedno. Kupci biraju svaki dio kombinacije na stranici proizvoda. Sastavljači paketa otključavaju se u planu Pro.",
+    "BOGO, besplatni pokloni, mix and match, sastavljači paketa i često kupovano zajedno uključeni su. Kupci biraju svaki mix and match komad na stranici proizvoda.",
   "promotions.count": "{count} promocija",
   "promotions.count_other": "{count} promocija",
   "promotions.live": "{count} aktivnih",
@@ -449,12 +449,12 @@ export const hr: Messages = {
   "billing.active": "Aktivno: {name}",
   "billing.plans": "Cjenovni planovi",
   "billing.plansIntro":
-    "Besplatni plan uključuje količinske popuste, kupi jedan drugi besplatno, poklone, miješaj i kombiniraj, dodatne prodaje na stranici proizvoda i kupone. Plan Pro otključava sastavljače paketa i pomoć e-poštom — odobrite naknadu od $2/mjesec u Shopifyju. Na Besplatno se možete vratiti u bilo kojem trenutku bez ponovne instalacije.",
+    "Besplatno uključuje količinske popuste, BOGO, poklone, mix and match, sastavljače paketa, upsell na stranici proizvoda i kupone. Pro dodaje pomoć e-poštom — odobrite 2 $/mj. u Shopifyju. Možete se vratiti na Besplatno bez ponovne instalacije.",
   "billing.how": "Kako radi naplata",
   "billing.howFree":
-    "Besplatni plan uključuje neograničene količinske ponude, kupi jedan drugi besplatno i poklone, miješaj i kombiniraj, dodatne prodaje na stranici proizvoda, kupone, widget teme i oznake na fotografijama te automatske popuste u Shopifyju",
+    "Besplatno uključuje neograničene ponude količinskih popusta, BOGO, poklona i sastavljača paketa, mix and match, upsell, kupone, widget teme, oznake fotografija i automatske Shopify popuste",
   "billing.howPro":
-    "Pro košta $2/mjesec i dodaje sastavljače paketa te podršku za kupce e-poštom — odobrite naknadu u Shopifyju (ne naplaćuje se automatski)",
+    "Pro košta 2 $/mj. i dodaje korisničku podršku e-poštom — odobrite naknadu u Shopifyju (bez automatske naplate)",
   "billing.howReturn": "Vratite se na Besplatno u bilo kojem trenutku s ove stranice",
   "billing.howRedemptions": "Iskorištenja popusta broje se iz sinkroniziranih automatskih popusta u Shopifyju",
   "billing.howUninstall": "Deinstalacija odmah zaustavlja nove naplate",
@@ -468,17 +468,17 @@ export const hr: Messages = {
   "billing.downgrade": "Vrati se na Besplatno",
   "billing.currentBadge": "Trenutačni plan",
   "billing.freeCap":
-    "Količinski popusti, kupi jedan drugi besplatno, pokloni, miješaj i kombiniraj, dodatne prodaje na stranici proizvoda i kuponi",
-  "billing.proCap": "Sastavljači paketa i podrška e-poštom",
-  "billing.freeF0": "Neograničene količinske ponude, kupi jedan drugi besplatno i pokloni",
+    "Količinski popusti, BOGO, pokloni, mix and match, sastavljači paketa, upsell na stranici proizvoda i kuponi",
+  "billing.proCap": "Podrška e-poštom",
+  "billing.freeF0": "Neograničene ponude količinskih popusta, BOGO, poklona i sastavljača paketa",
   "billing.freeF1": "Miješaj i kombiniraj s odabirom dijelova na stranici proizvoda",
   "billing.freeF2": "Kodovi za popust pri naplati (kuponi)",
   "billing.freeF3": "Widget teme na stranici proizvoda i oznake na fotografijama",
   "billing.freeF4": "Automatska sinkronizacija popusta u Shopifyju",
   "billing.freeF5": "Nadzor stanja trgovine",
   "billing.proF0": "Sve iz Besplatnog",
-  "billing.proF1": "Sastavljači paketa",
-  "billing.proF2": "Podrška za kupce e-poštom",
+  "billing.proF1": "Korisnička podrška e-poštom",
+  "billing.proF2": "Pomoć s pitanjima o postavljanju ponuda",
   "billing.proF3": "Podrška za kupce e-poštom",
   "support.title": "Podrška",
   "support.thanks":
@@ -497,7 +497,7 @@ export const hr: Messages = {
     "Ne uključujte imena kupaca, e-poštu ni pojedinosti narudžbi. Za nastavak koristimo vašu e-poštu za prijavu u Shopify — zasebna adresa podrške nije potrebna.",
   "support.sendBtn": "Pošalji poruku",
   "support.locked":
-    "Podrška za kupce e-poštom uključena je u plan Pro za $2/mjesec, zajedno sa sastavljačima paketa. Količinski popusti, kupi jedan drugi besplatno, pokloni, miješaj i kombiniraj, dodatne prodaje na stranici proizvoda i kuponi ostaju u Besplatnom.",
+    "Korisnička podrška e-poštom uključena je u Pro plan za 2 $/mj. Količinski popusti, BOGO, pokloni, mix and match, sastavljači paketa, upsell i kuponi ostaju na Besplatno.",
   "support.faq": "Česta pitanja",
   "support.faqDiscount": "Popust se ne primjenjuje pri naplati?",
   "support.faqDiscountBody":

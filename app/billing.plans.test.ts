@@ -30,7 +30,7 @@ describe("billing plans", () => {
     expect(isPaidPlan("free")).toBe(false);
   });
 
-  it("includes BOGO, free gifts, and coupons on Free and keeps Pro for builders and support", () => {
+  it("includes BOGO, free gifts, bundle builders, and coupons on Free and keeps Pro for support", () => {
     expect(PLAN_FEATURES.free.some((feature) => /BOGO/i.test(feature))).toBe(
       true,
     );
@@ -40,10 +40,11 @@ describe("billing plans", () => {
     expect(PLAN_FEATURES.free.some((feature) => /coupon/i.test(feature))).toBe(
       true,
     );
+    expect(PLAN_FEATURES.free).toContain("Bundle builders");
     expect(PLAN_FEATURES.starter.some((feature) => /coupon/i.test(feature))).toBe(
       false,
     );
-    expect(PLAN_FEATURES.starter).toContain("Bundle builders");
+    expect(PLAN_FEATURES.starter).not.toContain("Bundle builders");
     expect(PLAN_FEATURES.starter).toContain("Email customer support");
     expect(
       PLAN_FEATURES.starter.some((feature) => /free gift/i.test(feature)),

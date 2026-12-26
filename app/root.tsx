@@ -9,9 +9,21 @@ import {
   useRouteError,
 } from "react-router";
 
-export const loader = async () => {
+function needsShopifyAppBridge(request: Request) {
+  const url = new URL(request.url);
+  return (
+    url.pathname.startsWith("/app") ||
+    url.pathname.startsWith("/auth") ||
+    url.searchParams.has("host") ||
+    url.searchParams.get("embedded") === "1"
+  );
+}
+
+export const loader = async ({ request }: { request: Request }) => {
   return {
-    apiKey: process.env.SHOPIFY_API_KEY || "",
+    apiKey: needsShopifyAppBridge(request)
+      ? process.env.SHOPIFY_API_KEY || ""
+      : "",
   };
 };
 

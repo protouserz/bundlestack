@@ -9,9 +9,11 @@ import {
 } from "../models/bundle.server";
 import { isBogoOffer } from "../models/offer";
 import {
+  attachFreeGiftVariants,
   attachMixMatchPieces,
   getActivePromotionsForProduct,
 } from "../models/promotion.server";
+import type { FreeGiftConfig } from "../models/promotion.types";
 import { planIncludesPromotionType } from "../models/promotion-access.server";
 import {
   PROXY_CACHE_CONTROL,
@@ -156,11 +158,19 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
       const needsPieces = allowed.some(
         (promotion) => promotion.promotionType === "mix_match",
       );
-      if (!needsPieces) return allowed;
+      const needsGifts = allowed.some((promotion) => {
+        if (promotion.promotionType !== "free_gift") return false;
+        return Boolean((promotion.config as FreeGiftConfig).autoAdd);
+      });
+      if (!needsPieces && !needsGifts) return allowed;
       const admin = await resolveAdmin(shop, proxyAdmin);
-      return admin
-        ? attachMixMatchPieces(admin, allowed, productCollectionIds)
+      if (!admin) return allowed;
+      const withPieces = needsPieces
+        ? await attachMixMatchPieces(admin, allowed, productCollectionIds)
         : allowed;
+      return needsGifts
+        ? attachFreeGiftVariants(admin, withPieces)
+        : withPieces;
     }),
   ]);
 

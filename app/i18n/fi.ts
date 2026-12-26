@@ -62,7 +62,7 @@ export const fi: Messages = {
   "dashboard.promotionsPaid":
     "BOGO, ilmaiset lahjat, yhdistele ja sovita, pakettien rakentajat, usein yhdessä ostetut ja kassan alennuskoodit.",
   "dashboard.promotionsFree":
-    "BOGO, ilmaiset lahjat, yhdistele ja sovita, usein yhdessä ostetut ja kassan alennuskoodit sisältyvät. Ostajat valitsevat jokaisen yhdistele ja sovita -osan tuotesivulla. Pakettien rakentajat avautuvat Pro-tilauksessa.",
+    "BOGO, ilmaiset lahjat, mix and match, pakettien rakentajat, usein yhdessä ostetut ja kassan alennuskoodit sisältyvät. Ostajat valitsevat jokaisen mix and match -osan tuotesivulla.",
   "dashboard.refreshStats": "Päivitä lunastustilastot",
   "dashboard.planLine": "Nykyinen tilaus: ",
   "dashboard.perMonth": " · ${price}/kk",
@@ -319,7 +319,7 @@ export const fi: Messages = {
   "promotions.introPaid":
     "Kasvata tilausarvoa määräportaiden yli. Jokainen tyyppi synkronoituu kassalle automaattisesti — ostajat näkevät tarjouksen tuotesivulla, kun tallennat teeman upotuksen.",
   "promotions.introFree":
-    "BOGO, ilmaiset lahjat, yhdistele ja sovita ja usein yhdessä ostetut sisältyvät. Ostajat valitsevat jokaisen yhdistele ja sovita -osan tuotesivulla. Pakettien rakentajat avautuvat Pro-tilauksessa.",
+    "BOGO, ilmaiset lahjat, mix and match, pakettien rakentajat ja usein yhdessä ostetut sisältyvät. Ostajat valitsevat jokaisen mix and match -osan tuotesivulla.",
   "promotions.count": "{count} kampanja",
   "promotions.count_other": "{count} kampanjaa",
   "promotions.live": "{count} käytössä",
@@ -496,12 +496,12 @@ export const fi: Messages = {
   "billing.active": "Aktiivinen: {name}",
   "billing.plans": "Hinnoittelutilaukset",
   "billing.plansIntro":
-    "Ilmainen sisältää määräportaat, BOGO:n, ilmaiset lahjat, yhdistele ja sovita -tarjouksen, tuotesivun lisämyynnit ja kupongit. Pro-tilaus avaa rakentajat ja sähköpostituen — hyväksy $2/kk-maksu Shopifyssa. Voit palata ilmaiseen milloin tahansa ilman uudelleenasennusta.",
+    "Ilmainen sisältää määräalennukset, BOGO:n, lahjat, mix and matchin, pakettien rakentajat, tuotesivun lisämyynnit ja kupongit. Pro lisää sähköpostiavun — hyväksy 2 $/kk Shopifyissa. Voit palata ilmaiseen ilman uudelleenasennusta.",
   "billing.how": "Miten laskutus toimii",
   "billing.howFree":
-    "Ilmainen sisältää rajoittamattomat määräporras-, BOGO- ja ilmaiset lahjatarjoukset, yhdistele ja sovita -tarjouksen, tuotesivun lisämyynnit, kupongit, teemawidgetin ja kuvatunnisteet sekä automaattiset Shopify-alennukset",
+    "Ilmainen sisältää rajattomat määräalennus-, BOGO-, lahja- ja paketinrakennustarjoukset, mix and matchin, lisämyynnit, kupongit, teeman widgetin, kuvatunnisteet ja automaattiset Shopify-alennukset",
   "billing.howPro":
-    "Pro maksaa $2/kk ja lisää pakettien rakentajat sekä sähköpostiasiakastuen — hyväksy maksu Shopifyssa (ei laskuteta automaattisesti)",
+    "Pro maksaa 2 $/kk ja lisää sähköpostiasiakastuen — hyväksy maksu Shopifyissa (ei automaattista veloitusta)",
   "billing.howReturn": "Palaa ilmaiseen milloin tahansa tältä sivulta",
   "billing.howRedemptions":
     "Alennusten lunastukset lasketaan synkronoiduista Shopifyn automaattisista alennuksista",
@@ -516,17 +516,17 @@ export const fi: Messages = {
   "billing.downgrade": "Palaa ilmaiseen",
   "billing.currentBadge": "Nykyinen tilaus",
   "billing.freeCap":
-    "Määräportaat, BOGO, ilmaiset lahjat, yhdistele ja sovita, tuotesivun lisämyynnit ja kupongit",
-  "billing.proCap": "Pakettien rakentajat ja sähköpostituki",
-  "billing.freeF0": "Rajoittamattomat määräporras-, BOGO- ja ilmaiset lahjatarjoukset",
+    "Määräalennukset, BOGO, lahjat, mix and match, pakettien rakentajat, tuotesivun lisämyynnit ja kupongit",
+  "billing.proCap": "Sähköpostituki",
+  "billing.freeF0": "Rajattomat määräalennus-, BOGO-, lahja- ja paketinrakennustarjoukset",
   "billing.freeF1": "Yhdistele ja sovita tuotesivun osavalitsimella",
   "billing.freeF2": "Kassan alennuskoodit (kupongit)",
   "billing.freeF3": "Tuotesivun teemawidget ja kuvatunnisteet",
   "billing.freeF4": "Automaattinen Shopify-alennusten synkronointi",
   "billing.freeF5": "Kaupan kunnon seuranta",
   "billing.proF0": "Kaikki ilmaisesta",
-  "billing.proF1": "Pakettien rakentajat",
-  "billing.proF2": "Sähköpostiasiakastuki",
+  "billing.proF1": "Sähköpostiasiakastuki",
+  "billing.proF2": "Apua tarjousten määrityskysymyksiin",
   "billing.proF3": "Sähköpostiasiakastuki",
 
   "support.title": "Tuki",
@@ -547,7 +547,7 @@ export const fi: Messages = {
     "Älä sisällytä asiakkaiden nimiä, sähköposteja tai tilaustietoja. Käytämme Shopify-kirjautumissähköpostiasi seurantaan — erillistä tukiosoitetta ei tarvita.",
   "support.sendBtn": "Lähetä viesti",
   "support.locked":
-    "Sähköpostiasiakastuki sisältyy Pro-tilaukseen hintaan $2/kk yhdessä pakettien rakentajien kanssa. Määräportaat, BOGO, ilmaiset lahjat, yhdistele ja sovita, tuotesivun lisämyynnit ja kupongit pysyvät ilmaisessa.",
+    "Sähköpostiasiakastuki sisältyy Pro-pakettiin hintaan 2 $/kk. Määräalennukset, BOGO, lahjat, mix and match, pakettien rakentajat, lisämyynnit ja kupongit pysyvät ilmaisina.",
   "support.faq": "Usein kysytyt",
   "support.faqDiscount": "Alennus ei näy kassalla?",
   "support.faqDiscountBody":

@@ -52,7 +52,7 @@ export const sk: Messages = {
   "dashboard.promotionsPaid":
     "Kúpte jeden, druhý zadarmo, darčeky, mix and match, zostavovače balíkov, často kupované spolu a zľavové kódy pri pokladni.",
   "dashboard.promotionsFree":
-    "Zahrnuté je kúpte jeden, druhý zadarmo, darčeky, mix and match, často kupované spolu a zľavové kódy pri pokladni. Nakupujúci vyberajú každý diel mix and match na stránke produktu. Zostavovače balíkov sa odomknú v pláne Pro.",
+    "BOGO, darčeky zadarmo, mix and match, zostavovače balíkov, často kupované spolu a zľavové kódy v pokladni sú v cene. Kupujúci vyberajú každý diel mix and match na stránke produktu.",
   "dashboard.refreshStats": "Obnoviť štatistiky uplatnení",
   "dashboard.planLine": "Aktuálny plán: ",
   "dashboard.perMonth": " · ${price}/mes.",
@@ -286,7 +286,7 @@ export const sk: Messages = {
   "promotions.introPaid":
     "Zvýšte hodnotu objednávky nad rámec množstevných zliav. Každý typ sa automaticky synchronizuje s pokladňou — nakupujúci uvidia ponuku na stránke produktu po uložení vloženia témy.",
   "promotions.introFree":
-    "Zahrnuté je kúpte jeden, druhý zadarmo, darčeky, mix and match a často kupované spolu. Nakupujúci vyberajú každý diel mix and match na stránke produktu. Zostavovače balíkov sa odomknú v pláne Pro.",
+    "BOGO, darčeky zadarmo, mix and match, zostavovače balíkov a často kupované spolu sú v cene. Kupujúci vyberajú každý diel mix and match na stránke produktu.",
   "promotions.count": "{count} akcia",
   "promotions.count_other": "{count} akcií",
   "promotions.live": "{count} aktívnych",
@@ -448,12 +448,12 @@ export const sk: Messages = {
   "billing.active": "Aktívne: {name}",
   "billing.plans": "Cenové plány",
   "billing.plansIntro":
-    "Zadarmo zahŕňa množstevné zľavy, kúpte jeden druhý zadarmo, darčeky, mix and match, upselly na stránke produktu a kupóny. Plán Pro odomkne zostavovače balíkov a e-mailovú pomoc — schváľte poplatok $2/mesiac v Shopify. Na Zadarmo sa môžete kedykoľvek vrátiť bez novej inštalácie.",
+    "Zadarmo zahŕňa množstevné zľavy, BOGO, darčeky, mix and match, zostavovače balíkov, upselly na stránke produktu a kupóny. Pro pridáva e-mailovú pomoc — schváľte poplatok 2 $/mesiac v Shopify. K Zadarmo sa môžete vrátiť bez reinštalácie.",
   "billing.how": "Ako funguje fakturácia",
   "billing.howFree":
-    "Zadarmo zahŕňa neobmedzené množstevné ponuky, kúpte jeden druhý zadarmo a darčeky, mix and match, upselly na stránke produktu, kupóny, widget témy a štítky na fotkách a automatické zľavy Shopify",
+    "Zadarmo zahŕňa neobmedzené ponuky množstevných zliav, BOGO, darčekov a zostavovačov balíkov, mix and match, upselly, kupóny, widget šablóny, fotoštítky a automatické zľavy Shopify",
   "billing.howPro":
-    "Pro stojí $2/mesiac a pridáva zostavovače balíkov a e-mailovú zákaznícku podporu — schváľte poplatok v Shopify (neúčtuje sa automaticky)",
+    "Pro stojí 2 $/mesiac a pridáva e-mailovú zákaznícku podporu — schváľte poplatok v Shopify (bez automatického účtovania)",
   "billing.howReturn": "Na Zadarmo sa môžete kedykoľvek vrátiť z tejto stránky",
   "billing.howRedemptions": "Uplatnenia zliav sa počítajú zo synchronizovaných automatických zliav Shopify",
   "billing.howUninstall": "Odinštalácia okamžite zastaví nové poplatky",
@@ -467,17 +467,17 @@ export const sk: Messages = {
   "billing.downgrade": "Vrátiť sa na Zadarmo",
   "billing.currentBadge": "Aktuálny plán",
   "billing.freeCap":
-    "Množstevné zľavy, kúpte jeden druhý zadarmo, darčeky, mix and match, upselly na stránke produktu a kupóny",
-  "billing.proCap": "Zostavovače balíkov a e-mailová podpora",
-  "billing.freeF0": "Neobmedzené množstevné ponuky, kúpte jeden druhý zadarmo a darčeky",
+    "Množstevné zľavy, BOGO, darčeky, mix and match, zostavovače balíkov, upselly na stránke produktu a kupóny",
+  "billing.proCap": "E-mailová podpora",
+  "billing.freeF0": "Neobmedzené ponuky množstevných zliav, BOGO, darčekov a zostavovačov balíkov",
   "billing.freeF1": "Mix and match s výberom dielov na stránke produktu",
   "billing.freeF2": "Zľavové kódy pri pokladni (kupóny)",
   "billing.freeF3": "Widget témy na stránke produktu a štítky na fotkách",
   "billing.freeF4": "Automatická synchronizácia zliav Shopify",
   "billing.freeF5": "Monitor stavu obchodu",
   "billing.proF0": "Všetko zo Zadarmo",
-  "billing.proF1": "Zostavovače balíkov",
-  "billing.proF2": "E-mailová zákaznícka podpora",
+  "billing.proF1": "E-mailová zákaznícka podpora",
+  "billing.proF2": "Pomoc s otázkami k nastaveniu ponúk",
   "billing.proF3": "E-mailová zákaznícka podpora",
   "support.title": "Podpora",
   "support.thanks":
@@ -496,7 +496,7 @@ export const sk: Messages = {
     "Neuvádzajte mená zákazníkov, e-maily ani podrobnosti objednávok. Na ďalšiu komunikáciu používame váš prihlasovací e-mail Shopify — samostatná adresa podpory nie je potrebná.",
   "support.sendBtn": "Odoslať správu",
   "support.locked":
-    "E-mailová zákaznícka podpora je súčasťou plánu Pro za $2/mesiac spolu so zostavovačmi balíkov. Množstevné zľavy, kúpte jeden druhý zadarmo, darčeky, mix and match, upselly na stránke produktu a kupóny ostávajú v Zadarmo.",
+    "E-mailová zákaznícka podpora je súčasťou plánu Pro za 2 $/mesiac. Množstevné zľavy, BOGO, darčeky, mix and match, zostavovače balíkov, upselly a kupóny ostávajú v Zadarmo.",
   "support.faq": "Časté otázky",
   "support.faqDiscount": "Zľava nie je pri pokladni?",
   "support.faqDiscountBody":

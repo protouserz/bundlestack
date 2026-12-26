@@ -62,7 +62,7 @@ export const ms: Messages = {
   "dashboard.promotionsPaid":
     "BOGO, hadiah percuma, campur dan padan, pembina himpunan, kerap dibeli bersama, dan kod diskaun daftar keluar.",
   "dashboard.promotionsFree":
-    "BOGO, hadiah percuma, campur dan padan, kerap dibeli bersama, dan kod diskaun daftar keluar disertakan. Pembeli memilih setiap keping campur-dan-padan pada halaman produk. Pembina himpunan dibuka pada Pro.",
+    "BOGO, hadiah percuma, mix and match, pembina berkas, kerap dibeli bersama dan kod diskaun daftar keluar disertakan. Pembeli memilih setiap bahagian mix and match pada halaman produk.",
   "dashboard.refreshStats": "Muat semula statistik penebusan",
   "dashboard.planLine": "Pelan semasa: ",
   "dashboard.perMonth": " · ${price}/bln",
@@ -318,7 +318,7 @@ export const ms: Messages = {
   "promotions.introPaid":
     "Tingkatkan nilai pesanan melebihi pecahan kuantiti. Setiap jenis disegerakkan ke daftar keluar secara automatik — pembeli melihat tawaran pada halaman produk selepas anda menyimpan benaman tema.",
   "promotions.introFree":
-    "BOGO, hadiah percuma, campur dan padan, dan kerap dibeli bersama disertakan. Pembeli memilih setiap keping campur-dan-padan pada halaman produk. Pembina himpunan dibuka pada Pro.",
+    "BOGO, hadiah percuma, mix and match, pembina berkas dan kerap dibeli bersama disertakan. Pembeli memilih setiap bahagian mix and match pada halaman produk.",
   "promotions.count": "{count} promosi",
   "promotions.count_other": "{count} promosi",
   "promotions.live": "{count} aktif",
@@ -495,12 +495,12 @@ export const ms: Messages = {
   "billing.active": "Aktif: {name}",
   "billing.plans": "Pelan harga",
   "billing.plansIntro":
-    "Percuma merangkumi pecahan kuantiti, BOGO, hadiah percuma, campur & padan, jualan naik halaman produk, dan kupon. Pelan Pro membuka pembina himpunan dan bantuan e-mel — luluskan caj $2/bulan dalam Shopify. Anda boleh kembali ke Percuma bila-bila masa tanpa memasang semula.",
+    "Percuma merangkumi diskaun kuantiti, BOGO, hadiah, mix and match, pembina berkas, jualan tambahan halaman produk dan kupon. Pro menambah bantuan e-mel — luluskan caj $2/bulan di Shopify. Anda boleh kembali ke Percuma tanpa memasang semula.",
   "billing.how": "Cara pengebilan berfungsi",
   "billing.howFree":
-    "Percuma merangkumi tawaran pecahan kuantiti, BOGO, dan hadiah percuma tanpa had, campur & padan, jualan naik halaman produk, kupon, widget tema dan tag foto, serta diskaun automatik Shopify",
+    "Percuma merangkumi tawaran diskaun kuantiti, BOGO, hadiah dan pembina berkas tanpa had, mix and match, jualan tambahan, kupon, widget tema, tag foto dan diskaun Shopify automatik",
   "billing.howPro":
-    "Pro berharga $2/bulan dan menambah pembina himpunan serta sokongan pelanggan e-mel — luluskan caj dalam Shopify (tidak dibilkan secara automatik)",
+    "Pro berharga $2/bulan dan menambah sokongan pelanggan e-mel — luluskan caj di Shopify (tiada bil automatik)",
   "billing.howReturn": "Kembali ke Percuma bila-bila masa dari halaman ini",
   "billing.howRedemptions":
     "Penebusan diskaun dikira daripada diskaun automatik Shopify yang disegerakkan",
@@ -515,17 +515,17 @@ export const ms: Messages = {
   "billing.downgrade": "Kembali ke Percuma",
   "billing.currentBadge": "Pelan semasa",
   "billing.freeCap":
-    "Pecahan kuantiti, BOGO, hadiah percuma, campur & padan, jualan naik halaman produk, dan kupon",
-  "billing.proCap": "Pembina himpunan dan sokongan e-mel",
-  "billing.freeF0": "Tawaran pecahan kuantiti, BOGO, dan hadiah percuma tanpa had",
+    "Diskaun kuantiti, BOGO, hadiah, mix and match, pembina berkas, jualan tambahan halaman produk dan kupon",
+  "billing.proCap": "Sokongan e-mel",
+  "billing.freeF0": "Tawaran diskaun kuantiti, BOGO, hadiah dan pembina berkas tanpa had",
   "billing.freeF1": "Campur & padan dengan pemilih keping pada halaman produk",
   "billing.freeF2": "Kod diskaun daftar keluar (kupon)",
   "billing.freeF3": "Widget tema halaman produk dan tag foto",
   "billing.freeF4": "Penyegerakan diskaun Shopify automatik",
   "billing.freeF5": "Pemantau kesihatan kedai",
   "billing.proF0": "Semua dalam Percuma",
-  "billing.proF1": "Pembina himpunan",
-  "billing.proF2": "Sokongan pelanggan e-mel",
+  "billing.proF1": "Sokongan pelanggan e-mel",
+  "billing.proF2": "Bantuan untuk soalan persediaan tawaran",
   "billing.proF3": "Sokongan pelanggan e-mel",
 
   "support.title": "Sokongan",
@@ -546,7 +546,7 @@ export const ms: Messages = {
     "Jangan sertakan nama pelanggan, e-mel, atau butiran pesanan. Kami menggunakan e-mel log masuk Shopify anda untuk susulan — tiada alamat sokongan berasingan diperlukan.",
   "support.sendBtn": "Hantar mesej",
   "support.locked":
-    "Sokongan pelanggan e-mel disertakan dengan pelan Pro pada $2/bulan, bersama pembina himpunan. Pecahan kuantiti, BOGO, hadiah percuma, campur & padan, jualan naik halaman produk, dan kupon kekal pada Percuma.",
+    "Sokongan pelanggan e-mel disertakan dalam pelan Pro pada $2/bulan. Diskaun kuantiti, BOGO, hadiah, mix and match, pembina berkas, jualan tambahan dan kupon kekal pada Percuma.",
   "support.faq": "Soalan lazim",
   "support.faqDiscount": "Diskaun tiada semasa daftar keluar?",
   "support.faqDiscountBody":

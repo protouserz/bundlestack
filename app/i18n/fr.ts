@@ -53,7 +53,7 @@ export const fr: Messages = {
   "dashboard.promotionsPaid":
     "1 acheté = 1 offert, cadeaux, mix and match, créateurs de lots, souvent achetés ensemble et codes de remise au paiement.",
   "dashboard.promotionsFree":
-    "1 acheté = 1 offert, cadeaux, mix and match, souvent achetés ensemble et codes de remise au paiement sont inclus. Les acheteurs choisissent chaque pièce du mix and match sur la page produit. Les créateurs de lots se débloquent avec Pro.",
+    "1 acheté = 1 offert, cadeaux, mix and match, créateurs de lots, souvent achetés ensemble et codes de remise au paiement sont inclus. Les acheteurs choisissent chaque pièce du mix and match sur la page produit.",
   "dashboard.refreshStats": "Actualiser les utilisations",
   "dashboard.planLine": "Formule actuelle : ",
   "dashboard.perMonth": " · ${price}/mois",
@@ -288,7 +288,7 @@ export const fr: Messages = {
   "promotions.introPaid":
     "Augmentez le panier au-delà des paliers de quantité. Chaque type se synchronise automatiquement au paiement — les acheteurs voient l’offre sur la page produit après l’enregistrement du bloc de thème.",
   "promotions.introFree":
-    "1 acheté = 1 offert, cadeaux, mix and match et souvent achetés ensemble sont inclus. Les acheteurs choisissent chaque pièce du mix and match sur la page produit. Les créateurs de lots se débloquent avec Pro.",
+    "1 acheté = 1 offert, cadeaux, mix and match, créateurs de lots et souvent achetés ensemble sont inclus. Les acheteurs choisissent chaque pièce du mix and match sur la page produit.",
   "promotions.count": "{count} promotion",
   "promotions.count_other": "{count} promotions",
   "promotions.live": "{count} en ligne",
@@ -455,12 +455,12 @@ export const fr: Messages = {
   "billing.active": "Actif : {name}",
   "billing.plans": "Formules tarifaires",
   "billing.plansIntro":
-    "Gratuit inclut les paliers de quantité, 1 acheté = 1 offert, les cadeaux, le mix and match, les ventes additionnelles sur la page produit et les coupons. La formule Pro débloque les créateurs de lots et l’aide par e-mail — approuvez les 2 $/mois dans Shopify. Vous pouvez revenir à Gratuit à tout moment sans réinstaller.",
+    "Gratuit inclut les remises par quantité, 1 acheté = 1 offert, cadeaux, mix and match, créateurs de lots, ventes additionnelles sur la page produit et codes promo. L’offre Pro ajoute l’aide par e-mail — approuvez les 2 $/mois dans Shopify. Vous pouvez revenir à Gratuit sans réinstaller.",
   "billing.how": "Fonctionnement de la facturation",
   "billing.howFree":
-    "Gratuit inclut des offres illimitées de paliers de quantité, 1 acheté = 1 offert et cadeaux, le mix and match, les ventes additionnelles sur la page produit, les coupons, le widget de thème et les étiquettes photo, ainsi que les remises automatiques Shopify",
+    "Gratuit inclut des offres illimitées de remises par quantité, 1 acheté = 1 offert, cadeaux et créateurs de lots, mix and match, ventes additionnelles, codes promo, le widget du thème, les étiquettes photo et les remises Shopify automatiques",
   "billing.howPro":
-    "Pro coûte 2 $/mois et ajoute les créateurs de lots et l’assistance client par e-mail — approuvez les frais dans Shopify (pas de facturation automatique)",
+    "Pro coûte 2 $/mois et ajoute l’assistance client par e-mail — approuvez le paiement dans Shopify (pas de facturation automatique)",
   "billing.howReturn": "Revenez à Gratuit à tout moment depuis cette page",
   "billing.howRedemptions":
     "Les utilisations de remise sont comptées à partir de vos remises automatiques Shopify synchronisées",
@@ -475,17 +475,17 @@ export const fr: Messages = {
   "billing.downgrade": "Revenir à Gratuit",
   "billing.currentBadge": "Formule actuelle",
   "billing.freeCap":
-    "Paliers de quantité, 1 acheté = 1 offert, cadeaux, mix and match, ventes additionnelles sur la page produit et coupons",
-  "billing.proCap": "Créateurs de lots et assistance par e-mail",
-  "billing.freeF0": "Offres illimitées de paliers de quantité, 1 acheté = 1 offert et cadeaux",
+    "Remises par quantité, 1 acheté = 1 offert, cadeaux, mix and match, créateurs de lots, ventes additionnelles et codes promo",
+  "billing.proCap": "Assistance par e-mail",
+  "billing.freeF0": "Offres illimitées de remises par quantité, 1+1, cadeaux et créateurs de lots",
   "billing.freeF1": "Mix and match avec sélecteur de pièces sur la page produit",
   "billing.freeF2": "Codes de remise au paiement (coupons)",
   "billing.freeF3": "Widget de thème sur la page produit et étiquettes photo",
   "billing.freeF4": "Synchronisation automatique des remises Shopify",
   "billing.freeF5": "Suivi de la santé de la boutique",
   "billing.proF0": "Tout ce qui est inclus dans Gratuit",
-  "billing.proF1": "Créateurs de lots",
-  "billing.proF2": "Assistance client par e-mail",
+  "billing.proF1": "Assistance client par e-mail",
+  "billing.proF2": "Aide pour les questions de configuration des offres",
   "billing.proF3": "Assistance client par e-mail",
   "support.title": "Assistance",
   "support.thanks":
@@ -505,7 +505,7 @@ export const fr: Messages = {
     "N’incluez pas de noms, d’e-mails ni de détails de commande de clients. Nous utilisons votre e-mail de connexion Shopify pour le suivi — aucune adresse d’assistance distincte n’est nécessaire.",
   "support.sendBtn": "Envoyer le message",
   "support.locked":
-    "L’assistance client par e-mail est incluse dans la formule Pro pour 2 $/mois, avec les créateurs de lots. Les paliers de quantité, 1 acheté = 1 offert, les cadeaux, le mix and match, les ventes additionnelles sur la page produit et les coupons restent sur Gratuit.",
+    "L’assistance client par e-mail est incluse dans l’offre Pro à 2 $/mois. Les remises par quantité, 1 acheté = 1 offert, cadeaux, mix and match, créateurs de lots, ventes additionnelles et codes promo restent en Gratuit.",
   "support.faq": "Questions fréquentes",
   "support.faqDiscount": "La remise n’apparaît pas au paiement ?",
   "support.faqDiscountBody":

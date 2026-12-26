@@ -1,4 +1,19 @@
+import type { MetaFunction } from "react-router";
 import { PublicPageLayout } from "../components/public/PublicPageLayout";
+
+export const meta: MetaFunction = () => [
+  { title: "Support · BundleStack" },
+  {
+    name: "description",
+    content:
+      "Get BundleStack help from Shopify admin, fix a missing product-page widget, and confirm quantity-break discounts at checkout.",
+  },
+  {
+    tagName: "link",
+    rel: "canonical",
+    href: "https://bundlestack.jitechnologysolutions.com/support",
+  },
+];
 
 export default function SupportPage() {
   return (
@@ -28,8 +43,10 @@ export default function SupportPage() {
         <h3>Widget not visible on the product page?</h3>
         <p>
           Open the theme editor → product template → add the{" "}
-          <strong>BundleStack</strong> app block and save. Use the Store health
-          panel in the app for one-click fixes.
+          <strong>BundleStack</strong> app block or enable the app embed, then
+          click <strong>Save</strong>. Shopify requires that Save before the
+          widget shows on the live store. Use the Store health panel in the app
+          for one-click checks.
         </p>
 
         <h3>Uninstalling the app</h3>

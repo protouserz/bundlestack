@@ -58,7 +58,7 @@ export const vi: Messages = {
   "dashboard.promotionsPaid":
     "Mua 1 tặng 1, quà tặng, phối hợp sản phẩm, bộ dựng combo, thường mua cùng nhau, và mã giảm giá khi thanh toán.",
   "dashboard.promotionsFree":
-    "Đã gồm mua 1 tặng 1, quà tặng, phối hợp sản phẩm, thường mua cùng nhau và mã giảm giá khi thanh toán. Người mua chọn từng món phối hợp sản phẩm trên trang sản phẩm. Bộ dựng combo mở ở gói Pro.",
+    "BOGO, quà tặng miễn phí, mix and match, trình tạo gói, thường được mua cùng và mã giảm giá khi thanh toán đều được bao gồm. Người mua chọn từng phần mix and match trên trang sản phẩm.",
   "dashboard.refreshStats": "Làm mới số lần dùng giảm giá",
   "dashboard.planLine": "Gói hiện tại: ",
   "dashboard.perMonth": " · ${price}/tháng",
@@ -306,7 +306,7 @@ export const vi: Messages = {
   "promotions.introPaid":
     "Tăng giá trị đơn ngoài bậc số lượng. Mỗi loại tự đồng bộ khi thanh toán — người mua thấy deal trên trang sản phẩm sau khi bạn lưu phần nhúng giao diện.",
   "promotions.introFree":
-    "Đã gồm mua 1 tặng 1, quà tặng, phối hợp sản phẩm và thường mua cùng nhau. Người mua chọn từng món phối hợp sản phẩm trên trang sản phẩm. Bộ dựng combo mở ở gói Pro.",
+    "BOGO, quà tặng miễn phí, mix and match, trình tạo gói và thường được mua cùng đều được bao gồm. Người mua chọn từng phần mix and match trên trang sản phẩm.",
   "promotions.count": "{count} khuyến mãi",
   "promotions.count_other": "{count} khuyến mãi",
   "promotions.live": "{count} đang chạy",
@@ -479,12 +479,12 @@ export const vi: Messages = {
   "billing.active": "Đang chạy: {name}",
   "billing.plans": "Các gói giá",
   "billing.plansIntro":
-    "Gói miễn phí gồm bậc số lượng, mua 1 tặng 1, quà tặng, phối hợp sản phẩm, bán thêm trên trang sản phẩm và mã giảm giá. Gói Pro mở bộ dựng combo và hỗ trợ email — phê duyệt phí $2/tháng trên Shopify. Bạn có thể về gói miễn phí bất cứ lúc nào mà không cần cài lại.",
+    "Gói miễn phí gồm giảm giá theo số lượng, BOGO, quà tặng, mix and match, trình tạo gói, bán thêm trên trang sản phẩm và phiếu giảm giá. Pro thêm hỗ trợ email — hãy duyệt phí 2 $/tháng trong Shopify. Bạn có thể trở lại gói miễn phí mà không cần cài lại.",
   "billing.how": "Thanh toán hoạt động thế nào",
   "billing.howFree":
-    "Gói miễn phí gồm ưu đãi bậc số lượng, mua 1 tặng 1 và quà tặng không giới hạn, phối hợp sản phẩm, bán thêm trên trang sản phẩm, mã giảm giá, widget giao diện và thẻ ảnh, cùng giảm giá tự động Shopify",
+    "Gói miễn phí gồm ưu đãi không giới hạn về giảm giá số lượng, BOGO, quà tặng và trình tạo gói, mix and match, bán thêm, phiếu giảm giá, widget giao diện, thẻ ảnh và giảm giá Shopify tự động",
   "billing.howPro":
-    "Pro là $2/tháng và thêm bộ dựng combo cùng hỗ trợ khách hàng qua email — phê duyệt phí trên Shopify (không tự trừ tiền)",
+    "Pro giá 2 $/tháng và thêm hỗ trợ khách hàng qua email — hãy duyệt phí trong Shopify (không tự động thu)",
   "billing.howReturn": "Về gói miễn phí bất cứ lúc nào từ trang này",
   "billing.howRedemptions":
     "Lượt dùng giảm giá được đếm từ giảm giá tự động Shopify đã đồng bộ",
@@ -499,17 +499,17 @@ export const vi: Messages = {
   "billing.downgrade": "Về gói miễn phí",
   "billing.currentBadge": "Gói hiện tại",
   "billing.freeCap":
-    "Bậc số lượng, mua 1 tặng 1, quà tặng, phối hợp sản phẩm, bán thêm trên trang sản phẩm và mã giảm giá",
-  "billing.proCap": "Bộ dựng combo và hỗ trợ email",
-  "billing.freeF0": "Ưu đãi bậc số lượng, mua 1 tặng 1 và quà tặng không giới hạn",
+    "Giảm giá theo số lượng, BOGO, quà tặng, mix and match, trình tạo gói, bán thêm trên trang sản phẩm và phiếu giảm giá",
+  "billing.proCap": "Hỗ trợ email",
+  "billing.freeF0": "Ưu đãi không giới hạn về giảm giá số lượng, BOGO, quà tặng và trình tạo gói",
   "billing.freeF1": "Phối hợp sản phẩm với bộ chọn món trên trang sản phẩm",
   "billing.freeF2": "Mã giảm giá khi thanh toán",
   "billing.freeF3": "Widget giao diện trang sản phẩm và thẻ ảnh",
   "billing.freeF4": "Đồng bộ giảm giá Shopify tự động",
   "billing.freeF5": "Theo dõi tình trạng cửa hàng",
   "billing.proF0": "Mọi thứ trong gói miễn phí",
-  "billing.proF1": "Bộ dựng combo",
-  "billing.proF2": "Hỗ trợ khách hàng qua email",
+  "billing.proF1": "Hỗ trợ khách hàng qua email",
+  "billing.proF2": "Hỗ trợ câu hỏi thiết lập ưu đãi",
   "billing.proF3": "Hỗ trợ khách hàng qua email",
 
   "support.title": "Hỗ trợ",
@@ -530,7 +530,7 @@ export const vi: Messages = {
     "Đừng gồm tên khách, email hoặc chi tiết đơn hàng. Chúng tôi dùng email đăng nhập Shopify của bạn để theo dõi — không cần địa chỉ hỗ trợ riêng.",
   "support.sendBtn": "Gửi tin nhắn",
   "support.locked":
-    "Hỗ trợ khách hàng qua email có trong gói Pro với $2/tháng, cùng bộ dựng combo. Bậc số lượng, mua 1 tặng 1, quà tặng, phối hợp sản phẩm, bán thêm trên trang sản phẩm và mã giảm giá vẫn ở gói miễn phí.",
+    "Hỗ trợ khách hàng qua email nằm trong gói Pro 2 $/tháng. Giảm giá theo số lượng, BOGO, quà tặng, mix and match, trình tạo gói, bán thêm và phiếu giảm giá vẫn thuộc gói miễn phí.",
   "support.faq": "Câu hỏi thường gặp",
   "support.faqDiscount": "Không thấy giảm giá khi thanh toán?",
   "support.faqDiscountBody":

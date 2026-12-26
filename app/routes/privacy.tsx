@@ -1,4 +1,19 @@
+import type { MetaFunction } from "react-router";
 import { PublicPageLayout } from "../components/public/PublicPageLayout";
+
+export const meta: MetaFunction = () => [
+  { title: "Privacy Policy · BundleStack" },
+  {
+    name: "description",
+    content:
+      "How BundleStack stores shop session, offer configuration, and discount IDs, and what customer data the app does not keep.",
+  },
+  {
+    tagName: "link",
+    rel: "canonical",
+    href: "https://bundlestack.jitechnologysolutions.com/privacy",
+  },
+];
 
 export default function PrivacyPolicy() {
   return (

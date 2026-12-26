@@ -22,8 +22,8 @@ describe("planIncludesPromotionType", () => {
     expect(planIncludesPromotionType("free", "mix_match")).toBe(true);
   });
 
-  it("gates bundle builders behind Pro", () => {
-    expect(planIncludesPromotionType("free", "bundle_builder")).toBe(false);
+  it("keeps bundle builders on Free", () => {
+    expect(planIncludesPromotionType("free", "bundle_builder")).toBe(true);
     expect(planIncludesPromotionType("pro", "bogo")).toBe(true);
     expect(planIncludesPromotionType("starter", "bundle_builder")).toBe(true);
   });

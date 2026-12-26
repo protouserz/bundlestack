@@ -52,7 +52,7 @@ export const pl: Messages = {
   "dashboard.promotionsPaid":
     "Kup jeden, drugi gratis, prezenty, mieszaj i łącz, kreatory zestawów, często kupowane razem oraz kody rabatowe przy kasie.",
   "dashboard.promotionsFree":
-    "W zestawie są: kup jeden, drugi gratis, prezenty, mieszaj i łącz, często kupowane razem oraz kody rabatowe przy kasie. Klienci wybierają każdy element mieszania na stronie produktu. Kreatory zestawów odblokowują się w planie Pro.",
+    "BOGO, darmowe prezenty, mix and match, kreatory zestawów, często kupowane razem i kody rabatowe przy kasie są w zestawie. Kupujący wybierają każdą część mix and match na stronie produktu.",
   "dashboard.refreshStats": "Odśwież statystyki wykorzystań",
   "dashboard.planLine": "Obecny plan: ",
   "dashboard.perMonth": " · ${price}/mies.",
@@ -284,7 +284,7 @@ export const pl: Messages = {
   "promotions.introPaid":
     "Zwiększ wartość zamówienia poza progami ilościowymi. Każdy typ synchronizuje się automatycznie z kasą — klienci widzą ofertę na stronie produktu po zapisaniu osadzenia motywu.",
   "promotions.introFree":
-    "W zestawie są: kup jeden, drugi gratis, prezenty, mieszaj i łącz oraz często kupowane razem. Klienci wybierają każdy element mieszania na stronie produktu. Kreatory zestawów odblokowują się w planie Pro.",
+    "BOGO, darmowe prezenty, mix and match, kreatory zestawów i często kupowane razem są w zestawie. Kupujący wybierają każdą część mix and match na stronie produktu.",
   "promotions.count": "{count} promocja",
   "promotions.count_other": "{count} promocji",
   "promotions.live": "{count} aktywnych",
@@ -445,12 +445,12 @@ export const pl: Messages = {
   "billing.active": "Aktywna: {name}",
   "billing.plans": "Plany cenowe",
   "billing.plansIntro":
-    "Plan bezpłatny obejmuje progi ilościowe, kup jeden drugi gratis, prezenty, mieszaj i łącz, dodatki na stronie produktu oraz kupony. Plan Pro odblokowuje kreatory zestawów i pomoc e-mail — zatwierdź opłatę $2/miesiąc w Shopify. Możesz wrócić do planu bezpłatnego w każdej chwili bez ponownej instalacji.",
+    "Darmowy plan obejmuje rabaty ilościowe, BOGO, prezenty, mix and match, kreatory zestawów, upsell na stronie produktu i kupony. Pro dodaje pomoc e-mail — zatwierdź 2 $/mies. w Shopify. Możesz wrócić do Darmowego bez ponownej instalacji.",
   "billing.how": "Jak działają płatności",
   "billing.howFree":
-    "Plan bezpłatny obejmuje nielimitowane oferty progów ilościowych, kup jeden drugi gratis i prezenty, mieszaj i łącz, dodatki na stronie produktu, kupony, widget motywu i tagi na zdjęciach oraz automatyczne rabaty Shopify",
+    "Darmowy plan obejmuje nielimitowane oferty rabatów ilościowych, BOGO, prezentów i kreatorów zestawów, mix and match, upsell, kupony, widżet motywu, znaczniki zdjęć i automatyczne rabaty Shopify",
   "billing.howPro":
-    "Pro kosztuje $2/miesiąc i dodaje kreatory zestawów oraz e-mailową obsługę klienta — zatwierdź opłatę w Shopify (nie jest pobierana automatycznie)",
+    "Pro kosztuje 2 $/mies. i dodaje obsługę klienta e-mail — zatwierdź opłatę w Shopify (bez automatycznego obciążenia)",
   "billing.howReturn": "Wróć do planu bezpłatnego w każdej chwili z tej strony",
   "billing.howRedemptions": "Wykorzystania rabatów są liczone z zsynchronizowanych automatycznych rabatów Shopify",
   "billing.howUninstall": "Odinstalowanie natychmiast zatrzymuje nowe opłaty",
@@ -464,17 +464,17 @@ export const pl: Messages = {
   "billing.downgrade": "Wróć do planu bezpłatnego",
   "billing.currentBadge": "Obecny plan",
   "billing.freeCap":
-    "Progi ilościowe, kup jeden drugi gratis, prezenty, mieszaj i łącz, dodatki na stronie produktu i kupony",
-  "billing.proCap": "Kreatory zestawów i pomoc e-mail",
-  "billing.freeF0": "Nielimitowane oferty progów ilościowych, kup jeden drugi gratis i prezentów",
+    "Rabaty ilościowe, BOGO, prezenty, mix and match, kreatory zestawów, upsell na stronie produktu i kupony",
+  "billing.proCap": "Wsparcie e-mail",
+  "billing.freeF0": "Nielimitowane oferty rabatów ilościowych, BOGO, prezentów i kreatorów zestawów",
   "billing.freeF1": "Mieszaj i łącz z wyborem elementów na stronie produktu",
   "billing.freeF2": "Kody rabatowe przy kasie (kupony)",
   "billing.freeF3": "Widget motywu na stronie produktu i tagi na zdjęciach",
   "billing.freeF4": "Automatyczna synchronizacja rabatów Shopify",
   "billing.freeF5": "Monitor stanu sklepu",
   "billing.proF0": "Wszystko z planu bezpłatnego",
-  "billing.proF1": "Kreatory zestawów",
-  "billing.proF2": "E-mailowa obsługa klienta",
+  "billing.proF1": "Obsługa klienta e-mail",
+  "billing.proF2": "Pomoc w pytaniach o konfigurację ofert",
   "billing.proF3": "E-mailowa obsługa klienta",
   "support.title": "Pomoc",
   "support.thanks":
@@ -493,7 +493,7 @@ export const pl: Messages = {
     "Nie podawaj imion klientów, e-maili ani szczegółów zamówień. Do dalszego kontaktu używamy e-maila logowania Shopify — osobny adres pomocy nie jest potrzebny.",
   "support.sendBtn": "Wyślij wiadomość",
   "support.locked":
-    "E-mailowa obsługa klienta jest w planie Pro za $2/miesiąc, razem z kreatorami zestawów. Progi ilościowe, kup jeden drugi gratis, prezenty, mieszaj i łącz, dodatki na stronie produktu i kupony pozostają w planie bezpłatnym.",
+    "Obsługa klienta e-mail jest w planie Pro za 2 $/mies. Rabaty ilościowe, BOGO, prezenty, mix and match, kreatory zestawów, upsell i kupony zostają w planie Darmowym.",
   "support.faq": "Częste pytania",
   "support.faqDiscount": "Brak rabatu przy kasie?",
   "support.faqDiscountBody":

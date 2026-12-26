@@ -33,7 +33,7 @@ Quantity breaks and volume discounts that grow order value. Buy 2 save 10%, Buy 
 
 Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on the product page, then the discount applies at checkout.
 
-Create an offer for products or collections. After Buy 2 or more, shoppers can mix items from those collections. BOGO, free gifts, mix and match, upsells, and discount codes are included. Discounts sync automatically. Unlimited offers. Free to install.
+Create an offer for products or collections. After Buy 2 or more, shoppers can mix items from those collections. BOGO, free gifts, mix and match, bundle builders, upsells, and discount codes are included. Discounts sync automatically. Unlimited offers. Free to install.
 
 ## Search keywords
 
@@ -58,22 +58,21 @@ Each plan has a short description plus a **Features** list (one feature per line
 ```
 Quantity breaks, BOGO, and free gifts
 Mix and match with piece picker
+Bundle builders
 Product-page upsells and cross-sells
 Checkout discount codes (coupons)
 Product-page theme widget
 Automatic Shopify discount sync
-Product picker — no manual IDs
 Store health monitor
 ```
 
 ### Pro — $2 / month
 
-**Short description:** Extra offer types and email support
+**Short description:** Email customer support
 
 **Features (max 40 characters each):**
 ```
 Everything in Free
-Bundle builders
 Email customer support
 ```
 

@@ -52,7 +52,7 @@ export const da: Messages = {
   "dashboard.promotionsPaid":
     "BOGO, gratis gaver, mix and match, bundle-byggere, ofte købt sammen og rabatkoder ved checkout.",
   "dashboard.promotionsFree":
-    "BOGO, gratis gaver, mix and match, ofte købt sammen og rabatkoder ved checkout er inkluderet. Shopperne vælger hvert mix-and-match-stykke på produktsiden. Bundle-byggere låses op med Pro.",
+    "BOGO, gratis gaver, mix and match, bundtbyggere, ofte købt sammen og rabatkoder ved checkout er inkluderet. Købere vælger hvert mix and match-stykke på produktsiden.",
   "dashboard.refreshStats": "Opdater indløsningsstatistik",
   "dashboard.planLine": "Nuværende plan: ",
   "dashboard.perMonth": " · ${price}/md.",
@@ -284,7 +284,7 @@ export const da: Messages = {
   "promotions.introPaid":
     "Øg ordreværdien ud over mængdetrin. Hver type synkroniseres automatisk til checkout — shopperne ser dealen på produktsiden, når du har gemt tema-indlejringen.",
   "promotions.introFree":
-    "BOGO, gratis gaver, mix and match og ofte købt sammen er inkluderet. Shopperne vælger hvert mix-and-match-stykke på produktsiden. Bundle-byggere låses op med Pro.",
+    "BOGO, gratis gaver, mix and match, bundtbyggere og ofte købt sammen er inkluderet. Købere vælger hvert mix and match-stykke på produktsiden.",
   "promotions.count": "{count} kampagne",
   "promotions.count_other": "{count} kampagner",
   "promotions.live": "{count} live",
@@ -446,12 +446,12 @@ export const da: Messages = {
   "billing.active": "Aktiv: {name}",
   "billing.plans": "Prisplaner",
   "billing.plansIntro":
-    "Gratis omfatter mængdetrin, BOGO, gratis gaver, mix & match, upsells på produktsiden og kuponer. Pro-planen låser byggere og e-mailhjælp op — godkend gebyret på $2/måned i Shopify. Du kan vende tilbage til Gratis når som helst uden at geninstallere.",
+    "Gratis inkluderer mængderabatter, BOGO, gaver, mix and match, bundtbyggere, mersalg på produktsiden og kuponer. Pro tilføjer e-mailhjælp — godkend de 2 $/md. i Shopify. Du kan vende tilbage til Gratis uden at geninstallere.",
   "billing.how": "Sådan fungerer fakturering",
   "billing.howFree":
-    "Gratis omfatter ubegrænsede mængdetrin-, BOGO- og gratis gavetilbud, mix & match, upsells på produktsiden, kuponer, temawidgetten og fototags samt automatiske Shopify-rabatter",
+    "Gratis inkluderer ubegrænsede mængderabat-, BOGO-, gave- og bundtbygger tilbud, mix and match, mersalg, kuponer, temawidget, fototags og automatiske Shopify-rabatter",
   "billing.howPro":
-    "Pro koster $2/måned og tilføjer bundle-byggere og e-mailkundesupport — godkend gebyret i Shopify (faktureres ikke automatisk)",
+    "Pro koster 2 $/md. og tilføjer e-mailkundesupport — godkend gebyret i Shopify (ingen automatisk opkrævning)",
   "billing.howReturn": "Vend tilbage til Gratis når som helst fra denne side",
   "billing.howRedemptions": "Rabatindløsninger tælles fra dine synkroniserede automatiske Shopify-rabatter",
   "billing.howUninstall": "Afinstallation stopper nye gebyrer med det samme",
@@ -464,17 +464,17 @@ export const da: Messages = {
   "billing.choose": "Vælg {plan}",
   "billing.downgrade": "Tilbage til Gratis",
   "billing.currentBadge": "Nuværende plan",
-  "billing.freeCap": "Mængdetrin, BOGO, gratis gaver, mix & match, upsells på produktsiden og kuponer",
-  "billing.proCap": "Bundle-byggere og e-mailsupport",
-  "billing.freeF0": "Ubegrænsede mængdetrin-, BOGO- og gratis gavetilbud",
+  "billing.freeCap": "Mængderabatter, BOGO, gaver, mix and match, bundtbyggere, mersalg på produktsiden og kuponer",
+  "billing.proCap": "E-mailsupport",
+  "billing.freeF0": "Ubegrænsede mængderabat-, BOGO-, gave- og bundtbyggertilbud",
   "billing.freeF1": "Mix & match med stykvælger på produktsiden",
   "billing.freeF2": "Rabatkoder ved checkout (kuponer)",
   "billing.freeF3": "Temawidget på produktsiden og fototags",
   "billing.freeF4": "Automatisk synkronisering af Shopify-rabatter",
   "billing.freeF5": "Overvågning af butiksstatus",
   "billing.proF0": "Alt i Gratis",
-  "billing.proF1": "Bundle-byggere",
-  "billing.proF2": "E-mailkundesupport",
+  "billing.proF1": "E-mailkundesupport",
+  "billing.proF2": "Hjælp til spørgsmål om opsætning af tilbud",
   "billing.proF3": "E-mailkundesupport",
   "support.title": "Support",
   "support.thanks":
@@ -493,7 +493,7 @@ export const da: Messages = {
     "Medtag ikke kundenavne, e-mails eller ordredetaljer. Vi bruger din Shopify-login-e-mail til opfølgning — en separat supportadresse er ikke nødvendig.",
   "support.sendBtn": "Send besked",
   "support.locked":
-    "E-mailkundesupport er inkluderet i Pro-planen for $2/måned sammen med bundle-byggere. Mængdetrin, BOGO, gratis gaver, mix & match, upsells på produktsiden og kuponer forbliver på Gratis.",
+    "E-mailkundesupport er inkluderet i Pro-planen til 2 $/md. Mængderabatter, BOGO, gaver, mix and match, bundtbyggere, mersalg og kuponer forbliver på Gratis.",
   "support.faq": "Ofte stillede spørgsmål",
   "support.faqDiscount": "Mangler rabatten ved checkout?",
   "support.faqDiscountBody":

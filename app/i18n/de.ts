@@ -53,7 +53,7 @@ export const de: Messages = {
   "dashboard.promotionsPaid":
     "BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, häufig zusammen gekauft und Rabattcodes an der Kasse.",
   "dashboard.promotionsFree":
-    "BOGO, Gratisgeschenke, Mix & Match, häufig zusammen gekauft und Rabattcodes an der Kasse sind enthalten. Käufer wählen jedes Mix-&-Match-Stück auf der Produktseite. Bundle-Builder werden mit Pro freigeschaltet.",
+    "BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, häufig zusammen gekauft und Checkout-Rabattcodes sind enthalten. Käufer wählen jedes Mix-and-Match-Stück auf der Produktseite.",
   "dashboard.refreshStats": "Einlösestatistik aktualisieren",
   "dashboard.planLine": "Aktueller Plan: ",
   "dashboard.perMonth": " · ${price}/Monat",
@@ -288,7 +288,7 @@ export const de: Messages = {
   "promotions.introPaid":
     "Steigern Sie den Bestellwert über Mengenstaffeln hinaus. Jeder Typ wird automatisch mit der Kasse synchronisiert — Käufer sehen den Deal auf der Produktseite, nachdem Sie die Theme-Einbettung gespeichert haben.",
   "promotions.introFree":
-    "BOGO, Gratisgeschenke, Mix & Match und häufig zusammen gekauft sind enthalten. Käufer wählen jedes Mix-&-Match-Stück auf der Produktseite. Bundle-Builder werden mit Pro freigeschaltet.",
+    "BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und häufig zusammen gekauft sind enthalten. Käufer wählen jedes Mix-and-Match-Stück auf der Produktseite.",
   "promotions.count": "{count} Aktion",
   "promotions.count_other": "{count} Aktionen",
   "promotions.live": "{count} live",
@@ -453,12 +453,12 @@ export const de: Messages = {
   "billing.active": "Aktiv: {name}",
   "billing.plans": "Preispläne",
   "billing.plansIntro":
-    "Kostenlos umfasst Mengenstaffeln, BOGO, Gratisgeschenke, Mix & Match, Upsells auf der Produktseite und Gutscheine. Der Pro-Plan schaltet Builder und E-Mail-Hilfe frei — genehmigen Sie die Gebühr von $2/Monat in Shopify. Sie können jederzeit zu Kostenlos zurückkehren, ohne neu zu installieren.",
+    "Kostenlos umfasst Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, Produktseiten-Upsells und Gutscheine. Pro ergänzt E-Mail-Hilfe — bestätigen Sie die 2 $/Monat in Shopify. Sie können jederzeit ohne Neuinstallation zu Kostenlos zurückkehren.",
   "billing.how": "So funktioniert die Abrechnung",
   "billing.howFree":
-    "Kostenlos umfasst unbegrenzte Mengenstaffel-, BOGO- und Gratisgeschenk-Angebote, Mix & Match, Upsells auf der Produktseite, Gutscheine, das Theme-Widget und Foto-Tags sowie automatische Shopify-Rabatte",
+    "Kostenlos umfasst unbegrenzte Mengenrabatt-, BOGO-, Gratisgeschenk- und Bundle-Builder-Angebote, Mix & Match, Produktseiten-Upsells, Gutscheine, das Theme-Widget, Foto-Tags und automatische Shopify-Rabatte",
   "billing.howPro":
-    "Pro kostet $2/Monat und ergänzt Bundle-Builder und E-Mail-Kundensupport — genehmigen Sie die Gebühr in Shopify (wird nicht automatisch abgebucht)",
+    "Pro kostet 2 $/Monat und ergänzt E-Mail-Kundensupport — bestätigen Sie die Gebühr in Shopify (keine automatische Abrechnung)",
   "billing.howReturn": "Kehren Sie jederzeit von dieser Seite zu Kostenlos zurück",
   "billing.howRedemptions":
     "Rabatteinlösungen werden aus Ihren synchronisierten automatischen Shopify-Rabatten gezählt",
@@ -473,17 +473,17 @@ export const de: Messages = {
   "billing.downgrade": "Zurück zu Kostenlos",
   "billing.currentBadge": "Aktueller Plan",
   "billing.freeCap":
-    "Mengenstaffeln, BOGO, Gratisgeschenke, Mix & Match, Upsells auf der Produktseite und Gutscheine",
-  "billing.proCap": "Bundle-Builder und E-Mail-Support",
-  "billing.freeF0": "Unbegrenzte Mengenstaffel-, BOGO- und Gratisgeschenk-Angebote",
+    "Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, Produktseiten-Upsells und Gutscheine",
+  "billing.proCap": "E-Mail-Support",
+  "billing.freeF0": "Unbegrenzte Mengenrabatt-, BOGO-, Gratisgeschenk- und Bundle-Builder-Angebote",
   "billing.freeF1": "Mix & Match mit Stückauswahl auf der Produktseite",
   "billing.freeF2": "Rabattcodes an der Kasse (Gutscheine)",
   "billing.freeF3": "Theme-Widget auf der Produktseite und Foto-Tags",
   "billing.freeF4": "Automatische Synchronisierung von Shopify-Rabatten",
   "billing.freeF5": "Shop-Statusüberwachung",
   "billing.proF0": "Alles aus Kostenlos",
-  "billing.proF1": "Bundle-Builder",
-  "billing.proF2": "E-Mail-Kundensupport",
+  "billing.proF1": "E-Mail-Kundensupport",
+  "billing.proF2": "Hilfe bei Fragen zur Angebotseinrichtung",
   "billing.proF3": "E-Mail-Kundensupport",
   "support.title": "Support",
   "support.thanks":
@@ -502,7 +502,7 @@ export const de: Messages = {
     "Geben Sie keine Kundennamen, E-Mails oder Bestelldetails an. Für Rückfragen nutzen wir Ihre Shopify-Anmelde-E-Mail — eine separate Support-Adresse ist nicht nötig.",
   "support.sendBtn": "Nachricht senden",
   "support.locked":
-    "E-Mail-Kundensupport ist im Pro-Plan für $2/Monat enthalten, zusammen mit Bundle-Buildern. Mengenstaffeln, BOGO, Gratisgeschenke, Mix & Match, Upsells auf der Produktseite und Gutscheine bleiben bei Kostenlos.",
+    "E-Mail-Kundensupport ist im Pro-Plan für 2 $/Monat enthalten. Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, Produktseiten-Upsells und Gutscheine bleiben kostenlos.",
   "support.faq": "Häufige Fragen",
   "support.faqDiscount": "Rabatt fehlt an der Kasse?",
   "support.faqDiscountBody":

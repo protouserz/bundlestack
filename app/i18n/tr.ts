@@ -63,7 +63,7 @@ export const tr: Messages = {
   "dashboard.promotionsPaid":
     "BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucular, sık birlikte alınanlar ve ödeme indirim kodları.",
   "dashboard.promotionsFree":
-    "BOGO, ücretsiz hediyeler, karıştır ve eşleştir, sık birlikte alınanlar ve ödeme indirim kodları dahildir. Alışveriş yapanlar her karıştır-ve-eşleştir parçasını ürün sayfasında seçer. Paket oluşturucular Pro planda açılır.",
+    "BOGO, ücretsiz hediyeler, mix and match, paket oluşturucular, sıkça birlikte alınanlar ve ödeme indirim kodları dahildir. Alıcılar ürün sayfasında her mix and match parçasını seçer.",
   "dashboard.refreshStats": "Kullanım istatistiklerini yenile",
   "dashboard.planLine": "Mevcut plan: ",
   "dashboard.perMonth": " · ${price}/ay",
@@ -317,7 +317,7 @@ export const tr: Messages = {
   "promotions.introPaid":
     "Sipariş değerini miktar kademelerinin ötesine taşıyın. Her tür ödemeye otomatik senkronize olur — tema gömülmesini kaydettikten sonra alışveriş yapanlar teklifi ürün sayfasında görür.",
   "promotions.introFree":
-    "BOGO, ücretsiz hediyeler, karıştır ve eşleştir ve sık birlikte alınanlar dahildir. Alışveriş yapanlar her karıştır-ve-eşleştir parçasını ürün sayfasında seçer. Paket oluşturucular Pro planda açılır.",
+    "BOGO, ücretsiz hediyeler, mix and match, paket oluşturucular ve sıkça birlikte alınanlar dahildir. Alıcılar ürün sayfasında her mix and match parçasını seçer.",
   "promotions.count": "{count} promosyon",
   "promotions.count_other": "{count} promosyon",
   "promotions.live": "{count} yayında",
@@ -492,12 +492,12 @@ export const tr: Messages = {
   "billing.active": "Aktif: {name}",
   "billing.plans": "Fiyat planları",
   "billing.plansIntro":
-    "Ücretsiz; miktar kademeleri, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, ürün sayfası ek satışları ve kuponları içerir. Pro plan oluşturucuları ve e-posta yardımını açar — Shopify'da $2/ay ücreti onaylayın. Yeniden yüklemeden istediğiniz zaman Ücretsiz'e dönebilirsiniz.",
+    "Ücretsiz plan miktar indirimleri, BOGO, hediyeler, mix and match, paket oluşturucular, ürün sayfası upsell ve kuponları içerir. Pro e-posta yardımı ekler — Shopify’da aylık 2 $ ücreti onaylayın. Yeniden yüklemeden Ücretsiz’e dönebilirsiniz.",
   "billing.how": "Faturalama nasıl çalışır",
   "billing.howFree":
-    "Ücretsiz; sınırsız miktar kademesi, BOGO ve ücretsiz hediye teklifleri, karıştır ve eşleştir, ürün sayfası ek satışları, kuponlar, tema widget'ı ve fotoğraf etiketleri ile otomatik Shopify indirimlerini içerir",
+    "Ücretsiz plan sınırsız miktar indirimi, BOGO, hediye ve paket oluşturucu teklifleri, mix and match, upsell, kuponlar, tema widget’ı, fotoğraf etiketleri ve otomatik Shopify indirimlerini içerir",
   "billing.howPro":
-    "Pro $2/aydır ve paket oluşturucular ile e-posta müşteri desteği ekler — ücreti Shopify'da onaylayın (otomatik faturalanmaz)",
+    "Pro aylık 2 $ tutar ve e-posta müşteri desteği ekler — ücreti Shopify’da onaylayın (otomatik faturalama yok)",
   "billing.howReturn": "Bu sayfadan istediğiniz zaman Ücretsiz'e dönün",
   "billing.howRedemptions":
     "İndirim kullanımları senkronize Shopify otomatik indirimlerinden sayılır",
@@ -512,17 +512,17 @@ export const tr: Messages = {
   "billing.downgrade": "Ücretsiz'e dön",
   "billing.currentBadge": "Mevcut plan",
   "billing.freeCap":
-    "Miktar kademeleri, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, ürün sayfası ek satışları ve kuponlar",
-  "billing.proCap": "Paket oluşturucular ve e-posta desteği",
-  "billing.freeF0": "Sınırsız miktar kademesi, BOGO ve ücretsiz hediye teklifleri",
+    "Miktar indirimleri, BOGO, hediyeler, mix and match, paket oluşturucular, ürün sayfası upsell ve kuponlar",
+  "billing.proCap": "E-posta desteği",
+  "billing.freeF0": "Sınırsız miktar indirimi, BOGO, hediye ve paket oluşturucu teklifleri",
   "billing.freeF1": "Ürün sayfası parça seçicili karıştır ve eşleştir",
   "billing.freeF2": "Ödeme indirim kodları (kuponlar)",
   "billing.freeF3": "Ürün sayfası tema widget'ı ve fotoğraf etiketleri",
   "billing.freeF4": "Otomatik Shopify indirim senkronizasyonu",
   "billing.freeF5": "Mağaza sağlığı izleyicisi",
   "billing.proF0": "Ücretsiz'deki her şey",
-  "billing.proF1": "Paket oluşturucular",
-  "billing.proF2": "E-posta müşteri desteği",
+  "billing.proF1": "E-posta müşteri desteği",
+  "billing.proF2": "Teklif kurulumu sorularında yardım",
   "billing.proF3": "E-posta müşteri desteği",
 
   "support.title": "Destek",
@@ -543,7 +543,7 @@ export const tr: Messages = {
     "Müşteri adları, e-postalar veya sipariş ayrıntıları eklemeyin. Takip için Shopify giriş e-postanızı kullanırız — ayrı bir destek adresi gerekmez.",
   "support.sendBtn": "Mesaj gönder",
   "support.locked":
-    "E-posta müşteri desteği $2/ay karşılığında Pro plana dahildir, paket oluşturucularla birlikte. Miktar kademeleri, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, ürün sayfası ek satışları ve kuponlar Ücretsiz'de kalır.",
+    "E-posta müşteri desteği aylık 2 $ Pro plana dahildir. Miktar indirimleri, BOGO, hediyeler, mix and match, paket oluşturucular, upsell ve kuponlar Ücretsiz planda kalır.",
   "support.faq": "Sık sorulanlar",
   "support.faqDiscount": "İndirim ödemede yok mu?",
   "support.faqDiscountBody":

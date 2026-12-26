@@ -53,7 +53,7 @@ export const ro: Messages = {
   "dashboard.promotionsPaid":
     "1+1, cadouri, mix and match, constructori de pachete, cumpărate împreună și coduri de reducere la finalizarea comenzii.",
   "dashboard.promotionsFree":
-    "1+1, cadouri, mix and match, cumpărate împreună și coduri de reducere la finalizarea comenzii sunt incluse. Cumpărătorii aleg fiecare piesă din mix and match pe pagina de produs. Constructorii de pachete se deblochează pe Pro.",
+    "BOGO, cadouri gratuite, mix and match, constructori de pachete, cumpărate frecvent împreună și coduri de reducere la checkout sunt incluse. Cumpărătorii aleg fiecare piesă mix and match pe pagina de produs.",
   "dashboard.refreshStats": "Actualizează utilizările",
   "dashboard.planLine": "Planul actual: ",
   "dashboard.perMonth": " · ${price}/lună",
@@ -286,7 +286,7 @@ export const ro: Messages = {
   "promotions.introPaid":
     "Crește valoarea comenzii dincolo de reducerile pe cantitate. Fiecare tip se sincronizează automat la finalizarea comenzii — cumpărătorii văd oferta pe pagina de produs după ce salvezi blocul din temă.",
   "promotions.introFree":
-    "1+1, cadouri, mix and match și cumpărate împreună sunt incluse. Cumpărătorii aleg fiecare piesă din mix and match pe pagina de produs. Constructorii de pachete se deblochează pe Pro.",
+    "BOGO, cadouri gratuite, mix and match, constructori de pachete și cumpărate frecvent împreună sunt incluse. Cumpărătorii aleg fiecare piesă mix and match pe pagina de produs.",
   "promotions.count": "{count} promoție",
   "promotions.count_other": "{count} promoții",
   "promotions.live": "{count} active",
@@ -451,12 +451,12 @@ export const ro: Messages = {
   "billing.active": "Activ: {name}",
   "billing.plans": "Planuri de preț",
   "billing.plansIntro":
-    "Gratuit include reduceri pe cantitate, 1+1, cadouri, mix and match, upsell-uri pe pagina de produs și cupoane. Planul Pro deblochează constructorii de pachete și ajutorul pe e-mail — aprobă taxa de 2 $/lună în Shopify. Poți reveni la Gratuit oricând fără reinstalare.",
+    "Gratuit include reduceri de cantitate, BOGO, cadouri, mix and match, constructori de pachete, upsell pe pagina de produs și cupoane. Pro adaugă ajutor pe e-mail — aprobă taxa de 2 $/lună în Shopify. Poți reveni la Gratuit fără reinstalare.",
   "billing.how": "Cum funcționează facturarea",
   "billing.howFree":
-    "Gratuit include oferte nelimitate de reducere pe cantitate, 1+1 și cadouri, mix and match, upsell-uri pe pagina de produs, cupoane, widgetul de temă și etichetele foto, plus reducerile automate Shopify",
+    "Gratuit include oferte nelimitate de reduceri de cantitate, BOGO, cadouri și constructori de pachete, mix and match, upsell, cupoane, widgetul temei, etichete foto și reduceri Shopify automate",
   "billing.howPro":
-    "Pro costă 2 $/lună și adaugă constructori de pachete și asistență pentru clienți pe e-mail — aprobă taxa în Shopify (nu se facturează automat)",
+    "Pro costă 2 $/lună și adaugă asistență clienți pe e-mail — aprobă taxa în Shopify (fără facturare automată)",
   "billing.howReturn": "Revino la Gratuit oricând din această pagină",
   "billing.howRedemptions": "Utilizările de reduceri sunt numărate din reducerile automate Shopify sincronizate",
   "billing.howUninstall": "Dezinstalarea oprește imediat noile taxe",
@@ -470,17 +470,17 @@ export const ro: Messages = {
   "billing.downgrade": "Revino la Gratuit",
   "billing.currentBadge": "Planul actual",
   "billing.freeCap":
-    "Reduceri pe cantitate, 1+1, cadouri, mix and match, upsell-uri pe pagina de produs și cupoane",
-  "billing.proCap": "Constructori de pachete și asistență pe e-mail",
-  "billing.freeF0": "Oferte nelimitate de reducere pe cantitate, 1+1 și cadouri",
+    "Reduceri de cantitate, BOGO, cadouri, mix and match, constructori de pachete, upsell pe pagina de produs și cupoane",
+  "billing.proCap": "Asistență pe e-mail",
+  "billing.freeF0": "Oferte nelimitate de reduceri de cantitate, BOGO, cadouri și constructori de pachete",
   "billing.freeF1": "Mix and match cu selector de piese pe pagina de produs",
   "billing.freeF2": "Coduri de reducere la finalizarea comenzii (cupoane)",
   "billing.freeF3": "Widget de temă pe pagina de produs și etichete foto",
   "billing.freeF4": "Sincronizare automată a reducerilor Shopify",
   "billing.freeF5": "Monitorizarea stării magazinului",
   "billing.proF0": "Tot ce e în Gratuit",
-  "billing.proF1": "Constructori de pachete",
-  "billing.proF2": "Asistență pentru clienți pe e-mail",
+  "billing.proF1": "Asistență clienți pe e-mail",
+  "billing.proF2": "Ajutor pentru întrebări despre configurarea ofertelor",
   "billing.proF3": "Asistență pentru clienți pe e-mail",
   "support.title": "Asistență",
   "support.thanks":
@@ -499,7 +499,7 @@ export const ro: Messages = {
     "Nu include nume, e-mailuri sau detalii de comandă ale clienților. Folosim e-mailul tău de autentificare Shopify pentru urmărire — nu e nevoie de o adresă de asistență separată.",
   "support.sendBtn": "Trimite mesajul",
   "support.locked":
-    "Asistența pentru clienți pe e-mail este inclusă în planul Pro la 2 $/lună, împreună cu constructorii de pachete. Reducerile pe cantitate, 1+1, cadourile, mix and match, upsell-urile pe pagina de produs și cupoanele rămân pe Gratuit.",
+    "Asistența clienți pe e-mail este inclusă în planul Pro la 2 $/lună. Reducerile de cantitate, BOGO, cadourile, mix and match, constructorii de pachete, upsell și cupoanele rămân pe Gratuit.",
   "support.faq": "Întrebări frecvente",
   "support.faqDiscount": "Reducerea nu apare la finalizarea comenzii?",
   "support.faqDiscountBody":

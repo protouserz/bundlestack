@@ -53,7 +53,7 @@ export const es: Messages = {
   "dashboard.promotionsPaid":
     "2x1, regalos, mix and match, armadores de packs, comprados juntos y códigos de descuento en el pago.",
   "dashboard.promotionsFree":
-    "2x1, regalos, mezcla y combina, comprados juntos y códigos de descuento en el pago están incluidos. Los compradores eligen cada pieza de mezcla y combina en la página de producto. Los armadores de packs se desbloquean en Pro.",
+    "2x1, regalos, mezcla y combina, armadores de packs, comprados juntos y códigos de descuento en el pago están incluidos. Los compradores eligen cada pieza de mezcla y combina en la página de producto.",
   "dashboard.refreshStats": "Actualizar canjes",
   "dashboard.planLine": "Plan actual: ",
   "dashboard.perMonth": " · ${price}/mes",
@@ -286,7 +286,7 @@ export const es: Messages = {
   "promotions.introPaid":
     "Aumenta el valor del pedido más allá de los descuentos por cantidad. Cada tipo se sincroniza solo con el pago: los compradores ven la oferta en la página de producto después de guardar el bloque del tema.",
   "promotions.introFree":
-    "2x1, regalos, mezcla y combina y comprados juntos están incluidos. Los compradores eligen cada pieza de mezcla y combina en la página de producto. Los armadores de packs se desbloquean en Pro.",
+    "2x1, regalos, mezcla y combina, armadores de packs y comprados juntos están incluidos. Los compradores eligen cada pieza de mezcla y combina en la página de producto.",
   "promotions.count": "{count} promoción",
   "promotions.count_other": "{count} promociones",
   "promotions.live": "{count} activas",
@@ -452,12 +452,12 @@ export const es: Messages = {
   "billing.active": "Activa: {name}",
   "billing.plans": "Planes de precios",
   "billing.plansIntro":
-    "Gratis incluye descuentos por cantidad, 2x1, regalos, mezcla y combina, extras en la página de producto y cupones. El plan Pro desbloquea armadores de packs y ayuda por email: aprueba el cargo de 2 $/mes en Shopify. Puedes volver a Gratis cuando quieras sin reinstalar.",
+    "Gratis incluye descuentos por cantidad, 2x1, regalos, mezcla y combina, armadores de packs, extras en la página de producto y cupones. El plan Pro añade ayuda por email: aprueba el cargo de 2 $/mes en Shopify. Puedes volver a Gratis cuando quieras sin reinstalar.",
   "billing.how": "Cómo funciona la facturación",
   "billing.howFree":
-    "Gratis incluye ofertas ilimitadas de descuento por cantidad, 2x1 y regalos, mezcla y combina, extras en la página de producto, cupones, el widget del tema y etiquetas en fotos, y descuentos automáticos de Shopify",
+    "Gratis incluye ofertas ilimitadas de descuento por cantidad, 2x1, regalos y armadores de packs, mezcla y combina, extras en la página de producto, cupones, el widget del tema y etiquetas en fotos, y descuentos automáticos de Shopify",
   "billing.howPro":
-    "Pro cuesta 2 $/mes y añade armadores de packs y atención al cliente por email: aprueba el cargo en Shopify (no se cobra automáticamente)",
+    "Pro cuesta 2 $/mes y añade atención al cliente por email: aprueba el cargo en Shopify (no se cobra automáticamente)",
   "billing.howReturn": "Vuelve a Gratis cuando quieras desde esta página",
   "billing.howRedemptions":
     "Los canjes de descuento se cuentan a partir de tus descuentos automáticos sincronizados de Shopify",
@@ -472,17 +472,17 @@ export const es: Messages = {
   "billing.downgrade": "Volver a Gratis",
   "billing.currentBadge": "Plan actual",
   "billing.freeCap":
-    "Descuentos por cantidad, 2x1, regalos, mezcla y combina, extras en la página de producto y cupones",
-  "billing.proCap": "Armadores de packs y atención por email",
-  "billing.freeF0": "Ofertas ilimitadas de descuento por cantidad, 2x1 y regalos",
+    "Descuentos por cantidad, 2x1, regalos, mezcla y combina, armadores de packs, extras en la página de producto y cupones",
+  "billing.proCap": "Atención por email",
+  "billing.freeF0": "Ofertas ilimitadas de descuento por cantidad, 2x1, regalos y armadores de packs",
   "billing.freeF1": "Mezcla y combina con selector de piezas en la página de producto",
   "billing.freeF2": "Códigos de descuento en el pago (cupones)",
   "billing.freeF3": "Widget de tema en la página de producto y etiquetas en fotos",
   "billing.freeF4": "Sincronización automática de descuentos de Shopify",
   "billing.freeF5": "Monitor de salud de la tienda",
   "billing.proF0": "Todo lo de Gratis",
-  "billing.proF1": "Armadores de packs",
-  "billing.proF2": "Atención al cliente por email",
+  "billing.proF1": "Atención al cliente por correo",
+  "billing.proF2": "Ayuda con preguntas de configuración de ofertas",
   "billing.proF3": "Atención al cliente por email",
   "support.title": "Soporte",
   "support.thanks":
@@ -502,7 +502,7 @@ export const es: Messages = {
     "No incluyas nombres, emails ni datos de pedidos de clientes. Usamos tu email de inicio de sesión de Shopify para el seguimiento; no hace falta otra dirección de soporte.",
   "support.sendBtn": "Enviar mensaje",
   "support.locked":
-    "La atención al cliente por email está incluida en el plan Pro por 2 $/mes, junto con los armadores de packs. Los descuentos por cantidad, 2x1, regalos, mezcla y combina, extras en la página de producto y cupones siguen en Gratis.",
+    "La atención al cliente por email está incluida en el plan Pro por 2 $/mes. Los descuentos por cantidad, 2x1, regalos, mezcla y combina, armadores de packs, extras en la página de producto y cupones siguen en Gratis.",
   "support.faq": "Preguntas frecuentes",
   "support.faqDiscount": "¿El descuento no aparece al pagar?",
   "support.faqDiscountBody":

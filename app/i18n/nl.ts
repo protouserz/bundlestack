@@ -53,7 +53,7 @@ export const nl: Messages = {
   "dashboard.promotionsPaid":
     "BOGO, gratis cadeaus, mix and match, bundelbouwers, vaak samen gekocht en kortingscodes bij het afrekenen.",
   "dashboard.promotionsFree":
-    "BOGO, gratis cadeaus, mix and match, vaak samen gekocht en kortingscodes bij het afrekenen zijn inbegrepen. Shoppers kiezen elk mix-and-matchstuk op de productpagina. Bundelbouwers ontgrendel je met Pro.",
+    "BOGO, gratis cadeaus, mix and match, bundelbouwers, vaak samen gekocht en kortingscodes bij het afrekenen zijn inbegrepen. Kopers kiezen elk mix-and-matchstuk op de productpagina.",
   "dashboard.refreshStats": "Inwisselstatistieken vernieuwen",
   "dashboard.planLine": "Huidig plan: ",
   "dashboard.perMonth": " · ${price}/mnd",
@@ -288,7 +288,7 @@ export const nl: Messages = {
   "promotions.introPaid":
     "Verhoog de orderwaarde verder dan staffelkortingen. Elk type synchroniseert automatisch met het afrekenen — shoppers zien de deal op de productpagina nadat je de thema-inbedding hebt opgeslagen.",
   "promotions.introFree":
-    "BOGO, gratis cadeaus, mix and match en vaak samen gekocht zijn inbegrepen. Shoppers kiezen elk mix-and-matchstuk op de productpagina. Bundelbouwers ontgrendel je met Pro.",
+    "BOGO, gratis cadeaus, mix and match, bundelbouwers en vaak samen gekocht zijn inbegrepen. Kopers kiezen elk mix-and-matchstuk op de productpagina.",
   "promotions.count": "{count} promotie",
   "promotions.count_other": "{count} promoties",
   "promotions.live": "{count} live",
@@ -455,12 +455,12 @@ export const nl: Messages = {
   "billing.active": "Actief: {name}",
   "billing.plans": "Prijsplannen",
   "billing.plansIntro":
-    "Gratis omvat staffelkortingen, BOGO, gratis cadeaus, mix & match, upsells op de productpagina en coupons. Het Pro-plan ontgrendelt bouwers en e-mailhulp — keur de kosten van $2/maand goed in Shopify. Je kunt altijd terug naar Gratis zonder opnieuw te installeren.",
+    "Gratis omvat staffelkortingen, BOGO, gratis cadeaus, mix and match, bundelbouwers, upsells op de productpagina en coupons. Pro voegt e-mailhulp toe — keur de $ 2 per maand goed in Shopify. Je kunt zonder opnieuw te installeren terug naar Gratis.",
   "billing.how": "Hoe facturering werkt",
   "billing.howFree":
-    "Gratis omvat onbeperkte staffel-, BOGO- en gratis cadeauaanbiedingen, mix & match, upsells op de productpagina, coupons, de themawidget en fototags, en automatische Shopify-kortingen",
+    "Gratis omvat onbeperkte staffelkorting-, BOGO-, cadeau- en bundelbouwaanbiedingen, mix and match, upsells, coupons, de themawidget, fototags en automatische Shopify-kortingen",
   "billing.howPro":
-    "Pro kost $2/maand en voegt bundelbouwers en e-mailklantenservice toe — keur de kosten goed in Shopify (niet automatisch gefactureerd)",
+    "Pro kost $ 2 per maand en voegt e-mailklantenservice toe — keur de kosten goed in Shopify (geen automatische facturering)",
   "billing.howReturn": "Ga op elk moment vanaf deze pagina terug naar Gratis",
   "billing.howRedemptions":
     "Kortingsinwisselingen worden geteld vanuit je gesynchroniseerde automatische Shopify-kortingen",
@@ -475,17 +475,17 @@ export const nl: Messages = {
   "billing.downgrade": "Terug naar Gratis",
   "billing.currentBadge": "Huidig plan",
   "billing.freeCap":
-    "Staffelkortingen, BOGO, gratis cadeaus, mix & match, upsells op de productpagina en coupons",
-  "billing.proCap": "Bundelbouwers en e-mailondersteuning",
-  "billing.freeF0": "Onbeperkte staffel-, BOGO- en gratis cadeauaanbiedingen",
+    "Staffelkortingen, BOGO, gratis cadeaus, mix and match, bundelbouwers, upsells op de productpagina en coupons",
+  "billing.proCap": "E-mailondersteuning",
+  "billing.freeF0": "Onbeperkte staffelkorting-, BOGO-, cadeau- en bundelbouwaanbiedingen",
   "billing.freeF1": "Mix & match met een stukkiezer op de productpagina",
   "billing.freeF2": "Kortingscodes bij het afrekenen (coupons)",
   "billing.freeF3": "Themawidget op de productpagina en fototags",
   "billing.freeF4": "Automatische synchronisatie van Shopify-kortingen",
   "billing.freeF5": "Monitor voor winkelstatus",
   "billing.proF0": "Alles van Gratis",
-  "billing.proF1": "Bundelbouwers",
-  "billing.proF2": "E-mailklantenservice",
+  "billing.proF1": "Klantenservice per e-mail",
+  "billing.proF2": "Hulp bij vragen over het instellen van aanbiedingen",
   "billing.proF3": "E-mailklantenservice",
   "support.title": "Ondersteuning",
   "support.thanks":
@@ -505,7 +505,7 @@ export const nl: Messages = {
     "Vermeld geen klantnamen, e-mailadressen of bestelgegevens. We gebruiken je Shopify-inlog-e-mail voor opvolging — een apart ondersteuningsadres is niet nodig.",
   "support.sendBtn": "Bericht versturen",
   "support.locked":
-    "E-mailklantenservice is inbegrepen bij het Pro-plan voor $2/maand, samen met bundelbouwers. Staffelkortingen, BOGO, gratis cadeaus, mix & match, upsells op de productpagina en coupons blijven bij Gratis.",
+    "E-mailklantenservice zit in het Pro-plan voor $ 2 per maand. Staffelkortingen, BOGO, gratis cadeaus, mix and match, bundelbouwers, upsells en coupons blijven gratis.",
   "support.faq": "Veelgestelde vragen",
   "support.faqDiscount": "Korting ontbreekt bij het afrekenen?",
   "support.faqDiscountBody":

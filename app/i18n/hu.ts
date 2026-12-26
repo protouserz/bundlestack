@@ -63,7 +63,7 @@ export const hu: Messages = {
   "dashboard.promotionsPaid":
     "BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítők, gyakran együtt vásárolt termékek és pénztári kedvezménykódok.",
   "dashboard.promotionsFree":
-    "A BOGO, az ingyenes ajándékok, a kombináld és párosítsd, a gyakran együtt vásárolt termékek és a pénztári kedvezménykódok benne vannak. A vásárlók a termékoldalon választják ki a kombináld és párosítsd darabokat. A csomagkészítők Pro csomagon nyílnak meg.",
+    "A BOGO, az ajándékok, a mix and match, a csomagkészítők, a gyakran együtt vásárolt termékek és a pénztári kedvezménykódok benne vannak. A vásárlók a termékoldalon választják ki a mix and match darabjait.",
   "dashboard.refreshStats": "Beváltási statisztikák frissítése",
   "dashboard.planLine": "Jelenlegi csomag: ",
   "dashboard.perMonth": " · ${price}/hó",
@@ -320,7 +320,7 @@ export const hu: Messages = {
   "promotions.introPaid":
     "Növelje a rendelési értéket a mennyiségi lépcsőkön túl. Minden típus automatikusan szinkronizálódik a pénztárral — a vásárlók a téma beágyazásának mentése után látják az ajánlatot a termékoldalon.",
   "promotions.introFree":
-    "A BOGO, az ingyenes ajándékok, a kombináld és párosítsd és a gyakran együtt vásárolt termékek benne vannak. A vásárlók a termékoldalon választják ki a kombináld és párosítsd darabokat. A csomagkészítők Pro csomagon nyílnak meg.",
+    "A BOGO, az ajándékok, a mix and match, a csomagkészítők és a gyakran együtt vásárolt termékek benne vannak. A vásárlók a termékoldalon választják ki a mix and match darabjait.",
   "promotions.count": "{count} promóció",
   "promotions.count_other": "{count} promóció",
   "promotions.live": "{count} élő",
@@ -497,12 +497,12 @@ export const hu: Messages = {
   "billing.active": "Aktív: {name}",
   "billing.plans": "Árazási csomagok",
   "billing.plansIntro":
-    "Az Ingyenes tartalmazza a mennyiségi lépcsőket, a BOGO-t, az ingyenes ajándékokat, a kombináld és párosítsd ajánlatot, a termékoldali upsell-eket és a kuponokat. A Pro csomag megnyitja a készítőket és az e-mailes segítséget — hagyja jóvá a $2/hó díjat a Shopifyban. Bármikor visszatérhet az Ingyenesre újratelepítés nélkül.",
+    "Az Ingyenes tartalmazza a mennyiségi kedvezményeket, a BOGO-t, az ajándékokat, a mix and match-et, a csomagkészítőket, a termékoldali upsell-t és a kuponokat. A Pro e-mailes segítséget ad — hagyd jóvá a 2 $/hó díjat a Shopifyban. Újratelepítés nélkül visszatérhetsz az Ingyenesre.",
   "billing.how": "Hogyan működik a számlázás",
   "billing.howFree":
-    "Az Ingyenes korlátlan mennyiségi lépcsős, BOGO és ingyenes ajándékajánlatokat, kombináld és párosítsd ajánlatot, termékoldali upsell-eket, kuponokat, témwidgetet és fotócímkéket, valamint automatikus Shopify kedvezményeket tartalmaz",
+    "Az Ingyenes korlátlan mennyiségi, BOGO, ajándék és csomagkészítő ajánlatokat, mix and match-et, upsell-t, kuponokat, témwidgetet, fotócímkéket és automatikus Shopify-kedvezményeket tartalmaz",
   "billing.howPro":
-    "A Pro $2/hó, és csomagkészítőket, valamint e-mailes ügyféltámogatást ad — hagyja jóvá a díjat a Shopifyban (nem automatikusan számlázódik)",
+    "A Pro 2 $/hó, és e-mailes ügyfélszolgálatot ad — hagyd jóvá a díjat a Shopifyban (nincs automatikus terhelés)",
   "billing.howReturn": "Erről az oldalról bármikor visszatérhet az Ingyenesre",
   "billing.howRedemptions":
     "A kedvezménybeváltások a szinkronizált Shopify automatikus kedvezményekből számítódnak",
@@ -517,17 +517,17 @@ export const hu: Messages = {
   "billing.downgrade": "Visszatérés az Ingyenesre",
   "billing.currentBadge": "Jelenlegi csomag",
   "billing.freeCap":
-    "Mennyiségi lépcsők, BOGO, ingyenes ajándékok, kombináld és párosítsd, termékoldali upsell-ek és kuponok",
-  "billing.proCap": "Csomagkészítők és e-mailes támogatás",
-  "billing.freeF0": "Korlátlan mennyiségi lépcsős, BOGO és ingyenes ajándékajánlatok",
+    "Mennyiségi kedvezmények, BOGO, ajándékok, mix and match, csomagkészítők, termékoldali upsell és kuponok",
+  "billing.proCap": "E-mailes támogatás",
+  "billing.freeF0": "Korlátlan mennyiségi, BOGO, ajándék és csomagkészítő ajánlatok",
   "billing.freeF1": "Kombináld és párosítsd termékoldali darabválasztóval",
   "billing.freeF2": "Pénztári kedvezménykódok (kuponok)",
   "billing.freeF3": "Termékoldali témwidget és fotócímkék",
   "billing.freeF4": "Automatikus Shopify kedvezményszinkron",
   "billing.freeF5": "Áruházállapot-figyelő",
   "billing.proF0": "Minden, ami az Ingyenesben van",
-  "billing.proF1": "Csomagkészítők",
-  "billing.proF2": "E-mailes ügyféltámogatás",
+  "billing.proF1": "E-mailes ügyfélszolgálat",
+  "billing.proF2": "Segítség az ajánlatok beállításával kapcsolatos kérdésekben",
   "billing.proF3": "E-mailes ügyféltámogatás",
 
   "support.title": "Támogatás",
@@ -548,7 +548,7 @@ export const hu: Messages = {
     "Ne adjon meg vásárlói neveket, e-maileket vagy rendelési adatokat. A nyomon követéshez a Shopify bejelentkezési e-mailjét használjuk — nincs szükség külön támogatási címre.",
   "support.sendBtn": "Üzenet küldése",
   "support.locked":
-    "Az e-mailes ügyféltámogatás a Pro csomag része $2/hó díjért, a csomagkészítőkkel együtt. A mennyiségi lépcsők, a BOGO, az ingyenes ajándékok, a kombináld és párosítsd, a termékoldali upsell-ek és a kuponok az Ingyenesen maradnak.",
+    "Az e-mailes ügyfélszolgálat a 2 $/hó Pro csomag része. A mennyiségi kedvezmények, BOGO, ajándékok, mix and match, csomagkészítők, upsell és kuponok az Ingyenes csomagban maradnak.",
   "support.faq": "Gyakori kérdések",
   "support.faqDiscount": "Nincs kedvezmény a pénztárnál?",
   "support.faqDiscountBody":

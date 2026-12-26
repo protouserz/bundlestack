@@ -53,7 +53,7 @@ export const ptPT: Messages = {
   "dashboard.promotionsPaid":
     "Compre 1, leve 1, ofertas, mix and match, construtores de packs, comprados em conjunto e códigos de desconto no pagamento.",
   "dashboard.promotionsFree":
-    "Compre 1, leve 1, ofertas, mix and match, comprados em conjunto e códigos de desconto no pagamento estão incluídos. Os compradores escolhem cada peça do mix and match na página de produto. Os construtores de packs desbloqueiam-se no Pro.",
+    "BOGO, ofertas, mix and match, construtores de packs, frequentemente comprados juntos e códigos de desconto no checkout estão incluídos. Os compradores escolhem cada peça do mix and match na página do produto.",
   "dashboard.refreshStats": "Atualizar utilizações",
   "dashboard.planLine": "Plano atual: ",
   "dashboard.perMonth": " · ${price}/mês",
@@ -286,7 +286,7 @@ export const ptPT: Messages = {
   "promotions.introPaid":
     "Aumente o valor da encomenda para além dos descontos por quantidade. Cada tipo sincroniza automaticamente com o pagamento — os compradores veem a oferta na página de produto depois de guardar o bloco do tema.",
   "promotions.introFree":
-    "Compre 1, leve 1, ofertas, mix and match e comprados em conjunto estão incluídos. Os compradores escolhem cada peça do mix and match na página de produto. Os construtores de packs desbloqueiam-se no Pro.",
+    "BOGO, ofertas, mix and match, construtores de packs e frequentemente comprados juntos estão incluídos. Os compradores escolhem cada peça do mix and match na página do produto.",
   "promotions.count": "{count} promoção",
   "promotions.count_other": "{count} promoções",
   "promotions.live": "{count} ativas",
@@ -452,12 +452,12 @@ export const ptPT: Messages = {
   "billing.active": "Ativa: {name}",
   "billing.plans": "Planos de preços",
   "billing.plansIntro":
-    "Grátis inclui descontos por quantidade, compre 1, leve 1, ofertas, mix and match, upsells na página de produto e cupões. O plano Pro desbloqueia construtores de packs e ajuda por e-mail — aprove a cobrança de 2 $/mês na Shopify. Pode voltar a Grátis quando quiser sem reinstalar.",
+    "O plano Grátis inclui descontos de quantidade, BOGO, ofertas, mix and match, construtores de packs, upsells na página do produto e cupões. O Pro acrescenta ajuda por e-mail — aprove o débito de 2 $/mês na Shopify. Pode voltar ao Grátis sem reinstalar.",
   "billing.how": "Como funciona a faturação",
   "billing.howFree":
-    "Grátis inclui ofertas ilimitadas de desconto por quantidade, compre 1, leve 1 e ofertas, mix and match, upsells na página de produto, cupões, o widget do tema e etiquetas nas fotografias, e descontos automáticos da Shopify",
+    "O Grátis inclui ofertas ilimitadas de desconto de quantidade, BOGO, ofertas e construtores de packs, mix and match, upsells, cupões, o widget do tema, etiquetas em fotos e descontos automáticos da Shopify",
   "billing.howPro":
-    "O Pro custa 2 $/mês e acrescenta construtores de packs e apoio ao cliente por e-mail — aprove a cobrança na Shopify (não é cobrado automaticamente)",
+    "O Pro custa 2 $/mês e acrescenta apoio ao cliente por e-mail — aprove o débito na Shopify (sem débito automático)",
   "billing.howReturn": "Volte a Grátis quando quiser a partir desta página",
   "billing.howRedemptions":
     "As utilizações de desconto são contadas a partir dos descontos automáticos sincronizados da Shopify",
@@ -472,17 +472,17 @@ export const ptPT: Messages = {
   "billing.downgrade": "Voltar a Grátis",
   "billing.currentBadge": "Plano atual",
   "billing.freeCap":
-    "Descontos por quantidade, compre 1, leve 1, ofertas, mix and match, upsells na página de produto e cupões",
-  "billing.proCap": "Construtores de packs e apoio por e-mail",
-  "billing.freeF0": "Ofertas ilimitadas de desconto por quantidade, compre 1, leve 1 e ofertas",
+    "Descontos de quantidade, BOGO, ofertas, mix and match, construtores de packs, upsells na página do produto e cupões",
+  "billing.proCap": "Apoio por e-mail",
+  "billing.freeF0": "Ofertas ilimitadas de desconto de quantidade, BOGO, ofertas e construtores de packs",
   "billing.freeF1": "Mix and match com seletor de peças na página de produto",
   "billing.freeF2": "Códigos de desconto no pagamento (cupões)",
   "billing.freeF3": "Widget do tema na página de produto e etiquetas nas fotografias",
   "billing.freeF4": "Sincronização automática de descontos da Shopify",
   "billing.freeF5": "Monitor do estado da loja",
   "billing.proF0": "Tudo o que está no Grátis",
-  "billing.proF1": "Construtores de packs",
-  "billing.proF2": "Apoio ao cliente por e-mail",
+  "billing.proF1": "Apoio ao cliente por e-mail",
+  "billing.proF2": "Ajuda com questões de configuração de ofertas",
   "billing.proF3": "Apoio ao cliente por e-mail",
   "support.title": "Suporte",
   "support.thanks":
@@ -501,7 +501,7 @@ export const ptPT: Messages = {
     "Não inclua nomes, e-mails nem detalhes de encomendas de clientes. Usamos o seu e-mail de início de sessão da Shopify para o acompanhamento — não é necessário um endereço de suporte separado.",
   "support.sendBtn": "Enviar mensagem",
   "support.locked":
-    "O apoio ao cliente por e-mail está incluído no plano Pro por 2 $/mês, juntamente com os construtores de packs. Descontos por quantidade, compre 1, leve 1, ofertas, mix and match, upsells na página de produto e cupões continuam no Grátis.",
+    "O apoio ao cliente por e-mail está incluído no plano Pro por 2 $/mês. Descontos de quantidade, BOGO, ofertas, mix and match, construtores de packs, upsells e cupões continuam no Grátis.",
   "support.faq": "Perguntas frequentes",
   "support.faqDiscount": "O desconto não aparece no pagamento?",
   "support.faqDiscountBody":

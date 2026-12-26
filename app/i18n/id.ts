@@ -62,7 +62,7 @@ export const id: Messages = {
   "dashboard.promotionsPaid":
     "BOGO, hadiah gratis, campur dan cocokkan, pembuat bundel, sering dibeli bersama, dan kode diskon checkout.",
   "dashboard.promotionsFree":
-    "BOGO, hadiah gratis, campur dan cocokkan, sering dibeli bersama, dan kode diskon checkout sudah termasuk. Pembeli memilih setiap potongan campur-dan-cocokkan di halaman produk. Pembuat bundel terbuka di Pro.",
+    "BOGO, hadiah gratis, mix and match, pembuat bundel, sering dibeli bersama, dan kode diskon checkout sudah termasuk. Pembeli memilih setiap bagian mix and match di halaman produk.",
   "dashboard.refreshStats": "Segarkan statistik penukaran",
   "dashboard.planLine": "Paket saat ini: ",
   "dashboard.perMonth": " · ${price}/bln",
@@ -316,7 +316,7 @@ export const id: Messages = {
   "promotions.introPaid":
     "Tingkatkan nilai pesanan di luar jeda kuantitas. Setiap jenis disinkronkan ke checkout secara otomatis — pembeli melihat deal di halaman produk setelah Anda menyimpan embed tema.",
   "promotions.introFree":
-    "BOGO, hadiah gratis, campur dan cocokkan, dan sering dibeli bersama sudah termasuk. Pembeli memilih setiap potongan campur-dan-cocokkan di halaman produk. Pembuat bundel terbuka di Pro.",
+    "BOGO, hadiah gratis, mix and match, pembuat bundel, dan sering dibeli bersama sudah termasuk. Pembeli memilih setiap bagian mix and match di halaman produk.",
   "promotions.count": "{count} promosi",
   "promotions.count_other": "{count} promosi",
   "promotions.live": "{count} aktif",
@@ -492,12 +492,12 @@ export const id: Messages = {
   "billing.active": "Aktif: {name}",
   "billing.plans": "Paket harga",
   "billing.plansIntro":
-    "Gratis mencakup jeda kuantitas, BOGO, hadiah gratis, campur & cocokkan, upsell halaman produk, dan kupon. Paket Pro membuka pembuat bundel dan bantuan email — setujui biaya $2/bulan di Shopify. Anda dapat kembali ke Gratis kapan saja tanpa memasang ulang.",
+    "Gratis mencakup diskon kuantitas, BOGO, hadiah, mix and match, pembuat bundel, upsell halaman produk, dan kupon. Pro menambahkan bantuan email — setujui biaya $2/bulan di Shopify. Anda dapat kembali ke Gratis tanpa memasang ulang.",
   "billing.how": "Cara kerja tagihan",
   "billing.howFree":
-    "Gratis mencakup penawaran jeda kuantitas, BOGO, dan hadiah gratis tanpa batas, campur & cocokkan, upsell halaman produk, kupon, widget tema dan tag foto, serta diskon otomatis Shopify",
+    "Gratis mencakup penawaran diskon kuantitas, BOGO, hadiah, dan pembuat bundel tanpa batas, mix and match, upsell, kupon, widget tema, tag foto, dan diskon Shopify otomatis",
   "billing.howPro":
-    "Pro seharga $2/bulan dan menambahkan pembuat bundel serta dukungan pelanggan email — setujui biaya di Shopify (tidak ditagih otomatis)",
+    "Pro berharga $2/bulan dan menambahkan dukungan pelanggan email — setujui biaya di Shopify (tanpa tagihan otomatis)",
   "billing.howReturn": "Kembali ke Gratis kapan saja dari halaman ini",
   "billing.howRedemptions":
     "Penukaran diskon dihitung dari diskon otomatis Shopify yang tersinkron",
@@ -512,17 +512,17 @@ export const id: Messages = {
   "billing.downgrade": "Kembali ke Gratis",
   "billing.currentBadge": "Paket saat ini",
   "billing.freeCap":
-    "Jeda kuantitas, BOGO, hadiah gratis, campur & cocokkan, upsell halaman produk, dan kupon",
-  "billing.proCap": "Pembuat bundel dan dukungan email",
-  "billing.freeF0": "Penawaran jeda kuantitas, BOGO, dan hadiah gratis tanpa batas",
+    "Diskon kuantitas, BOGO, hadiah, mix and match, pembuat bundel, upsell halaman produk, dan kupon",
+  "billing.proCap": "Dukungan email",
+  "billing.freeF0": "Penawaran diskon kuantitas, BOGO, hadiah, dan pembuat bundel tanpa batas",
   "billing.freeF1": "Campur & cocokkan dengan pemilih potongan di halaman produk",
   "billing.freeF2": "Kode diskon checkout (kupon)",
   "billing.freeF3": "Widget tema halaman produk dan tag foto",
   "billing.freeF4": "Sinkronisasi diskon Shopify otomatis",
   "billing.freeF5": "Pemantau kesehatan toko",
   "billing.proF0": "Semua yang ada di Gratis",
-  "billing.proF1": "Pembuat bundel",
-  "billing.proF2": "Dukungan pelanggan email",
+  "billing.proF1": "Dukungan pelanggan email",
+  "billing.proF2": "Bantuan untuk pertanyaan penyiapan penawaran",
   "billing.proF3": "Dukungan pelanggan email",
 
   "support.title": "Dukungan",
@@ -543,7 +543,7 @@ export const id: Messages = {
     "Jangan sertakan nama pelanggan, email, atau detail pesanan. Kami memakai email login Shopify Anda untuk tindak lanjut — tidak perlu alamat dukungan terpisah.",
   "support.sendBtn": "Kirim pesan",
   "support.locked":
-    "Dukungan pelanggan email termasuk dalam paket Pro seharga $2/bulan, bersama pembuat bundel. Jeda kuantitas, BOGO, hadiah gratis, campur & cocokkan, upsell halaman produk, dan kupon tetap di Gratis.",
+    "Dukungan pelanggan email termasuk dalam paket Pro seharga $2/bulan. Diskon kuantitas, BOGO, hadiah, mix and match, pembuat bundel, upsell, dan kupon tetap di Gratis.",
   "support.faq": "Pertanyaan umum",
   "support.faqDiscount": "Diskon tidak muncul saat checkout?",
   "support.faqDiscountBody":

@@ -52,7 +52,7 @@ export const sv: Messages = {
   "dashboard.promotionsPaid":
     "BOGO, gratisgåvor, mix and match, paketbyggare, köps ofta tillsammans och rabattkoder i kassan.",
   "dashboard.promotionsFree":
-    "BOGO, gratisgåvor, mix and match, köps ofta tillsammans och rabattkoder i kassan ingår. Shoppare väljer varje mix-and-match-del på produktsidan. Paketbyggare låses upp med Pro.",
+    "BOGO, gratisgåvor, mix and match, paketbyggare, köps ofta tillsammans och rabattkoder i kassan ingår. Köpare väljer varje mix and match-del på produktsidan.",
   "dashboard.refreshStats": "Uppdatera inlösningsstatistik",
   "dashboard.planLine": "Nuvarande plan: ",
   "dashboard.perMonth": " · ${price}/mån",
@@ -286,7 +286,7 @@ export const sv: Messages = {
   "promotions.introPaid":
     "Öka ordervärdet bortom mängdsteg. Varje typ synkas automatiskt till kassan — shoppare ser dealen på produktsidan efter att du sparat temainbäddningen.",
   "promotions.introFree":
-    "BOGO, gratisgåvor, mix and match och köps ofta tillsammans ingår. Shoppare väljer varje mix-and-match-del på produktsidan. Paketbyggare låses upp med Pro.",
+    "BOGO, gratisgåvor, mix and match, paketbyggare och köps ofta tillsammans ingår. Köpare väljer varje mix and match-del på produktsidan.",
   "promotions.count": "{count} kampanj",
   "promotions.count_other": "{count} kampanjer",
   "promotions.live": "{count} live",
@@ -447,12 +447,12 @@ export const sv: Messages = {
   "billing.active": "Aktiv: {name}",
   "billing.plans": "Prisplaner",
   "billing.plansIntro":
-    "Gratis inkluderar mängdsteg, BOGO, gratisgåvor, mix & match, upsells på produktsidan och kuponger. Pro-planen låser upp byggare och e-posthjälp — godkänn avgiften på $2/månad i Shopify. Du kan återgå till Gratis när som helst utan att installera om.",
+    "Gratis inkluderar mängdrabatter, BOGO, gåvor, mix and match, paketbyggare, merförsäljning på produktsidan och kuponger. Pro lägger till e-posthjälp — godkänn 2 $/mån i Shopify. Du kan återgå till Gratis utan ominstallation.",
   "billing.how": "Så fungerar fakturering",
   "billing.howFree":
-    "Gratis inkluderar obegränsade mängdstegs-, BOGO- och gratisgåvoerbjudanden, mix & match, upsells på produktsidan, kuponger, temawidgeten och fototaggar samt automatiska Shopify-rabatter",
+    "Gratis inkluderar obegränsade mängdrabatt-, BOGO-, gåvo- och paketbyggarerbjudanden, mix and match, merförsäljning, kuponger, temawidget, fototaggar och automatiska Shopify-rabatter",
   "billing.howPro":
-    "Pro kostar $2/månad och lägger till paketbyggare och e-postkundsupport — godkänn avgiften i Shopify (faktureras inte automatiskt)",
+    "Pro kostar 2 $/mån och lägger till e-postkundsupport — godkänn avgiften i Shopify (ingen automatisk debitering)",
   "billing.howReturn": "Återgå till Gratis när som helst från den här sidan",
   "billing.howRedemptions": "Rabattinlösen räknas från dina synkade automatiska Shopify-rabatter",
   "billing.howUninstall": "Avinstallation stoppar nya avgifter omedelbart",
@@ -465,17 +465,17 @@ export const sv: Messages = {
   "billing.choose": "Välj {plan}",
   "billing.downgrade": "Återgå till Gratis",
   "billing.currentBadge": "Nuvarande plan",
-  "billing.freeCap": "Mängdsteg, BOGO, gratisgåvor, mix & match, upsells på produktsidan och kuponger",
-  "billing.proCap": "Paketbyggare och e-postsupport",
-  "billing.freeF0": "Obegränsade mängdstegs-, BOGO- och gratisgåvoerbjudanden",
+  "billing.freeCap": "Mängdrabatter, BOGO, gåvor, mix and match, paketbyggare, merförsäljning på produktsidan och kuponger",
+  "billing.proCap": "E-postsupport",
+  "billing.freeF0": "Obegränsade mängdrabatt-, BOGO-, gåvo- och paketbyggarerbjudanden",
   "billing.freeF1": "Mix & match med delväljare på produktsidan",
   "billing.freeF2": "Rabattkoder i kassan (kuponger)",
   "billing.freeF3": "Temawidget på produktsidan och fototaggar",
   "billing.freeF4": "Automatisk synk av Shopify-rabatter",
   "billing.freeF5": "Övervakning av butiksstatus",
   "billing.proF0": "Allt i Gratis",
-  "billing.proF1": "Paketbyggare",
-  "billing.proF2": "E-postkundsupport",
+  "billing.proF1": "E-postkundsupport",
+  "billing.proF2": "Hjälp med frågor om att ställa in erbjudanden",
   "billing.proF3": "E-postkundsupport",
   "support.title": "Support",
   "support.thanks":
@@ -495,7 +495,7 @@ export const sv: Messages = {
     "Inkludera inte kundnamn, e-postadresser eller orderdetaljer. Vi använder din Shopify-inloggningsmejl för uppföljning — ingen separat supportadress behövs.",
   "support.sendBtn": "Skicka meddelande",
   "support.locked":
-    "E-postkundsupport ingår i Pro-planen för $2/månad, tillsammans med paketbyggare. Mängdsteg, BOGO, gratisgåvor, mix & match, upsells på produktsidan och kuponger stannar på Gratis.",
+    "E-postkundsupport ingår i Pro-planen för 2 $/mån. Mängdrabatter, BOGO, gåvor, mix and match, paketbyggare, merförsäljning och kuponger stannar på Gratis.",
   "support.faq": "Vanliga frågor",
   "support.faqDiscount": "Saknas rabatten i kassan?",
   "support.faqDiscountBody":

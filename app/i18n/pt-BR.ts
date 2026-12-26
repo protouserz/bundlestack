@@ -53,7 +53,7 @@ export const ptBR: Messages = {
   "dashboard.promotionsPaid":
     "Leve 2 pague 1, brindes, mix and match, montadores de kits, comprados juntos e códigos de desconto no checkout.",
   "dashboard.promotionsFree":
-    "Leve 2 pague 1, brindes, mix and match, comprados juntos e códigos de desconto no checkout estão incluídos. Os compradores escolhem cada peça do mix and match na página do produto. Os montadores de kits são liberados no Pro.",
+    "BOGO, brindes, mix and match, montadores de kit, frequentemente comprados juntos e códigos de desconto no checkout estão incluídos. Os compradores escolhem cada peça do mix and match na página do produto.",
   "dashboard.refreshStats": "Atualizar usos",
   "dashboard.planLine": "Plano atual: ",
   "dashboard.perMonth": " · ${price}/mês",
@@ -286,7 +286,7 @@ export const ptBR: Messages = {
   "promotions.introPaid":
     "Aumente o valor do pedido além dos descontos por quantidade. Cada tipo sincroniza automaticamente com o checkout — os compradores veem a oferta na página do produto depois que você salva o bloco do tema.",
   "promotions.introFree":
-    "Leve 2 pague 1, brindes, mix and match e comprados juntos estão incluídos. Os compradores escolhem cada peça do mix and match na página do produto. Os montadores de kits são liberados no Pro.",
+    "BOGO, brindes, mix and match, montadores de kit e frequentemente comprados juntos estão incluídos. Os compradores escolhem cada peça do mix and match na página do produto.",
   "promotions.count": "{count} promoção",
   "promotions.count_other": "{count} promoções",
   "promotions.live": "{count} no ar",
@@ -451,12 +451,12 @@ export const ptBR: Messages = {
   "billing.active": "Ativa: {name}",
   "billing.plans": "Planos de preço",
   "billing.plansIntro":
-    "Grátis inclui descontos por quantidade, leve 2 pague 1, brindes, mix and match, upsells na página do produto e cupons. O plano Pro libera montadores de kits e ajuda por e-mail — aprove a cobrança de US$ 2/mês na Shopify. Você pode voltar para Grátis quando quiser sem reinstalar.",
+    "O plano Grátis inclui descontos por quantidade, BOGO, brindes, mix and match, montadores de kit, upsells na página do produto e cupons. O Pro adiciona ajuda por e-mail — aprove a cobrança de US$ 2/mês na Shopify. Você pode voltar ao Grátis sem reinstalar.",
   "billing.how": "Como funciona a cobrança",
   "billing.howFree":
-    "Grátis inclui ofertas ilimitadas de desconto por quantidade, leve 2 pague 1 e brindes, mix and match, upsells na página do produto, cupons, o widget do tema e tags nas fotos, e descontos automáticos da Shopify",
+    "O Grátis inclui ofertas ilimitadas de desconto por quantidade, BOGO, brindes e montadores de kit, mix and match, upsells, cupons, o widget do tema, tags em fotos e descontos automáticos da Shopify",
   "billing.howPro":
-    "Pro custa US$ 2/mês e adiciona montadores de kits e suporte ao cliente por e-mail — aprove a cobrança na Shopify (não é cobrado automaticamente)",
+    "O Pro custa US$ 2/mês e adiciona suporte ao cliente por e-mail — aprove a cobrança na Shopify (sem cobrança automática)",
   "billing.howReturn": "Volte para Grátis quando quiser nesta página",
   "billing.howRedemptions":
     "Os usos de desconto são contados a partir dos descontos automáticos sincronizados da Shopify",
@@ -471,17 +471,17 @@ export const ptBR: Messages = {
   "billing.downgrade": "Voltar para Grátis",
   "billing.currentBadge": "Plano atual",
   "billing.freeCap":
-    "Descontos por quantidade, leve 2 pague 1, brindes, mix and match, upsells na página do produto e cupons",
-  "billing.proCap": "Montadores de kits e suporte por e-mail",
-  "billing.freeF0": "Ofertas ilimitadas de desconto por quantidade, leve 2 pague 1 e brindes",
+    "Descontos por quantidade, BOGO, brindes, mix and match, montadores de kit, upsells na página do produto e cupons",
+  "billing.proCap": "Suporte por e-mail",
+  "billing.freeF0": "Ofertas ilimitadas de desconto por quantidade, BOGO, brindes e montadores de kit",
   "billing.freeF1": "Mix and match com seletor de peças na página do produto",
   "billing.freeF2": "Códigos de desconto no checkout (cupons)",
   "billing.freeF3": "Widget do tema na página do produto e tags nas fotos",
   "billing.freeF4": "Sincronização automática de descontos da Shopify",
   "billing.freeF5": "Monitor de saúde da loja",
   "billing.proF0": "Tudo do Grátis",
-  "billing.proF1": "Montadores de kits",
-  "billing.proF2": "Suporte ao cliente por e-mail",
+  "billing.proF1": "Suporte ao cliente por e-mail",
+  "billing.proF2": "Ajuda com dúvidas de configuração de ofertas",
   "billing.proF3": "Suporte ao cliente por e-mail",
   "support.title": "Suporte",
   "support.thanks":
@@ -501,7 +501,7 @@ export const ptBR: Messages = {
     "Não inclua nomes, e-mails ou detalhes de pedidos de clientes. Usamos o e-mail de login da Shopify para o acompanhamento — não é preciso um endereço de suporte separado.",
   "support.sendBtn": "Enviar mensagem",
   "support.locked":
-    "O suporte ao cliente por e-mail está incluído no plano Pro por US$ 2/mês, junto com os montadores de kits. Descontos por quantidade, leve 2 pague 1, brindes, mix and match, upsells na página do produto e cupons continuam no Grátis.",
+    "O suporte ao cliente por e-mail está incluído no plano Pro por US$ 2/mês. Descontos por quantidade, BOGO, brindes, mix and match, montadores de kit, upsells e cupons continuam no Grátis.",
   "support.faq": "Perguntas frequentes",
   "support.faqDiscount": "O desconto não aparece no checkout?",
   "support.faqDiscountBody":

@@ -53,7 +53,7 @@ export const it: Messages = {
   "dashboard.promotionsPaid":
     "1+1, omaggi, mix and match, creatori di bundle, acquistati spesso insieme e codici sconto al checkout.",
   "dashboard.promotionsFree":
-    "1+1, omaggi, mix and match, acquistati spesso insieme e codici sconto al checkout sono inclusi. Gli acquirenti scelgono ogni pezzo del mix and match nella pagina prodotto. I creatori di bundle si sbloccano con Pro.",
+    "BOGO, omaggi, mix and match, builder di bundle, spesso acquistati insieme e codici sconto al checkout sono inclusi. Gli acquirenti scelgono ogni pezzo del mix and match nella pagina prodotto.",
   "dashboard.refreshStats": "Aggiorna utilizzi",
   "dashboard.planLine": "Piano attuale: ",
   "dashboard.perMonth": " · ${price}/mese",
@@ -288,7 +288,7 @@ export const it: Messages = {
   "promotions.introPaid":
     "Aumenta il valore dell’ordine oltre gli sconti per quantità. Ogni tipo si sincronizza automaticamente al checkout — gli acquirenti vedono l’offerta nella pagina prodotto dopo aver salvato il blocco del tema.",
   "promotions.introFree":
-    "1+1, omaggi, mix and match e acquistati spesso insieme sono inclusi. Gli acquirenti scelgono ogni pezzo del mix and match nella pagina prodotto. I creatori di bundle si sbloccano con Pro.",
+    "BOGO, omaggi, mix and match, builder di bundle e spesso acquistati insieme sono inclusi. Gli acquirenti scelgono ogni pezzo del mix and match nella pagina prodotto.",
   "promotions.count": "{count} promozione",
   "promotions.count_other": "{count} promozioni",
   "promotions.live": "{count} attive",
@@ -452,12 +452,12 @@ export const it: Messages = {
   "billing.active": "Attivo: {name}",
   "billing.plans": "Piani tariffari",
   "billing.plansIntro":
-    "Gratis include sconti per quantità, 1+1, omaggi, mix and match, upsell nella pagina prodotto e coupon. Il piano Pro sblocca i creatori di bundle e l’aiuto via email — approva l’addebito di 2 $/mese in Shopify. Puoi tornare a Gratis quando vuoi senza reinstallare.",
+    "Gratis include sconti quantità, BOGO, omaggi, mix and match, builder di bundle, upsell nella pagina prodotto e coupon. Il piano Pro aggiunge assistenza email: approva l’addebito di 2 $/mese in Shopify. Puoi tornare a Gratis senza reinstallare.",
   "billing.how": "Come funziona la fatturazione",
   "billing.howFree":
-    "Gratis include offerte illimitate di sconto per quantità, 1+1 e omaggi, mix and match, upsell nella pagina prodotto, coupon, il widget del tema e i tag sulle foto, e sconti automatici Shopify",
+    "Gratis include offerte illimitate di sconti quantità, BOGO, omaggi e builder di bundle, mix and match, upsell, coupon, widget del tema, tag foto e sconti Shopify automatici",
   "billing.howPro":
-    "Pro costa 2 $/mese e aggiunge creatori di bundle e assistenza clienti via email — approva l’addebito in Shopify (non viene addebitato automaticamente)",
+    "Pro costa 2 $/mese e aggiunge assistenza clienti via email: approva l’addebito in Shopify (nessun addebito automatico)",
   "billing.howReturn": "Torna a Gratis quando vuoi da questa pagina",
   "billing.howRedemptions":
     "Gli utilizzi degli sconti sono conteggiati dagli sconti automatici Shopify sincronizzati",
@@ -471,17 +471,17 @@ export const it: Messages = {
   "billing.choose": "Scegli {plan}",
   "billing.downgrade": "Torna a Gratis",
   "billing.currentBadge": "Piano attuale",
-  "billing.freeCap": "Sconti per quantità, 1+1, omaggi, mix and match, upsell nella pagina prodotto e coupon",
-  "billing.proCap": "Creatori di bundle e assistenza via email",
-  "billing.freeF0": "Offerte illimitate di sconto per quantità, 1+1 e omaggi",
+  "billing.freeCap": "Sconti quantità, BOGO, omaggi, mix and match, builder di bundle, upsell nella pagina prodotto e coupon",
+  "billing.proCap": "Assistenza email",
+  "billing.freeF0": "Offerte illimitate di sconti quantità, BOGO, omaggi e builder di bundle",
   "billing.freeF1": "Mix and match con selettore di pezzi nella pagina prodotto",
   "billing.freeF2": "Codici sconto al checkout (coupon)",
   "billing.freeF3": "Widget del tema nella pagina prodotto e tag sulle foto",
   "billing.freeF4": "Sincronizzazione automatica degli sconti Shopify",
   "billing.freeF5": "Monitoraggio dello stato del negozio",
   "billing.proF0": "Tutto ciò che è in Gratis",
-  "billing.proF1": "Creatori di bundle",
-  "billing.proF2": "Assistenza clienti via email",
+  "billing.proF1": "Assistenza clienti via email",
+  "billing.proF2": "Aiuto per domande sulla configurazione delle offerte",
   "billing.proF3": "Assistenza clienti via email",
   "support.title": "Supporto",
   "support.thanks":
@@ -501,7 +501,7 @@ export const it: Messages = {
     "Non includere nomi, email o dettagli degli ordini dei clienti. Usiamo la tua email di accesso Shopify per il seguito — non serve un indirizzo di supporto separato.",
   "support.sendBtn": "Invia messaggio",
   "support.locked":
-    "L’assistenza clienti via email è inclusa nel piano Pro a 2 $/mese, insieme ai creatori di bundle. Sconti per quantità, 1+1, omaggi, mix and match, upsell nella pagina prodotto e coupon restano su Gratis.",
+    "L’assistenza clienti via email è inclusa nel piano Pro a 2 $/mese. Sconti quantità, BOGO, omaggi, mix and match, builder di bundle, upsell e coupon restano su Gratis.",
   "support.faq": "Domande frequenti",
   "support.faqDiscount": "Lo sconto non compare al checkout?",
   "support.faqDiscountBody":

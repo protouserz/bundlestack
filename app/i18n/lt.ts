@@ -60,7 +60,7 @@ export const lt: Messages = {
   "dashboard.promotionsPaid":
     "BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinių kūrėjai, dažnai perkami kartu ir atsiskaitymo nuolaidų kodai.",
   "dashboard.promotionsFree":
-    "Įskaičiuota BOGO, nemokamos dovanos, maišykite ir derinkite, dažnai perkami kartu ir atsiskaitymo nuolaidų kodai. Pirkėjai kiekvieną maišymo ir derinimo dalį pasirenka produkto puslapyje. Rinkinių kūrėjai atrakinami Pro plane.",
+    "BOGO, nemokamos dovanos, mix and match, rinkinių kūrimas, dažnai perkami kartu ir nuolaidų kodai atsiskaityme įtraukti. Pirkėjai produkto puslapyje pasirenka kiekvieną mix and match dalį.",
   "dashboard.refreshStats": "Atnaujinti panaudojimo statistiką",
   "dashboard.planLine": "Dabartinis planas: ",
   "dashboard.perMonth": " · ${price}/mėn.",
@@ -316,7 +316,7 @@ export const lt: Messages = {
   "promotions.introPaid":
     "Didinkite užsakymo vertę už kiekio pakopų ribų. Kiekvienas tipas automatiškai sinchronizuojamas su atsiskaitymu — pirkėjai sandorį mato produkto puslapyje, kai išsaugote temos įterpimą.",
   "promotions.introFree":
-    "Įskaičiuota BOGO, nemokamos dovanos, maišykite ir derinkite ir dažnai perkami kartu. Pirkėjai kiekvieną maišymo ir derinimo dalį pasirenka produkto puslapyje. Rinkinių kūrėjai atrakinami Pro plane.",
+    "BOGO, nemokamos dovanos, mix and match, rinkinių kūrimas ir dažnai perkami kartu įtraukti. Pirkėjai produkto puslapyje pasirenka kiekvieną mix and match dalį.",
   "promotions.count": "{count} akcija",
   "promotions.count_other": "{count} akcijos",
   "promotions.live": "{count} veikia",
@@ -492,12 +492,12 @@ export const lt: Messages = {
   "billing.active": "Aktyvus: {name}",
   "billing.plans": "Kainų planai",
   "billing.plansIntro":
-    "Nemokamas apima kiekio pakopas, BOGO, nemokamas dovanas, maišykite ir derinkite, produkto puslapio papildomus pardavimus ir kuponus. Pro planas atrakina kūrėjus ir el. pašto pagalbą — patvirtinkite $2/mėn. mokestį Shopify. Į Nemokamą galite grįžti bet kada be iš naujo diegimo.",
+    "Nemokamas planas apima kiekio nuolaidas, BOGO, dovanas, mix and match, rinkinių kūrimą, papildomus pardavimus produkto puslapyje ir kuponus. Pro prideda pagalbą el. paštu — patvirtinkite 2 $/mėn. Shopify. Galite grįžti į Nemokamą neįdiegę iš naujo.",
   "billing.how": "Kaip veikia atsiskaitymas",
   "billing.howFree":
-    "Nemokamas apima neribotus kiekio pakopų, BOGO ir nemokamų dovanų pasiūlymus, maišykite ir derinkite, produkto puslapio papildomus pardavimus, kuponus, temos valdiklį ir nuotraukų žymas bei automatines Shopify nuolaidas",
+    "Nemokamas planas apima neribotus kiekio nuolaidų, BOGO, dovanų ir rinkinių kūrimo pasiūlymus, mix and match, papildomus pardavimus, kuponus, temos valdiklį, nuotraukų žymas ir automatines Shopify nuolaidas",
   "billing.howPro":
-    "Pro kainuoja $2/mėn. ir prideda rinkinių kūrėjus bei el. pašto klientų pagalbą — patvirtinkite mokestį Shopify (neapmokestinama automatiškai)",
+    "Pro kainuoja 2 $/mėn. ir prideda klientų pagalbą el. paštu — patvirtinkite mokestį Shopify (be automatinio nuskaitymo)",
   "billing.howReturn": "Į Nemokamą galite grįžti bet kada iš šio puslapio",
   "billing.howRedemptions":
     "Nuolaidų panaudojimai skaičiuojami iš sinchronizuotų Shopify automatinių nuolaidų",
@@ -512,17 +512,17 @@ export const lt: Messages = {
   "billing.downgrade": "Grįžti į Nemokamą",
   "billing.currentBadge": "Dabartinis planas",
   "billing.freeCap":
-    "Kiekio pakopos, BOGO, nemokamos dovanos, maišykite ir derinkite, produkto puslapio papildomi pardavimai ir kuponai",
-  "billing.proCap": "Rinkinių kūrėjai ir el. pašto pagalba",
-  "billing.freeF0": "Neriboti kiekio pakopų, BOGO ir nemokamų dovanų pasiūlymai",
+    "Kiekio nuolaidos, BOGO, dovanos, mix and match, rinkinių kūrimas, papildomi pardavimai produkto puslapyje ir kuponai",
+  "billing.proCap": "Pagalba el. paštu",
+  "billing.freeF0": "Neriboti kiekio nuolaidų, BOGO, dovanų ir rinkinių kūrimo pasiūlymai",
   "billing.freeF1": "Maišykite ir derinkite su dalių pasirinkimu produkto puslapyje",
   "billing.freeF2": "Atsiskaitymo nuolaidų kodai (kuponai)",
   "billing.freeF3": "Produkto puslapio temos valdiklis ir nuotraukų žymos",
   "billing.freeF4": "Automatinis Shopify nuolaidų sinchronizavimas",
   "billing.freeF5": "Parduotuvės būklės stebėjimas",
   "billing.proF0": "Viskas iš Nemokamo",
-  "billing.proF1": "Rinkinių kūrėjai",
-  "billing.proF2": "El. pašto klientų pagalba",
+  "billing.proF1": "Klientų pagalba el. paštu",
+  "billing.proF2": "Pagalba dėl pasiūlymų nustatymo klausimų",
   "billing.proF3": "El. pašto klientų pagalba",
 
   "support.title": "Pagalba",
@@ -543,7 +543,7 @@ export const lt: Messages = {
     "Neįtraukite klientų vardų, el. pašto ar užsakymų duomenų. Tolesniam ryšiui naudojame jūsų Shopify prisijungimo el. paštą — atskiro pagalbos adreso nereikia.",
   "support.sendBtn": "Siųsti žinutę",
   "support.locked":
-    "El. pašto klientų pagalba įskaičiuota į Pro planą už $2/mėn., kartu su rinkinių kūrėjais. Kiekio pakopos, BOGO, nemokamos dovanos, maišykite ir derinkite, produkto puslapio papildomi pardavimai ir kuponai lieka Nemokamame.",
+    "Klientų pagalba el. paštu įtraukta į Pro planą už 2 $/mėn. Kiekio nuolaidos, BOGO, dovanos, mix and match, rinkinių kūrimas, papildomi pardavimai ir kuponai lieka Nemokamame plane.",
   "support.faq": "Dažni klausimai",
   "support.faqDiscount": "Nuolaida nerodoma atsiskaitant?",
   "support.faqDiscountBody":

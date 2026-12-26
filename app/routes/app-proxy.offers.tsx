@@ -6,7 +6,6 @@ import {
   getActiveOfferBadges,
   getActiveOffersForProduct,
   getShopBillingPlan,
-  listOffers,
 } from "../models/bundle.server";
 import { isBogoOffer } from "../models/offer";
 import {
@@ -112,29 +111,23 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
   const cached = readProxyCache(cacheKey);
   if (cached) return cachedJson(cached);
 
+  const adminForCollections = await resolveAdmin(shop, proxyAdmin);
+  let productCollectionIds: string[] = [];
+  if (adminForCollections) {
+    try {
+      productCollectionIds = await fetchProductCollectionIds(
+        adminForCollections,
+        productId.startsWith("gid://")
+          ? productId
+          : `gid://shopify/Product/${productId}`,
+      );
+    } catch {
+      productCollectionIds = [];
+    }
+  }
+
   const [offers, promotions] = await Promise.all([
     (async () => {
-      const active = await listOffers(shop);
-      const needsCollections = active.some(
-        (offer) =>
-          offer.status === "active" && (offer.collectionIds?.length ?? 0) > 0,
-      );
-      let productCollectionIds: string[] = [];
-      if (needsCollections) {
-        const admin = await resolveAdmin(shop, proxyAdmin);
-        if (admin) {
-          try {
-            productCollectionIds = await fetchProductCollectionIds(
-              admin,
-              productId.startsWith("gid://")
-                ? productId
-                : `gid://shopify/Product/${productId}`,
-            );
-          } catch {
-            productCollectionIds = [];
-          }
-        }
-      }
       const offers = await getActiveOffersForProduct(
         shop,
         productId,
@@ -152,7 +145,11 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
         : offers;
     })(),
     getShopBillingPlan(shop).then(async (shopPlan) => {
-      const active = await getActivePromotionsForProduct(shop, productId);
+      const active = await getActivePromotionsForProduct(
+        shop,
+        productId,
+        productCollectionIds,
+      );
       const allowed = active.filter((promotion) =>
         planIncludesPromotionType(shopPlan, promotion.promotionType),
       );
@@ -161,7 +158,9 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
       );
       if (!needsPieces) return allowed;
       const admin = await resolveAdmin(shop, proxyAdmin);
-      return admin ? attachMixMatchPieces(admin, allowed) : allowed;
+      return admin
+        ? attachMixMatchPieces(admin, allowed, productCollectionIds)
+        : allowed;
     }),
   ]);
 

@@ -33,7 +33,10 @@ import {
   type FbtConfig,
   type PromotionType,
 } from "../models/promotion.types";
-import { fetchProductTitles } from "../models/bundle.server";
+import {
+  fetchCollectionTitles,
+  fetchProductTitles,
+} from "../models/bundle.server";
 import { SButton, SPage } from "../components/polaris";
 import { useI18n } from "../i18n/I18nProvider";
 import type { MessageKey } from "../i18n";
@@ -91,10 +94,18 @@ export const loader = async ({ request, params }: LoaderFunctionArgs) => {
   ];
   const products = await fetchProductTitles(admin, allIds);
   const titleById = new Map(products.map((product) => [product.id, product.title]));
+  const collections = await fetchCollectionTitles(
+    admin,
+    promotion.collectionIds ?? [],
+  );
 
   return {
     promotion,
     promotionType,
+    defaultCollections: collections.map((collection) => ({
+      id: collection.id,
+      title: collection.title,
+    })),
     defaultProducts: promotion.productIds.map((id) => ({
       id,
       title: titleById.get(id) ?? id,
@@ -172,6 +183,7 @@ export default function EditPromotion() {
     promotion,
     promotionType,
     defaultProducts,
+    defaultCollections,
     defaultGetProducts,
     defaultGiftProducts,
     defaultRecommendedProducts,
@@ -202,6 +214,7 @@ export default function EditPromotion() {
           defaultStatus={promotion.status}
           defaultConfig={promotion.config}
           defaultProducts={defaultProducts}
+          defaultCollections={defaultCollections}
           defaultGetProducts={defaultGetProducts}
           defaultGiftProducts={defaultGiftProducts}
           defaultRecommendedProducts={defaultRecommendedProducts}

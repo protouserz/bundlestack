@@ -61,6 +61,7 @@ export function metafieldValueForPromotion(promotion: PromotionRecord): string {
         discountType: config.discountType,
         discountValue: config.discountValue,
         productIds: promotion.productIds,
+        collectionIds: promotion.collectionIds,
       });
     }
     case "bundle_builder": {
@@ -119,11 +120,19 @@ function validateActivePromotion(promotion: PromotionRecord) {
       }
       break;
     }
-    case "mix_match":
-      if (promotion.productIds.length === 0) {
-        throw new Error("Select at least one product for an active mix & match offer");
+    case "mix_match": {
+      const config = promotion.config as MixMatchConfig;
+      if (
+        promotion.productIds.length === 0 &&
+        promotion.collectionIds.length === 0 &&
+        !config.allowCollections
+      ) {
+        throw new Error(
+          "Select products or collections for an active mix & match offer",
+        );
       }
       break;
+    }
     case "bundle_builder": {
       const config = promotion.config as BundleBuilderConfig;
       if ((config.steps ?? []).length === 0) {

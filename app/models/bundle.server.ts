@@ -20,6 +20,7 @@ import {
 } from "./offer";
 import {
   mixPiecesFromNodes,
+  type MixCollection,
   type MixPiece,
 } from "./promotion.server";
 
@@ -308,7 +309,7 @@ export async function attachCollectionOfferPieces<
   admin: AdminGraphql,
   offers: T[],
   currentProductId: string,
-): Promise<Array<T & { pieces?: MixPiece[] }>> {
+): Promise<Array<T & { pieces?: MixPiece[]; collections?: MixCollection[] }>> {
   const collectionOffers = offers.filter(
     (offer) =>
       (offer.collectionIds?.length ?? 0) > 0 && !isBogoOffer(offer.offerType),
@@ -316,6 +317,7 @@ export async function attachCollectionOfferPieces<
   if (collectionOffers.length === 0) return offers;
 
   const piecesByCollection = new Map<string, MixPiece[]>();
+  const collectionTitles = new Map<string, string>();
   const collectionIds = [
     ...new Set(
       collectionOffers.flatMap((offer) => offer.collectionIds ?? []),
@@ -328,6 +330,8 @@ export async function attachCollectionOfferPieces<
         `#graphql
           query collectionMixPieces($id: ID!) {
             collection(id: $id) {
+              id
+              title
               products(first: ${MAX_COLLECTION_MIX_PIECES}) {
                 nodes {
                   ${COLLECTION_MIX_PRODUCT_FIELDS}
@@ -340,13 +344,20 @@ export async function attachCollectionOfferPieces<
       const json = (await response.json()) as {
         data?: {
           collection?: {
+            id?: string | null;
+            title?: string | null;
             products?: { nodes?: Array<Parameters<typeof mixPiecesFromNodes>[0][number]> };
           } | null;
         };
       };
+      const collection = json.data?.collection;
+      collectionTitles.set(
+        collectionId,
+        collection?.title?.trim() || collectionId,
+      );
       piecesByCollection.set(
         collectionId,
-        mixPiecesFromNodes(json.data?.collection?.products?.nodes ?? []),
+        mixPiecesFromNodes(collection?.products?.nodes ?? []),
       );
     }
 
@@ -382,15 +393,30 @@ export async function attachCollectionOfferPieces<
       ) {
         return offer;
       }
-      const seen = new Set<string>();
       const pieces: MixPiece[] = [];
+      const indexById = new Map<string, number>();
+      const collections = (offer.collectionIds ?? []).map((collectionId) => ({
+        id: collectionId,
+        title: collectionTitles.get(collectionId) || collectionId,
+      }));
       for (const collectionId of offer.collectionIds ?? []) {
+        const title = collectionTitles.get(collectionId) || collectionId;
         for (const piece of piecesByCollection.get(collectionId) ?? []) {
-          if (seen.has(piece.id) || pieces.length >= MAX_COLLECTION_MIX_PIECES) {
+          const existing = indexById.get(piece.id);
+          if (existing != null) {
+            const current = pieces[existing];
+            const ids = current.collectionIds ? [...current.collectionIds] : [];
+            if (!ids.includes(collectionId)) ids.push(collectionId);
+            pieces[existing] = { ...current, collectionIds: ids };
             continue;
           }
-          seen.add(piece.id);
-          pieces.push(piece);
+          if (pieces.length >= MAX_COLLECTION_MIX_PIECES) continue;
+          indexById.set(piece.id, pieces.length);
+          pieces.push({
+            ...piece,
+            collectionIds: [collectionId],
+            collectionTitle: title,
+          });
         }
       }
       if (
@@ -401,7 +427,9 @@ export async function attachCollectionOfferPieces<
         if (pieces.length > MAX_COLLECTION_MIX_PIECES) pieces.pop();
       }
       const ordered = orderCollectionPieces(pieces, currentGid);
-      return ordered.length > 1 ? { ...offer, pieces: ordered } : offer;
+      return ordered.length > 1
+        ? { ...offer, pieces: ordered, collections }
+        : offer;
     });
   } catch {
     return offers;

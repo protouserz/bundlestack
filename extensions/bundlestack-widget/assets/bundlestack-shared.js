@@ -194,6 +194,7 @@
       preview: "Preview the live store.",
       viewOffers: "View volume discount offers",
       mixMatch: "Mix & match",
+      collection: "Collection",
       mixHint: "Mix and match any {count} items. Choose a product for each piece.",
       piece: "Piece {n}",
       addMix: "Add mix to cart",

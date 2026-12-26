@@ -65,6 +65,45 @@ describe("promotion discounts", () => {
     ).toBe(ProductDiscountSelectionStrategy.First);
   });
 
+  it("limits mix & match to products in the selected collections", () => {
+    const payload = input(
+      {
+        type: "mix_match",
+        minItems: 2,
+        discountType: "percentage",
+        discountValue: 15,
+        productIds: [],
+        collectionIds: ["gid://shopify/Collection/55"],
+      },
+      1,
+    );
+    payload.cart.lines[0].merchandise.product.inAnyCollection = true;
+    payload.cart.lines[1].merchandise.product.inAnyCollection = true;
+
+    const result = cartLinesDiscountsGenerateRun(payload as never);
+    expect(result.operations[0]?.productDiscountsAdd?.candidates[0]).toMatchObject({
+      message: "Mix & match 15% off",
+      targets: [
+        { cartLine: { id: "gid://shopify/CartLine/0" } },
+        { cartLine: { id: "gid://shopify/CartLine/1" } },
+      ],
+    });
+  });
+
+  it("skips mix & match when cart lines are outside the selected collections", () => {
+    const result = cartLinesDiscountsGenerateRun(
+      input({
+        type: "mix_match",
+        minItems: 2,
+        discountType: "percentage",
+        discountValue: 15,
+        productIds: [],
+        collectionIds: ["gid://shopify/Collection/55"],
+      }) as never,
+    );
+    expect(result.operations).toEqual([]);
+  });
+
   it("makes an in-cart gift free after the spend threshold", () => {
     const result = cartLinesDiscountsGenerateRun(
       input(

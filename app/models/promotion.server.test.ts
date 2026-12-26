@@ -104,4 +104,40 @@ describe("parsePromotionForm", () => {
       ],
     });
   });
+
+  it("parses collection-scoped mix and match targeting", () => {
+    const formData = new FormData();
+    formData.set("title", "Collection mix");
+    formData.set("status", "active");
+    formData.set("config", JSON.stringify(defaultConfigForType("mix_match")));
+    formData.set("mixTargeting", "collections");
+    formData.set(
+      "collectionIds",
+      JSON.stringify(["gid://shopify/Collection/55"]),
+    );
+    formData.set("productIds", "gid://shopify/Product/1");
+
+    expect(parsePromotionForm(formData, "mix_match")).toMatchObject({
+      title: "Collection mix",
+      productIds: [],
+      collectionIds: ["gid://shopify/Collection/55"],
+      config: { allowCollections: true },
+    });
+  });
+
+  it("parses any-collection mix and match targeting", () => {
+    const formData = new FormData();
+    formData.set("title", "Any collection mix");
+    formData.set("status", "draft");
+    formData.set("config", JSON.stringify(defaultConfigForType("mix_match")));
+    formData.set("mixTargeting", "any");
+    formData.set("productIds", "gid://shopify/Product/1");
+    formData.set("collectionIds", "[]");
+
+    expect(parsePromotionForm(formData, "mix_match")).toMatchObject({
+      productIds: [],
+      collectionIds: [],
+      config: { allowCollections: true },
+    });
+  });
 });

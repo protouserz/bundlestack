@@ -399,6 +399,12 @@ export const en = {
     "Active {label} offers sync to Shopify via the BundleStack Discount Function. {description}",
   "promotions.anchorProducts": "Anchor products",
   "promotions.productsHelp": "Products included in this promotion.",
+  "promotions.mixTargeting": "Mix and match items",
+  "promotions.mixTargetingHelp":
+    "Shoppers choose each piece from specific products, any collection, or the collections you select.",
+  "promotions.anyCollection": "Any collection",
+  "promotions.anyCollectionHelp":
+    "Shoppers pick a collection this product belongs to, then choose products from that collection.",
   "promotions.productsHelpGift":
     "Optional qualifying products. Leave empty to apply storewide when thresholds are met.",
   "promotions.productsHelpFbt":

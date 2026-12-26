@@ -87,6 +87,13 @@ export type MixPiece = {
   title: string;
   imageUrl?: string;
   variants: MixPieceVariant[];
+  collectionIds?: string[];
+  collectionTitle?: string;
+};
+
+export type MixCollection = {
+  id: string;
+  title: string;
 };
 
 export type StorefrontPromotion = {
@@ -96,6 +103,8 @@ export type StorefrontPromotion = {
   summary: string;
   config: PromotionConfigMap[PromotionType];
   productIds: string[];
+  collectionIds: string[];
+  collections?: MixCollection[];
   giftProductIds?: string[];
   recommendedProductIds?: string[];
   steps?: BundleBuilderConfig["steps"];
@@ -105,14 +114,32 @@ export type StorefrontPromotion = {
 function promotionAppliesToProduct(
   promotion: PromotionRecord,
   productId: string,
+  productCollectionIds: string[] = [],
 ): boolean {
   switch (promotion.promotionType) {
     case "bogo":
-    case "mix_match":
       return (
         promotion.productIds.length === 0 ||
         promotion.productIds.includes(productId)
       );
+    case "mix_match": {
+      if (promotion.collectionIds.length > 0) {
+        return promotion.collectionIds.some((id) =>
+          productCollectionIds.includes(id),
+        );
+      }
+      const config = promotion.config as PromotionConfigMap["mix_match"];
+      if (
+        promotion.productIds.length === 0 &&
+        config.allowCollections
+      ) {
+        return productCollectionIds.length > 0;
+      }
+      return (
+        promotion.productIds.length === 0 ||
+        promotion.productIds.includes(productId)
+      );
+    }
     case "free_gift": {
       const gift = promotion.config as FreeGiftConfig;
       const gifts = gift.giftProductIds ?? [];
@@ -149,13 +176,14 @@ function promotionAppliesToProduct(
 export async function getActivePromotionsForProduct(
   shop: string,
   productId: string,
+  productCollectionIds: string[] = [],
 ): Promise<StorefrontPromotion[]> {
   const promotions = await listPromotions(shop);
   return promotions
     .filter(
       (promotion) =>
         promotion.status === "active" &&
-        promotionAppliesToProduct(promotion, productId),
+        promotionAppliesToProduct(promotion, productId, productCollectionIds),
     )
     .map((promotion) => {
       const base: StorefrontPromotion = {
@@ -168,6 +196,7 @@ export async function getActivePromotionsForProduct(
         ),
         config: promotion.config,
         productIds: promotion.productIds,
+        collectionIds: promotion.collectionIds,
       };
 
       if (promotion.promotionType === "free_gift") {
@@ -295,6 +324,17 @@ function assertProductGids(ids: string[], label: string) {
   }
 }
 
+function assertCollectionGids(ids: string[]) {
+  for (const id of ids) {
+    if (!/^gid:\/\/shopify\/Collection\/\d+$/.test(id)) {
+      throw new Response(
+        `Invalid collection ID "${id}". Use the collection picker.`,
+        { status: 400 },
+      );
+    }
+  }
+}
+
 export function parsePromotionForm(
   formData: FormData,
   expectedType: PromotionType,
@@ -344,13 +384,35 @@ export function parsePromotionForm(
     fbt.recommendedProductIds = recommendedProductIds;
   }
 
+  let collectionIds = parseIdList(collectionIdsRaw);
+  let nextProductIds = productIds;
+  if (expectedType === "mix_match") {
+    const mix = config as PromotionConfigMap["mix_match"];
+    const targeting = String(formData.get("mixTargeting") ?? "products");
+    if (targeting === "any") {
+      mix.allowCollections = true;
+      nextProductIds = [];
+      collectionIds = [];
+    } else if (targeting === "collections") {
+      mix.allowCollections = true;
+      nextProductIds = [];
+      assertCollectionGids(collectionIds);
+      if (collectionIds.length === 0) {
+        throw new Response("Select at least one collection.", { status: 400 });
+      }
+    } else {
+      mix.allowCollections = false;
+      collectionIds = [];
+    }
+  }
+
   return {
     title,
     promotionType: expectedType,
     status,
     config,
-    productIds,
-    collectionIds: parseIdList(collectionIdsRaw),
+    productIds: nextProductIds,
+    collectionIds,
   };
 }
 
@@ -412,55 +474,202 @@ type AdminGraphql = {
   ) => Promise<Response>;
 };
 
-/** Attach product and variant choices for active mix & match promotions. */
-export async function attachMixMatchPieces(
-  admin: AdminGraphql,
-  promotions: StorefrontPromotion[],
-): Promise<StorefrontPromotion[]> {
-  const ids: string[] = [];
-  for (const promotion of promotions) {
-    if (promotion.promotionType !== "mix_match") continue;
-    for (const id of promotion.productIds) {
-      if (ids.length >= 12) break;
-      if (id && !ids.includes(id)) ids.push(id);
+const MAX_MIX_MATCH_PIECES = 24;
+
+const MIX_MATCH_PRODUCT_FIELDS = `
+  id
+  title
+  featuredMedia {
+    ... on MediaImage {
+      image { url }
     }
   }
-  if (ids.length === 0) return promotions;
+  variants(first: 15) {
+    nodes {
+      id
+      title
+      price
+      availableForSale
+    }
+  }
+`;
 
-  try {
+function mixMatchCollectionIds(
+  promotion: StorefrontPromotion,
+  productCollectionIds: string[],
+) {
+  if (promotion.collectionIds.length > 0) return promotion.collectionIds;
+  const config = promotion.config as PromotionConfigMap["mix_match"];
+  if (promotion.productIds.length === 0 && config.allowCollections) {
+    return productCollectionIds;
+  }
+  return [];
+}
+
+function tagPiece(
+  piece: MixPiece,
+  collectionId: string,
+  collectionTitle: string,
+): MixPiece {
+  const collectionIds = piece.collectionIds ? [...piece.collectionIds] : [];
+  if (!collectionIds.includes(collectionId)) collectionIds.push(collectionId);
+  return {
+    ...piece,
+    collectionIds,
+    collectionTitle: piece.collectionTitle || collectionTitle,
+  };
+}
+
+async function fetchCollectionMixPieces(
+  admin: AdminGraphql,
+  collectionIds: string[],
+) {
+  const piecesByCollection = new Map<string, MixPiece[]>();
+  const collections: MixCollection[] = [];
+  for (const collectionId of collectionIds) {
     const response = await admin.graphql(
       `#graphql
-        query mixMatchPieces($ids: [ID!]!) {
-          nodes(ids: $ids) {
-            ... on Product {
-              id
-              title
-              featuredMedia {
-                ... on MediaImage {
-                  image { url }
-                }
-              }
-              variants(first: 15) {
-                nodes {
-                  id
-                  title
-                  price
-                  availableForSale
-                }
+        query mixMatchCollectionPieces($id: ID!) {
+          collection(id: $id) {
+            id
+            title
+            products(first: ${MAX_MIX_MATCH_PIECES}) {
+              nodes {
+                ${MIX_MATCH_PRODUCT_FIELDS}
               }
             }
           }
         }`,
-      { variables: { ids } },
+      { variables: { id: collectionId } },
     );
     const json = (await response.json()) as {
-      data?: { nodes?: Array<MixProductNode | null> };
+      data?: {
+        collection?: {
+          id?: string | null;
+          title?: string | null;
+          products?: { nodes?: Array<MixProductNode | null> };
+        } | null;
+      };
     };
-    const byId = new Map(
-      mixPiecesFromNodes(json.data?.nodes ?? []).map((piece) => [piece.id, piece]),
+    const collection = json.data?.collection;
+    if (!collection?.id) continue;
+    collections.push({
+      id: collection.id,
+      title: collection.title?.trim() || collection.id,
+    });
+    piecesByCollection.set(
+      collection.id,
+      mixPiecesFromNodes(collection.products?.nodes ?? []),
     );
+  }
+  return { collections, piecesByCollection };
+}
+
+function piecesFromCollections(
+  collectionIds: string[],
+  collections: MixCollection[],
+  piecesByCollection: Map<string, MixPiece[]>,
+) {
+  const titleById = new Map(collections.map((collection) => [collection.id, collection.title]));
+  const pieces: MixPiece[] = [];
+  const indexById = new Map<string, number>();
+  for (const collectionId of collectionIds) {
+    for (const piece of piecesByCollection.get(collectionId) ?? []) {
+      const tagged = tagPiece(
+        piece,
+        collectionId,
+        titleById.get(collectionId) || collectionId,
+      );
+      const existing = indexById.get(piece.id);
+      if (existing != null) {
+        pieces[existing] = tagPiece(
+          pieces[existing],
+          collectionId,
+          titleById.get(collectionId) || collectionId,
+        );
+        continue;
+      }
+      if (pieces.length >= MAX_MIX_MATCH_PIECES) continue;
+      indexById.set(piece.id, pieces.length);
+      pieces.push(tagged);
+    }
+  }
+  return pieces;
+}
+
+/** Attach product and variant choices for active mix & match promotions. */
+export async function attachMixMatchPieces(
+  admin: AdminGraphql,
+  promotions: StorefrontPromotion[],
+  productCollectionIds: string[] = [],
+): Promise<StorefrontPromotion[]> {
+  const productIds: string[] = [];
+  const collectionIds: string[] = [];
+  for (const promotion of promotions) {
+    if (promotion.promotionType !== "mix_match") continue;
+    const scopedCollections = mixMatchCollectionIds(
+      promotion,
+      productCollectionIds,
+    );
+    if (scopedCollections.length > 0) {
+      for (const id of scopedCollections) {
+        if (id && !collectionIds.includes(id)) collectionIds.push(id);
+      }
+      continue;
+    }
+    for (const id of promotion.productIds) {
+      if (productIds.length >= 12) break;
+      if (id && !productIds.includes(id)) productIds.push(id);
+    }
+  }
+  if (productIds.length === 0 && collectionIds.length === 0) return promotions;
+
+  try {
+    const byId = new Map<string, MixPiece>();
+    if (productIds.length > 0) {
+      const response = await admin.graphql(
+        `#graphql
+          query mixMatchPieces($ids: [ID!]!) {
+            nodes(ids: $ids) {
+              ... on Product {
+                ${MIX_MATCH_PRODUCT_FIELDS}
+              }
+            }
+          }`,
+        { variables: { ids: productIds } },
+      );
+      const json = (await response.json()) as {
+        data?: { nodes?: Array<MixProductNode | null> };
+      };
+      for (const piece of mixPiecesFromNodes(json.data?.nodes ?? [])) {
+        byId.set(piece.id, piece);
+      }
+    }
+
+    const collectionData =
+      collectionIds.length > 0
+        ? await fetchCollectionMixPieces(admin, collectionIds)
+        : { collections: [] as MixCollection[], piecesByCollection: new Map<string, MixPiece[]>() };
+
     return promotions.map((promotion) => {
       if (promotion.promotionType !== "mix_match") return promotion;
+      const scopedCollections = mixMatchCollectionIds(
+        promotion,
+        productCollectionIds,
+      );
+      if (scopedCollections.length > 0) {
+        const collections = collectionData.collections.filter((collection) =>
+          scopedCollections.includes(collection.id),
+        );
+        const pieces = piecesFromCollections(
+          scopedCollections,
+          collections,
+          collectionData.piecesByCollection,
+        );
+        return pieces.length > 0
+          ? { ...promotion, collections, pieces }
+          : promotion;
+      }
       const pieces = promotion.productIds
         .map((id) => byId.get(id))
         .filter((piece): piece is MixPiece => Boolean(piece));

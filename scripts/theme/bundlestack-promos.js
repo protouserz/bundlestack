@@ -41,10 +41,19 @@
     );
   }
 
-  function selectedCount(root, minItems) {
+  function selectedQty(root) {
     const selected = root.querySelector(".bundlestack-widget__tier--selected");
-    const qty = Number(selected && selected.getAttribute("data-min-qty")) || 0;
+    return Number(selected && selected.getAttribute("data-min-qty")) || 0;
+  }
+
+  function selectedCount(root, minItems) {
+    const qty = selectedQty(root);
     return Math.max(minItems, Math.min(6, qty || minItems));
+  }
+
+  function mixShouldShow(root, minItems) {
+    if (!root.querySelector(".bundlestack-widget__tier")) return true;
+    return selectedQty(root) >= minItems;
   }
 
   function markTiers(root, minItems) {
@@ -64,12 +73,85 @@
     });
   }
 
-  function paintSlots(host, pieces, count, currency) {
+  function pieceCollections(piece) {
+    if (piece.collectionIds && piece.collectionIds.length) return piece.collectionIds;
+    if (piece.collectionId) return [piece.collectionId];
+    return [];
+  }
+
+  function collectionsFor(promo, pieces) {
+    const listed = [];
+    const seen = {};
+    function add(id, title) {
+      if (!id || seen[id]) return;
+      seen[id] = true;
+      listed.push({ id: id, title: title || id });
+    }
+    (promo.collections || []).forEach(function (collection) {
+      add(collection.id, collection.title);
+    });
+    pieces.forEach(function (piece) {
+      pieceCollections(piece).forEach(function (id) {
+        add(id, piece.collectionTitle);
+      });
+    });
+    return listed.filter(function (collection) {
+      return pieces.some(function (piece) {
+        const ids = pieceCollections(piece);
+        return ids.length === 0 || ids.indexOf(collection.id) !== -1;
+      });
+    });
+  }
+
+  function piecesInCollection(pieces, collectionId) {
+    if (!collectionId) return pieces;
+    const matched = pieces.filter(function (piece) {
+      const ids = pieceCollections(piece);
+      return ids.length === 0 || ids.indexOf(collectionId) !== -1;
+    });
+    return matched.length ? matched : pieces;
+  }
+
+  function productOptions(pieces, selectedIndex) {
+    return pieces
+      .map(function (item) {
+        const itemIndex = item._index;
+        return (
+          '<option value="' +
+          itemIndex +
+          '"' +
+          (itemIndex === selectedIndex ? " selected" : "") +
+          ">" +
+          escapeHtml(item.title) +
+          "</option>"
+        );
+      })
+      .join("");
+  }
+
+  function indexedPieces(pieces) {
+    return pieces.map(function (piece, index) {
+      return {
+        id: piece.id,
+        title: piece.title,
+        imageUrl: piece.imageUrl,
+        variants: piece.variants,
+        collectionIds: piece.collectionIds,
+        collectionId: piece.collectionId,
+        collectionTitle: piece.collectionTitle,
+        _index: index,
+      };
+    });
+  }
+
+  function paintSlots(host, pieces, collections, groupByCollection, count, currency) {
     const slots = host.querySelector(".bundlestack-widget__mix-slots");
     if (!slots) return;
+    const indexed = indexedPieces(pieces);
     const previous = [];
     slots.querySelectorAll(".bundlestack-widget__mix-piece").forEach(function (row) {
       previous.push({
+        collection: row.querySelector("[data-piece-collection]")?.value,
         product: row.querySelector("[data-piece-product]")?.value,
         variant: row.querySelector("[data-piece-variant]")?.value,
       });
@@ -77,38 +159,56 @@
     let html = "";
     for (let index = 0; index < count; index += 1) {
       const saved = previous[index];
-      const productIndex = saved
+      const fallbackPiece = indexed[index % indexed.length] || indexed[0];
+      const productIndex = saved && saved.product != null && saved.product !== ""
         ? Number(saved.product)
-        : index % pieces.length;
-      const piece = pieces[productIndex] || pieces[0];
-      const options = pieces
-        .map(function (item, itemIndex) {
-          return (
-            '<option value="' +
-            itemIndex +
-            '"' +
-            (itemIndex === productIndex ? " selected" : "") +
-            ">" +
-            escapeHtml(item.title) +
-            "</option>"
-          );
-        })
-        .join("");
+        : fallbackPiece
+          ? fallbackPiece._index
+          : 0;
+      const piece = indexed[productIndex] || fallbackPiece;
+      const collectionId =
+        (saved && saved.collection) ||
+        (piece && pieceCollections(piece)[0]) ||
+        (collections[0] && collections[0].id) ||
+        "";
+      const visible = groupByCollection
+        ? piecesInCollection(indexed, collectionId)
+        : indexed;
+      const collectionSelect = groupByCollection
+        ? '<select data-piece-collection aria-label="' +
+          escapeHtml(t("collection") || "Collection") +
+          '">' +
+          collections
+            .map(function (collection) {
+              return (
+                '<option value="' +
+                escapeHtml(collection.id) +
+                '"' +
+                (collection.id === collectionId ? " selected" : "") +
+                ">" +
+                escapeHtml(collection.title) +
+                "</option>"
+              );
+            })
+            .join("") +
+          "</select>"
+        : "";
       html +=
         '<div class="bundlestack-widget__mix-piece">' +
         '<img alt="" src="' +
-        escapeHtml(piece.imageUrl || "") +
+        escapeHtml((piece && piece.imageUrl) || "") +
         '"' +
-        (piece.imageUrl ? "" : " hidden") +
+        (piece && piece.imageUrl ? "" : " hidden") +
         ">" +
         "<div>" +
         '<p class="bundlestack-widget__mix-piece-label">' +
         escapeHtml(t("piece", { n: index + 1 }) || "Piece " + (index + 1)) +
         "</p>" +
+        collectionSelect +
         '<select data-piece-product aria-label="' +
         escapeHtml(t("piece", { n: index + 1 }) || "Piece") +
         '">' +
-        options +
+        productOptions(visible, piece ? piece._index : 0) +
         "</select>" +
         '<select data-piece-variant></select>' +
         "</div>" +
@@ -120,6 +220,22 @@
       const saved = previous[index];
       fillVariants(row, pieces, currency, saved && saved.variant);
     });
+  }
+
+  function fillProductOptions(row, pieces, collections, groupByCollection) {
+    if (!groupByCollection) return;
+    const collectionSelect = row.querySelector("[data-piece-collection]");
+    const productSelect = row.querySelector("[data-piece-product]");
+    if (!collectionSelect || !productSelect) return;
+    const indexed = indexedPieces(pieces);
+    const visible = piecesInCollection(indexed, collectionSelect.value);
+    const current = Number(productSelect.value);
+    const stillVisible = visible.some(function (piece) {
+      return piece._index === current;
+    });
+    const nextIndex = stillVisible ? current : visible[0] ? visible[0]._index : 0;
+    productSelect.innerHTML = productOptions(visible, nextIndex);
+    productSelect.value = String(nextIndex);
   }
 
   function fillVariants(row, pieces, currency, preferred) {
@@ -168,6 +284,12 @@
   }
 
   function placeMix(root, host) {
+    if (host.hidden) {
+      host.classList.remove("bundlestack-widget__mix--in-tier");
+      const promos = root.querySelector(".bundlestack-widget__promos");
+      if (promos && host.parentElement !== promos) promos.appendChild(host);
+      return;
+    }
     const selected = root.querySelector(".bundlestack-widget__tier--selected");
     const nest = isVertical(root) && selected;
     host.classList.toggle("bundlestack-widget__mix--in-tier", Boolean(nest));
@@ -191,6 +313,10 @@
 
   function renderMix(root, promo) {
     const pieces = promo.pieces || [];
+    const collections = collectionsFor(promo, pieces);
+    const groupByCollection = Boolean(
+      promo.groupByCollection || collections.length > 1,
+    ) && collections.length > 0;
     const minItems = Math.max(
       2,
       Number(promo.config && promo.config.minItems) || 2,
@@ -198,6 +324,7 @@
     const currency = root.dataset.currency || "USD";
     const host = document.createElement("div");
     host.className = "bundlestack-widget__mix";
+    host.hidden = true;
     host.innerHTML =
       '<p class="bundlestack-widget__mix-title">' +
       escapeHtml(t("mixMatch") || "Mix & match") +
@@ -216,6 +343,11 @@
     host.addEventListener("change", function (event) {
       const row = event.target.closest(".bundlestack-widget__mix-piece");
       if (!row) return;
+      if (event.target.hasAttribute("data-piece-collection")) {
+        fillProductOptions(row, pieces, collections, groupByCollection);
+        fillVariants(row, pieces, currency);
+        return;
+      }
       if (event.target.hasAttribute("data-piece-product")) {
         fillVariants(row, pieces, currency);
       } else {
@@ -225,27 +357,64 @@
     host.querySelector(".bundlestack-widget__mix-add").addEventListener("click", function () {
       addMix(host, pieces);
     });
+    let syncing = false;
+    let placed = false;
+    let lastShow = null;
+    let lastCount = -1;
     function syncMixCount() {
-      const count = selectedCount(root, minItems);
-      const hint = host.querySelector(".bundlestack-widget__mix-hint");
-      if (hint) {
-        hint.textContent =
-          t("mixHint", { count: count }) ||
-          "Mix and match any " + count + " items. Choose a product for each piece.";
+      if (syncing) return;
+      if (placed && !host.isConnected) return;
+      syncing = true;
+      try {
+        const show = mixShouldShow(root, minItems);
+        const count = show ? selectedCount(root, minItems) : 0;
+        host.hidden = !show;
+        markTiers(root, minItems);
+        if (!show) {
+          lastShow = false;
+          lastCount = 0;
+          setVariantPickerHidden(root, false);
+          placeMix(root, host);
+          return;
+        }
+        if (lastShow === true && lastCount === count && host.querySelector(".bundlestack-widget__mix-piece")) {
+          placeMix(root, host);
+          setVariantPickerHidden(root, true);
+          return;
+        }
+        lastShow = true;
+        lastCount = count;
+        const hint = host.querySelector(".bundlestack-widget__mix-hint");
+        if (hint) {
+          hint.textContent =
+            t("mixHint", { count: count }) ||
+            "Mix and match any " + count + " items. Choose a product for each piece.";
+        }
+        paintSlots(host, pieces, collections, groupByCollection, count, currency);
+        placeMix(root, host);
+        setVariantPickerHidden(root, true);
+      } finally {
+        syncing = false;
       }
-      markTiers(root, minItems);
-      paintSlots(host, pieces, count, currency);
-      placeMix(root, host);
     }
     root.addEventListener("click", function (event) {
-      if (!event.target.closest(".bundlestack-widget__tier")) return;
+      if (
+        !event.target.closest(".bundlestack-widget__tier") &&
+        !event.target.closest(".bundlestack-widget__clear")
+      ) {
+        return;
+      }
       window.setTimeout(syncMixCount, 0);
     });
     const tiers = root.querySelector(".bundlestack-widget__tiers");
     if (tiers) {
-      new MutationObserver(function () {
-        markTiers(root, minItems);
-        placeMix(root, host);
+      new MutationObserver(function (records) {
+        if (!root.contains(host) && !host.parentNode) return;
+        const fromMix = records.every(function (record) {
+          return host.contains(record.target);
+        });
+        if (fromMix) return;
+        syncMixCount();
       }).observe(tiers, {
         childList: true,
         subtree: true,
@@ -253,8 +422,8 @@
         attributeFilter: ["class"],
       });
     }
-    setVariantPickerHidden(root, true);
     syncMixCount();
+    placed = true;
     return host;
   }
 
@@ -301,14 +470,40 @@
       return min === 0 || qty < min ? qty : min;
     }, 0);
     if (minItems < 2) return null;
+    const collections = offer.collections || [];
     return {
       promotionType: "mix_match",
       pieces: offer.pieces,
+      collections: collections,
+      groupByCollection: collections.length > 1 || offer.collectionIds.length > 1,
       config: { minItems: minItems },
     };
   }
 
+  function mixMatchPromo(promo) {
+    if (!(promo.promotionType === "mix_match" && promo.pieces && promo.pieces.length)) {
+      return null;
+    }
+    const collections = promo.collections || [];
+    const collectionScoped =
+      collections.length > 0 ||
+      (promo.collectionIds && promo.collectionIds.length > 0) ||
+      (promo.config && promo.config.allowCollections && !(promo.productIds && promo.productIds.length));
+    return {
+      promotionType: "mix_match",
+      pieces: promo.pieces,
+      collections: collections,
+      collectionIds: promo.collectionIds || [],
+      productIds: promo.productIds || [],
+      groupByCollection: Boolean(collectionScoped),
+      config: promo.config || {},
+    };
+  }
+
   function renderPromos(root, promotions, offer) {
+    root.querySelectorAll(".bundlestack-widget__mix").forEach(function (node) {
+      node.remove();
+    });
     let host = root.querySelector(".bundlestack-widget__promos");
     if (!host) {
       host = document.createElement("div");
@@ -317,14 +512,22 @@
     }
     host.innerHTML = "";
     const collectionMix = collectionMixPromo(offer);
+    let renderedMix = false;
     if (collectionMix) {
       const mix = renderMix(root, collectionMix);
       if (!mix.parentNode) host.appendChild(mix);
+      renderedMix = true;
     }
     promotions.forEach(function (promo) {
-      if (promo.promotionType === "mix_match" && promo.pieces && promo.pieces.length) {
-        const mix = renderMix(root, promo);
+      const mixPromo = mixMatchPromo(promo);
+      if (mixPromo) {
+        if (renderedMix) {
+          host.insertAdjacentHTML("beforeend", renderTextPromo(promo));
+          return;
+        }
+        const mix = renderMix(root, mixPromo);
         if (!mix.parentNode) host.appendChild(mix);
+        renderedMix = true;
         return;
       }
       host.insertAdjacentHTML("beforeend", renderTextPromo(promo));
@@ -341,6 +544,8 @@
   }
 
   function load(root) {
+    if (root.dataset.bsPromos === "1") return;
+    root.dataset.bsPromos = "1";
     const productId = root.dataset.productId;
     const proxyPath = root.dataset.proxyPath;
     if (!productId || !proxyPath) return;
@@ -361,12 +566,17 @@
         renderPromos(root, promotions, offer);
         show(root);
       })
-      .catch(function () {});
+      .catch(function () {
+        root.dataset.bsPromos = "";
+      });
   }
 
   function init() {
     document.querySelectorAll(".bundlestack-widget").forEach(load);
   }
+
+  if (window.__bundlestackPromosInit) return;
+  window.__bundlestackPromosInit = true;
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);

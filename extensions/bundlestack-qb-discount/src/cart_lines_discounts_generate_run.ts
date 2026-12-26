@@ -411,14 +411,12 @@ function runFreeGift(
 
 function runMixMatch(
   config: FunctionConfig,
-  lines: MatchingLine[],
+  input: CartInput,
   m: CheckoutMessages,
 ): CartLinesDiscountsGenerateRunResult {
-  const eligible = linesForProducts(
-    lines,
-    config.productIds ?? [],
-    (config.productIds ?? []).length === 0,
-  );
+  const collectionIds = config.collectionIds ?? [];
+  const productIds = config.productIds ?? [];
+  const eligible = matchingLines(input, productIds, collectionIds);
   const minItems = Math.max(1, Number(config.minItems) || 1);
   if (lineQuantity(eligible) < minItems) return { operations: [] };
 
@@ -542,7 +540,7 @@ export function cartLinesDiscountsGenerateRun(
     return runFreeGift(config ?? {}, catalogLines, m);
   }
   if (type === "mix_match") {
-    return runMixMatch(config ?? {}, catalogLines, m);
+    return runMixMatch(config ?? {}, input, m);
   }
   if (type === "bundle_builder") {
     return runBundleBuilder(config ?? {}, catalogLines, m);

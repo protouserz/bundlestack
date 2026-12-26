@@ -49,6 +49,7 @@ type PromotionFormProps = {
   defaultGetProducts?: SelectedProduct[];
   defaultGiftProducts?: SelectedProduct[];
   defaultRecommendedProducts?: SelectedProduct[];
+  defaultCollections?: SelectedProduct[];
   error?: string;
   isSaving?: boolean;
   deleteButton?: ReactNode;
@@ -67,6 +68,7 @@ export function PromotionFormShell({
   defaultGetProducts = [],
   defaultGiftProducts = [],
   defaultRecommendedProducts = [],
+  defaultCollections = [],
   error,
   isSaving = false,
   deleteButton,
@@ -100,6 +102,24 @@ export function PromotionFormShell({
   const [config, setConfig] = useState<PromotionConfigMap[PromotionType]>(
     defaultConfig ?? defaultConfigForType(promotionType),
   );
+  const mixConfig =
+    promotionType === "mix_match"
+      ? ((defaultConfig ?? defaultConfigForType("mix_match")) as PromotionConfigMap["mix_match"])
+      : null;
+  const [mixTargeting, setMixTargeting] = useState<
+    "products" | "any" | "collections"
+  >(() => {
+    if (promotionType !== "mix_match") return "products";
+    if (defaultCollections.length > 0) return "collections";
+    if (
+      mode === "edit" &&
+      mixConfig?.allowCollections &&
+      (defaultProducts?.length ?? defaultProductIds.length) === 0
+    ) {
+      return "any";
+    }
+    return "products";
+  });
   const configInputRef = useRef<HTMLInputElement>(null);
 
   const initialProducts =
@@ -161,7 +181,19 @@ export function PromotionFormShell({
         name="config"
         defaultValue={JSON.stringify(config)}
       />
-      <input type="hidden" name="collectionIds" value="[]" />
+      {promotionType === "mix_match" ? (
+        <>
+          <input type="hidden" name="mixTargeting" value={mixTargeting} />
+          {mixTargeting !== "collections" ? (
+            <input type="hidden" name="collectionIds" value="[]" />
+          ) : null}
+          {mixTargeting !== "products" ? (
+            <input type="hidden" name="productIds" value="" />
+          ) : null}
+        </>
+      ) : (
+        <input type="hidden" name="collectionIds" value="[]" />
+      )}
 
       <div className={styles.layout}>
         <div className={styles.main}>
@@ -184,25 +216,102 @@ export function PromotionFormShell({
             <h2 className={styles.cardTitle}>
               {promotionType === "fbt"
                 ? t("promotions.anchorProducts")
-                : t("offers.products")}
+                : promotionType === "mix_match"
+                  ? t("promotions.mixTargeting")
+                  : t("offers.products")}
             </h2>
-            <p className={styles.cardDescription}>
-              {promotionType === "free_gift"
-                ? t("promotions.productsHelpGift")
-                : promotionType === "fbt"
-                  ? t("promotions.productsHelpFbt")
-                  : t("promotions.productsHelp")}
-            </p>
-            <ProductPickerField
-              name="productIds"
-              initialProducts={initialProducts}
-              required={
-                promotionType === "bogo" ||
-                promotionType === "mix_match" ||
-                promotionType === "fbt"
-              }
-              browseLabel={t("offers.browse")}
-            />
+            {promotionType === "mix_match" ? (
+              <>
+                <p className={styles.cardDescription}>
+                  {t("promotions.mixTargetingHelp")}
+                </p>
+                <div className={styles.choiceList}>
+                  <label className={styles.checkboxRow}>
+                    <input
+                      type="radio"
+                      name="mixTargetingChoice"
+                      checked={mixTargeting === "products"}
+                      onChange={() => {
+                        setMixTargeting("products");
+                        setConfig((current) => ({
+                          ...(current as PromotionConfigMap["mix_match"]),
+                          allowCollections: false,
+                        }));
+                      }}
+                    />
+                    <span>{t("offers.specificProducts")}</span>
+                  </label>
+                  <label className={styles.checkboxRow}>
+                    <input
+                      type="radio"
+                      name="mixTargetingChoice"
+                      checked={mixTargeting === "any"}
+                      onChange={() => {
+                        setMixTargeting("any");
+                        setConfig((current) => ({
+                          ...(current as PromotionConfigMap["mix_match"]),
+                          allowCollections: true,
+                        }));
+                      }}
+                    />
+                    <span>{t("promotions.anyCollection")}</span>
+                  </label>
+                  <label className={styles.checkboxRow}>
+                    <input
+                      type="radio"
+                      name="mixTargetingChoice"
+                      checked={mixTargeting === "collections"}
+                      onChange={() => {
+                        setMixTargeting("collections");
+                        setConfig((current) => ({
+                          ...(current as PromotionConfigMap["mix_match"]),
+                          allowCollections: true,
+                        }));
+                      }}
+                    />
+                    <span>{t("offers.collections")}</span>
+                  </label>
+                </div>
+                {mixTargeting === "products" ? (
+                  <ProductPickerField
+                    name="productIds"
+                    initialProducts={initialProducts}
+                    required
+                    browseLabel={t("offers.browse")}
+                  />
+                ) : mixTargeting === "collections" ? (
+                  <ProductPickerField
+                    name="collectionIds"
+                    resourceType="collection"
+                    initialProducts={defaultCollections}
+                    required
+                    browseLabel={t("offers.browseCollections")}
+                  />
+                ) : (
+                  <p className={styles.cardDescription}>
+                    {t("promotions.anyCollectionHelp")}
+                  </p>
+                )}
+              </>
+            ) : (
+              <>
+                <p className={styles.cardDescription}>
+                  {promotionType === "free_gift"
+                    ? t("promotions.productsHelpGift")
+                    : promotionType === "fbt"
+                      ? t("promotions.productsHelpFbt")
+                      : t("promotions.productsHelp")}
+                </p>
+                <ProductPickerField
+                  name="productIds"
+                  initialProducts={initialProducts}
+                  required={
+                    promotionType === "bogo" || promotionType === "fbt"
+                  }
+                  browseLabel={t("offers.browse")}
+                />
+              </>
+            )}
           </section>
 
           {promotionType === "bogo" &&

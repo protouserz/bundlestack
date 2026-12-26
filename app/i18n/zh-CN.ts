@@ -378,6 +378,12 @@ export const zhCN: Messages = {
     "启用中的{label}优惠会通过 BundleStack 折扣函数同步到 Shopify。{description}",
   "promotions.anchorProducts": "主商品",
   "promotions.productsHelp": "此促销包含的商品。",
+  "promotions.mixTargeting": "混搭商品",
+  "promotions.mixTargetingHelp":
+    "顾客可以从指定商品、任意系列或你选择的系列中挑选每一件商品。",
+  "promotions.anyCollection": "任意系列",
+  "promotions.anyCollectionHelp":
+    "顾客先选择该商品所属的系列，再从该系列中挑选商品。",
   "promotions.productsHelpGift":
     "可选的达标商品。留空则在达到门槛时对全店生效。",
   "promotions.productsHelpFbt": "应显示经常一起购买加购的商品。",

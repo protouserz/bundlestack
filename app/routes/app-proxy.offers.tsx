@@ -1,12 +1,14 @@
 import type { LoaderFunctionArgs } from "react-router";
 import { authenticate, unauthenticated } from "../shopify.server";
 import {
+  attachCollectionOfferPieces,
   fetchProductCollectionIds,
   getActiveOfferBadges,
   getActiveOffersForProduct,
   getShopBillingPlan,
   listOffers,
 } from "../models/bundle.server";
+import { isBogoOffer } from "../models/offer";
 import {
   attachMixMatchPieces,
   getActivePromotionsForProduct,
@@ -133,11 +135,21 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
           }
         }
       }
-      return getActiveOffersForProduct(
+      const offers = await getActiveOffersForProduct(
         shop,
         productId,
         productCollectionIds,
       );
+      const needsPieces = offers.some(
+        (offer) =>
+          (offer.collectionIds?.length ?? 0) > 0 &&
+          !isBogoOffer(offer.offerType),
+      );
+      if (!needsPieces) return offers;
+      const admin = await resolveAdmin(shop, proxyAdmin);
+      return admin
+        ? attachCollectionOfferPieces(admin, offers, productId)
+        : offers;
     })(),
     getShopBillingPlan(shop).then(async (shopPlan) => {
       const active = await getActivePromotionsForProduct(shop, productId);

@@ -18,6 +18,10 @@ import {
   type StorefrontPreviewProduct,
   type WidgetLook,
 } from "./offer";
+import {
+  mixPiecesFromNodes,
+  type MixPiece,
+} from "./promotion.server";
 
 export {
   DEFAULT_BOGO_TIERS,
@@ -249,6 +253,159 @@ export async function getActiveOffersForProduct(
     .filter((offer) =>
       offerAppliesToProduct(offer, productId, productCollectionIds),
     );
+}
+
+const MAX_COLLECTION_MIX_PIECES = 24;
+
+const COLLECTION_MIX_PRODUCT_FIELDS = `
+  id
+  title
+  featuredMedia {
+    ... on MediaImage {
+      image { url }
+    }
+  }
+  variants(first: 15) {
+    nodes {
+      id
+      title
+      price
+      availableForSale
+    }
+  }
+`;
+
+function productIdsMatch(left: string, right: string) {
+  if (left === right) return true;
+  const leftNumeric = /Product\/(\d+)/.exec(left)?.[1] ?? left;
+  const rightNumeric = /Product\/(\d+)/.exec(right)?.[1] ?? right;
+  return leftNumeric === rightNumeric;
+}
+
+/** Put the current product first so the collection mix picker starts on this page. */
+export function orderCollectionPieces(
+  pieces: MixPiece[],
+  currentProductId: string,
+): MixPiece[] {
+  const current = pieces.filter((piece) =>
+    productIdsMatch(piece.id, currentProductId),
+  );
+  const rest = pieces.filter(
+    (piece) => !productIdsMatch(piece.id, currentProductId),
+  );
+  return [...current, ...rest];
+}
+
+/**
+ * Attach collection products so shoppers can mix items to reach a quantity tier.
+ */
+export async function attachCollectionOfferPieces<
+  T extends {
+    offerType: string;
+    collectionIds?: string[];
+  },
+>(
+  admin: AdminGraphql,
+  offers: T[],
+  currentProductId: string,
+): Promise<Array<T & { pieces?: MixPiece[] }>> {
+  const collectionOffers = offers.filter(
+    (offer) =>
+      (offer.collectionIds?.length ?? 0) > 0 && !isBogoOffer(offer.offerType),
+  );
+  if (collectionOffers.length === 0) return offers;
+
+  const piecesByCollection = new Map<string, MixPiece[]>();
+  const collectionIds = [
+    ...new Set(
+      collectionOffers.flatMap((offer) => offer.collectionIds ?? []),
+    ),
+  ];
+
+  try {
+    for (const collectionId of collectionIds) {
+      const response = await admin.graphql(
+        `#graphql
+          query collectionMixPieces($id: ID!) {
+            collection(id: $id) {
+              products(first: ${MAX_COLLECTION_MIX_PIECES}) {
+                nodes {
+                  ${COLLECTION_MIX_PRODUCT_FIELDS}
+                }
+              }
+            }
+          }`,
+        { variables: { id: collectionId } },
+      );
+      const json = (await response.json()) as {
+        data?: {
+          collection?: {
+            products?: { nodes?: Array<Parameters<typeof mixPiecesFromNodes>[0][number]> };
+          } | null;
+        };
+      };
+      piecesByCollection.set(
+        collectionId,
+        mixPiecesFromNodes(json.data?.collection?.products?.nodes ?? []),
+      );
+    }
+
+    const currentGid = currentProductId.startsWith("gid://")
+      ? currentProductId
+      : `gid://shopify/Product/${currentProductId}`;
+    let currentPiece: MixPiece | undefined;
+    const knownCurrent = [...piecesByCollection.values()]
+      .flat()
+      .find((piece) => productIdsMatch(piece.id, currentGid));
+    if (!knownCurrent) {
+      const response = await admin.graphql(
+        `#graphql
+          query currentCollectionMixPiece($ids: [ID!]!) {
+            nodes(ids: $ids) {
+              ... on Product {
+                ${COLLECTION_MIX_PRODUCT_FIELDS}
+              }
+            }
+          }`,
+        { variables: { ids: [currentGid] } },
+      );
+      const json = (await response.json()) as {
+        data?: { nodes?: Array<Parameters<typeof mixPiecesFromNodes>[0][number]> };
+      };
+      currentPiece = mixPiecesFromNodes(json.data?.nodes ?? [])[0];
+    }
+
+    return offers.map((offer) => {
+      if (
+        (offer.collectionIds?.length ?? 0) === 0 ||
+        isBogoOffer(offer.offerType)
+      ) {
+        return offer;
+      }
+      const seen = new Set<string>();
+      const pieces: MixPiece[] = [];
+      for (const collectionId of offer.collectionIds ?? []) {
+        for (const piece of piecesByCollection.get(collectionId) ?? []) {
+          if (seen.has(piece.id) || pieces.length >= MAX_COLLECTION_MIX_PIECES) {
+            continue;
+          }
+          seen.add(piece.id);
+          pieces.push(piece);
+        }
+      }
+      if (
+        currentPiece &&
+        !pieces.some((piece) => productIdsMatch(piece.id, currentPiece.id))
+      ) {
+        pieces.unshift(currentPiece);
+        if (pieces.length > MAX_COLLECTION_MIX_PIECES) pieces.pop();
+      }
+      const ordered = orderCollectionPieces(pieces, currentGid);
+      return ordered.length > 1 ? { ...offer, pieces: ordered } : offer;
+    });
+  } catch {
+    return offers;
+  }
 }
 
 type OfferBadgeFields = {

@@ -177,7 +177,7 @@ export const en = {
   "offers.specificProducts": "Specific products",
   "offers.collections": "Collections",
   "offers.collectionsHelp":
-    "Shoppers see this offer on every product in the selected collections. New products added to those collections are included automatically.",
+    "Shoppers see this offer on every product in the selected collections. They can mix different products from those collections to reach Buy 2 or higher. New products added later are included automatically.",
   "offers.browse": "Browse products",
   "offers.browseCollections": "Browse collections",
   "offers.bogoSection": "Buy one get one",

@@ -166,7 +166,7 @@ export const zhCN: Messages = {
   "offers.specificProducts": "指定商品",
   "offers.collections": "商品系列",
   "offers.collectionsHelp":
-    "顾客会在所选商品系列中的每个商品页看到此优惠。之后加入这些系列的商品会自动包含。",
+    "顾客会在所选商品系列中的每个商品页看到此优惠。他们可以混搭这些系列中的不同商品来达到买 2 件或以上。之后加入这些系列的商品会自动包含。",
   "offers.browse": "浏览商品",
   "offers.browseCollections": "浏览商品系列",
   "offers.bogoSection": "买一送一",

@@ -196,12 +196,20 @@
     host.querySelector(".bundlestack-widget__mix-add").addEventListener("click", function () {
       addMix(host, pieces);
     });
+    function syncMixCount() {
+      const count = selectedCount(root, minItems);
+      const hint = host.querySelector(".bundlestack-widget__mix-hint");
+      if (hint) {
+        hint.textContent =
+          t("mixHint", { count: count }) ||
+          "Mix and match any " + count + " items. Choose a product for each piece.";
+      }
+      markTiers(root, minItems);
+      paintSlots(host, pieces, count, currency);
+    }
     root.addEventListener("click", function (event) {
       if (!event.target.closest(".bundlestack-widget__tier")) return;
-      window.setTimeout(function () {
-        markTiers(root, minItems);
-        paintSlots(host, pieces, selectedCount(root, minItems), currency);
-      }, 0);
+      window.setTimeout(syncMixCount, 0);
     });
     const tiers = root.querySelector(".bundlestack-widget__tiers");
     if (tiers) {
@@ -209,8 +217,7 @@
         markTiers(root, minItems);
       }).observe(tiers, { childList: true, subtree: true });
     }
-    markTiers(root, minItems);
-    paintSlots(host, pieces, selectedCount(root, minItems), currency);
+    syncMixCount();
     return host;
   }
 
@@ -248,7 +255,23 @@
       });
   }
 
-  function renderPromos(root, promotions) {
+  function collectionMixPromo(offer) {
+    if (!offer || offer.offerType === "bogo") return null;
+    if (!(offer.collectionIds && offer.collectionIds.length)) return null;
+    if (!(offer.pieces && offer.pieces.length > 1)) return null;
+    const minItems = (offer.tiers || []).reduce(function (min, tier) {
+      const qty = Math.max(1, Math.floor(Number(tier.minQty)) || 1);
+      return min === 0 || qty < min ? qty : min;
+    }, 0);
+    if (minItems < 2) return null;
+    return {
+      promotionType: "mix_match",
+      pieces: offer.pieces,
+      config: { minItems: minItems },
+    };
+  }
+
+  function renderPromos(root, promotions, offer) {
     let host = root.querySelector(".bundlestack-widget__promos");
     if (!host) {
       host = document.createElement("div");
@@ -256,6 +279,8 @@
       root.appendChild(host);
     }
     host.innerHTML = "";
+    const collectionMix = collectionMixPromo(offer);
+    if (collectionMix) host.appendChild(renderMix(root, collectionMix));
     promotions.forEach(function (promo) {
       if (promo.promotionType === "mix_match" && promo.pieces && promo.pieces.length) {
         host.appendChild(renderMix(root, promo));
@@ -290,8 +315,9 @@
     fetchJson(url)
       .then(function (data) {
         const promotions = data.promotions || [];
-        if (promotions.length === 0) return;
-        renderPromos(root, promotions);
+        const offer = (data.offers || [])[0];
+        if (promotions.length === 0 && !collectionMixPromo(offer)) return;
+        renderPromos(root, promotions, offer);
         show(root);
       })
       .catch(function () {});

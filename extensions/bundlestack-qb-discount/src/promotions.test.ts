@@ -132,6 +132,29 @@ describe("collection quantity breaks", () => {
     });
   });
 
+  it("mixes different collection products to reach a quantity tier", () => {
+    const payload = input(
+      {
+        productIds: [],
+        collectionIds: ["gid://shopify/Collection/55"],
+        tiers: [{ minQty: 2, discountValue: 10 }],
+      },
+      1,
+    );
+    payload.cart.lines[0].merchandise.product.inAnyCollection = true;
+    payload.cart.lines[1].merchandise.product.inAnyCollection = true;
+
+    const result = cartLinesDiscountsGenerateRun(payload as never);
+    expect(result.operations[0]?.productDiscountsAdd?.candidates[0]).toMatchObject({
+      message: "Buy 2+, save 10%",
+      targets: [
+        { cartLine: { id: "gid://shopify/CartLine/0" } },
+        { cartLine: { id: "gid://shopify/CartLine/1" } },
+      ],
+      value: { percentage: { value: 10 } },
+    });
+  });
+
   it("skips collection offers when no cart lines are in the collection", () => {
     const result = cartLinesDiscountsGenerateRun(
       input({

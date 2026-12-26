@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseOfferForm, isCatalogOffer, offerDiscountSummary, previewProductFromNode, selectStorefrontBadges } from "./bundle.server";
+import { parseOfferForm, isCatalogOffer, offerDiscountSummary, orderCollectionPieces, previewProductFromNode, selectStorefrontBadges } from "./bundle.server";
 import { offerAppliesToProduct, storefrontBadgeText, storefrontPreviewModel } from "./offer";
 
 function form(entries: Record<string, string>) {
@@ -546,6 +546,26 @@ describe("previewProductFromNode", () => {
       currencyCode: "USD",
       storefrontUrl: "https://pawnest.com/products/forest-bed",
     });
+  });
+
+  it("puts the current product first in collection mix pieces", () => {
+    expect(
+      orderCollectionPieces(
+        [
+          {
+            id: "gid://shopify/Product/2",
+            title: "Liquid",
+            variants: [{ id: "22", title: "Default", price: "10.00", available: true }],
+          },
+          {
+            id: "gid://shopify/Product/1",
+            title: "Complete",
+            variants: [{ id: "11", title: "Ice", price: "20.00", available: true }],
+          },
+        ],
+        "gid://shopify/Product/1",
+      ).map((piece) => piece.id),
+    ).toEqual(["gid://shopify/Product/1", "gid://shopify/Product/2"]);
   });
 
   it("falls back to the shop product URL when the storefront URL is missing", () => {

@@ -30,6 +30,7 @@ import {
 import { CouponForm } from "../components/coupon-form/CouponForm";
 import { SButton, SPage } from "../components/polaris";
 import { useI18n } from "../i18n/I18nProvider";
+import { pathAfterSuccessfulSave } from "../utils/review-prompt";
 import styles from "../components/offer-form/offer-form.module.css";
 
 export const loader = async ({ request, params }: LoaderFunctionArgs) => {
@@ -81,7 +82,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
       existing.discountId,
     );
     await updateCouponDiscountId(params.id!, discountId);
-    return redirect("/app/coupons");
+    return redirect(pathAfterSuccessfulSave("/app/coupons", updated.status));
   } catch (error) {
     if (error instanceof Response) {
       return { error: await error.text() };

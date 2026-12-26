@@ -28,6 +28,7 @@ import { applyOfferDiscountSync, deleteShopifyDiscounts } from "../models/discou
 import { OfferForm } from "../components/offer-form/OfferForm";
 import { SButton, SPage } from "../components/polaris";
 import { useI18n } from "../i18n/I18nProvider";
+import { pathAfterSuccessfulSave } from "../utils/review-prompt";
 import styles from "../components/offer-form/offer-form.module.css";
 
 export const loader = async ({ request, params }: LoaderFunctionArgs) => {
@@ -72,7 +73,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
       existing.discountIds,
     );
     await updateOfferDiscountIds(params.id!, discountIds);
-    return redirect("/app/offers");
+    return redirect(pathAfterSuccessfulSave("/app/offers", updated.status));
   } catch (error) {
     if (error instanceof Response) {
       return { error: await error.text() };

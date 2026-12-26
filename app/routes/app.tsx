@@ -15,6 +15,7 @@ import { AppSupportFooter } from "../components/AppSupportFooter";
 import { SAppNav, SNavLink } from "../components/polaris";
 import { I18nProvider, useI18n } from "../i18n/I18nProvider";
 import { localeFromRequest } from "../i18n";
+import { ReviewPrompt } from "../components/ReviewPrompt";
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {
   const { session, admin } = await authenticate.admin(request);
@@ -84,6 +85,7 @@ function AppChrome({ privacyUrl }: { privacyUrl: string }) {
         <SNavLink href="/app/support">{t("nav.support")}</SNavLink>
       </SAppNav>
       <AppLoadingIndicator />
+      <ReviewPrompt />
       <Outlet />
       <AppSupportFooter privacyUrl={privacyUrl} />
     </>

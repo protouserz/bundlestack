@@ -56,7 +56,7 @@ describe("translate", () => {
   });
 
   it("translates the full admin catalog in Lithuanian", () => {
-    expect(t("lt", "offers.dangerBody")).toMatch(/Visam laikui ištrinkite/);
+    expect(t("lt", "offers.dangerBody")).toMatch(/Visam laikui ištrinti/);
     expect(t("lt", "offers.dangerBody")).not.toMatch(/Permanently delete/);
   });
 

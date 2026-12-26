@@ -55,8 +55,61 @@ describe("translate", () => {
     expect(tierBadgeCopy(tiers[0], "quantity_break", tes)).toBe("Ahorra 10%");
   });
 
-  it("falls back to English when a key is missing", () => {
-    expect(t("lt", "offers.dangerBody")).toMatch(/Permanently delete/);
+  it("translates the full admin catalog in Lithuanian", () => {
+    expect(t("lt", "offers.dangerBody")).toMatch(/Visam laikui ištrinkite/);
+    expect(t("lt", "offers.dangerBody")).not.toMatch(/Permanently delete/);
+  });
+
+  it("translates danger-zone copy in every listing language", () => {
+    const locales = [
+      "ar",
+      "bg",
+      "cs",
+      "da",
+      "de",
+      "el",
+      "es",
+      "fi",
+      "fr",
+      "he",
+      "hi",
+      "hr",
+      "hu",
+      "id",
+      "it",
+      "ja",
+      "ko",
+      "lt",
+      "ms",
+      "nb",
+      "nl",
+      "pl",
+      "pt-BR",
+      "pt-PT",
+      "ro",
+      "ru",
+      "sk",
+      "sl",
+      "sv",
+      "th",
+      "tr",
+      "ur",
+      "vi",
+      "zh-CN",
+      "zh-TW",
+    ] as const;
+    for (const locale of locales) {
+      expect(t(locale, "offers.dangerBody")).not.toMatch(/Permanently delete/);
+      expect(t(locale, "common.save")).not.toBe("Save");
+    }
+  });
+
+  it("translates the full admin catalog in Spanish", () => {
+    expect(t("es", "offers.dangerBody")).toMatch(/Elimina esta oferta/);
+    expect(t("es", "coupons.create")).toBe("Crear cupón");
+    expect(t("es", "billing.proF1")).toBe("Armadores de packs");
+    expect(t("es", "health.syncDiscounts")).toBe("Sincronizar descuentos");
+    expect(t("es", "offers.dangerBody")).not.toMatch(/Permanently delete/);
   });
 
   it("translates the full admin catalog in Simplified Chinese", () => {

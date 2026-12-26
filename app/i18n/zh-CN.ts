@@ -7,11 +7,9 @@ export const zhCN: Messages = {
   "nav.coupons": "优惠码",
   "nav.billing": "账单",
   "nav.support": "支持",
-
   "footer.helpTrust": "帮助与信任",
   "footer.support": "支持",
   "footer.privacy": "隐私政策",
-
   "common.loading": "加载中",
   "common.save": "保存",
   "common.saving": "保存中…",
@@ -32,21 +30,18 @@ export const zhCN: Messages = {
   "common.yes": "是",
   "common.no": "否",
   "common.actions": "操作",
-
   "status.active": "启用",
   "status.draft": "草稿",
   "status.paused": "暂停",
   "status.activeHelpOffer": "优惠将启用并对顾客可见。",
   "status.draftHelpOffer": "优惠已保存，但折扣尚未同步。",
   "status.pausedHelpOffer": "优惠已暂停，折扣将被移除。",
-  "status.activeHelpPromo":
-    "优惠已对顾客生效，并同步到 Shopify 折扣函数。",
+  "status.activeHelpPromo": "优惠已对顾客生效，并同步到 Shopify 折扣函数。",
   "status.draftHelpPromo": "已保存在 BundleStack 中，但尚未向顾客展示。",
   "status.pausedHelpPromo": "在重新启用之前，顾客看不到此优惠。",
   "status.activeHelpCoupon": "优惠码已在 Shopify 中生效，顾客可在结账时使用。",
   "status.draftHelpCoupon": "已保存在 BundleStack 中，但尚未同步到 Shopify。",
   "status.pausedHelpCoupon": "在重新启用之前，将移除 Shopify 折扣码。",
-
   "dashboard.title": "概览",
   "dashboard.offerLive": "优惠已生效",
   "dashboard.customizeOffer": "自定义优惠",
@@ -54,17 +49,14 @@ export const zhCN: Messages = {
   "dashboard.showOnProductPages": "在商品页显示",
   "dashboard.reportingPeriod": "统计周期：{range}",
   "dashboard.promotionsAndCoupons": "促销与优惠码",
-  "dashboard.promotionsPaid":
-    "买赠、赠品、混搭、套装组合、经常一起购买，以及结账优惠码。",
-  "dashboard.promotionsFree":
-    "买赠、赠品、混搭、经常一起购买和结账优惠码均已包含。顾客可在商品页选择每一件混搭商品。套装组合需升级到专业版。",
+  "dashboard.promotionsPaid": "买赠、赠品、混搭、套装组合、经常一起购买，以及结账优惠码。",
+  "dashboard.promotionsFree": "买赠、赠品、混搭、经常一起购买和结账优惠码均已包含。顾客可在商品页选择每一件混搭商品。套装组合需升级到专业版。",
   "dashboard.refreshStats": "刷新兑换数据",
   "dashboard.planLine": "当前方案：",
   "dashboard.perMonth": " · ${price}/月",
   "dashboard.freeTier": " · 免费版",
   "dashboard.viewBilling": "查看账单",
   "dashboard.systemChecks": "系统检查",
-
   "metrics.activeOffers": "启用中的优惠",
   "metrics.totalConfigured": "共配置 {count} 个",
   "metrics.discountRedemptions": "折扣兑换次数",
@@ -76,46 +68,32 @@ export const zhCN: Messages = {
   "metrics.healthCritical": "需要处理",
   "metrics.allOperational": "全部系统正常",
   "metrics.reviewChecks": "请查看下方系统检查",
-
   "setup.heading": "按你的方式设置",
-  "setup.subtitle":
-    "默认优惠已在结账时生效。请先调整商品和折扣比例，然后可选择在商品页显示小组件。",
+  "setup.subtitle": "默认优惠已在结账时生效。请先调整商品和折扣比例，然后可选择在商品页显示小组件。",
   "setup.changeProductsTitle": "更改商品和折扣",
-  "setup.changeProductsBody":
-    "结账时已对所有商品应用“买 2 件省 10%”和“买 3 件省 15%”。你可以指定商品、修改比例，或改为买赠。",
+  "setup.changeProductsBody": "结账时已对所有商品应用“买 2 件省 10%”和“买 3 件省 15%”。你可以指定商品、修改比例，或改为买赠。",
   "setup.showWidgetTitle": "在商品页显示",
-  "setup.showWidgetBody":
-    "结账折扣已经生效。在主题编辑器中保存一次，即可把小组件放到“加入购物车”上方。标题和颜色在区块设置中。",
+  "setup.showWidgetBody": "结账折扣已经生效。在主题编辑器中保存一次，即可把小组件放到“加入购物车”上方。标题和颜色在区块设置中。",
   "setup.confirmTitle": "在真实商品页确认",
-  "setup.confirmBodyNamed":
-    "保存主题后，打开 {title}。同一小组件应出现在“加入购物车”上方。",
-  "setup.confirmBody":
-    "保存主题后，打开任意商品。同一小组件应出现在“加入购物车”上方。",
+  "setup.confirmBodyNamed": "保存主题后，打开 {title}。同一小组件应出现在“加入购物车”上方。",
+  "setup.confirmBody": "保存主题后，打开任意商品。同一小组件应出现在“加入购物车”上方。",
   "setup.previewLive": "在真实商品页预览",
   "setup.createTitle": "创建优惠",
-  "setup.createBody":
-    "设置买 2 / 买 3 数量优惠或买一送一，然后将优惠设为启用。",
+  "setup.createBody": "设置买 2 / 买 3 数量优惠或买一送一，然后将优惠设为启用。",
   "setup.showOffersTitle": "在商品页显示优惠",
-  "setup.showOffersBody":
-    "优惠启用后结账即可生效。在主题编辑器中保存一次，即可把小组件放到商品页。",
-
+  "setup.showOffersBody": "优惠启用后结账即可生效。在主题编辑器中保存一次，即可把小组件放到商品页。",
   "theme.liveOnProductPages": "已在商品页显示",
   "theme.liveAtCheckout": "数量优惠已在结账时生效",
-  "theme.embedOn":
-    "{name} 已在已发布主题中启用。结账折扣和商品页小组件均已开启。可随时更改商品、比例或小组件颜色。",
-  "theme.embedOff":
-    "“买 2 件省 10%”和“买 3 件省 15%”已在所有商品结账时生效。顾客无需输入优惠码。可随时更改商品或比例。",
-  "theme.optionalWidget":
-    "可选：在商品页显示同一优惠。在主题编辑器中启用 {name}，设置标题和颜色，然后点击保存。",
+  "theme.embedOn": "{name} 已在已发布主题中启用。结账折扣和商品页小组件均已开启。可随时更改商品、比例或小组件颜色。",
+  "theme.embedOff": "“买 2 件省 10%”和“买 3 件省 15%”已在所有商品结账时生效。顾客无需输入优惠码。可随时更改商品或比例。",
+  "theme.optionalWidget": "可选：在商品页显示同一优惠。在主题编辑器中启用 {name}，设置标题和颜色，然后点击保存。",
   "theme.previewNamedOn": "{title} 在商品页的预览。",
   "theme.previewLiveWidget": "当前商品页小组件预览。",
-  "theme.previewNamedCheckout":
-    "{title} 预览 — 这就是结账时会应用的折扣。",
+  "theme.previewNamedCheckout": "{title} 预览 — 这就是结账时会应用的折扣。",
   "theme.previewInsideApp": "应用内预览。结账已使用这些档位。",
   "theme.previewAria": "数量优惠示例",
   "theme.openLiveProduct": "打开真实商品",
   "theme.blockFallback": "BundleStack 优惠",
-
   "health.activeOffers": "启用中的优惠",
   "health.activeOffersOk": "已配置 {count} 个启用中的优惠。",
   "health.activeOffersNone": "没有启用中的优惠。请创建一个并将状态设为启用。",
@@ -133,20 +111,16 @@ export const zhCN: Messages = {
   "health.ok": "正常",
   "health.warning": "警告",
   "health.error": "错误",
-
   "offers.title": "优惠",
   "offers.create": "创建优惠",
-  "offers.intro":
-    "数量优惠和买一送一可鼓励顾客多买 — 结账时会自动同步为 Shopify 折扣。",
+  "offers.intro": "数量优惠和买一送一可鼓励顾客多买 — 结账时会自动同步为 Shopify 折扣。",
   "offers.emptyHeading": "还没有优惠",
-  "offers.emptyBody":
-    "创建一个数量优惠，例如“买 2 件省 10%”，或买一送一，然后指定商品或商品系列。",
+  "offers.emptyBody": "创建一个数量优惠，例如“买 2 件省 10%”，或买一送一，然后指定商品或商品系列。",
   "offers.count": "{count} 个优惠",
   "offers.count_other": "{count} 个优惠",
   "offers.deleteAllTitle": "删除全部优惠？",
   "offers.deleteAllA11y": "确认删除全部优惠",
-  "offers.deleteAllBody":
-    "这将永久删除 {count} 个优惠，并移除所有已同步的 Shopify 折扣。此操作无法撤销。",
+  "offers.deleteAllBody": "这将永久删除 {count} 个优惠，并移除所有已同步的 Shopify 折扣。此操作无法撤销。",
   "offers.edit": "编辑优惠",
   "offers.editTitle": "编辑优惠",
   "offers.createTitle": "创建优惠",
@@ -158,21 +132,18 @@ export const zhCN: Messages = {
   "offers.typeQuantity": "数量折扣",
   "offers.typeBogo": "买一送一",
   "offers.products": "商品",
-  "offers.productsHelp":
-    "将此优惠应用到全部商品、指定商品或商品系列。系列优惠会自动包含之后加入的商品。",
+  "offers.productsHelp": "将此优惠应用到全部商品、指定商品或商品系列。系列优惠会自动包含之后加入的商品。",
   "offers.allProducts": "全部商品",
   "offers.allProductsBogo": "顾客购买所需数量后，每个商品都可获得赠品。",
   "offers.allProductsQty": "顾客会在每个商品页看到买 2 / 买 3 档位。",
   "offers.specificProducts": "指定商品",
   "offers.collections": "商品系列",
-  "offers.collectionsHelp":
-    "顾客会在所选商品系列中的每个商品页看到此优惠。他们可以混搭这些系列中的不同商品来达到买 2 件或以上。之后加入这些系列的商品会自动包含。",
+  "offers.collectionsHelp": "顾客会在所选商品系列中的每个商品页看到此优惠。他们可以混搭这些系列中的不同商品来达到买 2 件或以上。之后加入这些系列的商品会自动包含。",
   "offers.browse": "浏览商品",
   "offers.browseCollections": "浏览商品系列",
   "offers.bogoSection": "买一送一",
   "offers.tiersSection": "数量档位",
-  "offers.bogoHelp":
-    "顾客购买同一商品达到所需数量后，价格最低的对应件数免费。",
+  "offers.bogoHelp": "顾客购买同一商品达到所需数量后，价格最低的对应件数免费。",
   "offers.tiersHelp": "设置数量门槛和要应用的折扣。",
   "offers.buy": "购买",
   "offers.getFree": "免费获得",
@@ -203,8 +174,7 @@ export const zhCN: Messages = {
   "offers.redemptionsCount": "{count} 次兑换",
   "offers.synced": "已同步到 Shopify",
   "offers.notSynced": "尚未同步",
-  "offers.deleteConfirm":
-    "删除“{title}”？已同步的 Shopify 折扣将被移除。",
+  "offers.deleteConfirm": "删除“{title}”？已同步的 Shopify 折扣将被移除。",
   "offers.mixed": "混合",
   "offers.percentage": "百分比",
   "offers.fixedAmount": "固定金额",
@@ -212,17 +182,14 @@ export const zhCN: Messages = {
   "offers.quantityBreak": "数量优惠",
   "offers.upToPct": "最高减 {value}%",
   "offers.upToAmt": "最高减 ${value}",
-
   "widget.look": "小组件外观",
-  "widget.lookHelp":
-    "商品页小组件的标题和颜色。匹配主题会使用店铺按钮和文字颜色。结账折扣保持不变。",
+  "widget.lookHelp": "商品页小组件的标题和颜色。匹配主题会使用店铺按钮和文字颜色。结账折扣保持不变。",
   "widget.presets": "外观预设",
   "widget.heading": "标题",
   "widget.matchTheme": "匹配主题",
   "widget.emerald": "翠绿",
   "widget.navy": "藏青",
-  "widget.liveTheme":
-    "真实商品页会使用主题中的加入购物车按钮和文字颜色。下方预览仅为示例。",
+  "widget.liveTheme": "真实商品页会使用主题中的加入购物车按钮和文字颜色。下方预览仅为示例。",
   "widget.themeNote": "颜色跟随当前主题。",
   "widget.preview": "预览",
   "widget.accent": "强调色",
@@ -231,16 +198,14 @@ export const zhCN: Messages = {
   "widget.selectedRow": "选中行",
   "widget.colorAria": "{label}颜色",
   "widget.layout": "档位布局",
-  "widget.layoutHelp":
-    "将数量档位显示为纵向列表、可换行的横向排列，或等宽换行网格。",
+  "widget.layoutHelp": "将数量档位显示为纵向列表、可换行的横向排列，或等宽换行网格。",
   "widget.layoutStack": "纵向列表",
   "widget.layoutRow": "横向排列",
   "widget.layoutWrap": "横向换行",
   "widget.previewQty": "数量",
   "widget.previewAtc": "加入购物车",
   "widget.placement": "位置",
-  "widget.placementHelp":
-    "小组件在商品页的位置。价格下方会把它放在数量选择器和“加入购物车”上方。",
+  "widget.placementHelp": "小组件在商品页的位置。价格下方会把它放在数量选择器和“加入购物车”上方。",
   "widget.placementTheme": "主题编辑器位置",
   "widget.placementAfterPrice": "价格下方、加入购物车上方",
   "widget.placementBeforeAtc": "紧挨加入购物车上方",
@@ -250,13 +215,10 @@ export const zhCN: Messages = {
   "billing.downgradeTo": "降级到 {plan}",
   "billing.perMonth": "/ 月",
   "billing.cancelPaid": "取消付费订阅",
-  "billing.approvePending":
-    "请在 Shopify 中批准 {plan} 方案（{price}/月）以启用账单。在批准完成前，当前方案仍为 {current}。",
+  "billing.approvePending": "请在 Shopify 中批准 {plan} 方案（{price}/月）以启用账单。在批准完成前，当前方案仍为 {current}。",
   "billing.approveInShopify": "在 Shopify 中批准 {plan}",
-  "billing.testMode":
-    "此店铺已开启测试账单模式 — 在正式店铺安装前，费用会显示为测试订阅。",
+  "billing.testMode": "此店铺已开启测试账单模式 — 在正式店铺安装前，费用会显示为测试订阅。",
   "billing.removeTheme": "移除主题区块：",
-
   "storefront.heading": "买得越多，省得越多",
   "storefront.buy": "买 {qty} 件",
   "storefront.buyGetFree": "买 {buy} 送 {get}",
@@ -266,14 +228,12 @@ export const zhCN: Messages = {
   "storefront.saveAmount": "省 {value}",
   "storefront.each": "每件",
   "storefront.unitEach": "每件 {price}",
-
   "picker.search": "搜索商品",
   "picker.searchCollections": "搜索商品系列",
   "picker.empty": "尚未选择商品。点击浏览以为此优惠选择商品。",
   "picker.emptyCollections": "尚未选择商品系列。点击浏览以为此优惠选择商品系列。",
   "picker.included": "已包含在优惠中",
   "picker.remove": "移除 {title}",
-
   "table.recent": "最近优惠",
   "table.empty": "还没有优惠。",
   "table.createFirst": "创建第一个优惠",
@@ -285,20 +245,15 @@ export const zhCN: Messages = {
   "table.redemptions": "兑换次数",
   "table.edit": "编辑",
   "table.viewAll": "查看全部优惠",
-
   "top.title": "表现最好的优惠",
   "top.empty": "创建优惠后可在此查看表现。",
   "top.uses": "{count} 次使用",
-
   "chart.title": "折扣兑换趋势",
   "chart.empty": "顾客使用数量档位后，兑换次数会显示在这里。",
   "chart.aria": "过去 30 天的折扣兑换次数",
-
   "promotions.title": "促销",
-  "promotions.introPaid":
-    "在数量优惠之外提升客单价。每种类型都会自动同步到结账 — 保存主题嵌入后，顾客可在商品页看到优惠。",
-  "promotions.introFree":
-    "买赠、赠品、混搭和经常一起购买均已包含。顾客可在商品页选择每一件混搭商品。套装组合需升级到专业版。",
+  "promotions.introPaid": "在数量优惠之外提升客单价。每种类型都会自动同步到结账 — 保存主题嵌入后，顾客可在商品页看到优惠。",
+  "promotions.introFree": "买赠、赠品、混搭和经常一起购买均已包含。顾客可在商品页选择每一件混搭商品。套装组合需升级到专业版。",
   "promotions.count": "{count} 个促销",
   "promotions.count_other": "{count} 个促销",
   "promotions.live": "{count} 个已上线",
@@ -312,8 +267,7 @@ export const zhCN: Messages = {
   "promotions.giftsExample": "满 $50 赠礼",
   "promotions.mix": "混搭",
   "promotions.mixShort": "混搭",
-  "promotions.mixDesc":
-    "顾客选择买 2 件或以上后，从指定商品或商品系列中挑选每一件，结账时应用折扣。",
+  "promotions.mixDesc": "顾客选择买 2 件或以上后，从指定商品或商品系列中挑选每一件，结账时应用折扣。",
   "promotions.mixExample": "任选 3 件，减 15%",
   "promotions.builder": "套装组合",
   "promotions.builderShort": "组合",
@@ -323,8 +277,7 @@ export const zhCN: Messages = {
   "promotions.fbtShort": "搭配",
   "promotions.fbtDesc": "商品页加购，对一起购买的互补商品打折。",
   "promotions.fbtExample": "加购减 10%",
-  "promotions.locked":
-    "此促销类型包含在 {plan} 方案中。当前方案为 {current}。",
+  "promotions.locked": "此促销类型包含在 {plan} 方案中。当前方案为 {current}。",
   "promotions.deleteConfirm": "删除“{title}”？此操作无法撤销。",
   "promotions.synced": " · 已在结账同步",
   "promotions.pending": " · 结账同步待完成",
@@ -374,18 +327,14 @@ export const zhCN: Messages = {
   "promotions.dealAmt": "减 ${value}",
   "promotions.backTo": "← 返回{label}",
   "promotions.allPromotions": "← 全部促销",
-  "promotions.syncHelp":
-    "启用中的{label}优惠会通过 BundleStack 折扣函数同步到 Shopify。{description}",
+  "promotions.syncHelp": "启用中的{label}优惠会通过 BundleStack 折扣函数同步到 Shopify。{description}",
   "promotions.anchorProducts": "主商品",
   "promotions.productsHelp": "此促销包含的商品。",
   "promotions.mixTargeting": "混搭商品",
-  "promotions.mixTargetingHelp":
-    "顾客可以从指定商品、任意系列或你选择的系列中挑选每一件商品。",
+  "promotions.mixTargetingHelp": "顾客可以从指定商品、任意系列或你选择的系列中挑选每一件商品。",
   "promotions.anyCollection": "任意系列",
-  "promotions.anyCollectionHelp":
-    "顾客先选择该商品所属的系列，再从该系列中挑选商品。",
-  "promotions.productsHelpGift":
-    "可选的达标商品。留空则在达到门槛时对全店生效。",
+  "promotions.anyCollectionHelp": "顾客先选择该商品所属的系列，再从该系列中挑选商品。",
+  "promotions.productsHelpGift": "可选的达标商品。留空则在达到门槛时对全店生效。",
   "promotions.productsHelpFbt": "应显示经常一起购买加购的商品。",
   "promotions.getProductsHelp": "满足购买条件后，顾客可获折扣的商品。",
   "promotions.giftProductsHelp": "购物车达到门槛后赠送的商品。",
@@ -399,25 +348,19 @@ export const zhCN: Messages = {
   "promotions.deleteAllTitle": "删除全部{label}优惠？",
   "promotions.deleteAllA11y": "确认删除全部{label}优惠",
   "promotions.deleteAllBody": "这将永久删除 {count} 个优惠。",
-  "promotions.defaultSteps":
-    "默认步骤为“选择底座”和“添加配件”。逐步商品选择将在后续提供。",
+  "promotions.defaultSteps": "默认步骤为“选择底座”和“添加配件”。逐步商品选择将在后续提供。",
   "promotions.newName": "新建{label}",
-
   "coupons.title": "优惠码",
   "coupons.locked": "优惠码包含在 {plan} 方案中。当前方案为 {current}。",
   "coupons.create": "创建优惠码",
-  "coupons.intro":
-    "结账时使用的百分比或固定金额优惠码。顾客在结账时输入代码 — 这些是 Shopify 折扣码，不是礼品卡余额。",
+  "coupons.intro": "结账时使用的百分比或固定金额优惠码。顾客在结账时输入代码 — 这些是 Shopify 折扣码，不是礼品卡余额。",
   "coupons.emptyTitle": "创建第一个优惠码",
-  "coupons.emptyBody":
-    "可以使用顾客容易记住的代码，例如 SAVE10 表示减 10%，或用固定金额作为结账抵扣。",
+  "coupons.emptyBody": "可以使用顾客容易记住的代码，例如 SAVE10 表示减 10%，或用固定金额作为结账抵扣。",
   "coupons.noCodes": "还没有优惠码",
   "coupons.deleteAllTitle": "删除全部优惠码？",
   "coupons.deleteAllA11y": "确认删除全部优惠码",
-  "coupons.deleteAllBody":
-    "这将永久删除 {count} 个优惠码，并移除已同步的 Shopify 折扣码。",
-  "coupons.deleteConfirm":
-    "删除“{title}”（{code}）？已同步的 Shopify 折扣码将被移除。",
+  "coupons.deleteAllBody": "这将永久删除 {count} 个优惠码，并移除已同步的 Shopify 折扣码。",
+  "coupons.deleteConfirm": "删除“{title}”（{code}）？已同步的 Shopify 折扣码将被移除。",
   "coupons.synced": "已同步到 Shopify",
   "coupons.notSynced": "尚未同步",
   "coupons.details": "优惠码详情",
@@ -439,8 +382,7 @@ export const zhCN: Messages = {
   "coupons.back": "← 返回优惠码",
   "coupons.createTitle": "创建优惠码",
   "coupons.editTitle": "编辑优惠码",
-  "coupons.discountHelp":
-    "百分比优惠码按比例减免购物车金额。固定金额优惠码类似结账抵扣（同步为 Shopify 折扣码，不是 Shopify 礼品卡余额）。",
+  "coupons.discountHelp": "百分比优惠码按比例减免购物车金额。固定金额优惠码类似结账抵扣（同步为 Shopify 折扣码，不是 Shopify 礼品卡余额）。",
   "coupons.percent": "百分比",
   "coupons.amountUsd": "金额（美元）",
   "coupons.unlimited": "不限",
@@ -449,14 +391,10 @@ export const zhCN: Messages = {
   "coupons.dangerBody": "永久删除此优惠码并移除其 Shopify 折扣码。",
   "coupons.namePlaceholder": "夏季促销",
   "coupons.defaultTitle": "欢迎优惠",
-  "coupons.lockedBanner":
-    "优惠码包含在 {plan} 方案中。当前方案为 {current}。",
-
+  "coupons.lockedBanner": "优惠码包含在 {plan} 方案中。当前方案为 {current}。",
   "billing.title": "账单与卸载",
-  "billing.hosted":
-    "方案变更使用 Shopify 托管方案页。请打开下方支持，在 Shopify 后台批准每月 $2 的费用。",
-  "billing.intro":
-    "应用免费。如需客户支持，每月 $2，通过 Shopify 按 30 天周期计费。可随时取消。",
+  "billing.hosted": "方案变更使用 Shopify 托管方案页。请打开下方支持，在 Shopify 后台批准每月 $2 的费用。",
+  "billing.intro": "应用免费。如需客户支持，每月 $2，通过 Shopify 按 30 天周期计费。可随时取消。",
   "billing.current": "当前方案",
   "billing.plan": "方案",
   "billing.monthly": "月费",
@@ -464,19 +402,15 @@ export const zhCN: Messages = {
   "billing.subscription": "Shopify 订阅",
   "billing.active": "已启用：{name}",
   "billing.plans": "价格方案",
-  "billing.plansIntro":
-    "免费版包含数量优惠、买赠、赠品、混搭、商品页加购和优惠码。专业版解锁套装组合和邮件支持 — 请在 Shopify 中批准每月 $2 的费用。可随时回到免费版，无需重新安装。",
+  "billing.plansIntro": "免费版包含数量优惠、买赠、赠品、混搭、商品页加购和优惠码。专业版解锁套装组合和邮件支持 — 请在 Shopify 中批准每月 $2 的费用。可随时回到免费版，无需重新安装。",
   "billing.how": "账单如何运作",
-  "billing.howFree":
-    "免费版包含不限数量的数量优惠、买赠和赠品、混搭、商品页加购、优惠码、主题小组件和图片标签，以及自动 Shopify 折扣",
-  "billing.howPro":
-    "专业版每月 $2，增加套装组合和邮件客户支持 — 请在 Shopify 中批准费用（不会自动扣款）",
+  "billing.howFree": "免费版包含不限数量的数量优惠、买赠和赠品、混搭、商品页加购、优惠码、主题小组件和图片标签，以及自动 Shopify 折扣",
+  "billing.howPro": "专业版每月 $2，增加套装组合和邮件客户支持 — 请在 Shopify 中批准费用（不会自动扣款）",
   "billing.howReturn": "可随时从此页回到免费版",
   "billing.howRedemptions": "折扣兑换次数根据已同步的 Shopify 自动折扣统计",
   "billing.howUninstall": "卸载后立即停止新的收费",
   "billing.uninstall": "干净卸载保证",
-  "billing.uninstallBody":
-    "卸载 BundleStack 时，我们会自动移除应用创建的全部折扣规则。优惠配置会短暂保留以便重新安装，然后在 Shopify 发送店铺数据删除请求时删除（48 小时内）。",
+  "billing.uninstallBody": "卸载 BundleStack 时，我们会自动移除应用创建的全部折扣规则。优惠配置会短暂保留以便重新安装，然后在 Shopify 发送店铺数据删除请求时删除（48 小时内）。",
   "billing.deleted": "✓ 所有 BundleStack 自动折扣都会被删除",
   "billing.erased": "✓ 优惠数据会在 Shopify 的 shop/redact webhook 中清除",
   "billing.openTheme": "打开主题编辑器",
@@ -495,32 +429,25 @@ export const zhCN: Messages = {
   "billing.proF1": "套装组合",
   "billing.proF2": "邮件客户支持",
   "billing.proF3": "邮件客户支持",
-
   "support.title": "支持",
-  "support.thanks":
-    "谢谢 — 我们已收到你的消息。如需回复，我们会使用你 Shopify 员工账户上的邮箱。",
+  "support.thanks": "谢谢 — 我们已收到你的消息。如需回复，我们会使用你 Shopify 员工账户上的邮箱。",
   "support.account": "你的 Shopify 账户",
   "support.store": "店铺：{shop}",
   "support.signedIn": "当前登录：{name}",
-  "support.replies":
-    "回复会发送到你 Shopify 员工账户上的邮箱 — 也就是你登录 Shopify 后台所用的邮箱。",
+  "support.replies": "回复会发送到你 Shopify 员工账户上的邮箱 — 也就是你登录 Shopify 后台所用的邮箱。",
   "support.send": "发送消息",
   "support.subject": "主题",
   "support.subjectPh": "简要说明你的问题",
   "support.message": "消息",
   "support.messagePh": "请包含复现步骤、优惠名称，以及你期望发生的情况。",
-  "support.privacyNote":
-    "请勿包含顾客姓名、邮箱或订单详情。我们会使用你的 Shopify 登录邮箱跟进 — 无需单独的支持地址。",
+  "support.privacyNote": "请勿包含顾客姓名、邮箱或订单详情。我们会使用你的 Shopify 登录邮箱跟进 — 无需单独的支持地址。",
   "support.sendBtn": "发送消息",
-  "support.locked":
-    "邮件客户支持包含在专业版中，每月 $2，并包含套装组合。数量优惠、买赠、赠品、混搭、商品页加购和优惠码仍在免费版中。",
+  "support.locked": "邮件客户支持包含在专业版中，每月 $2，并包含套装组合。数量优惠、买赠、赠品、混搭、商品页加购和优惠码仍在免费版中。",
   "support.faq": "常见问题",
   "support.faqDiscount": "结账时没有折扣？",
-  "support.faqDiscountBody":
-    " 请确认优惠已启用、商品已包含，并且购物车数量达到档位最低要求。",
+  "support.faqDiscountBody": " 请确认优惠已启用、商品已包含，并且购物车数量达到档位最低要求。",
   "support.faqWidget": "看不到小组件？",
-  "support.faqWidgetBody":
-    " 主题编辑器 → 商品模板 → 添加 BundleStack 区块。也可在概览中查看店铺状态。",
+  "support.faqWidgetBody": " 主题编辑器 → 商品模板 → 添加 BundleStack 区块。也可在概览中查看店铺状态。",
   "support.faqUninstall": "要卸载？",
   "support.faqUninstallBody": " 卸载应用时，折扣和优惠数据会自动移除。",
   "support.required": "主题和消息为必填项。",

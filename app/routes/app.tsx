@@ -10,6 +10,7 @@ import { NavMenu } from "@shopify/app-bridge-react";
 
 import { authenticate } from "../shopify.server";
 import { seedDefaultOfferIfNeeded } from "../models/onboarding.server";
+import { ensureShopDiscountFunctionMetafields } from "../models/discount.server";
 import { AppLoadingIndicator } from "../components/AppLoadingIndicator";
 import { AppSupportFooter } from "../components/AppSupportFooter";
 import { SAppNav, SNavLink } from "../components/polaris";
@@ -20,6 +21,11 @@ import { ReviewPrompt } from "../components/ReviewPrompt";
 export const loader = async ({ request }: LoaderFunctionArgs) => {
   const { session, admin } = await authenticate.admin(request);
   await seedDefaultOfferIfNeeded(session.shop, admin);
+  try {
+    await ensureShopDiscountFunctionMetafields(admin, session.shop);
+  } catch {
+    // Checkout repair should not block the embedded admin.
+  }
 
   const apiKey = process.env.SHOPIFY_API_KEY || "";
   if (process.env.NODE_ENV === "production" && !apiKey) {

@@ -9,6 +9,14 @@ import {
 const FUNCTION_HANDLE = "bundlestack-qb-discount";
 const METAFIELD_NAMESPACE = "$app:bundlestack-qb-discount";
 const METAFIELD_KEY = "function-configuration";
+const FUNCTION_VARIABLES_KEY = "function-variables";
+
+type DiscountAdmin = {
+  graphql: (
+    query: string,
+    options?: { variables?: Record<string, unknown> },
+  ) => Promise<Response>;
+};
 
 type SerializedOffer = {
   id: string;
@@ -127,6 +135,78 @@ export function functionConfigurationValue(offer: SerializedOffer) {
     collectionIds: offer.collectionIds ?? [],
     tiers,
   });
+}
+
+/** Input-query variables only. Product ID lists stay in function-configuration. */
+export function functionVariablesValue(collectionIds: string[] = []) {
+  return JSON.stringify({
+    collectionIds,
+  });
+}
+
+function discountFunctionMetafields(
+  configurationValue: string,
+  collectionIds: string[] = [],
+) {
+  return [
+    {
+      namespace: METAFIELD_NAMESPACE,
+      key: METAFIELD_KEY,
+      type: "json",
+      value: configurationValue,
+    },
+    {
+      namespace: METAFIELD_NAMESPACE,
+      key: FUNCTION_VARIABLES_KEY,
+      type: "json",
+      value: functionVariablesValue(collectionIds),
+    },
+  ];
+}
+
+export async function setDiscountFunctionMetafields(
+  admin: DiscountAdmin,
+  discountId: string,
+  configurationValue: string,
+  collectionIds: string[] = [],
+) {
+  const ownerId = toDiscountAutomaticNodeId(discountId);
+  const response = await admin.graphql(
+    `#graphql
+      mutation setDiscountFunctionMetafields($metafields: [MetafieldsSetInput!]!) {
+        metafieldsSet(metafields: $metafields) {
+          metafields {
+            key
+          }
+          userErrors {
+            field
+            message
+          }
+        }
+      }`,
+    {
+      variables: {
+        metafields: discountFunctionMetafields(
+          configurationValue,
+          collectionIds,
+        ).map((metafield) => ({
+          ...metafield,
+          ownerId,
+        })),
+      },
+    },
+  );
+
+  const json = (await response.json()) as GraphqlResponse;
+  assertGraphqlOk(json, "metafieldsSet");
+
+  const payload = json.data?.metafieldsSet as
+    | { userErrors?: Array<{ message: string }> }
+    | undefined;
+  const userErrors = payload?.userErrors ?? [];
+  if (userErrors.length > 0) {
+    throw new Error(userErrors.map((error) => error.message).join(", "));
+  }
 }
 
 export async function deleteShopifyDiscounts(
@@ -277,14 +357,10 @@ async function createAppAutomaticDiscount(
           startsAt,
           endsAt,
           combinesWith: combinesWithForOffer(offer),
-          metafields: [
-            {
-              namespace: METAFIELD_NAMESPACE,
-              key: METAFIELD_KEY,
-              type: "json",
-              value: functionConfigurationValue(offer),
-            },
-          ],
+          metafields: discountFunctionMetafields(
+            functionConfigurationValue(offer),
+            offer.collectionIds ?? [],
+          ),
         },
       },
     },
@@ -309,7 +385,14 @@ async function createAppAutomaticDiscount(
     throw new Error("Shopify did not return an app discount ID.");
   }
 
-  return normalizeDiscountNodeId(id);
+  const discountId = normalizeDiscountNodeId(id);
+  await setDiscountFunctionMetafields(
+    admin,
+    discountId,
+    functionConfigurationValue(offer),
+    offer.collectionIds ?? [],
+  );
+  return discountId;
 }
 
 async function updateAppAutomaticDiscount(
@@ -348,14 +431,6 @@ async function updateAppAutomaticDiscount(
           startsAt,
           endsAt,
           combinesWith: combinesWithForOffer(offer),
-          metafields: [
-            {
-              namespace: METAFIELD_NAMESPACE,
-              key: METAFIELD_KEY,
-              type: "json",
-              value: functionConfigurationValue(offer),
-            },
-          ],
         },
       },
     },
@@ -375,9 +450,60 @@ async function updateAppAutomaticDiscount(
     throw new Error(userErrors.map((error) => error.message).join(", "));
   }
 
-  return normalizeDiscountNodeId(
+  const updatedId = normalizeDiscountNodeId(
     payload?.automaticAppDiscount?.discountId ?? discountId,
   );
+  await setDiscountFunctionMetafields(
+    admin,
+    updatedId,
+    functionConfigurationValue(offer),
+    offer.collectionIds ?? [],
+  );
+  return updatedId;
+}
+
+const repairedDiscountShops = new Set<string>();
+
+export async function ensureShopDiscountFunctionMetafields(
+  admin: DiscountAdmin,
+  shop: string,
+) {
+  if (repairedDiscountShops.has(shop)) return;
+
+  const { listOffers } = await import("./bundle.server");
+  const { listPromotions } = await import("./promotion.server");
+  const { metafieldValueForPromotion } = await import("./promotion-sync.server");
+
+  const [offers, promotions] = await Promise.all([
+    listOffers(shop),
+    listPromotions(shop),
+  ]);
+
+  for (const offer of offers) {
+    if (offer.status !== "active") continue;
+    for (const discountId of offer.discountIds) {
+      await setDiscountFunctionMetafields(
+        admin,
+        discountId,
+        functionConfigurationValue(offer),
+        offer.collectionIds ?? [],
+      );
+    }
+  }
+
+  for (const promotion of promotions) {
+    if (promotion.status !== "active") continue;
+    for (const discountId of promotion.discountIds) {
+      await setDiscountFunctionMetafields(
+        admin,
+        discountId,
+        metafieldValueForPromotion(promotion),
+        promotion.collectionIds ?? [],
+      );
+    }
+  }
+
+  repairedDiscountShops.add(shop);
 }
 
 export async function syncOfferDiscounts(

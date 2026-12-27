@@ -8,7 +8,11 @@ import type {
   PromotionRecord,
   PromotionType,
 } from "./promotion.types";
-import { deleteShopifyDiscounts } from "./discount.server";
+import {
+  deleteShopifyDiscounts,
+  functionVariablesValue,
+  setDiscountFunctionMetafields,
+} from "./discount.server";
 
 type GraphqlResponse = {
   errors?: Array<{ message: string }>;
@@ -18,6 +22,7 @@ type GraphqlResponse = {
 const FUNCTION_HANDLE = "bundlestack-qb-discount";
 const METAFIELD_NAMESPACE = "$app:bundlestack-qb-discount";
 const METAFIELD_KEY = "function-configuration";
+const FUNCTION_VARIABLES_KEY = "function-variables";
 
 function assertGraphqlOk(json: GraphqlResponse, context: string) {
   if (json.errors?.length) {
@@ -215,6 +220,12 @@ async function createAppDiscount(
               type: "json",
               value: metafieldValueForPromotion(promotion),
             },
+            {
+              namespace: METAFIELD_NAMESPACE,
+              key: FUNCTION_VARIABLES_KEY,
+              type: "json",
+              value: functionVariablesValue(promotion.collectionIds ?? []),
+            },
           ],
         },
       },
@@ -240,6 +251,13 @@ async function createAppDiscount(
   if (!discountId) {
     throw new Error("discountAutomaticAppCreate did not return a discount ID");
   }
+
+  await setDiscountFunctionMetafields(
+    admin,
+    discountId,
+    metafieldValueForPromotion(promotion),
+    promotion.collectionIds ?? [],
+  );
 
   return discountId;
 }

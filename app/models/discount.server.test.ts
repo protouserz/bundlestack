@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { appDiscountTitle, functionConfigurationValue, isOfferDiscountTitle } from "./discount.server";
+import { appDiscountTitle, functionConfigurationValue, functionVariablesValue, isOfferDiscountTitle } from "./discount.server";
 
 const offer = {
   id: "offer123",
@@ -98,5 +98,29 @@ describe("functionConfigurationValue", () => {
       productIds: [],
       collectionIds: ["gid://shopify/Collection/55"],
     });
+  });
+});
+
+describe("functionVariablesValue", () => {
+  it("stores only collection IDs for Function input variables", () => {
+    expect(JSON.parse(functionVariablesValue(["gid://shopify/Collection/55"]))).toEqual({
+      collectionIds: ["gid://shopify/Collection/55"],
+    });
+  });
+
+  it("does not put product IDs into the input-variables metafield", () => {
+    const productIds = Array.from(
+      { length: 218 },
+      (_, index) => `gid://shopify/Product/${index + 1}`,
+    );
+    const configuration = JSON.parse(
+      functionConfigurationValue({
+        ...offer,
+        productIds,
+      }),
+    ) as { productIds: string[] };
+
+    expect(configuration.productIds).toHaveLength(218);
+    expect(JSON.parse(functionVariablesValue())).toEqual({ collectionIds: [] });
   });
 });

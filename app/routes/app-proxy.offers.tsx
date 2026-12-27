@@ -22,6 +22,7 @@ import {
   readProxyCache,
   writeProxyCache,
 } from "../models/proxy-cache.server";
+import { ensureShopDiscountFunctionMetafields } from "../models/discount.server";
 
 type AdminClient = {
   graphql: (
@@ -78,6 +79,15 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
       status: 401,
       headers: { "Content-Type": "application/json" },
     });
+  }
+
+  try {
+    const admin = await resolveAdmin(shop, proxyAdmin);
+    if (admin) {
+      await ensureShopDiscountFunctionMetafields(admin, shop);
+    }
+  } catch {
+    // Keep serving the widget if discount metafield repair fails.
   }
 
   if (url.searchParams.get("badges") === "1") {

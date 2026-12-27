@@ -19,6 +19,9 @@
     "add_mix": "הוספת השילוב לעגלה",
     "mix_empty": "בחרו מוצר זמין לכל חלק.",
     "mix_error": "לא ניתן להוסיף את השילוב. נסו שוב.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "קנו יותר, חסכו יותר",
       "loading": "טוען מבצעים...",

@@ -19,6 +19,9 @@
     "add_mix": "Tambah campuran ke troli",
     "mix_empty": "Pilih produk yang tersedia untuk setiap bahagian.",
     "mix_error": "Campuran ini tidak dapat ditambah. Cuba lagi.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "Beli lagi, jimat lagi",
       "loading": "Memuatkan tawaran...",

@@ -19,6 +19,9 @@
     "add_mix": "Adaugă combinația în coș",
     "mix_empty": "Alege un produs disponibil pentru fiecare piesă.",
     "mix_error": "Combinația nu a putut fi adăugată. Încearcă din nou.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "Cumpără mai mult, economisește mai mult",
       "loading": "Se încarcă ofertele...",

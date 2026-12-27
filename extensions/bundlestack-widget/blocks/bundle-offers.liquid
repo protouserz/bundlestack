@@ -1,8 +1,8 @@
 {% comment %}
   BundleStack quantity break widget.
   Add to product page via Theme Editor → Apps → BundleStack widget.
-  Starts fully hidden (inline + class) so empty "Loading offers" never flashes
-  when a product has no active offers.
+  Starts pending with a centered spinner in the widget slot. If the product
+  has no active offers, the widget hides after the offers request finishes.
   Scripts use defer, in order, so the shared fetch cache is ready before the
   widget runs. Schema javascript is async and raced that cache.
 {% endcomment %}
@@ -16,9 +16,9 @@
 
 <div
   id="bundlestack-widget-{{ block.id }}"
-  class="bundlestack-widget bundlestack-widget--pending bundlestack-widget--hidden"
-  style="display:none!important;--bs-navy:{{ block.settings.text_color }};--bs-surface:{{ block.settings.background }};--bs-emerald:{{ block.settings.accent }};--bs-emerald-soft:{{ block.settings.selected_background }};--bs-emerald-border:{{ block.settings.accent }};"
-  hidden
+  class="bundlestack-widget bundlestack-widget--pending"
+  style="--bs-navy:{{ block.settings.text_color }};--bs-surface:{{ block.settings.background }};--bs-emerald:{{ block.settings.accent }};--bs-emerald-soft:{{ block.settings.selected_background }};--bs-emerald-border:{{ block.settings.accent }};"
+  aria-busy="true"
   {% if product %}
     data-product-id="gid://shopify/Product/{{ product.id }}"
     data-price-cents="{{ product.selected_or_first_available_variant.price }}"
@@ -32,6 +32,10 @@
   {% if bs_heading == blank or bs_heading == 'Buy more, save more' %}
     {% assign bs_heading = 'bundlestack.heading' | t %}
   {% endif %}
+  <div class="bundlestack-widget__loading" role="status">
+    <span class="bundlestack-widget__spinner" aria-hidden="true"></span>
+    <span class="bundlestack-widget__sr">{{ 'bundlestack.widget.loading' | t }}</span>
+  </div>
   <div class="bundlestack-widget__header">
     <p class="bundlestack-widget__title">{{ bs_heading }}</p>
   </div>

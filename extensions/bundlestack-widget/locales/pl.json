@@ -19,6 +19,9 @@
     "add_mix": "Dodaj zestaw do koszyka",
     "mix_empty": "Wybierz dostępny produkt dla każdej części.",
     "mix_error": "Nie udało się dodać tego zestawu. Spróbuj ponownie.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "Kup więcej, zaoszczędź więcej",
       "loading": "Ładowanie ofert...",

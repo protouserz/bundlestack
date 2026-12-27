@@ -19,6 +19,9 @@
     "add_mix": "Lägg mixen i varukorgen",
     "mix_empty": "Välj en tillgänglig produkt för varje del.",
     "mix_error": "Det gick inte att lägga till mixen. Försök igen.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "Köp mer, spara mer",
       "loading": "Laddar erbjudanden...",

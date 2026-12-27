@@ -19,6 +19,9 @@
     "add_mix": "Adicionar combinação ao carrinho",
     "mix_empty": "Escolha um produto disponível para cada peça.",
     "mix_error": "Não foi possível adicionar esta combinação. Tente novamente.",
+    "you_save": "Poupa {amount}",
+    "bundle_total": "Total do conjunto",
+    "free_gift": "Oferta",
     "widget": {
       "heading": "Compre mais, poupe mais",
       "loading": "A carregar ofertas...",

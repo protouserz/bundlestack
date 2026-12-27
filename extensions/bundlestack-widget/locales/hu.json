@@ -19,6 +19,9 @@
     "add_mix": "Kombináció kosárba",
     "mix_empty": "Válasszon elérhető terméket minden részhez.",
     "mix_error": "A kombinációt nem sikerült hozzáadni. Próbálja újra.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "Vásároljon többet, spóroljon többet",
       "loading": "Ajánlatok betöltése...",

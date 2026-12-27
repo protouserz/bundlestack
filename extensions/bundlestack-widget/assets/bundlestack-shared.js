@@ -129,6 +129,10 @@
     }
     root.classList.toggle("bundlestack-widget--row", layout === "row");
     root.classList.toggle("bundlestack-widget--wrap", layout === "wrap");
+    root.classList.toggle(
+      "bundlestack-widget--mix-detailed",
+      look.mixStyle === "detailed",
+    );
     var placement =
       look.placement && look.placement !== "theme"
         ? look.placement
@@ -200,6 +204,9 @@
       addMix: "Add mix to cart",
       mixEmpty: "Choose an available product for each piece.",
       mixError: "Could not add this mix. Try again.",
+      youSave: "You save {amount}",
+      bundleTotal: "Bundle total",
+      freeGift: "Free gift",
       cartTitle: "Frequently bought together",
       cartAdd: "Add",
     };
@@ -219,6 +226,29 @@
   if (global.__bundlestackFetchJson) return;
 
   var cache = Object.create(null);
+
+  function revealPendingWidgets() {
+    document.querySelectorAll(".bundlestack-widget--pending").forEach(function (root) {
+      if (!root.querySelector(".bundlestack-widget__loading")) {
+        var loading = document.createElement("div");
+        loading.className = "bundlestack-widget__loading";
+        loading.setAttribute("role", "status");
+        loading.innerHTML =
+          '<span class="bundlestack-widget__spinner" aria-hidden="true"></span>';
+        root.insertBefore(loading, root.firstChild);
+      }
+      root.classList.remove("bundlestack-widget--hidden");
+      root.hidden = false;
+      root.removeAttribute("hidden");
+      root.style.removeProperty("display");
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", revealPendingWidgets);
+  } else {
+    revealPendingWidgets();
+  }
 
   global.__bundlestackFetchJson = function (url, options) {
     if (cache[url]) return cache[url];

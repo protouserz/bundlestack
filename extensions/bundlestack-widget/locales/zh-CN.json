@@ -19,6 +19,9 @@
     "add_mix": "将混搭加入购物车",
     "mix_empty": "请为每一件选择有货的商品。",
     "mix_error": "无法加入此混搭，请重试。",
+    "you_save": "节省 {amount}",
+    "bundle_total": "组合合计",
+    "free_gift": "免费赠品",
     "widget": {
       "heading": "买得越多，省得越多",
       "loading": "正在加载优惠...",

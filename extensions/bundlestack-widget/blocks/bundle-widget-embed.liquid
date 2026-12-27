@@ -17,9 +17,9 @@
 
   <div
     id="bundlestack-widget-embed"
-    class="bundlestack-widget bundlestack-widget--embed bundlestack-widget--pending bundlestack-widget--hidden"
-    style="display:none!important;--bs-navy:{{ block.settings.text_color }};--bs-surface:{{ block.settings.background }};--bs-emerald:{{ block.settings.accent }};--bs-emerald-soft:{{ block.settings.selected_background }};--bs-emerald-border:{{ block.settings.accent }};"
-    hidden
+    class="bundlestack-widget bundlestack-widget--embed bundlestack-widget--pending"
+    style="--bs-navy:{{ block.settings.text_color }};--bs-surface:{{ block.settings.background }};--bs-emerald:{{ block.settings.accent }};--bs-emerald-soft:{{ block.settings.selected_background }};--bs-emerald-border:{{ block.settings.accent }};"
+    aria-busy="true"
     data-product-id="gid://shopify/Product/{{ product.id }}"
     data-price-cents="{{ product.selected_or_first_available_variant.price }}"
     data-currency="{{ cart.currency.iso_code }}"
@@ -31,6 +31,10 @@
     {% if bs_heading == blank or bs_heading == 'Buy more, save more' %}
       {% assign bs_heading = 'bundlestack.heading' | t %}
     {% endif %}
+    <div class="bundlestack-widget__loading" role="status">
+      <span class="bundlestack-widget__spinner" aria-hidden="true"></span>
+      <span class="bundlestack-widget__sr">{{ 'bundlestack.widget.loading' | t }}</span>
+    </div>
     <div class="bundlestack-widget__header">
       <p class="bundlestack-widget__title">
         {{ bs_heading }}

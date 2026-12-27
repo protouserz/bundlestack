@@ -17,6 +17,7 @@ export type DiscountTier = {
 
 export type WidgetLayout = "stack" | "row" | "wrap";
 export type WidgetPlacement = "theme" | "after_price" | "before_atc";
+export type MixStyle = "classic" | "detailed";
 
 export type WidgetLook = {
   heading: string;
@@ -27,6 +28,7 @@ export type WidgetLook = {
   selectedBackground: string;
   layout: WidgetLayout;
   placement: WidgetPlacement;
+  mixStyle: MixStyle;
 };
 
 export type BundleOfferInput = {
@@ -117,6 +119,7 @@ export const CUSTOM_EMERALD_LOOK: WidgetLook = {
   selectedBackground: "#ecfdf5",
   layout: "stack",
   placement: "theme",
+  mixStyle: "classic",
 };
 
 export const DEFAULT_WIDGET_LOOK: WidgetLook = {
@@ -125,6 +128,7 @@ export const DEFAULT_WIDGET_LOOK: WidgetLook = {
   ...THEME_LOOK_FALLBACK,
   layout: "stack",
   placement: "theme",
+  mixStyle: "classic",
 };
 
 export const WIDGET_LOOK_PRESETS: { id: string; label: string; look: WidgetLook }[] = [
@@ -142,6 +146,7 @@ export const WIDGET_LOOK_PRESETS: { id: string; label: string; look: WidgetLook 
       selectedBackground: "#fff7d6",
       layout: "stack",
       placement: "theme",
+      mixStyle: "classic",
     },
   },
   {
@@ -156,6 +161,7 @@ export const WIDGET_LOOK_PRESETS: { id: string; label: string; look: WidgetLook 
       selectedBackground: "#ffe4e6",
       layout: "stack",
       placement: "theme",
+      mixStyle: "classic",
     },
   },
   {
@@ -170,6 +176,7 @@ export const WIDGET_LOOK_PRESETS: { id: string; label: string; look: WidgetLook 
       selectedBackground: "#064e3b",
       layout: "stack",
       placement: "theme",
+      mixStyle: "classic",
     },
   },
 ];
@@ -198,10 +205,18 @@ export function parseLayout(value: unknown): WidgetLayout {
   return "stack";
 }
 
+export function parseMixStyle(value: unknown): MixStyle {
+  return value === "detailed" ? "detailed" : "classic";
+}
+
 export function widgetLayoutClass(layout: WidgetLayout | string | undefined) {
   if (layout === "row") return "bundlestack-widget--row";
   if (layout === "wrap") return "bundlestack-widget--wrap";
   return "";
+}
+
+export function widgetMixClass(mixStyle: MixStyle | string | undefined) {
+  return mixStyle === "detailed" ? "bundlestack-widget--mix-detailed" : "";
 }
 
 function parsePlacement(value: unknown): WidgetPlacement {
@@ -225,9 +240,10 @@ export function parseWidgetLook(raw: unknown): WidgetLook {
   const matchTheme = parseMatchTheme(data);
   const layout = parseLayout(data.layout);
   const placement = parsePlacement(data.placement);
+  const mixStyle = parseMixStyle(data.mixStyle);
 
   if (matchTheme) {
-    return { ...DEFAULT_WIDGET_LOOK, heading, layout, placement };
+    return { ...DEFAULT_WIDGET_LOOK, heading, layout, placement, mixStyle };
   }
 
   return {
@@ -242,6 +258,7 @@ export function parseWidgetLook(raw: unknown): WidgetLook {
     ),
     layout,
     placement,
+    mixStyle,
   };
 }
 

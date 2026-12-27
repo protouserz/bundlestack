@@ -19,6 +19,9 @@
     "add_mix": "Добави комбинацията в количката",
     "mix_empty": "Изберете наличен продукт за всяка част.",
     "mix_error": "Комбинацията не можа да се добави. Опитайте отново.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "Купете повече, спестете повече",
       "loading": "Зареждане на оферти...",

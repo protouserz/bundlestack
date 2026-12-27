@@ -19,6 +19,9 @@
     "add_mix": "Adicionar combinação ao carrinho",
     "mix_empty": "Escolha um produto disponível para cada peça.",
     "mix_error": "Não foi possível adicionar esta combinação. Tente de novo.",
+    "you_save": "Você economiza {amount}",
+    "bundle_total": "Total do kit",
+    "free_gift": "Brinde",
     "widget": {
       "heading": "Compre mais, economize mais",
       "loading": "Carregando ofertas...",

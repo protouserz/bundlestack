@@ -19,6 +19,9 @@
     "add_mix": "Mix in den Warenkorb",
     "mix_empty": "Wählen Sie für jedes Teil ein verfügbares Produkt.",
     "mix_error": "Dieser Mix konnte nicht hinzugefügt werden. Bitte erneut versuchen.",
+    "you_save": "Sie sparen {amount}",
+    "bundle_total": "Bundle-Summe",
+    "free_gift": "Gratisgeschenk",
     "widget": {
       "heading": "Mehr kaufen, mehr sparen",
       "loading": "Angebote werden geladen...",

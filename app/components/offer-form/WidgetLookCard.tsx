@@ -4,7 +4,9 @@ import {
   WIDGET_LOOK_PRESETS,
   isThemeLook,
   parseLayout,
+  parseMixStyle,
   widgetLayoutClass,
+  widgetMixClass,
   type DiscountTier,
   type WidgetLook,
 } from "../../models/offer";
@@ -50,7 +52,10 @@ export function WidgetLookCard({
   const matchingTheme = isThemeLook(look);
   const layout = parseLayout(look.layout);
   const placement = look.placement || "theme";
-  const layoutClass = widgetLayoutClass(layout);
+  const mixStyle = parseMixStyle(look.mixStyle);
+  const layoutClass = [widgetLayoutClass(layout), widgetMixClass(mixStyle)]
+    .filter(Boolean)
+    .join(" ");
   const previewPrice = new Intl.NumberFormat(undefined, {
     style: "currency",
     currency: "USD",
@@ -90,6 +95,7 @@ export function WidgetLookCard({
                   heading: look.heading || preset.look.heading,
                   layout,
                   placement,
+                  mixStyle,
                 })
               }
             >
@@ -119,6 +125,25 @@ export function WidgetLookCard({
       />
       <input type="hidden" name="widgetLayout" value={layout} />
       <input type="hidden" name="widgetPlacement" value={placement} />
+      <input type="hidden" name="widgetMixStyle" value={mixStyle} />
+
+      <label className={styles.field}>
+        <span className={styles.fieldLabel}>{t("widget.mixStyle")}</span>
+        <select
+          className={styles.select}
+          value={mixStyle}
+          onChange={(event) =>
+            onChange({
+              ...look,
+              mixStyle: parseMixStyle(event.target.value),
+            })
+          }
+        >
+          <option value="classic">{t("widget.mixStyleClassic")}</option>
+          <option value="detailed">{t("widget.mixStyleDetailed")}</option>
+        </select>
+        <span className={styles.cardDescription}>{t("widget.mixStyleHelp")}</span>
+      </label>
 
       <label className={styles.field}>
         <span className={styles.fieldLabel}>{t("widget.layout")}</span>
@@ -215,6 +240,7 @@ export function WidgetLookCard({
             offerType={offerType}
             rows={rows}
             selectedIndex={selectedIndex}
+            mixStyle={mixStyle}
           />
         ) : null}
         <label className={styles.lookPreviewQty}>
@@ -228,6 +254,7 @@ export function WidgetLookCard({
             offerType={offerType}
             rows={rows}
             selectedIndex={selectedIndex}
+            mixStyle={mixStyle}
           />
         ) : null}
         <button type="button" className={styles.lookPreviewAtc} tabIndex={-1}>
@@ -244,14 +271,34 @@ function WidgetPreview({
   offerType,
   rows,
   selectedIndex,
+  mixStyle,
 }: {
   look: WidgetLook;
   layoutClass: string;
   offerType: string;
   rows: DiscountTier[];
   selectedIndex: number;
+  mixStyle: WidgetLook["mixStyle"];
 }) {
   const { t } = useI18n();
+  const detailed = mixStyle === "detailed";
+  const selectedTier = rows[selectedIndex];
+  const pieceCount = Math.max(2, Math.min(3, selectedTier?.minQty || 2));
+  const unit = PREVIEW_EXAMPLE_AMOUNT;
+  const saveRate =
+    selectedTier?.discountType === "percentage"
+      ? (selectedTier.discountValue || 0) / 100
+      : 0;
+  const subtotal = unit * pieceCount;
+  const save =
+    selectedTier?.discountType === "fixed"
+      ? Math.min(subtotal, selectedTier.discountValue || 0)
+      : subtotal * saveRate;
+  const money = (amount: number) =>
+    new Intl.NumberFormat(undefined, {
+      style: "currency",
+      currency: "USD",
+    }).format(amount);
   return (
     <div
       className={
@@ -275,24 +322,94 @@ function WidgetPreview({
         {rows.map((tier, index) => {
           const selected = index === selectedIndex;
           return (
-            <div
-              key={`${tier.minQty}-${index}`}
-              className={
-                selected
-                  ? "bundlestack-widget__tier bundlestack-widget__tier--selected"
-                  : "bundlestack-widget__tier"
-              }
-              aria-pressed={selected}
-            >
-              <span className="bundlestack-widget__tier-radio" aria-hidden="true" />
-              <span className="bundlestack-widget__tier-label">
-                {tierLabelCopy(tier, offerType, t)}
-              </span>
-              <span className="bundlestack-widget__tier-meta">
-                <span className="bundlestack-widget__tier-badge">
-                  {tierBadgeCopy(tier, offerType, t)}
+            <div key={`${tier.minQty}-${index}`} style={{ display: "contents" }}>
+              <div
+                className={
+                  selected
+                    ? "bundlestack-widget__tier bundlestack-widget__tier--selected"
+                    : "bundlestack-widget__tier"
+                }
+                aria-pressed={selected}
+              >
+                <span className="bundlestack-widget__tier-radio" aria-hidden="true" />
+                <span className="bundlestack-widget__tier-label">
+                  {tierLabelCopy(tier, offerType, t)}
                 </span>
-              </span>
+                <span className="bundlestack-widget__tier-meta">
+                  <span className="bundlestack-widget__tier-badge">
+                    {tierBadgeCopy(tier, offerType, t)}
+                  </span>
+                </span>
+              </div>
+              {detailed && selected ? (
+                <div className="bundlestack-widget__mix bundlestack-widget__mix--in-tier">
+                  <div className="bundlestack-widget__mix-slots">
+                    {Array.from({ length: pieceCount }, (_, pieceIndex) => (
+                      <div
+                        key={pieceIndex}
+                        className="bundlestack-widget__mix-piece"
+                      >
+                        <div
+                          className="bundlestack-widget__mix-piece-photo"
+                          aria-hidden="true"
+                        />
+                        <div>
+                          <p className="bundlestack-widget__mix-piece-label">
+                            {t("widget.previewPiece", { n: pieceIndex + 1 })}
+                          </p>
+                          <p className="bundlestack-widget__mix-piece-title">
+                            {t("widget.previewPiece", { n: pieceIndex + 1 })}
+                          </p>
+                          <div className="bundlestack-widget__mix-pickers">
+                            <select disabled aria-label={t("widget.previewPiece", { n: pieceIndex + 1 })}>
+                              <option>{t("widget.previewPiece", { n: pieceIndex + 1 })}</option>
+                            </select>
+                            <select disabled aria-label={t("widget.layout")}>
+                              <option>Default</option>
+                            </select>
+                          </div>
+                        </div>
+                        <span className="bundlestack-widget__mix-price">
+                          {money(unit)}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="bundlestack-widget__gift">
+                    <div
+                      className="bundlestack-widget__mix-piece-photo"
+                      aria-hidden="true"
+                    />
+                    <div>
+                      <p className="bundlestack-widget__gift-kicker">
+                        {t("widget.freeGift")}
+                      </p>
+                      <p className="bundlestack-widget__gift-title">
+                        {t("widget.previewGift")}
+                      </p>
+                    </div>
+                    <span className="bundlestack-widget__gift-free">
+                      {t("storefront.free")}
+                    </span>
+                  </div>
+                  <div className="bundlestack-widget__mix-totals">
+                    <p className="bundlestack-widget__mix-save">
+                      {t("widget.youSave", { amount: money(save) })}
+                    </p>
+                    <p className="bundlestack-widget__mix-total">
+                      {t("widget.bundleTotal")}
+                      <strong>{money(subtotal - save)}</strong>
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    className="bundlestack-widget__mix-add"
+                    tabIndex={-1}
+                  >
+                    {t("widget.previewAtc")}
+                  </button>
+                </div>
+              ) : null}
             </div>
           );
         })}

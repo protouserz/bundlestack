@@ -19,6 +19,9 @@
     "add_mix": "Mix aan winkelwagen toevoegen",
     "mix_empty": "Kies een beschikbaar product voor elk onderdeel.",
     "mix_error": "Deze mix kon niet worden toegevoegd. Probeer het opnieuw.",
+    "you_save": "U bespaart {amount}",
+    "bundle_total": "Bundeltotaal",
+    "free_gift": "Gratis cadeau",
     "widget": {
       "heading": "Koop meer, bespaar meer",
       "loading": "Aanbiedingen laden...",

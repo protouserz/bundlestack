@@ -19,6 +19,9 @@
     "add_mix": "Thêm bộ phối vào giỏ",
     "mix_empty": "Chọn sản phẩm còn hàng cho từng phần.",
     "mix_error": "Không thêm được bộ phối này. Hãy thử lại.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "Mua nhiều, tiết kiệm nhiều",
       "loading": "Đang tải ưu đãi...",

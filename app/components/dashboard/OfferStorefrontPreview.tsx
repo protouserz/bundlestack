@@ -6,6 +6,7 @@ import {
   PREVIEW_EXAMPLE_AMOUNT,
   isThemeLook,
   parseLayout,
+  parseMixStyle,
   storefrontPreviewModel,
   type DiscountTier,
   type StorefrontPreviewProduct,
@@ -18,6 +19,7 @@ import {
   tierLabelCopy,
   widgetHeadingCopy,
 } from "../../i18n/storefrontCopy";
+import "../../../extensions/bundlestack-widget/assets/bundlestack-widget.css";
 import styles from "./dashboard.module.css";
 
 type PreviewOffer = {
@@ -50,6 +52,8 @@ export function OfferStorefrontPreview({
   const matchingTheme = isThemeLook(look);
   const layout = parseLayout(look.layout);
   const placement = look.placement || "theme";
+  const mixStyle = parseMixStyle(look.mixStyle);
+  const detailed = mixStyle === "detailed";
   const defaultKey =
     model.rows.find((row) => row.defaultSelected)?.key ?? null;
   const [selectedKey, setSelectedKey] = useState<string | null>(defaultKey);
@@ -59,6 +63,30 @@ export function OfferStorefrontPreview({
     product?.exampleAmount && product.exampleAmount > 0
       ? product.exampleAmount
       : PREVIEW_EXAMPLE_AMOUNT;
+  const selectedRow = model.rows.find((row) => row.key === selectedKey);
+  const selectedTier = selectedRow
+    ? source.tiers[model.rows.findIndex((row) => row.key === selectedRow.key)]
+    : undefined;
+  const pieceCount = Math.max(2, Math.min(3, selectedTier?.minQty || 2));
+  const money = (amount: number) => {
+    try {
+      return new Intl.NumberFormat(locale, {
+        style: "currency",
+        currency: product?.currencyCode?.trim() || "USD",
+      }).format(amount);
+    } catch {
+      return `$${amount.toFixed(2)}`;
+    }
+  };
+  const saveRate =
+    selectedTier?.discountType === "percentage"
+      ? (selectedTier.discountValue || 0) / 100
+      : 0;
+  const subtotal = previewAmount * pieceCount;
+  const save =
+    selectedTier?.discountType === "fixed"
+      ? Math.min(subtotal, selectedTier.discountValue || 0)
+      : subtotal * saveRate;
   let previewPrice = `$${previewAmount.toFixed(2)}`;
   try {
     previewPrice = new Intl.NumberFormat(locale, {
@@ -133,6 +161,83 @@ export function OfferStorefrontPreview({
           );
         })}
       </div>
+      {detailed && selectedTier ? (
+        <div
+          className="bundlestack-widget bundlestack-widget--mix-detailed"
+          style={{
+            ["--bs-navy" as string]: look.textColor,
+            ["--bs-surface" as string]: look.background,
+            ["--bs-emerald" as string]: look.accent,
+            ["--bs-emerald-soft" as string]: look.selectedBackground,
+            ["--bs-emerald-border" as string]: look.accent,
+            margin: "0.75rem 0 0",
+            padding: 0,
+            border: "none",
+          }}
+        >
+          <div className="bundlestack-widget__mix">
+            <div className="bundlestack-widget__mix-slots">
+              {Array.from({ length: pieceCount }, (_, pieceIndex) => (
+                <div key={pieceIndex} className="bundlestack-widget__mix-piece">
+                  {product?.imageUrl ? (
+                    <img alt="" src={product.imageUrl} />
+                  ) : (
+                    <div
+                      className="bundlestack-widget__mix-piece-photo"
+                      aria-hidden="true"
+                    />
+                  )}
+                  <div>
+                    <p className="bundlestack-widget__mix-piece-label">
+                      {t("widget.previewPiece", { n: pieceIndex + 1 })}
+                    </p>
+                    <p className="bundlestack-widget__mix-piece-title">
+                      {product?.title || t("widget.previewPiece", { n: pieceIndex + 1 })}
+                    </p>
+                    <div className="bundlestack-widget__mix-pickers">
+                      <select
+                        disabled
+                        aria-label={t("widget.previewPiece", { n: pieceIndex + 1 })}
+                      >
+                        <option>
+                          {product?.title || t("widget.previewPiece", { n: pieceIndex + 1 })}
+                        </option>
+                      </select>
+                    </div>
+                  </div>
+                  <span className="bundlestack-widget__mix-price">
+                    {money(previewAmount)}
+                  </span>
+                </div>
+              ))}
+            </div>
+            <div className="bundlestack-widget__gift">
+              {product?.imageUrl ? (
+                <img alt="" src={product.imageUrl} />
+              ) : (
+                <div
+                  className="bundlestack-widget__mix-piece-photo"
+                  aria-hidden="true"
+                />
+              )}
+              <div>
+                <p className="bundlestack-widget__gift-kicker">{t("widget.freeGift")}</p>
+                <p className="bundlestack-widget__gift-title">{t("widget.previewGift")}</p>
+              </div>
+              <span className="bundlestack-widget__gift-free">{t("storefront.free")}</span>
+            </div>
+            <div className="bundlestack-widget__mix-totals">
+              <p className="bundlestack-widget__mix-save">
+                {t("widget.youSave", { amount: money(save) })}
+              </p>
+              <p className="bundlestack-widget__mix-total">
+                {t("widget.bundleTotal")}
+                <strong>{money(Math.max(0, subtotal - save))}</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+      ) : null}
     </div>
   );
 

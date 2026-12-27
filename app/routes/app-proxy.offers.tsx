@@ -16,7 +16,6 @@ import {
   getActivePromotionsForProduct,
   parseCartProductIds,
 } from "../models/promotion.server";
-import type { FreeGiftConfig } from "../models/promotion.types";
 import { planIncludesPromotionType } from "../models/promotion-access.server";
 import {
   PROXY_CACHE_CONTROL,
@@ -190,10 +189,9 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
       const needsPieces = allowed.some(
         (promotion) => promotion.promotionType === "mix_match",
       );
-      const needsGifts = allowed.some((promotion) => {
-        if (promotion.promotionType !== "free_gift") return false;
-        return Boolean((promotion.config as FreeGiftConfig).autoAdd);
-      });
+      const needsGifts = allowed.some(
+        (promotion) => promotion.promotionType === "free_gift",
+      );
       if (!needsPieces && !needsGifts) return allowed;
       const admin = await resolveAdmin(shop, proxyAdmin);
       if (!admin) return allowed;

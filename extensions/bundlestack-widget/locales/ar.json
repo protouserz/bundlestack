@@ -19,6 +19,9 @@
     "add_mix": "أضف المزيج إلى السلة",
     "mix_empty": "اختر منتجًا متاحًا لكل قطعة.",
     "mix_error": "تعذر إضافة هذا المزيج. حاول مرة أخرى.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "اشترِ أكثر ووفّر أكثر",
       "loading": "جارٍ تحميل العروض...",

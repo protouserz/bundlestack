@@ -220,6 +220,33 @@ describe("parseOfferForm", () => {
       selectedBackground: "#fff7d6",
       layout: "stack",
       placement: "theme",
+      mixStyle: "classic",
+    });
+  });
+
+  it("keeps the current mix picker unless detailed is selected", () => {
+    const classic = parseOfferForm(
+      form({
+        title: "Styled",
+        status: "active",
+        allProducts: "true",
+        tiers: validTiers,
+      }),
+    );
+    expect(classic.widgetLook?.mixStyle).toBe("classic");
+
+    const detailed = parseOfferForm(
+      form({
+        title: "Styled",
+        status: "active",
+        allProducts: "true",
+        tiers: validTiers,
+        widgetMixStyle: "detailed",
+      }),
+    );
+    expect(detailed.widgetLook).toMatchObject({
+      matchTheme: true,
+      mixStyle: "detailed",
     });
   });
 
@@ -452,6 +479,7 @@ describe("selectStorefrontBadges", () => {
       selectedBackground: "#ffe4e6",
       layout: "stack" as const,
       placement: "theme" as const,
+      mixStyle: "classic" as const,
     };
     const { catalog } = selectStorefrontBadges([{ ...bogo, widgetLook }]);
     expect(catalog?.widgetLook).toEqual(widgetLook);

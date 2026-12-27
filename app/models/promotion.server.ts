@@ -106,7 +106,14 @@ export type StorefrontPromotion = {
   collectionIds: string[];
   collections?: MixCollection[];
   giftProductIds?: string[];
-  giftVariants?: Array<{ id: string; productId: string; available: boolean }>;
+  giftVariants?: Array<{
+    id: string;
+    productId: string;
+    available: boolean;
+    title?: string;
+    imageUrl?: string;
+    price?: string;
+  }>;
   recommendedProductIds?: string[];
   recommended?: Array<{
     productId: string;
@@ -747,7 +754,7 @@ export async function attachMixMatchPieces(
   }
 }
 
-/** Attach first available gift variants so the storefront can auto-add gifts. */
+/** Attach first available gift variants so the storefront can show and auto-add gifts. */
 export async function attachFreeGiftVariants(
   admin: AdminGraphql,
   promotions: StorefrontPromotion[],
@@ -756,7 +763,6 @@ export async function attachFreeGiftVariants(
   for (const promotion of promotions) {
     if (promotion.promotionType !== "free_gift") continue;
     const config = promotion.config as FreeGiftConfig;
-    if (!config.autoAdd) continue;
     for (const id of config.giftProductIds ?? promotion.giftProductIds ?? []) {
       if (id && !productIds.includes(id) && productIds.length < 12) {
         productIds.push(id);
@@ -772,10 +778,15 @@ export async function attachFreeGiftVariants(
           nodes(ids: $ids) {
             ... on Product {
               id
+              title
+              featuredImage {
+                url
+              }
               variants(first: 10) {
                 nodes {
                   id
                   availableForSale
+                  price
                 }
               }
             }
@@ -787,10 +798,13 @@ export async function attachFreeGiftVariants(
       data?: {
         nodes?: Array<{
           id?: string | null;
+          title?: string | null;
+          featuredImage?: { url?: string | null } | null;
           variants?: {
             nodes?: Array<{
               id?: string | null;
               availableForSale?: boolean | null;
+              price?: string | null;
             } | null> | null;
           } | null;
         } | null>;
@@ -798,7 +812,14 @@ export async function attachFreeGiftVariants(
     };
     const byProduct = new Map<
       string,
-      { id: string; productId: string; available: boolean }
+      {
+        id: string;
+        productId: string;
+        available: boolean;
+        title?: string;
+        imageUrl?: string;
+        price?: string;
+      }
     >();
     for (const node of json.data?.nodes ?? []) {
       if (!node?.id) continue;
@@ -812,20 +833,28 @@ export async function attachFreeGiftVariants(
         id: variantId,
         productId: node.id,
         available: chosen?.availableForSale !== false,
+        title: node.title ?? undefined,
+        imageUrl: node.featuredImage?.url ?? undefined,
+        price: chosen?.price ?? undefined,
       });
     }
 
     return promotions.map((promotion) => {
       if (promotion.promotionType !== "free_gift") return promotion;
       const config = promotion.config as FreeGiftConfig;
-      if (!config.autoAdd) return promotion;
       const giftVariants = (config.giftProductIds ?? promotion.giftProductIds ?? [])
         .map((id) => byProduct.get(id))
         .filter(
           (
             variant,
-          ): variant is { id: string; productId: string; available: boolean } =>
-            Boolean(variant),
+          ): variant is {
+            id: string;
+            productId: string;
+            available: boolean;
+            title?: string;
+            imageUrl?: string;
+            price?: string;
+          } => Boolean(variant),
         );
       return giftVariants.length > 0 ? { ...promotion, giftVariants } : promotion;
     });

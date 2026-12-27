@@ -19,6 +19,9 @@
     "add_mix": "Ajouter le mix au panier",
     "mix_empty": "Choisissez un produit disponible pour chaque pièce.",
     "mix_error": "Impossible d’ajouter ce mix. Réessayez.",
+    "you_save": "Vous économisez {amount}",
+    "bundle_total": "Total du lot",
+    "free_gift": "Cadeau offert",
     "widget": {
       "heading": "Achetez plus, économisez plus",
       "loading": "Chargement des offres...",

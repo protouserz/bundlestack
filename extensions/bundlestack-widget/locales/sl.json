@@ -19,6 +19,9 @@
     "add_mix": "Dodaj kombinacijo v košarico",
     "mix_empty": "Za vsak del izberite razpoložljiv izdelek.",
     "mix_error": "Kombinacije ni bilo mogoče dodati. Poskusite znova.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "Kupite več, prihranite več",
       "loading": "Nalaganje ponudb...",

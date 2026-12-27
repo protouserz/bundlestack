@@ -918,6 +918,7 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
     selectedBackground: formData.get("widgetSelectedBackground"),
     layout: formData.get("widgetLayout"),
     placement: formData.get("widgetPlacement"),
+    mixStyle: formData.get("widgetMixStyle"),
   });
 
   if (offerType === OFFER_TYPE_BOGO) {

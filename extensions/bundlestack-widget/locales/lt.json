@@ -19,6 +19,9 @@
     "add_mix": "Įdėti derinį į krepšelį",
     "mix_empty": "Kiekvienai daliai pasirinkite prieinamą gaminį.",
     "mix_error": "Nepavyko pridėti šio derinio. Bandykite dar kartą.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "Pirkite daugiau, sutaupykite daugiau",
       "loading": "Įkeliami pasiūlymai...",

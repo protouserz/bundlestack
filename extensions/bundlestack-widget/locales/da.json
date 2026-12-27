@@ -19,6 +19,9 @@
     "add_mix": "Tilføj mix til kurven",
     "mix_empty": "Vælg et tilgængeligt produkt til hver del.",
     "mix_error": "Mixet kunne ikke tilføjes. Prøv igen.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "Køb mere, spar mere",
       "loading": "Indlæser tilbud...",

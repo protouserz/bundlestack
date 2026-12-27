@@ -19,6 +19,9 @@
     "add_mix": "將混搭加入購物車",
     "mix_empty": "請為每一件選擇有貨的商品。",
     "mix_error": "無法加入此混搭，請再試一次。",
+    "you_save": "節省 {amount}",
+    "bundle_total": "組合合計",
+    "free_gift": "免費贈品",
     "widget": {
       "heading": "買越多，省越多",
       "loading": "正在載入優惠...",

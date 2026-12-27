@@ -19,6 +19,9 @@
     "add_mix": "Přidat kombinaci do košíku",
     "mix_empty": "U každé části vyberte dostupný produkt.",
     "mix_error": "Kombinaci se nepodařilo přidat. Zkuste to znovu.",
+    "you_save": "You save {amount}",
+    "bundle_total": "Bundle total",
+    "free_gift": "Free gift",
     "widget": {
       "heading": "Kupte více, ušetřete více",
       "loading": "Načítání nabídek...",

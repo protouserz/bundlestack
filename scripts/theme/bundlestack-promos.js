@@ -52,8 +52,14 @@
   }
 
   function mixShouldShow(root, minItems) {
-    if (!root.querySelector(".bundlestack-widget__tier")) return true;
+    if (!root.querySelector(".bundlestack-widget__tiers")) return true;
     return selectedQty(root) >= minItems;
+  }
+
+  function nextMixMotion(host) {
+    const next = String((Number(host.dataset.mixMotion) || 0) + 1);
+    host.dataset.mixMotion = next;
+    return next;
   }
 
   function markTiers(root, minItems) {
@@ -180,6 +186,7 @@
   }
 
   function openMix(host) {
+    const token = nextMixMotion(host);
     host.hidden = false;
     host.removeAttribute("hidden");
     if (
@@ -191,6 +198,7 @@
     }
     window.requestAnimationFrame(function () {
       window.requestAnimationFrame(function () {
+        if (host.dataset.mixMotion !== token || host.hidden) return;
         host.classList.add("bundlestack-widget__mix--open");
       });
     });
@@ -212,6 +220,7 @@
   }
 
   function closeMix(host, done) {
+    nextMixMotion(host);
     host.classList.remove("bundlestack-widget__mix--open");
     afterMixMotion(host, function () {
       if (!host.classList.contains("bundlestack-widget__mix--open")) {
@@ -595,7 +604,7 @@
       if (
         !show &&
         lastShow === false &&
-        !host.hidden &&
+        host.hidden &&
         !host.classList.contains("bundlestack-widget__mix--open")
       ) {
         setVariantPickerHidden(root, false);
@@ -617,6 +626,7 @@
             placeGift(root, promotions);
           });
         } else {
+          nextMixMotion(host);
           host.hidden = true;
           host.classList.remove("bundlestack-widget__mix--open");
           placeMix(root, host);

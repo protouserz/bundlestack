@@ -86,13 +86,12 @@ Store health monitor with one-click fixes
 Clean uninstall removes discounts and data
 ```
 
-## Screenshot captions (suggested)
+## Screenshot captions
 
-1. Dashboard with store health and revenue overview
-2. Create offer — product picker and quantity tiers
-3. Active offer on product page (theme widget)
-4. Billing page — transparent performance pricing
-5. Checkout showing quantity discount applied
+1. BundleStack dashboard with live offer preview and store health
+2. Offers list with collection mix and layout options
+3. Product page mix and match picker after Buy 2
+4. Cart drawer upsell after adding a product
 
 ## Feature video
 

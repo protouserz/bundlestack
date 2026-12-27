@@ -12,7 +12,10 @@ Open: `https://admin.shopify.com/store/bundlestack-dev/apps/bundlestack`
 | 2 | `02-create-offer.png` | Offers → Create offer (product picker + tiers) |
 | 3 | `03-billing.png` | Billing page showing free tier + pricing plans |
 | 4 | `04-storefront-widget.png` | Product page with BundleStack theme block visible |
-| 5 | `05-checkout-discount.png` | Checkout with quantity discount applied (optional) |
+| 5 | `05-cart-upsell.png` | Cart drawer showing a Frequently bought together upsell |
+| 6 | `06-checkout-discount.png` | Checkout with quantity discount applied (optional) |
+
+Listing desktop screenshots currently live as `listing-dashboard-1600x900.png`, `listing-offers-1600x900.png`, `listing-storefront-1600x900.png`, and `listing-cart-1600x900.png`.
 
 ### macOS shortcut
 

@@ -37,7 +37,7 @@ Quantity breaks and volume discounts that grow order value. Buy 2 save 10%, Buy 
 ```
 Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on the product page, then the discount applies at checkout.
 
-Create an offer, pick products, set quantity tiers, and activate. BOGO, free gifts, mix and match, product-page upsells, and discount codes are included. Shopify discounts sync automatically. Unlimited offers. Free to install.
+Create an offer for products or collections. After Buy 2 or more, shoppers can mix items from those collections. BOGO, free gifts, mix and match, bundle builders, upsells, and discount codes are included. Discounts sync automatically. Unlimited offers. Free to install.
 ```
 
 ---
@@ -48,9 +48,10 @@ Create an offer, pick products, set quantity tiers, and activate. BOGO, free gif
 
 **Fix:** Re-upload screenshots from:
 
-`docs/app-store/screenshots/screenshot-01-dashboard-v2.png`
-`docs/app-store/screenshots/screenshot-02-create-offer-v2.png`
-`docs/app-store/screenshots/screenshot-03-storefront-v2.png`
+`docs/app-store/screenshots/listing-dashboard-1600x900.png`
+`docs/app-store/screenshots/listing-offers-1600x900.png`
+`docs/app-store/screenshots/listing-storefront-1600x900.png`
+`docs/app-store/screenshots/listing-cart-1600x900.png`
 
 **Better:** Capture real screenshots from `bundlestack-dev` admin (Cmd+Shift+4) with NO review/rating UI visible.
 

@@ -63,7 +63,7 @@ paliers de quantité, remise volume, remises volume, réduction quantité, achet
 Paliers, BOGO et cadeaux
 Mix and match avec sélecteur
 Packs à composer
-Upsells sur la page produit
+Upsells page produit et panier
 Codes promo au paiement
 Widget sur la page produit
 Sync auto des remises Shopify
@@ -119,7 +119,7 @@ Mengenstaffel, Mengenrabatt, Volumenrabatt, Staffelpreis, mehr kaufen mehr spare
 Mengenstaffel, BOGO und Geschenke
 Mix and Match mit Auswahl
 Bundle-Builder
-Upsells auf der Produktseite
+Upsells auf Seite und im Warenkorb
 Rabattcodes an der Kasse
 Widget auf der Produktseite
 Auto-Sync der Shopify-Rabatte
@@ -175,7 +175,7 @@ saltos de cantidad, descuento por volumen, descuentos por volumen, descuento por
 Saltos, BOGO y regalos
 Mix and match con selector
 Packs armables
-Upsells en ficha de producto
+Upsells en ficha y en el carrito
 Códigos de descuento
 Widget en ficha de producto
 Sync auto descuentos Shopify
@@ -231,7 +231,7 @@ faixas de quantidade, desconto por volume, descontos por volume, desconto progre
 Faixas, BOGO e brindes
 Mix and match com seletor
 Montagem de kits
-Upsells na página do produto
+Upsells na página e no carrinho
 Códigos de desconto no checkout
 Widget na página do produto
 Sync automático com a Shopify
@@ -287,7 +287,7 @@ staffelkorting, volumerabat, hoeveelheidskorting, bundelkorting, meer kopen meer
 Staffel, BOGO en cadeaus
 Mix and match met kiezer
 Bundelbouwers
-Upsells op de productpagina
+Upsells op pagina en in winkelwagen
 Kortingscodes bij checkout
 Widget op de productpagina
 Auto-sync van Shopify-kortingen
@@ -343,7 +343,7 @@ mængderabat, volumenrabat, mængderabatter, bundlerabat, køb mere spar mere, t
 Mængderabat, BOGO og gaver
 Mix and match med vælger
 Bundle-byggere
-Upsells på produktsiden
+Upsells på side og i kurven
 Rabatkoder ved checkout
 Widget på produktsiden
 Automatisk Shopify-rabatsync
@@ -399,7 +399,7 @@ mängdrabatt, volymrabatt, mängdrabatter, bundlerabatt, köp mer spara mer, tra
 Mängdrabatt, BOGO och gåvor
 Mix and match med väljare
 Paketbyggare
-Merförsäljning på produktsidan
+Merförsäljning på sida och i korg
 Rabattkoder i kassan
 Widget på produktsidan
 Automatisk Shopify-rabatt-sync
@@ -455,7 +455,7 @@ BundleStack 在商品上设置数量阶梯和满量折扣。买2件省10%，买3
 数量阶梯、买赠与赠品
 混搭组合与件数选择
 组合搭建
-商品页加购推荐
+商品页和购物车加购推荐
 结账优惠码
 商品页主题组件
 自动同步 Shopify 折扣
@@ -511,7 +511,7 @@ sconti quantità, sconto volume, sconti volume, sconto a scaglioni, compra di pi
 Quantità, BOGO e omaggi
 Mix and match con selettore
 Bundle builder
-Upsell sulla scheda prodotto
+Upsell su scheda e nel carrello
 Codici sconto al checkout
 Widget sulla scheda prodotto
 Sync auto sconti Shopify
@@ -567,7 +567,7 @@ BundleStackは商品に数量割引とボリュームディスカウントを設
 数量割引、BOGO、ギフト
 ミックス＆マッチと個数選択
 バンドル作成
-商品ページのアップセル
+商品ページとカートのアップセル
 チェックアウト割引コード
 商品ページのウィジェット
 Shopify割引の自動同期
@@ -623,7 +623,7 @@ BundleStack은 상품에 수량 할인과 볼륨 할인을 적용합니다. 2개
 수량 할인, BOGO, 사은품
 믹스 앤 매치와 수량 선택
 번들 빌더
-상품 페이지 업셀
+상품 페이지와 장바구니 업셀
 결제 할인 코드
 상품 페이지 위젯
 Shopify 할인 자동 동기화
@@ -679,7 +679,7 @@ BundleStack 在商品上設定數量階梯和滿量折扣。買2件省10%，買3
 數量階梯、買贈與贈品
 混搭組合與件數選擇
 組合建立
-商品頁加購推薦
+商品頁和購物車加購推薦
 結帳優惠碼
 商品頁主題元件
 自動同步 Shopify 折扣

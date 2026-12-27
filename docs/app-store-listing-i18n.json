@@ -19,7 +19,7 @@
       "freeFeatures": [
         "Paliers, BOGO et cadeaux",
         "Mix and match avec sélecteur",
-        "Upsells sur la page produit",
+        "Upsells page produit et panier",
         "Codes promo au paiement",
         "Widget sur la page produit",
         "Sync auto des remises Shopify",
@@ -45,7 +45,7 @@
       "freeFeatures": [
         "Mengenstaffel, BOGO und Geschenke",
         "Mix and Match mit Auswahl",
-        "Upsells auf der Produktseite",
+        "Upsells auf Seite und im Warenkorb",
         "Rabattcodes an der Kasse",
         "Widget auf der Produktseite",
         "Auto-Sync der Shopify-Rabatte",
@@ -71,7 +71,7 @@
       "freeFeatures": [
         "Saltos, BOGO y regalos",
         "Mix and match con selector",
-        "Upsells en ficha de producto",
+        "Upsells en ficha y en el carrito",
         "Códigos de descuento",
         "Widget en ficha de producto",
         "Sync auto descuentos Shopify",
@@ -97,7 +97,7 @@
       "freeFeatures": [
         "Faixas, BOGO e brindes",
         "Mix and match com seletor",
-        "Upsells na página do produto",
+        "Upsells na página e no carrinho",
         "Códigos de desconto no checkout",
         "Widget na página do produto",
         "Sync automático com a Shopify",
@@ -123,7 +123,7 @@
       "freeFeatures": [
         "Staffel, BOGO en cadeaus",
         "Mix and match met kiezer",
-        "Upsells op de productpagina",
+        "Upsells op pagina en in winkelwagen",
         "Kortingscodes bij checkout",
         "Widget op de productpagina",
         "Auto-sync van Shopify-kortingen",
@@ -149,7 +149,7 @@
       "freeFeatures": [
         "Mængderabat, BOGO og gaver",
         "Mix and match med vælger",
-        "Upsells på produktsiden",
+        "Upsells på side og i kurven",
         "Rabatkoder ved checkout",
         "Widget på produktsiden",
         "Automatisk Shopify-rabatsync",
@@ -175,7 +175,7 @@
       "freeFeatures": [
         "Mängdrabatt, BOGO och gåvor",
         "Mix and match med väljare",
-        "Merförsäljning på produktsidan",
+        "Merförsäljning på sida och i korg",
         "Rabattkoder i kassan",
         "Widget på produktsidan",
         "Automatisk Shopify-rabatt-sync",
@@ -201,7 +201,7 @@
       "freeFeatures": [
         "数量阶梯、买赠与赠品",
         "混搭组合与件数选择",
-        "商品页加购推荐",
+        "商品页和购物车加购推荐",
         "结账优惠码",
         "商品页主题组件",
         "自动同步 Shopify 折扣",
@@ -227,7 +227,7 @@
       "freeFeatures": [
         "Quantità, BOGO e omaggi",
         "Mix and match con selettore",
-        "Upsell sulla scheda prodotto",
+        "Upsell su scheda e nel carrello",
         "Codici sconto al checkout",
         "Widget sulla scheda prodotto",
         "Sync auto sconti Shopify",
@@ -253,7 +253,7 @@
       "freeFeatures": [
         "数量割引、BOGO、ギフト",
         "ミックス＆マッチと個数選択",
-        "商品ページのアップセル",
+        "商品ページとカートのアップセル",
         "チェックアウト割引コード",
         "商品ページのウィジェット",
         "Shopify割引の自動同期",
@@ -279,7 +279,7 @@
       "freeFeatures": [
         "수량 할인, BOGO, 사은품",
         "믹스 앤 매치와 수량 선택",
-        "상품 페이지 업셀",
+        "상품 페이지와 장바구니 업셀",
         "결제 할인 코드",
         "상품 페이지 위젯",
         "Shopify 할인 자동 동기화",
@@ -305,7 +305,7 @@
       "freeFeatures": [
         "數量階梯、買贈與贈品",
         "混搭組合與件數選擇",
-        "商品頁加購推薦",
+        "商品頁和購物車加購推薦",
         "結帳優惠碼",
         "商品頁主題元件",
         "自動同步 Shopify 折扣",

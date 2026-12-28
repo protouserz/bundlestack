@@ -32,7 +32,9 @@
     {% assign bs_heading = 'bundlestack.heading' | t %}
   {% endif %}
   <div class="bundlestack-widget__loading" role="status">
-    <span class="bundlestack-widget__spinner" aria-hidden="true"></span>
+    <span class="bundlestack-widget__loader" aria-hidden="true">
+      <span class="bundlestack-widget__loader-text">{{ 'bundlestack.widget.loading' | t }}</span>
+    </span>
     <span class="bundlestack-widget__sr">{{ 'bundlestack.widget.loading' | t }}</span>
   </div>
   <div class="bundlestack-widget__header">

@@ -913,6 +913,7 @@
       freeGift: "Free gift",
       cartTitle: "Frequently bought together",
       cartAdd: "Add",
+      loading: "Loading discounts...",
     };
     var s = decodeHtml(
       (global.__bsI18n && global.__bsI18n[key]) || fallback[key] || "",
@@ -940,8 +941,21 @@
         var loading = document.createElement("div");
         loading.className = "bundlestack-widget__loading";
         loading.setAttribute("role", "status");
-        loading.innerHTML =
-          '<span class="bundlestack-widget__spinner" aria-hidden="true"></span>';
+        var label = global.__bsT
+          ? global.__bsT("loading")
+          : "Loading discounts...";
+        var loader = document.createElement("span");
+        loader.className = "bundlestack-widget__loader";
+        loader.setAttribute("aria-hidden", "true");
+        var loaderText = document.createElement("span");
+        loaderText.className = "bundlestack-widget__loader-text";
+        loaderText.textContent = label;
+        loader.appendChild(loaderText);
+        var sr = document.createElement("span");
+        sr.className = "bundlestack-widget__sr";
+        sr.textContent = label;
+        loading.appendChild(loader);
+        loading.appendChild(sr);
         root.insertBefore(loading, root.firstChild);
       }
       root.classList.remove("bundlestack-widget--hidden");

@@ -240,6 +240,75 @@
   background: #020617;
 }
 
+.demoCodes {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.5rem;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 1.5rem 1.75rem;
+}
+
+@media (max-width: 720px) {
+  .demoCodes {
+    grid-template-columns: 1fr;
+  }
+}
+
+.demoCodesTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+}
+
+.demoCodesText {
+  color: #cbd5e1;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  margin: 0 0 0.9rem;
+  max-width: 38rem;
+}
+
+.demoCodesCta {
+  color: #6ee7b7;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: underline;
+}
+
+.codeChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin: 0;
+}
+
+.codeChip {
+  background: rgba(6, 78, 59, 0.55);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  min-width: 124px;
+}
+
+.codeChip dt {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+  color: #ecfdf5;
+}
+
+.codeChip dd {
+  margin: 0.2rem 0 0;
+  font-size: 0.8125rem;
+  color: #a7f3d0;
+}
+
 .shotGrid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -341,6 +410,74 @@
   line-height: 1.55;
   color: #64748b;
   margin: 0;
+}
+
+.layouts {
+  background: #fff;
+  color: #0f172a;
+  padding: 4rem 1.5rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.layoutsInner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.layoutGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+}
+
+@media (max-width: 820px) {
+  .layoutGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.layoutCard {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.25rem 1.35rem;
+}
+
+.layoutSwatch {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
+
+.layoutTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.4rem;
+}
+
+.layoutText {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: #64748b;
+  margin: 0;
+}
+
+.layoutFigure {
+  margin: 0;
+}
+
+.layoutFigure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.12);
 }
 
 .pricing {

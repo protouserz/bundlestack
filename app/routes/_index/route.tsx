@@ -50,7 +50,7 @@ const FEATURES = [
   {
     icon: "🎨",
     title: "Widget, layouts, and photo tags",
-    text: "Drop the BundleStack block on the product page. Shoppers pick a tier in one click. Choose stacked, row, or wrap layouts, and show offer tags on collection and product photos.",
+    text: "Drop the BundleStack block on the product page. Shoppers pick a tier in one click. Choose stacked, row, or wrap layouts, style offers with your own brand colors, and show offer tags on collection and product photos.",
   },
   {
     icon: "🛒",
@@ -263,6 +263,32 @@ export default function App() {
               default
             />
           </video>
+          <div className={styles.demoCodes}>
+            <div className={styles.demoCodesCopy}>
+              <h3 className={styles.demoCodesTitle}>
+                Try it live: SAVE10 or FLAT50 at checkout
+              </h3>
+              <p className={styles.demoCodesText}>
+                Open the demo store from the View demo store button on our
+                Shopify App Store listing, add products to the cart, and apply
+                a coupon at checkout. SAVE10 takes 10% off the order; FLAT50
+                takes $50 off.
+              </p>
+              <a className={styles.demoCodesCta} href={APP_STORE_URL}>
+                Open the App Store listing to view the demo store
+              </a>
+            </div>
+            <dl className={styles.codeChips} aria-label="Demo coupon codes">
+              <div className={styles.codeChip}>
+                <dt>SAVE10</dt>
+                <dd>10% off your order</dd>
+              </div>
+              <div className={styles.codeChip}>
+                <dt>FLAT50</dt>
+                <dd>$50 off your order</dd>
+              </div>
+            </dl>
+          </div>
         </div>
       </section>
 
@@ -305,6 +331,54 @@ export default function App() {
               <figcaption>Collection targeting and layout options</figcaption>
             </figure>
           </div>
+        </div>
+      </section>
+
+      <section className={styles.layouts} aria-labelledby="layouts-heading">
+        <div className={styles.layoutsInner}>
+          <h2 id="layouts-heading" className={styles.featuresHeading}>
+            Any layout. Any palette.
+          </h2>
+          <p className={styles.featuresSubheading}>
+            Compare every tier side by side in a horizontal row, let cards wrap
+            on narrow screens, or style any offer with your own brand colors —
+            accessible contrast built in.
+          </p>
+          <ul className={styles.layoutGrid}>
+            <li className={styles.layoutCard}>
+              <span className={styles.layoutSwatch} style={{ background: "#059669" }} />
+              <h3 className={styles.layoutTitle}>Row layout</h3>
+              <p className={styles.layoutText}>
+                Show every quantity tier side by side so shoppers compare
+                discounts at a glance.
+              </p>
+            </li>
+            <li className={styles.layoutCard}>
+              <span className={styles.layoutSwatch} style={{ background: "#be123c" }} />
+              <h3 className={styles.layoutTitle}>Wrap layout</h3>
+              <p className={styles.layoutText}>
+                Cards reflow automatically on narrow screens and product pages
+                with less width.
+              </p>
+            </li>
+            <li className={styles.layoutCard}>
+              <span className={styles.layoutSwatch} style={{ background: "#38bdf8" }} />
+              <h3 className={styles.layoutTitle}>Custom brand colors</h3>
+              <p className={styles.layoutText}>
+                Set accent, background, text, and selected-tier colors per
+                offer, with readable contrast built in.
+              </p>
+            </li>
+          </ul>
+          <figure className={styles.layoutFigure}>
+            <img
+              src="/marketing/layouts-colors.jpg"
+              alt="Row, wrap, and custom brand-color widget layouts on Shopify product pages"
+              width={1400}
+              height={788}
+              loading="lazy"
+            />
+          </figure>
         </div>
       </section>
 

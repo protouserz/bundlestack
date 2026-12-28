@@ -28,6 +28,38 @@ describe("summarizePromotionConfig", () => {
       summarizePromotionConfig("mix_match", defaultConfigForType("mix_match")),
     ).toBe("Any 3+ · 15% off");
   });
+
+  it("puts the dollar sign before fixed discount values", () => {
+    expect(
+      summarizePromotionConfig("mix_match", {
+        minItems: 2,
+        discountType: "fixed",
+        discountValue: 100,
+        allowCollections: true,
+      }),
+    ).toBe("Any 2+ · $100 off");
+    expect(
+      summarizePromotionConfig("bundle_builder", {
+        steps: [
+          { id: "a", title: "A", minSelect: 1, maxSelect: 1, productIds: [] },
+          { id: "b", title: "B", minSelect: 1, maxSelect: 1, productIds: [] },
+        ],
+        discountType: "fixed",
+        discountValue: 150,
+        minStepsCompleted: 2,
+      }),
+    ).toBe("2 steps · $150 off");
+    expect(
+      summarizePromotionConfig("fbt", {
+        anchorProductIds: ["gid://shopify/Product/1"],
+        recommendedProductIds: ["gid://shopify/Product/2"],
+        discountType: "fixed",
+        discountValue: 75,
+        requireAll: true,
+        headline: "Upgrade",
+      }),
+    ).toBe("1 upsell(s) · $75 off");
+  });
 });
 
 describe("mixPiecesFromNodes", () => {

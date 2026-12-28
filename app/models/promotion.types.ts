@@ -180,6 +180,10 @@ export function defaultConfigForType(type: PromotionType): PromotionConfigMap[Pr
   }
 }
 
+function formatDiscountOff(type: string, value: number): string {
+  return type === "percentage" ? `${value}% off` : `$${value} off`;
+}
+
 export function summarizePromotionConfig(
   type: PromotionType,
   config: PromotionConfigMap[PromotionType],
@@ -203,15 +207,15 @@ export function summarizePromotionConfig(
     }
     case "mix_match": {
       const c = config as MixMatchConfig;
-      return `Any ${c.minItems}+ · ${c.discountValue}${c.discountType === "percentage" ? "%" : "$"} off`;
+      return `Any ${c.minItems}+ · ${formatDiscountOff(c.discountType, c.discountValue)}`;
     }
     case "bundle_builder": {
       const c = config as BundleBuilderConfig;
-      return `${c.steps.length} steps · ${c.discountValue}${c.discountType === "percentage" ? "%" : "$"} off`;
+      return `${c.steps.length} steps · ${formatDiscountOff(c.discountType, c.discountValue)}`;
     }
     case "fbt": {
       const c = config as FbtConfig;
-      return `${c.recommendedProductIds.length} upsell(s) · ${c.discountValue}${c.discountType === "percentage" ? "%" : "$"} off`;
+      return `${c.recommendedProductIds.length} upsell(s) · ${formatDiscountOff(c.discountType, c.discountValue)}`;
     }
   }
 }

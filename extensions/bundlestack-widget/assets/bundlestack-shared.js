@@ -23,39 +23,302 @@
     return "";
   }
 
+  function parseCssColor(value) {
+    if (!value) return null;
+    var v = String(value).trim().toLowerCase();
+    if (
+      !v ||
+      v === "transparent" ||
+      v === "none" ||
+      v === "inherit" ||
+      v === "currentcolor"
+    ) {
+      return null;
+    }
+    var m = v.match(
+      /^rgba?\(\s*([\d.]+)[,\s/]+([\d.]+)[,\s/]+([\d.]+)(?:[,\s/]+([\d.]+%?))?\s*\)$/
+    );
+    if (m) {
+      var a = 1;
+      if (m[4] !== undefined) {
+        a = m[4].slice(-1) === "%" ? parseFloat(m[4]) / 100 : parseFloat(m[4]);
+      }
+      return {
+        r: Math.round(+m[1]),
+        g: Math.round(+m[2]),
+        b: Math.round(+m[3]),
+        a: isNaN(a) ? 1 : a,
+      };
+    }
+    m = v.match(/^#([0-9a-f]{3,8})$/);
+    if (m) {
+      var hex = m[1];
+      if (hex.length === 3 || hex.length === 4) {
+        hex = hex.replace(/(.)/g, "$1$1");
+      }
+      if (hex.length === 6 || hex.length === 8) {
+        return {
+          r: parseInt(hex.slice(0, 2), 16),
+          g: parseInt(hex.slice(2, 4), 16),
+          b: parseInt(hex.slice(4, 6), 16),
+          a: hex.length === 8 ? parseInt(hex.slice(6, 8), 16) / 255 : 1,
+        };
+      }
+    }
+    m = v.match(/^([\d.]+)[,\s]+([\d.]+)[,\s]+([\d.]+)$/);
+    if (m) {
+      return { r: Math.round(+m[1]), g: Math.round(+m[2]), b: Math.round(+m[3]), a: 1 };
+    }
+    return null;
+  }
+
+  function cssFromColor(c) {
+    if (!c) return "";
+    if (c.a === undefined || c.a >= 0.999) {
+      return "rgb(" + c.r + ", " + c.g + ", " + c.b + ")";
+    }
+    return (
+      "rgba(" + c.r + ", " + c.g + ", " + c.b + ", " + Math.round(c.a * 1000) / 1000 + ")"
+    );
+  }
+
+  function colorChroma(c) {
+    return Math.max(c.r, c.g, c.b) - Math.min(c.r, c.g, c.b);
+  }
+
+  function isNeutralColor(c) {
+    return !c || colorChroma(c) <= 22;
+  }
+
+  function isNearWhite(c) {
+    return !!c && c.r >= 246 && c.g >= 246 && c.b >= 246;
+  }
+
+  function isNearBlack(c) {
+    return !!c && c.r <= 26 && c.g <= 26 && c.b <= 26;
+  }
+
+  function colorKey(c) {
+    return Math.round(c.r / 10) + "," + Math.round(c.g / 10) + "," + Math.round(c.b / 10);
+  }
+
+  function colorLuminance(c) {
+    return (0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b) / 255;
+  }
+
+  function contrastRatio(a, b) {
+    var la = colorLuminance(a);
+    var lb = colorLuminance(b);
+    var hi = Math.max(la, lb);
+    var lo = Math.min(la, lb);
+    return (hi + 0.05) / (lo + 0.05);
+  }
+
+  function computedBackground(el) {
+    if (!el || !el.ownerDocument || !el.ownerDocument.defaultView) return null;
+    var cs = getComputedStyle(el);
+    var c = parseCssColor(cs.backgroundColor);
+    if (c && c.a >= 0.6) return c;
+    var img = cs.backgroundImage;
+    if (img && img !== "none" && /gradient/i.test(img)) {
+      var matches = img.match(/rgba?\([^)]+\)|#[0-9a-f]{3,8}/gi) || [];
+      for (var i = 0; i < matches.length; i++) {
+        var g = parseCssColor(matches[i]);
+        if (g && g.a >= 0.6) return g;
+      }
+    }
+    return null;
+  }
+
+  function findOpaqueSurface(el, skipBody) {
+    var depth = 0;
+    while (el && el !== document.documentElement && depth < 12) {
+      if (skipBody && el === document.body) break;
+      var c = computedBackground(el);
+      if (c) return { color: c, el: el };
+      el = el.parentElement;
+      depth++;
+    }
+    return null;
+  }
+
+  function cssVarValue(el, names) {
+    if (!el) return "";
+    var cs = getComputedStyle(el);
+    for (var i = 0; i < names.length; i++) {
+      var raw = cs.getPropertyValue(names[i]).trim();
+      if (raw) return raw;
+    }
+    return "";
+  }
+
   function sampleThemeColors(root) {
     var host =
       document.querySelector(".color-scheme-1, .gradient") || document.body;
-    var accent = varColor(host, [
-      "--color-button",
-      "--color-base-accent-1",
-      "--color-primary",
-    ]);
-    var btn =
-      document.querySelector(".shopify-payment-button__button--unbranded") ||
-      document.querySelector(".shopify-payment-button__button") ||
-      document.querySelector('form[action*="/cart/add"] button[name="add"]') ||
-      document.querySelector(".product-form__submit");
-    if ((!accent || accent === "rgb(255, 255, 255)") && btn) {
-      var buttonStyles = getComputedStyle(btn);
-      accent =
-        solidColor(buttonStyles.backgroundColor) ||
-        solidColor(buttonStyles.color);
+    var form = findCartForm(root);
+    var add = findAddButton(root, form);
+    var ctx = directProductRoot(root);
+    var buyBox = findBuyBox(ctx, form, add);
+    var scope = ctx || buyBox || (add && add.parentElement) || document.body;
+
+    // Surface follows the real card/panel the widget sits in rather than
+    // generic (often stale) Dawn colour variables.
+    var surfaceInfo = findOpaqueSurface(root.parentElement, true);
+    if (!surfaceInfo) surfaceInfo = findOpaqueSurface(add && add.parentElement, true);
+    if (!surfaceInfo) surfaceInfo = findOpaqueSurface(scope, true);
+    if (!surfaceInfo) surfaceInfo = findOpaqueSurface(document.body, false);
+    var surface = surfaceInfo ? surfaceInfo.color : null;
+    if (!surface) {
+      surface = parseCssColor(
+        cssVarValue(scope, ["--qkb-card", "--color-background", "--color-base-background-1"]) ||
+          cssVarValue(host, ["--color-background", "--color-base-background-1"])
+      );
     }
-    var text =
-      varColor(host, ["--color-foreground", "--color-base-text"]) ||
-      solidColor(getComputedStyle(host).color);
-    var surface =
-      varColor(host, ["--color-background", "--color-base-background-1"]) ||
-      solidColor(getComputedStyle(root.parentElement || host).backgroundColor) ||
-      solidColor(getComputedStyle(host).backgroundColor);
+    var surfaceEl = surfaceInfo ? surfaceInfo.el : null;
+
+    // Text colour: nearest card/heading first, then theme tokens.
+    var text = null;
+    var textSources = [];
+    if (surfaceEl) textSources.push(getComputedStyle(surfaceEl).color);
+    var titleEl = scope.querySelector
+      ? scope.querySelector("h1, h2, [class*='title' i]")
+      : null;
+    if (titleEl) textSources.push(getComputedStyle(titleEl).color);
+    textSources.push(cssVarValue(scope, ["--qkb-body", "--qkb-text", "--color-foreground", "--color-base-text"]));
+    textSources.push(cssVarValue(host, ["--color-foreground", "--color-base-text"]));
+    textSources.push(getComputedStyle(document.body).color);
+    for (var t = 0; t < textSources.length; t++) {
+      var tc = parseCssColor(textSources[t]);
+      if (!tc || tc.a < 0.5) continue;
+      if (surface && contrastRatio(tc, surface) < 3) continue;
+      text = { r: tc.r, g: tc.g, b: tc.b, a: 1 };
+      break;
+    }
+
+    // Accent votes from visible product-page colours. Neutral/gray tokens
+    // (e.g. stale --color-button: 183,172,162) never win over the real
+    // price and add-to-cart colours.
+    var accentVotes = {};
+    var voteOrder = [];
+    function voteAccent(raw, weight) {
+      var c = parseCssColor(raw);
+      if (!c || c.a < 0.15) return;
+      if (isNeutralColor(c) || isNearWhite(c) || isNearBlack(c)) return;
+      c = { r: c.r, g: c.g, b: c.b, a: 1 };
+      var key = colorKey(c);
+      if (!accentVotes[key]) {
+        accentVotes[key] = { color: c, score: 0 };
+        voteOrder.push(key);
+      }
+      accentVotes[key].score += weight;
+    }
+
+    var priceEl = findPriceIn(scope, add);
+    if (priceEl) voteAccent(getComputedStyle(priceEl).color, 3);
+
+    if (add) {
+      var addStyle = getComputedStyle(add);
+      voteAccent(addStyle.backgroundColor, 2);
+      voteAccent(addStyle.color, 2.5);
+      voteAccent(addStyle.borderTopColor || addStyle.borderColor, 1.25);
+    }
+    if (scope.querySelectorAll) {
+      var actionEls = scope.querySelectorAll(
+        'button, input[type="submit"], [role="button"], .shopify-payment-button__button'
+      );
+      for (var i = 0; i < actionEls.length && i < 24; i++) {
+        var actionEl = actionEls[i];
+        if (actionEl === add || !isVisible(actionEl)) continue;
+        var actionStyle = getComputedStyle(actionEl);
+        var isPay = /payment-button/i.test(String(actionEl.className || ""));
+        voteAccent(actionStyle.backgroundColor, isPay ? 0.5 : 1);
+        voteAccent(actionStyle.color, isPay ? 0.25 : 0.75);
+        voteAccent(actionStyle.borderTopColor || actionStyle.borderColor, 0.5);
+      }
+    }
+    var accentVars = [
+      "--qkb-primary",
+      "--qkb-btn-bg",
+      "--qkb-heading",
+      "--color-base-accent-1",
+      "--color-accent",
+      "--color-primary",
+      "--brand-color",
+      "--theme-accent",
+      "--color-button",
+    ];
+    for (var v = 0; v < accentVars.length; v++) {
+      var rawVar =
+        getComputedStyle(scope).getPropertyValue(accentVars[v]).trim() ||
+        getComputedStyle(host).getPropertyValue(accentVars[v]).trim();
+      if (rawVar) voteAccent(rawVar, 1.5);
+    }
+
+    var bestAccent = null;
+    for (var k = 0; k < voteOrder.length; k++) {
+      var entry = accentVotes[voteOrder[k]];
+      if (!bestAccent || entry.score > bestAccent.score) bestAccent = entry;
+    }
+    var accent = bestAccent ? bestAccent.color : null;
+    if (!accent && add) {
+      var addC = getComputedStyle(add);
+      accent =
+        parseCssColor(addC.backgroundColor) ||
+        parseCssColor(addC.color);
+      if (accent && accent.a < 0.5) accent = null;
+    }
+    if (!accent) {
+      accent = parseCssColor(
+        cssVarValue(scope, ["--qkb-primary", "--color-button", "--color-base-accent-1", "--color-primary"]) ||
+          cssVarValue(host, ["--color-button", "--color-base-accent-1", "--color-primary"])
+      );
+    }
+
+    var accentCss = accent ? cssFromColor(accent) : "";
+    if (accent && surface && contrastRatio(accent, surface) < 3) {
+      var mixTarget =
+        text && contrastRatio(text, surface) >= 4.5
+          ? text
+          : colorLuminance(surface) > 0.5
+            ? { r: 0, g: 0, b: 0, a: 1 }
+            : { r: 255, g: 255, b: 255, a: 1 };
+      accentCss =
+        "color-mix(in srgb, " +
+        cssFromColor(accent) +
+        " 45%, " +
+        cssFromColor(mixTarget) +
+        ")";
+    }
+
+    var surfaceCss = surface ? cssFromColor(surface) : "";
+    var textCss = text ? cssFromColor(text) : "";
+
+    var muted = parseCssColor(
+      cssVarValue(scope, ["--qkb-muted", "--color-muted", "--color-foreground-75"])
+    );
+    var mutedCss = "";
+    if (muted && muted.a >= 0.5 && (!surface || contrastRatio(muted, surface) >= 3)) {
+      mutedCss = cssFromColor(muted);
+    } else if (textCss && surfaceCss) {
+      mutedCss = "color-mix(in srgb, " + textCss + " 66%, " + surfaceCss + ")";
+    }
+
     return {
-      accent: accent,
-      text: text,
-      surface: surface,
+      accent: accentCss,
+      text: textCss,
+      surface: surfaceCss,
+      muted: mutedCss,
       soft:
-        accent && surface
-          ? "color-mix(in srgb, " + accent + " 14%, " + surface + ")"
+        accentCss && surfaceCss
+          ? "color-mix(in srgb, " + accentCss + " 12%, " + surfaceCss + ")"
+          : "",
+      border:
+        accentCss && surfaceCss
+          ? "color-mix(in srgb, " + accentCss + " 22%, " + surfaceCss + ")"
+          : "",
+      ring:
+        accentCss
+          ? "color-mix(in srgb, " + accentCss + " 26%, transparent)"
           : "",
     };
   }
@@ -556,6 +819,8 @@
         root.style.setProperty("--bs-emerald-border", accent);
       }
       if (soft) root.style.setProperty("--bs-emerald-soft", soft);
+      if (theme.border) root.style.setProperty("--bs-border", theme.border);
+      if (theme.muted) root.style.setProperty("--bs-text-muted", theme.muted);
       return;
     }
 

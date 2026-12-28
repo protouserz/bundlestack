@@ -64,98 +64,453 @@
     return look && (look.matchTheme === true || look.matchTheme === "true");
   }
 
-  function productRoot(root) {
+  function directProductRoot(root) {
     return (
-      root.closest("product-info") ||
-      root.closest(".product") ||
-      document
+      (root && (root.closest("product-info") || root.closest(".product"))) ||
+      null
     );
+  }
+
+  function cleanText(el) {
+    return ((el && el.textContent) || "").replace(/\s+/g, " ").trim();
   }
 
   function isVisible(el) {
     if (!el || !el.getBoundingClientRect) return false;
     var rect = el.getBoundingClientRect();
-    if (rect.width <= 0 && rect.height <= 0) return false;
+    if (rect.width <= 0 || rect.height <= 0) return false;
     var style = getComputedStyle(el);
-    return style.display !== "none" && style.visibility !== "hidden";
+    return (
+      style.display !== "none" &&
+      style.visibility !== "hidden" &&
+      style.opacity !== "0"
+    );
   }
 
-  function findPrice(root) {
-    var ctx = productRoot(root);
+  function hasCurrencyText(text) {
+    return /(?:[$€£¥₹₩₪₫฿₱₴₦₺₽]|R\$|Rs\.?|Rp\b|RM\b|kr\b|zł|Kč|Ft\b|lei\b|лв|USD|EUR|GBP|INR|CAD|AUD|JPY|CNY|SEK|NOK|DKK|PLN|CZK|HUF|RON|BGN|TRY|SAR|AED|QAR|KWD|BHD|OMR|MYR|SGD|IDR|PHP|THB|VND|NGN|ZAR|BRL|MXN|ARS|CLP|COP|PEN)/i.test(
+      text,
+    );
+  }
+
+  function looksLikePrice(el) {
+    var text = cleanText(el);
+    if (!text || text.length > 160 || !/\d/.test(text)) return false;
+    if (hasCurrencyText(text)) return true;
+    var hint = String(el.className || "") + " " + String(el.id || "");
+    if (
+      el.getAttribute &&
+      (el.getAttribute("itemprop") === "price" ||
+        el.hasAttribute("data-price"))
+    ) {
+      return text.length <= 80;
+    }
+    return /price|money|amount/i.test(hint) && text.length <= 60;
+  }
+
+  function isInteractiveContainer(el) {
+    if (!el || !el.querySelector) return false;
+    return !!el.querySelector(
+      "form, input, select, textarea, button, [role='button']",
+    );
+  }
+
+  function countGridTracks(value) {
+    if (!value || value === "none") return 0;
+    var depth = 0;
+    var count = 0;
+    var inToken = false;
+    for (var i = 0; i < value.length; i++) {
+      var ch = value.charAt(i);
+      if (ch === "(") {
+        depth++;
+        inToken = true;
+      } else if (ch === ")") {
+        depth = Math.max(0, depth - 1);
+      } else if (/\s/.test(ch) && depth === 0) {
+        inToken = false;
+      } else if (!inToken) {
+        count++;
+        inToken = true;
+      }
+    }
+    return count;
+  }
+
+  function isHorizontalContainer(el) {
+    if (!el || !el.ownerDocument || !el.ownerDocument.defaultView) return false;
+    var cs = getComputedStyle(el);
+    var display = cs.display;
+    if (display === "flex" || display === "inline-flex") {
+      return (cs.flexDirection || "row").indexOf("row") === 0;
+    }
+    if (display === "grid" || display === "inline-grid") {
+      return countGridTracks(cs.gridTemplateColumns) > 1;
+    }
+    return false;
+  }
+
+  function formHasVisibleSubmit(form) {
+    if (!form || !form.querySelector) return false;
+    var nodes = form.querySelectorAll(
+      '[name="add"], .product-form__submit, button[type="submit"], button:not([type])',
+    );
+    for (var i = 0; i < nodes.length; i++) {
+      if (isVisible(nodes[i])) return true;
+    }
+    return false;
+  }
+
+  function findCartForm(root) {
+    var direct = directProductRoot(root);
+    var scopes = direct ? [direct, document] : [document];
     var selectors = [
+      "product-form form",
+      "form.product-form",
+      'form[action*="/cart/add"]',
+      'form[id*="product-form" i]',
+    ];
+    var seen = [];
+    var forms = [];
+    var fallback = null;
+    for (var s = 0; s < scopes.length; s++) {
+      for (var i = 0; i < selectors.length; i++) {
+        var found;
+        try {
+          found = scopes[s].querySelectorAll(selectors[i]);
+        } catch (err) {
+          continue;
+        }
+        for (var j = 0; j < found.length; j++) {
+          if (seen.indexOf(found[j]) !== -1) continue;
+          seen.push(found[j]);
+          if (!fallback) fallback = found[j];
+          forms.push(found[j]);
+        }
+      }
+    }
+    for (var a = 0; a < forms.length; a++) {
+      if (isVisible(forms[a]) && formHasVisibleSubmit(forms[a])) {
+        return forms[a];
+      }
+    }
+    for (var b = 0; b < forms.length; b++) {
+      if (isVisible(forms[b])) return forms[b];
+    }
+    return fallback;
+  }
+
+  function findAddButton(root, form) {
+    var scope =
+      directProductRoot(root) ||
+      (form && form.parentElement) ||
+      document;
+    var lookups = [];
+    if (form) {
+      lookups.push(
+        form.querySelector('[name="add"]'),
+        form.querySelector(".product-form__submit"),
+        form.querySelector('button[type="submit"]'),
+        form.querySelector("button:not([type])"),
+      );
+    }
+    lookups.push(
+      scope.querySelector('[name="add"]'),
+      scope.querySelector(".product-form__submit"),
+      scope.querySelector('[data-testid*="add-to-cart" i]'),
+      scope.querySelector('[data-action*="add-to-cart" i]'),
+    );
+    for (var i = 0; i < lookups.length; i++) {
+      if (lookups[i] && isVisible(lookups[i])) return lookups[i];
+    }
+    for (var j = 0; j < lookups.length; j++) {
+      if (lookups[j]) return lookups[j];
+    }
+    var label = /add to (cart|bag|basket|trolley)|in den warenkorb|ajouter au panier|añadir al carrito|adicionar ao carrinho|aggiungi al carrello|toevoegen aan winkelwagen|в корзину|sepete ekle|adicionar al carrito|dodaj do koszyka/i;
+    var buttons = scope.querySelectorAll(
+      'button, input[type="submit"], [role="button"]',
+    );
+    for (var k = 0; k < buttons.length; k++) {
+      var btn = buttons[k];
+      if (!isVisible(btn)) continue;
+      var text =
+        cleanText(btn) ||
+        btn.value ||
+        btn.getAttribute("aria-label") ||
+        "";
+      if (label.test(text)) return btn;
+    }
+    return null;
+  }
+
+  function priceCandidates(container) {
+    if (!container || !container.querySelectorAll) return [];
+    var selectors = [
+      '[itemprop="price"]',
+      "[data-price]",
       ".price",
       ".product__price",
       ".product-price",
       '[id^="price-"]',
+      '[id*="price" i]',
+      '[class*="price" i]',
+      '[class*="money" i]',
+      '[class*="amount" i]',
     ];
+    var seen = [];
+    var results = [];
     for (var i = 0; i < selectors.length; i++) {
-      var match = ctx.querySelector(selectors[i]);
-      if (match) return match;
+      var nodes;
+      try {
+        nodes = container.querySelectorAll(selectors[i]);
+      } catch (err) {
+        continue;
+      }
+      for (var j = 0; j < nodes.length; j++) {
+        var el = nodes[j];
+        if (seen.indexOf(el) !== -1) continue;
+        seen.push(el);
+        if (!isVisible(el) || isInteractiveContainer(el)) continue;
+        var rect = el.getBoundingClientRect();
+        if (rect.height > 260) continue;
+        if (!looksLikePrice(el)) continue;
+        results.push(el);
+      }
     }
-    // Custom themes (for example a product builder card) often render price
-    // rows inside generic blocks. Use the last visible row nearest the buy box.
-    var rows = ctx.querySelectorAll(".qkb-builder-price-row");
-    var last = null;
-    for (var j = 0; j < rows.length; j++) {
-      if (isVisible(rows[j])) last = rows[j];
-    }
-    return last || rows[0] || null;
+    return results;
   }
 
-  function findAddButton(root) {
-    var ctx = productRoot(root);
-    var form =
-      ctx.querySelector("product-form form") ||
-      ctx.querySelector('form[action*="/cart/add"]') ||
-      document.querySelector('form[action*="/cart/add"]');
-    if (!form) return null;
-    return (
-      form.querySelector('[name="add"]') ||
-      form.querySelector(".product-form__submit") ||
-      form.querySelector('button[type="submit"]')
-    );
+  function priceScore(el, addBtn) {
+    var score = 0;
+    var cls = String(el.className || "") + " " + String(el.id || "");
+    if (
+      el.matches &&
+      el.matches('.price, .product__price, .product-price, [id^="price-"]')
+    ) {
+      score += 100;
+    }
+    if (
+      el.getAttribute &&
+      (el.getAttribute("itemprop") === "price" ||
+        el.hasAttribute("data-price"))
+    ) {
+      score += 60;
+    }
+    if (/price|amount|money/i.test(cls)) score += 35;
+    if (/compare|original|regular|before|shipping|save\b/i.test(cls)) {
+      score -= 25;
+    }
+    if (cleanText(el).length > 80) score -= 20;
+    if (addBtn && addBtn.getBoundingClientRect && el.getBoundingClientRect) {
+      var a = el.getBoundingClientRect();
+      var b = addBtn.getBoundingClientRect();
+      var dy = Math.abs((a.top + a.bottom) / 2 - (b.top + b.bottom) / 2);
+      var dx = Math.abs((a.left + a.right) / 2 - (b.left + b.right) / 2);
+      score -= Math.min(dy, 2000) / 80;
+      score -= Math.min(dx, 2000) / 300;
+    }
+    return score;
+  }
+
+  function findPriceIn(container, addBtn) {
+    var candidates = priceCandidates(container);
+    var best = null;
+    var bestScore = -Infinity;
+    for (var i = 0; i < candidates.length; i++) {
+      var score = priceScore(candidates[i], addBtn) + i * 0.01;
+      if (score > bestScore) {
+        bestScore = score;
+        best = candidates[i];
+      }
+    }
+    return best;
+  }
+
+  function productScope(root, form, add) {
+    var direct = directProductRoot(root);
+    if (direct) return direct;
+    var start = form || add;
+    if (start) {
+      var fallback = start;
+      var el = start.parentElement;
+      for (
+        var i = 0;
+        i < 7 && el && el !== document.body && el !== document.documentElement;
+        i++
+      ) {
+        fallback = el;
+        if (findPriceIn(el, add)) return el;
+        el = el.parentElement;
+      }
+      return fallback;
+    }
+    return document;
+  }
+
+  function findBuyBox(ctx, form, add) {
+    var start = add || form;
+    if (!start) return ctx || document.body;
+    var el = start.parentElement;
+    var best = form || start;
+    for (
+      var i = 0;
+      i < 10 && el && el !== document.body && el !== document.documentElement;
+      i++, el = el.parentElement
+    ) {
+      if (
+        ctx &&
+        ctx !== document &&
+        ctx !== document.body &&
+        !ctx.contains(el)
+      ) {
+        break;
+      }
+      best = el;
+      if (findPriceIn(el, add)) return el;
+      if (ctx && el === ctx) break;
+    }
+    return best;
+  }
+
+  function priceAnchor(price, buyBox, add) {
+    var node = price;
+    for (var depth = 0; depth < 4; depth++) {
+      var parent = node.parentElement;
+      if (
+        !parent ||
+        parent === buyBox ||
+        parent === document.body ||
+        parent === document.documentElement
+      ) {
+        break;
+      }
+      if (parent.tagName === "FORM" || isInteractiveContainer(parent)) break;
+      if (add && parent.contains(add)) break;
+      var cls = String(parent.className || "") + " " + String(parent.id || "");
+      var text = cleanText(parent);
+      if (text.length > 160) break;
+      if (
+        parent.querySelector &&
+        parent.querySelector("h1, h2, h3, h4, img, a, [role='heading']")
+      ) {
+        break;
+      }
+      var priceRelated =
+        looksLikePrice(parent) ||
+        hasCurrencyText(text) ||
+        /price|tax|vat|total|compare|save/i.test(cls);
+      if (!priceRelated && !isHorizontalContainer(parent)) break;
+      node = parent;
+    }
+    return node;
+  }
+
+  function actionAnchor(add, buyBox) {
+    var anchor = add;
+    for (var depth = 0; depth < 6; depth++) {
+      var parent = anchor.parentElement;
+      if (
+        !parent ||
+        parent === buyBox ||
+        parent === document.body ||
+        parent === document.documentElement
+      ) {
+        break;
+      }
+      if (!isHorizontalContainer(parent)) break;
+      anchor = parent;
+    }
+    return anchor;
+  }
+
+  function placementReferenceWidth(root, form, add) {
+    var width = 0;
+    var parent = root ? root.parentElement : null;
+    if (
+      parent &&
+      parent !== document.body &&
+      parent !== document.documentElement &&
+      parent.getBoundingClientRect
+    ) {
+      width = Math.max(width, parent.getBoundingClientRect().width);
+    }
+    if (form && form.getBoundingClientRect) {
+      width = Math.max(width, form.getBoundingClientRect().width);
+    }
+    if (add && add.parentElement && add.parentElement.getBoundingClientRect) {
+      width = Math.max(
+        width,
+        add.parentElement.getBoundingClientRect().width,
+      );
+    }
+    return width;
+  }
+
+  function repairSquashed(root, buyBox, form, add, insertAfter) {
+    if (!root || !root.getBoundingClientRect) return;
+    var rect = root.getBoundingClientRect();
+    if (!rect.width || rect.height <= 0) return;
+    var reference = placementReferenceWidth(root, form, add);
+    if (reference < 220 || rect.width >= reference * 0.65) return;
+    var node = root;
+    var parent = root.parentElement;
+    while (
+      parent &&
+      parent !== document.body &&
+      parent !== document.documentElement
+    ) {
+      var pr = parent.getBoundingClientRect();
+      var horizontal = isHorizontalContainer(parent);
+      if (
+        (pr.width >= reference * 0.65 && !horizontal) ||
+        (parent === buyBox && !horizontal)
+      ) {
+        break;
+      }
+      node = parent;
+      parent = parent.parentElement;
+    }
+    if (
+      !parent ||
+      parent === document.body ||
+      parent === document.documentElement
+    ) {
+      return;
+    }
+    if (node === root && parent === root.parentElement) return;
+    if (insertAfter) {
+      parent.insertBefore(root, node.nextSibling);
+    } else {
+      parent.insertBefore(root, node);
+    }
   }
 
   function placeWidget(root, placement) {
     if (!root || !placement || placement === "theme") return;
+    var form = findCartForm(root);
+    var add = findAddButton(root, form);
+    var ctx = productScope(root, form, add);
+    var buyBox = findBuyBox(ctx, form, add);
     if (placement === "after_price") {
-      var price = findPrice(root);
-      if (price && price.parentNode) {
-        var node = price;
-        if (price.matches && price.matches(".qkb-builder-price-row")) {
-          // Keep the widget full-width under the price + tax block rather than
-          // dropping it inside a nested flex/grid row.
-          var priceBlock = price.closest(".qkb-block");
-          if (priceBlock) node = priceBlock;
-        } else {
-          var parent = price.parentElement;
-          if (
-            parent &&
-            /price/i.test((parent.className || "") + " " + (parent.id || ""))
-          ) {
-            node = parent;
+      var price = findPriceIn(ctx, add);
+      if (price) {
+        var node = priceAnchor(price, buyBox, add);
+        if (node && node !== root && node.parentNode) {
+          if (node.nextSibling !== root) {
+            node.parentNode.insertBefore(root, node.nextSibling);
           }
+          repairSquashed(root, buyBox, form, add, true);
+          return;
         }
-        if (node.parentNode && node.nextSibling !== root) {
-          node.parentNode.insertBefore(root, node.nextSibling);
-        }
-        return;
       }
     }
-    var add = findAddButton(root);
     if (add && add.parentNode) {
-      var anchor = add;
-      var addParent = add.parentElement;
-      if (
-        addParent &&
-        addParent.matches &&
-        addParent.matches(".qkb-builder-actions")
-      ) {
-        // Insert above the two-button grid so the widget spans the card width.
-        anchor = addParent;
-      }
-      if (anchor.parentNode && anchor.previousSibling !== root) {
-        anchor.parentNode.insertBefore(root, anchor);
+      var anchor = actionAnchor(add, buyBox);
+      if (anchor && anchor !== root && anchor.parentNode) {
+        if (anchor.previousSibling !== root) {
+          anchor.parentNode.insertBefore(root, anchor);
+        }
+        repairSquashed(root, buyBox, form, add, false);
       }
     }
   }

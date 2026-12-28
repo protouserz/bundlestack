@@ -253,11 +253,16 @@ export async function getActivePromotionsForProduct(
   productCollectionIds: string[] = [],
 ): Promise<StorefrontPromotion[]> {
   const promotions = await listPromotions(shop);
+  const normalizedProductId = toProductGid(productId);
   return promotions
     .filter(
       (promotion) =>
         promotion.status === "active" &&
-        promotionAppliesToProduct(promotion, productId, productCollectionIds),
+        promotionAppliesToProduct(
+          promotion,
+          normalizedProductId,
+          productCollectionIds,
+        ),
     )
     .map((promotion) => {
       const base: StorefrontPromotion = {

@@ -45,8 +45,6 @@
   font-size: 18px;
   line-height: 1.4;
   color: var(--bs-navy);
-  content-visibility: auto;
-  contain-intrinsic-size: auto 220px;
   container-type: inline-size;
 }
 

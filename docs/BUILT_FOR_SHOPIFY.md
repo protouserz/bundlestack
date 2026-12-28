@@ -99,4 +99,4 @@ Home and collection stayed high, which matches the product-only widget block.
 - Block limited to `"templates": ["product"]` so home/collection do not load widget assets.
 - Offer fetch deferred until the product section is near the viewport (`IntersectionObserver` + idle callback).
 - ATC/checkout guards install only after an offer with tiers is rendered; zero-space pending/hidden (`display: none`) when there is nothing to show.
-- App proxy cache: `max-age=300, stale-while-revalidate=600`.
+- App proxy cache: `private, max-age=30, stale-while-revalidate=60` (browser), plus a 60-second in-memory server cache.

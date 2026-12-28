@@ -19,12 +19,12 @@
     "add_mix": "Dodaj zestaw do koszyka",
     "mix_empty": "Wybierz dostępny produkt dla każdej części.",
     "mix_error": "Nie udało się dodać tego zestawu. Spróbuj ponownie.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Oszczędzasz {amount}",
+    "bundle_total": "Razem za zestaw",
+    "free_gift": "Darmowy prezent",
     "widget": {
       "heading": "Kup więcej, zaoszczędź więcej",
-      "loading": "Ładowanie ofert...",
+      "loading": "Ładowanie rabatów...",
       "powered_by": "Obsługiwane przez BundleStack"
     },
     "cart_title": "Często kupowane razem",

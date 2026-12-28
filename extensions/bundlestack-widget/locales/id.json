@@ -19,12 +19,12 @@
     "add_mix": "Tambahkan campuran ke keranjang",
     "mix_empty": "Pilih produk yang tersedia untuk setiap bagian.",
     "mix_error": "Campuran ini tidak dapat ditambahkan. Coba lagi.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Anda hemat {amount}",
+    "bundle_total": "Total bundel",
+    "free_gift": "Hadiah gratis",
     "widget": {
       "heading": "Beli lebih banyak, hemat lebih banyak",
-      "loading": "Memuat penawaran...",
+      "loading": "Memuat diskon...",
       "powered_by": "Didukung BundleStack"
     },
     "cart_title": "Sering dibeli bersama",

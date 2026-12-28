@@ -19,12 +19,12 @@
     "add_mix": "Tilføj mix til kurven",
     "mix_empty": "Vælg et tilgængeligt produkt til hver del.",
     "mix_error": "Mixet kunne ikke tilføjes. Prøv igen.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Du sparer {amount}",
+    "bundle_total": "I alt for pakken",
+    "free_gift": "Gratis gave",
     "widget": {
       "heading": "Køb mere, spar mere",
-      "loading": "Indlæser tilbud...",
+      "loading": "Indlæser rabatter...",
       "powered_by": "Drevet af BundleStack"
     },
     "cart_title": "Ofte købt sammen",

@@ -19,12 +19,12 @@
     "add_mix": "Dodaj kombinacijo v košarico",
     "mix_empty": "Za vsak del izberite razpoložljiv izdelek.",
     "mix_error": "Kombinacije ni bilo mogoče dodati. Poskusite znova.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Prihranite {amount}",
+    "bundle_total": "Skupaj za paket",
+    "free_gift": "Brezplačno darilo",
     "widget": {
       "heading": "Kupite več, prihranite več",
-      "loading": "Nalaganje ponudb...",
+      "loading": "Nalaganje popustov...",
       "powered_by": "Poganja BundleStack"
     },
     "cart_title": "Pogosto kupljeno skupaj",

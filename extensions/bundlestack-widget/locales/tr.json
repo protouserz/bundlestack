@@ -19,12 +19,12 @@
     "add_mix": "Karışımı sepete ekle",
     "mix_empty": "Her parça için mevcut bir ürün seçin.",
     "mix_error": "Bu karışım eklenemedi. Yeniden deneyin.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Kazancınız: {amount}",
+    "bundle_total": "Paket toplamı",
+    "free_gift": "Ücretsiz hediye",
     "widget": {
       "heading": "Daha çok alın, daha çok kazanın",
-      "loading": "Teklifler yükleniyor...",
+      "loading": "İndirimler yükleniyor...",
       "powered_by": "BundleStack tarafından desteklenir"
     },
     "cart_title": "Birlikte sık alınanlar",

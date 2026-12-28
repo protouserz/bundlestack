@@ -19,12 +19,12 @@
     "add_mix": "Thêm bộ phối vào giỏ",
     "mix_empty": "Chọn sản phẩm còn hàng cho từng phần.",
     "mix_error": "Không thêm được bộ phối này. Hãy thử lại.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Bạn tiết kiệm {amount}",
+    "bundle_total": "Tổng gói",
+    "free_gift": "Quà tặng miễn phí",
     "widget": {
       "heading": "Mua nhiều, tiết kiệm nhiều",
-      "loading": "Đang tải ưu đãi...",
+      "loading": "Đang tải giảm giá...",
       "powered_by": "Được cung cấp bởi BundleStack"
     },
     "cart_title": "Thường được mua cùng nhau",

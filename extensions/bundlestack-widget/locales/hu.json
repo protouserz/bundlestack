@@ -19,12 +19,12 @@
     "add_mix": "Kombináció kosárba",
     "mix_empty": "Válasszon elérhető terméket minden részhez.",
     "mix_error": "A kombinációt nem sikerült hozzáadni. Próbálja újra.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Ön {amount} összeget takarít meg",
+    "bundle_total": "Csomag összesen",
+    "free_gift": "Ingyenes ajándék",
     "widget": {
       "heading": "Vásároljon többet, spóroljon többet",
-      "loading": "Ajánlatok betöltése...",
+      "loading": "Kedvezmények betöltése...",
       "powered_by": "A BundleStack működteti"
     },
     "cart_title": "Gyakran együtt vásárolt",

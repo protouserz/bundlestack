@@ -19,12 +19,12 @@
     "add_mix": "Lägg mixen i varukorgen",
     "mix_empty": "Välj en tillgänglig produkt för varje del.",
     "mix_error": "Det gick inte att lägga till mixen. Försök igen.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Du sparar {amount}",
+    "bundle_total": "Paketpris",
+    "free_gift": "Gratis gåva",
     "widget": {
       "heading": "Köp mer, spara mer",
-      "loading": "Laddar erbjudanden...",
+      "loading": "Laddar rabatter...",
       "powered_by": "Drivs av BundleStack"
     },
     "cart_title": "Köps ofta tillsammans",

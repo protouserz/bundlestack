@@ -19,12 +19,12 @@
     "add_mix": "Добавить набор в корзину",
     "mix_empty": "Выберите доступный товар для каждой части.",
     "mix_error": "Не удалось добавить этот набор. Попробуйте ещё раз.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Вы экономите {amount}",
+    "bundle_total": "Итого за набор",
+    "free_gift": "Бесплатный подарок",
     "widget": {
       "heading": "Покупайте больше — экономьте больше",
-      "loading": "Загрузка предложений...",
+      "loading": "Загрузка скидок...",
       "powered_by": "Работает на BundleStack"
     },
     "cart_title": "Часто покупают вместе",

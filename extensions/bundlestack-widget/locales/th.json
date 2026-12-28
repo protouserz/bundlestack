@@ -19,12 +19,12 @@
     "add_mix": "เพิ่มชุดผสมลงในตะกร้า",
     "mix_empty": "เลือกสินค้าที่มีจำหน่ายสำหรับแต่ละชิ้น",
     "mix_error": "เพิ่มชุดผสมนี้ไม่ได้ ลองอีกครั้ง",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "คุณประหยัด {amount}",
+    "bundle_total": "รวมแพ็ก",
+    "free_gift": "ของขวัญฟรี",
     "widget": {
       "heading": "ซื้อมากขึ้น ประหยัดมากขึ้น",
-      "loading": "กำลังโหลดข้อเสนอ...",
+      "loading": "กำลังโหลดส่วนลด...",
       "powered_by": "ขับเคลื่อนโดย BundleStack"
     },
     "cart_title": "มักซื้อด้วยกัน",

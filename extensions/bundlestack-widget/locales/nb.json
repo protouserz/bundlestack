@@ -19,12 +19,12 @@
     "add_mix": "Legg miksen i handlekurven",
     "mix_empty": "Velg et tilgjengelig produkt for hver del.",
     "mix_error": "Kunne ikke legge til denne miksen. Prøv igjen.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Du sparer {amount}",
+    "bundle_total": "Pakkesum",
+    "free_gift": "Gratis gave",
     "widget": {
       "heading": "Kjøp mer, spar mer",
-      "loading": "Laster tilbud...",
+      "loading": "Laster rabatter...",
       "powered_by": "Drevet av BundleStack"
     },
     "cart_title": "Ofte kjøpt sammen",

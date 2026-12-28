@@ -19,12 +19,12 @@
     "add_mix": "Добави комбинацията в количката",
     "mix_empty": "Изберете наличен продукт за всяка част.",
     "mix_error": "Комбинацията не можа да се добави. Опитайте отново.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Спестявате {amount}",
+    "bundle_total": "Общо за пакета",
+    "free_gift": "Безплатен подарък",
     "widget": {
       "heading": "Купете повече, спестете повече",
-      "loading": "Зареждане на оферти...",
+      "loading": "Зареждане на отстъпки...",
       "powered_by": "С подкрепата на BundleStack"
     },
     "cart_title": "Често купувани заедно",

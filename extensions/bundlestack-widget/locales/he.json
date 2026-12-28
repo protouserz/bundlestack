@@ -19,12 +19,12 @@
     "add_mix": "הוספת השילוב לעגלה",
     "mix_empty": "בחרו מוצר זמין לכל חלק.",
     "mix_error": "לא ניתן להוסיף את השילוב. נסו שוב.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "אתם חוסכים {amount}",
+    "bundle_total": "סך החבילה",
+    "free_gift": "מתנה חינם",
     "widget": {
       "heading": "קנו יותר, חסכו יותר",
-      "loading": "טוען מבצעים...",
+      "loading": "טוען הנחות...",
       "powered_by": "מופעל על ידי BundleStack"
     },
     "cart_title": "נקנים יחד לעיתים קרובות",

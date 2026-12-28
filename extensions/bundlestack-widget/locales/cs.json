@@ -19,12 +19,12 @@
     "add_mix": "Přidat kombinaci do košíku",
     "mix_empty": "U každé části vyberte dostupný produkt.",
     "mix_error": "Kombinaci se nepodařilo přidat. Zkuste to znovu.",
-    "you_save": "You save {amount}",
-    "bundle_total": "Bundle total",
-    "free_gift": "Free gift",
+    "you_save": "Ušetříte {amount}",
+    "bundle_total": "Celkem za balíček",
+    "free_gift": "Dárek zdarma",
     "widget": {
       "heading": "Kupte více, ušetřete více",
-      "loading": "Načítání nabídek...",
+      "loading": "Načítání slev...",
       "powered_by": "Používá BundleStack"
     },
     "cart_title": "Často kupované spolu",

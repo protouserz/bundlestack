@@ -814,6 +814,28 @@
     }
   }
 
+  function applySampledTheme(root, fallbackLook) {
+    if (!root) return;
+    var theme = sampleThemeColors(root);
+    if (!theme) return;
+    var fallback = fallbackLook || {};
+    var text = theme.text || fallback.textColor;
+    var surface = theme.surface || fallback.background;
+    var accent = theme.accent || fallback.accent;
+    var soft = theme.soft || fallback.selectedBackground;
+    if (text) root.style.setProperty("--bs-navy", text);
+    if (surface) root.style.setProperty("--bs-surface", surface);
+    if (accent) {
+      root.style.setProperty("--bs-emerald", accent);
+      root.style.setProperty("--bs-emerald-border", accent);
+    }
+    if (soft) root.style.setProperty("--bs-emerald-soft", soft);
+    if (theme.onAccent) root.style.setProperty("--bs-on-accent", theme.onAccent);
+    if (theme.panel) root.style.setProperty("--bs-panel", theme.panel);
+    if (theme.border) root.style.setProperty("--bs-border", theme.border);
+    if (theme.muted) root.style.setProperty("--bs-text-muted", theme.muted);
+  }
+
   global.__bundlestackApplyLook = function (root, look) {
     if (!root || !look) return;
     var layout = look.layout;
@@ -843,24 +865,7 @@
     if (group && look.heading) group.setAttribute("aria-label", look.heading);
 
     if (isThemeLook(look)) {
-      var theme = sampleThemeColors(root);
-      var text = theme.text || look.textColor;
-      var surface = theme.surface || look.background;
-      var accent = theme.accent || look.accent;
-      var soft = theme.soft || look.selectedBackground;
-      if (text) root.style.setProperty("--bs-navy", text);
-      if (surface) root.style.setProperty("--bs-surface", surface);
-      if (accent) {
-        root.style.setProperty("--bs-emerald", accent);
-        root.style.setProperty("--bs-emerald-border", accent);
-      }
-      if (soft) root.style.setProperty("--bs-emerald-soft", soft);
-      if (theme.onAccent) {
-        root.style.setProperty("--bs-on-accent", theme.onAccent);
-      }
-      if (theme.panel) root.style.setProperty("--bs-panel", theme.panel);
-      if (theme.border) root.style.setProperty("--bs-border", theme.border);
-      if (theme.muted) root.style.setProperty("--bs-text-muted", theme.muted);
+      applySampledTheme(root, look);
       return;
     }
 
@@ -928,6 +933,9 @@
 
   function revealPendingWidgets() {
     document.querySelectorAll(".bundlestack-widget--pending").forEach(function (root) {
+      // Match the loader outline/spinner to the live theme before offers arrive
+      // so the pending state never flashes the app's default accent.
+      applySampledTheme(root, null);
       if (!root.querySelector(".bundlestack-widget__loading")) {
         var loading = document.createElement("div");
         loading.className = "bundlestack-widget__loading";

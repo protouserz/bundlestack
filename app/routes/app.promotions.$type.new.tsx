@@ -21,7 +21,6 @@ import { SPage } from "../components/polaris";
 import { useI18n } from "../i18n/I18nProvider";
 import type { MessageKey } from "../i18n";
 import type { PromotionType } from "../models/promotion.types";
-import { pathAfterSuccessfulSave } from "../utils/review-prompt";
 import styles from "../components/offer-form/offer-form.module.css";
 
 const TYPE_LABEL: Record<PromotionType, MessageKey> = {
@@ -74,12 +73,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
     const promotion = await createPromotion(session.shop, input);
     const discountIds = await applyPromotionDiscountSync(admin, promotion, []);
     await updatePromotionDiscountIds(promotion.id, discountIds);
-    return redirect(
-      pathAfterSuccessfulSave(
-        PROMOTION_TYPE_META[promotionType].href,
-        promotion.status,
-      ),
-    );
+    return redirect(PROMOTION_TYPE_META[promotionType].href);
   } catch (error) {
     if (error instanceof Response) {
       return { error: await error.text() };

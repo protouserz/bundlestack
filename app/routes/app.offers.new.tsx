@@ -16,7 +16,6 @@ import { applyOfferDiscountSync } from "../models/discount.server";
 import { OfferForm } from "../components/offer-form/OfferForm";
 import { SPage } from "../components/polaris";
 import { useI18n } from "../i18n/I18nProvider";
-import { pathAfterSuccessfulSave } from "../utils/review-prompt";
 import styles from "../components/offer-form/offer-form.module.css";
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {
@@ -33,7 +32,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     const offer = await createOffer(session.shop, input);
     const discountIds = await applyOfferDiscountSync(admin, offer, []);
     await updateOfferDiscountIds(offer.id, discountIds);
-    return redirect(pathAfterSuccessfulSave("/app/offers", offer.status));
+    return redirect("/app/offers");
   } catch (error) {
     if (error instanceof Response) {
       return { error: await error.text() };

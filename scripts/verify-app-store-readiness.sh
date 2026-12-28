@@ -2,7 +2,7 @@
 # Quick checks before App Store submission
 set -euo pipefail
 
-APP_URL="${SHOPIFY_APP_URL:-https://bundlestack-pfee.onrender.com}"
+APP_URL="${SHOPIFY_APP_URL:-https://bundlestack.jitechnologysolutions.com}"
 PASS=0
 FAIL=0
 

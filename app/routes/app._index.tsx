@@ -23,6 +23,7 @@ import { TopOffersList } from "../components/dashboard/TopOffersList";
 import styles from "../components/dashboard/dashboard.module.css";
 import { toShopifyAdminProtocol, themeEmbedActivateUrl } from "../components/AdminLink";
 import {
+  claimReviewPrompt,
   ensureShopSettings,
   fetchOfferThumbnails,
   fetchPreviewProduct,
@@ -40,6 +41,10 @@ import {
   type ShopHealth,
 } from "../models/health.server";
 import { syncDiscountUsesForShop } from "../models/usage.server";
+import {
+  shouldPromptForReview,
+  withReviewPrompt,
+} from "../utils/review-prompt";
 import { SButton, SPage } from "../components/polaris";
 import { useI18n } from "../i18n/I18nProvider";
 import { toBcp47, type MessageKey } from "../i18n";
@@ -126,8 +131,36 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
 
   const settings = await ensureShopSettings(shop);
   const firstRun = !settings.onboardingDone;
+  const requestUrl = new URL(request.url);
+
+  // Ask for a review once, after the first successful discounted checkout
+  // (an order has actually redeemed one of the shop's app discounts).
+  let syncedDiscountUses = 0;
+  if (!settings.reviewPrompted) {
+    try {
+      syncedDiscountUses = await syncDiscountUsesForShop(admin, shop);
+    } catch {
+      // Never block the dashboard if usage sync fails.
+    }
+  }
 
   const offers = await listOffers(shop);
+  const storedDiscountUses = offers.reduce(
+    (sum, offer) => sum + (offer.discountUses ?? 0),
+    0,
+  );
+  if (
+    shouldPromptForReview(
+      settings.reviewPrompted,
+      Math.max(syncedDiscountUses, storedDiscountUses),
+    ) &&
+    (await claimReviewPrompt(shop))
+  ) {
+    throw redirect(
+      withReviewPrompt(`${requestUrl.pathname}${requestUrl.search}`),
+    );
+  }
+
   const previewOffer =
     offers.find((offer) => isOfferLive(offer)) ?? offers[0] ?? null;
 
@@ -151,7 +184,6 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
     ),
   ]);
 
-  const requestUrl = new URL(request.url);
   const hasBillingCallback =
     requestUrl.searchParams.has("plan_handle") ||
     requestUrl.searchParams.has("charge_id");

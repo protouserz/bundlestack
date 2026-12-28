@@ -820,6 +820,18 @@ export async function setOnboardingDone(shop: string, done = true) {
   });
 }
 
+/**
+ * Claim the one-time review prompt once the shop has its first discounted
+ * checkout. Returns true only for the request that flips the flag.
+ */
+export async function claimReviewPrompt(shop: string): Promise<boolean> {
+  const result = await prisma.shopSettings.updateMany({
+    where: { shop, reviewPrompted: false },
+    data: { reviewPrompted: true },
+  });
+  return result.count > 0;
+}
+
 export function parseOfferForm(formData: FormData): BundleOfferInput {
   const title = String(formData.get("title") ?? "").trim();
   const status = String(formData.get("status") ?? "draft");

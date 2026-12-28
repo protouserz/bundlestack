@@ -11,7 +11,7 @@
   }
 
   function root() {
-    return (window.Shopify && Shopify.routes && Shopify.routes.root) || "/";
+    return (window.Shopify && window.Shopify.routes && window.Shopify.routes.root) || "/";
   }
 
   function escapeHtml(value) {

@@ -159,6 +159,9 @@ export async function fetchDiscountNodesByIds(
                 ... on DiscountAutomaticBasic {
                   asyncUsageCount
                 }
+                ... on DiscountCodeBasic {
+                  asyncUsageCount
+                }
               }
             }
           }

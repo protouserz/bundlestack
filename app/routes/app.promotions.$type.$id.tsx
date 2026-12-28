@@ -39,7 +39,6 @@ import {
 } from "../models/bundle.server";
 import { SButton, SPage } from "../components/polaris";
 import { useI18n } from "../i18n/I18nProvider";
-import { pathAfterSuccessfulSave } from "../utils/review-prompt";
 import type { MessageKey } from "../i18n";
 const TYPE_LABEL: Record<PromotionType, MessageKey> = {
   bogo: "promotions.bogo",
@@ -167,7 +166,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
       existing.discountIds,
     );
     await updatePromotionDiscountIds(params.id!, discountIds);
-    return redirect(pathAfterSuccessfulSave(listPath, updated.status));
+    return redirect(listPath);
   } catch (error) {
     if (error instanceof Response) {
       return { error: await error.text() };

@@ -41,7 +41,7 @@ export function ReviewPrompt(): null {
 
       void shopify.reviews.request().catch(() => {
         // Shopify decides whether the modal can appear. A declined request
-        // should not interrupt the merchant after a successful save.
+        // should not interrupt the merchant after a discounted checkout.
       });
     };
 

@@ -1,23 +1,28 @@
 import { describe, expect, it } from "vitest";
-import { pathAfterSuccessfulSave } from "./review-prompt";
+import { shouldPromptForReview, withReviewPrompt } from "./review-prompt";
 
-describe("pathAfterSuccessfulSave", () => {
-  it("asks for a review after an active offer is saved", () => {
-    expect(pathAfterSuccessfulSave("/app/offers", "active")).toBe(
-      "/app/offers?review=1",
-    );
+describe("shouldPromptForReview", () => {
+  it("does not ask before the first discounted checkout", () => {
+    expect(shouldPromptForReview(false, 0)).toBe(false);
   });
 
-  it("does not ask for a review after a draft or paused save", () => {
-    expect(pathAfterSuccessfulSave("/app/offers", "draft")).toBe("/app/offers");
-    expect(pathAfterSuccessfulSave("/app/coupons", "paused")).toBe(
-      "/app/coupons",
-    );
+  it("asks after the first discounted checkout", () => {
+    expect(shouldPromptForReview(false, 1)).toBe(true);
   });
 
-  it("keeps an existing query string", () => {
-    expect(
-      pathAfterSuccessfulSave("/app/promotions/bogo?tab=live", "active"),
-    ).toBe("/app/promotions/bogo?tab=live&review=1");
+  it("does not ask again after the prompt was already requested", () => {
+    expect(shouldPromptForReview(true, 3)).toBe(false);
+  });
+});
+
+describe("withReviewPrompt", () => {
+  it("adds the review prompt query param", () => {
+    expect(withReviewPrompt("/app")).toBe("/app?review=1");
+  });
+
+  it("keeps existing query params", () => {
+    expect(withReviewPrompt("/app?plan_handle=pro")).toBe(
+      "/app?plan_handle=pro&review=1",
+    );
   });
 });

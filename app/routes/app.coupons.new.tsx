@@ -17,7 +17,6 @@ import { assertCouponsPlanAccess } from "../models/coupon-access.server";
 import { CouponForm } from "../components/coupon-form/CouponForm";
 import { SPage } from "../components/polaris";
 import { useI18n } from "../i18n/I18nProvider";
-import { pathAfterSuccessfulSave } from "../utils/review-prompt";
 import styles from "../components/offer-form/offer-form.module.css";
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {
@@ -42,7 +41,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     const coupon = await createCoupon(session.shop, input);
     const discountId = await applyCouponDiscountSync(admin, coupon, null);
     await updateCouponDiscountId(coupon.id, discountId);
-    return redirect(pathAfterSuccessfulSave("/app/coupons", coupon.status));
+    return redirect("/app/coupons");
   } catch (error) {
     if (error instanceof Response) {
       return { error: await error.text() };

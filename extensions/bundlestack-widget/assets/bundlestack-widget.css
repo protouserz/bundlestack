@@ -34,14 +34,14 @@
   --bs-on-accent: #fff;
   --bs-surface: #ffffff;
   --bs-panel: color-mix(in srgb, var(--bs-emerald) 4%, var(--bs-surface));
-  --bs-outline: color-mix(in srgb, var(--bs-emerald) 62%, var(--bs-navy));
+  --bs-outline: var(--bs-emerald);
   --bs-border: color-mix(in srgb, var(--bs-emerald) 28%, var(--bs-surface));
   --bs-text-muted: color-mix(in srgb, var(--bs-navy) 64%, var(--bs-surface));
   --bs-radius: 14px;
 
   margin: 1.5rem 0;
   padding: 1.375rem 1.5rem 1.5rem;
-  border: 1.5px solid var(--bs-outline);
+  border: 2px solid var(--bs-outline);
   border-radius: var(--bs-radius);
   background: var(--bs-panel);
   box-shadow:
@@ -56,8 +56,6 @@
 
 .bundlestack-widget__header {
   margin-bottom: 1rem;
-  padding-left: 0.75rem;
-  border-left: 4px solid var(--bs-emerald);
 }
 
 .bundlestack-widget__title {

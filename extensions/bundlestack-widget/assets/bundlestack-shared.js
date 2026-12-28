@@ -288,7 +288,7 @@
     }
 
     var accentCss = accent ? cssFromColor(accent) : "";
-    if (accent && surface && contrastRatio(accent, surface) < 3) {
+    if (accent && surface && contrastRatio(accent, surface) < 1.6) {
       var mixTarget =
         text && contrastRatio(text, surface) >= 4.5
           ? text
@@ -298,9 +298,27 @@
       accentCss =
         "color-mix(in srgb, " +
         cssFromColor(accent) +
-        " 45%, " +
+        " 70%, " +
         cssFromColor(mixTarget) +
         ")";
+    }
+
+    // Pick a readable foreground for filled accents (badges / buttons) instead
+    // of mutating the merchant's brand accent into a muddy tone.
+    var onAccentCss = "#fff";
+    if (accent) {
+      var whiteOnAccent = { r: 255, g: 255, b: 255, a: 1 };
+      var darkOnAccent =
+        text && contrastRatio(text, accent) >= 4.5
+          ? text
+          : { r: 18, g: 18, b: 18, a: 1 };
+      if (contrastRatio(whiteOnAccent, accent) >= 4.5) {
+        onAccentCss = "#fff";
+      } else if (contrastRatio(darkOnAccent, accent) >= 4.5) {
+        onAccentCss = cssFromColor(darkOnAccent);
+      } else if (colorLuminance(accent) > 0.55) {
+        onAccentCss = "#111";
+      }
     }
 
     var surfaceCss = surface ? cssFromColor(surface) : "";
@@ -318,6 +336,7 @@
 
     return {
       accent: accentCss,
+      onAccent: onAccentCss,
       text: textCss,
       surface: surfaceCss,
       muted: mutedCss,
@@ -832,6 +851,9 @@
         root.style.setProperty("--bs-emerald-border", accent);
       }
       if (soft) root.style.setProperty("--bs-emerald-soft", soft);
+      if (theme.onAccent) {
+        root.style.setProperty("--bs-on-accent", theme.onAccent);
+      }
       if (theme.border) root.style.setProperty("--bs-border", theme.border);
       if (theme.muted) root.style.setProperty("--bs-text-muted", theme.muted);
       return;

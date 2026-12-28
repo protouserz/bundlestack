@@ -340,13 +340,17 @@
       text: textCss,
       surface: surfaceCss,
       muted: mutedCss,
+      panel:
+        accentCss && surfaceCss
+          ? "color-mix(in srgb, " + accentCss + " 4%, " + surfaceCss + ")"
+          : "",
       soft:
         accentCss && surfaceCss
-          ? "color-mix(in srgb, " + accentCss + " 5%, " + surfaceCss + ")"
+          ? "color-mix(in srgb, " + accentCss + " 8%, " + surfaceCss + ")"
           : "",
       border:
         accentCss && surfaceCss
-          ? "color-mix(in srgb, " + accentCss + " 10%, " + surfaceCss + ")"
+          ? "color-mix(in srgb, " + accentCss + " 28%, " + surfaceCss + ")"
           : "",
       ring:
         accentCss
@@ -854,6 +858,7 @@
       if (theme.onAccent) {
         root.style.setProperty("--bs-on-accent", theme.onAccent);
       }
+      if (theme.panel) root.style.setProperty("--bs-panel", theme.panel);
       if (theme.border) root.style.setProperty("--bs-border", theme.border);
       if (theme.muted) root.style.setProperty("--bs-text-muted", theme.muted);
       return;

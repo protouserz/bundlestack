@@ -88,10 +88,34 @@ Clean uninstall removes discounts and data
 
 ## Screenshot captions
 
-1. BundleStack dashboard — quantity breaks, volume discounts, and store health
-2. Offers list with bundle deals, collection mix, and quantity break layouts
-3. Product page quantity breaks — Buy 2 save 10% and mix-and-match picker
-4. Cart upsell and bundle discounts after adding a quantity break product
+Listing media (1600×900 PNG, Shopify App Store order) in `docs/app-store/screenshots/listing-v3/`:
+
+- Feature media — `00-feature-media-1600x900.png`  
+  Caption: `Turn single orders into bigger carts with quantity breaks`
+- Screenshot 1 — `01-quantity-breaks-1600x900.png`  
+  Caption: `Quantity breaks & volume discounts on every product page`
+- Screenshot 2 — `02-mix-and-match-1600x900.png`  
+  Caption: `Mix & match bundles shoppers build piece by piece`
+- Screenshot 3 — `03-all-offers-1600x900.png`  
+  Caption: `Quantity breaks, BOGO, free gifts, mix & match & more`
+- Screenshot 4 — `04-offer-builder-1600x900.png`  
+  Caption: `Launch a no-code offer in minutes with tiered discounts`
+- Screenshot 5 — `05-cart-upsells-1600x900.png`  
+  Caption: `Turn every cart into a bigger order with cart upsells`
+- Screenshot 6 — `06-free-to-start-1600x900.png`  
+  Caption: `Start free. Pro is just $2/month. Clean uninstall.`
+
+Uploaded alt text:
+
+- Feature media: `Quantity breaks widget on a Shopify product page`
+- Screenshot 1: `Product page quantity breaks: Buy 2 save 10%, Buy 3 15%`
+- Screenshot 2: `Mix and match bundle picker with live savings and total`
+- Screenshot 3: `Promotions dashboard with all BundleStack offer types`
+- Screenshot 4: `No-code offer builder with catalog targeting and tiers`
+- Screenshot 5: `Cart drawer upsell with frequently bought together offer`
+- Screenshot 6: `Free plan and $2 Pro billing with clean uninstall`
+
+Note: Shopify media rules forbid star ratings, review counts, or testimonial quotes, so the graphics use product UI, benefit headlines, and feature pills only. Raw 2× renders are in `raw-2x/`.
 
 ## Feature video
 

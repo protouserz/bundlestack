@@ -932,11 +932,27 @@
 
   var cache = Object.create(null);
 
+  function preplacePendingWidget(root) {
+    if (!root) return;
+    var form = findCartForm(root);
+    var add = findAddButton(root, form);
+    if (!form && !add) return;
+    var ctx = productScope(root, form, add);
+    var buyBox = findBuyBox(ctx, form, add);
+    if (!buyBox || buyBox === document.body || buyBox.contains(root)) return;
+    // App blocks placed in their own theme section (for example at the bottom
+    // of the product page) sit outside the buy box until the offer look moves
+    // them. Show the pending loader in the buy box instead of off-screen, then
+    // let __bundlestackApplyLook apply the saved placement once offers arrive.
+    placeWidget(root, "after_price");
+  }
+
   function revealPendingWidgets() {
     document.querySelectorAll(".bundlestack-widget--pending").forEach(function (root) {
       // Match the loader outline/spinner to the live theme before offers arrive
       // so the pending state never flashes the app's default accent.
       applySampledTheme(root, null);
+      preplacePendingWidget(root);
       if (!root.querySelector(".bundlestack-widget__loading")) {
         var loading = document.createElement("div");
         loading.className = "bundlestack-widget__loading";

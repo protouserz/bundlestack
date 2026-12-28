@@ -385,11 +385,11 @@
     opacity: 0;
     transform: translateY(10px);
   }
-  18% {
+  8% {
     opacity: 1;
     transform: translateY(0);
   }
-  76% {
+  80% {
     opacity: 1;
     transform: translateY(0);
   }

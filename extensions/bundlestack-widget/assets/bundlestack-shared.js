@@ -262,10 +262,23 @@
     var accent = bestAccent ? bestAccent.color : null;
     if (!accent && add) {
       var addC = getComputedStyle(add);
-      accent =
-        parseCssColor(addC.backgroundColor) ||
-        parseCssColor(addC.color);
-      if (accent && accent.a < 0.5) accent = null;
+      var fallbackColors = [
+        addC.backgroundColor,
+        addC.borderTopColor || addC.borderColor,
+        addC.color,
+      ];
+      var firstOpaque = null;
+      for (var f = 0; f < fallbackColors.length; f++) {
+        var fc = parseCssColor(fallbackColors[f]);
+        if (!fc || fc.a < 0.5) continue;
+        fc = { r: fc.r, g: fc.g, b: fc.b, a: 1 };
+        if (!firstOpaque) firstOpaque = fc;
+        if (!isNearWhite(fc)) {
+          accent = fc;
+          break;
+        }
+      }
+      if (!accent) accent = firstOpaque;
     }
     if (!accent) {
       accent = parseCssColor(

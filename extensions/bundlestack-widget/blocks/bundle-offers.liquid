@@ -14,13 +14,23 @@
 <script src="{{ 'bundlestack-cart.js' | asset_url }}" defer></script>
 <script src="{{ 'bundlestack-widget.js' | asset_url }}" defer></script>
 
+{% assign bs_product = product %}
+{% if bs_product == blank %}
+  {% assign bs_product = closest.product %}
+{% endif %}
+{% if bs_product == blank %}
+  {% assign bs_product = block.settings.product %}
+{% endif %}
+{% if bs_product == blank %}
+  {% assign bs_product = section.settings.product %}
+{% endif %}
 <div
   id="bundlestack-widget-{{ block.id }}"
   class="bundlestack-widget bundlestack-widget--pending"
   aria-busy="true"
-  {% if product %}
-    data-product-id="gid://shopify/Product/{{ product.id }}"
-    data-price-cents="{{ product.selected_or_first_available_variant.price }}"
+  {% if bs_product %}
+    data-product-id="gid://shopify/Product/{{ bs_product.id }}"
+    data-price-cents="{{ bs_product.selected_or_first_available_variant.price }}"
     data-currency="{{ cart.currency.iso_code }}"
   {% endif %}
   data-proxy-path="/apps/bundlestack/offers"
@@ -47,7 +57,7 @@
 {
   "name": "BundleStack offers",
   "target": "section",
-  "templates": ["product"],
+  "templates": ["product", "index"],
   "stylesheet": "bundlestack-widget.css",
   "settings": [
     {
@@ -55,6 +65,12 @@
       "id": "heading",
       "label": "Heading",
       "default": "Buy more, save more"
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Product (homepage / section showcases)",
+      "info": "Optional. Used when the block is placed on a non-product template."
     },
     {
       "type": "select",

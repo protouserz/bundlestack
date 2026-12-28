@@ -223,8 +223,35 @@
     return (
       document.querySelector("cart-drawer") ||
       document.querySelector("cart-notification") ||
+      document.querySelector("theme-drawer#cart-drawer") ||
+      document.querySelector("#cart-drawer") ||
       null
     );
+  }
+
+  function dispatchStandardCartAdd(cartData) {
+    if (!cartData) return false;
+    try {
+      const detail = {
+        items: cartData.items || [],
+        itemCount: cartData.item_count || 0,
+        didError: false,
+        source: "bundlestack",
+      };
+      const promise = Promise.resolve({ detail });
+      const event = new CustomEvent("shopify:cart:lines-update", {
+        detail: { action: "add", context: "cart", lines: [], promise },
+      });
+      // Standard events expose these fields directly on the event object.
+      event.action = "add";
+      event.context = "cart";
+      event.lines = [];
+      event.promise = promise;
+      document.dispatchEvent(event);
+      return true;
+    } catch {
+      return false;
+    }
   }
 
   function isDynamicCheckoutButton(target) {
@@ -331,6 +358,36 @@
       cartUi.renderContents({ ...payload, sections });
       cartUi.classList?.remove?.("is-empty");
       return true;
+    }
+
+    // Horizon and other themes built on standard cart events (theme-drawer +
+    // cart-items-component) re-render and auto-open from this event.
+    const horizonDrawer = document.querySelector("theme-drawer#cart-drawer");
+    const horizonItems = document.querySelector("cart-items-component");
+    if (horizonDrawer || horizonItems) {
+      try {
+        const cartData = await fetch(`${cartRoot()}cart.js`, {
+          credentials: "same-origin",
+          headers: { Accept: "application/json" },
+        }).then((res) => (res.ok ? res.json() : null));
+        if (dispatchStandardCartAdd(cartData)) {
+          document.dispatchEvent(
+            new CustomEvent("cart:updated", { detail: { cart: cartData } })
+          );
+          window.setTimeout(() => {
+            if (
+              horizonDrawer &&
+              typeof horizonDrawer.open === "function" &&
+              !horizonDrawer.isOpen
+            ) {
+              horizonDrawer.open();
+            }
+          }, 150);
+          return true;
+        }
+      } catch {
+        // fall through to the generic cart refresh path
+      }
     }
 
     document.dispatchEvent(
@@ -488,6 +545,15 @@
   }
 
   function hideWidget(root) {
+    if (
+      root.dataset.bsPromosReady === "1" ||
+      root.querySelector(
+        ".bundlestack-widget__promos .bundlestack-widget__promo, .bundlestack-widget__promos .bundlestack-widget__mix, .bundlestack-widget__promos .bundlestack-widget__gift",
+      )
+    ) {
+      showWidget(root);
+      return;
+    }
     root.classList.add("bundlestack-widget--hidden");
     root.classList.remove("bundlestack-widget--pending");
     root.hidden = true;

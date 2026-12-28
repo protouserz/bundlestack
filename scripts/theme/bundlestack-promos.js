@@ -52,7 +52,8 @@
   }
 
   function mixShouldShow(root, minItems) {
-    if (!root.querySelector(".bundlestack-widget__tiers")) return true;
+    const tiers = root.querySelector(".bundlestack-widget__tiers");
+    if (!tiers || !tiers.querySelector(".bundlestack-widget__tier")) return true;
     return selectedQty(root) >= minItems;
   }
 
@@ -814,8 +815,9 @@
   }
 
   function show(root) {
-    if (root.classList.contains("bundlestack-widget--pending")) return;
-    root.classList.remove("bundlestack-widget--hidden");
+    root.dataset.bsPromosReady = "1";
+    root.classList.remove("bundlestack-widget--pending", "bundlestack-widget--hidden");
+    root.hidden = false;
     root.removeAttribute("hidden");
     root.style.removeProperty("display");
   }

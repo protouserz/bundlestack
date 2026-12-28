@@ -503,40 +503,6 @@
     setTimeout(callback, 1);
   }
 
-  function findVisibilityTarget(element) {
-    let el = element.parentElement;
-    while (el && el !== document.body) {
-      const style = window.getComputedStyle(el);
-      if (style.display !== "none" && style.visibility !== "hidden") {
-        const rect = el.getBoundingClientRect();
-        if (rect.width > 0 || rect.height > 0) return el;
-      }
-      el = el.parentElement;
-    }
-    return document.body;
-  }
-
-  function whenNearViewport(element, callback) {
-    if (typeof IntersectionObserver !== "function") {
-      whenIdle(callback);
-      return;
-    }
-
-    // Pending widgets use display:none (no box). Observe a visible ancestor
-    // so we still defer until the product section is near the viewport.
-    const target = findVisibilityTarget(element);
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (!entries.some((entry) => entry.isIntersecting)) return;
-        observer.disconnect();
-        whenIdle(callback);
-      },
-      { rootMargin: "200px 0px", threshold: 0 }
-    );
-
-    observer.observe(target);
-  }
-
   function loadOffers(root) {
     const productId = root.dataset.productId;
     const proxyPath = root.dataset.proxyPath;
@@ -634,7 +600,12 @@
   }
 
   function initWidget(root) {
-    whenNearViewport(root, () => loadOffers(root));
+    // Fetch right away on idle rather than waiting for the app block's
+    // placeholder to enter the viewport. Merchants can place the block in a
+    // section far down the page while the offer's placement moves the widget
+    // into the buy box, so waiting for the placeholder would leave the widget
+    // invisible on the product page until the shopper scrolled to the bottom.
+    whenIdle(() => loadOffers(root));
   }
 
   if (!window.__bundlestackWidgetInit) {

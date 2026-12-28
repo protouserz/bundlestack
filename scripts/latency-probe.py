@@ -10,6 +10,18 @@ Run:
     python3 scripts/latency-probe.py --runs 10 --no-store
     LATENCY_PROXY_URL="https://example.com/apps/bundlestack/offers?product_id=1" \
         python3 scripts/latency-probe.py
+
+Email transport (first configured option wins):
+    SMTP_HOST, SMTP_PORT, SMTP_USERNAME, SMTP_PASSWORD, SMTP_FROM,
+    SMTP_SECURITY=ssl|starttls|none  (send via any SMTP mailbox, e.g. Hostinger)
+    RESEND_API_KEY, RESEND_FROM      (send via Resend's HTTPS API)
+    otherwise on macOS, falls back to Mail.app via osascript.
+
+Other environment variables:
+    LATENCY_PROBE_STATE_DIR   directory for samples/state (default OS-specific)
+    LATENCY_ALERT_TO          destination address (default info@jitechnologysolutions.com)
+    LATENCY_PROXY_URL         optional storefront app-proxy URL to include
+    LATENCY_PROBE_LOG         log hint included in alert emails
 """
 
 from __future__ import annotations
@@ -18,17 +30,34 @@ import argparse
 import json
 import math
 import os
+import smtplib
+import ssl
 import subprocess
 import sys
+import urllib.error
+import urllib.request
 from datetime import datetime, timedelta, timezone
+from email.message import EmailMessage
 from pathlib import Path
 
 BASE_URL = "https://bundlestack.jitechnologysolutions.com"
-STATE_DIR = Path.home() / "Library/Application Support/BundleStack"
+
+
+def default_state_dir() -> Path:
+    override = os.environ.get("LATENCY_PROBE_STATE_DIR", "").strip()
+    if override:
+        return Path(override)
+    if sys.platform == "darwin":
+        return Path.home() / "Library/Application Support/BundleStack"
+    return Path.home() / ".local/state/bundlestack/latency-probe"
+
+
+STATE_DIR = default_state_dir()
 SAMPLES_PATH = STATE_DIR / "latency-probe.jsonl"
 STATE_PATH = STATE_DIR / "latency-probe-state.json"
 USER_AGENT = "BundleStackLatencyProbe/1.0"
-ALERT_TO = "info@jitechnologysolutions.com"
+ALERT_TO = os.environ.get("LATENCY_ALERT_TO", "").strip() or "info@jitechnologysolutions.com"
+LOG_HINT = os.environ.get("LATENCY_PROBE_LOG", "").strip() or str(STATE_DIR / "latency-probe.launchd.log")
 LOOKBACK_DAYS = 30
 ALERT_WINDOW_HOURS = 24
 ALERT_COOLDOWN_SECONDS = 6 * 60 * 60
@@ -195,7 +224,7 @@ def summarize(samples: list[dict]) -> tuple[list[str], bool]:
             f"{p95_ttfb:>8.0f}ms  {percentile(totals, 50):>8.0f}ms "
             f"{percentile(totals, 95):>8.0f}ms  {percentile(app, 95):>8.0f}ms  {status}"
         )
-    lines.append("* app p95 = TTFB minus TLS time; from this Mac it includes one WAN round-trip.")
+    lines.append("* app p95 = TTFB minus TLS time; includes one network round-trip from the probe host.")
     if warned:
         lines.append("One or more endpoints exceeded the latency threshold.")
     for line in lines:
@@ -249,6 +278,8 @@ def alert_due(state: dict, alert_key: str) -> bool:
 
 
 def notify_mac(title: str, body: str) -> None:
+    if sys.platform != "darwin" or not Path("/usr/bin/osascript").exists():
+        return
     script = "display notification {body} with title {title}".format(
         body=json.dumps(body),
         title=json.dumps(title),
@@ -256,7 +287,73 @@ def notify_mac(title: str, body: str) -> None:
     subprocess.run(["/usr/bin/osascript", "-e", script], check=False, timeout=15)
 
 
-def send_mail(subject: str, body: str) -> None:
+def send_email_smtp(subject: str, body: str) -> None:
+    host = os.environ.get("SMTP_HOST", "").strip()
+    port = int(os.environ.get("SMTP_PORT", "").strip() or (465 if os.environ.get("SMTP_SECURITY", "").strip().lower() == "ssl" else 587))
+    username = os.environ.get("SMTP_USERNAME", "").strip()
+    password = os.environ.get("SMTP_PASSWORD", "")
+    from_addr = os.environ.get("SMTP_FROM", "").strip() or username or ALERT_TO
+    security = os.environ.get("SMTP_SECURITY", "").strip().lower()
+    if not security:
+        security = "ssl" if port == 465 else "starttls"
+
+    if username and not password:
+        raise RuntimeError("SMTP_PASSWORD is not set")
+
+    message = EmailMessage()
+    message["Subject"] = subject
+    message["From"] = from_addr
+    message["To"] = ALERT_TO
+    message.set_content(body)
+
+    context = ssl.create_default_context()
+    if security == "ssl":
+        with smtplib.SMTP_SSL(host, port, timeout=30, context=context) as smtp:
+            if username:
+                smtp.login(username, password)
+            smtp.send_message(message)
+    else:
+        with smtplib.SMTP(host, port, timeout=30) as smtp:
+            if security == "starttls":
+                smtp.ehlo()
+                smtp.starttls(context=context)
+                smtp.ehlo()
+            if username:
+                smtp.login(username, password)
+            smtp.send_message(message)
+
+
+def send_email_resend(subject: str, body: str) -> None:
+    api_key = os.environ.get("RESEND_API_KEY", "").strip()
+    from_addr = os.environ.get("RESEND_FROM", "").strip()
+    if not from_addr:
+        raise RuntimeError("RESEND_FROM is not set (for example: BundleStack Alerts <alerts@yourdomain.com>)")
+    payload = json.dumps(
+        {
+            "from": from_addr,
+            "to": [ALERT_TO],
+            "subject": subject,
+            "text": body,
+        }
+    ).encode("utf-8")
+    request = urllib.request.Request(
+        "https://api.resend.com/emails",
+        data=payload,
+        method="POST",
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+        },
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            response.read()
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", errors="replace")[:300]
+        raise RuntimeError(f"Resend API returned HTTP {exc.code}: {detail}") from exc
+
+
+def send_email_mac(subject: str, body: str) -> None:
     script = f'''
 tell application "Mail"
   set newMessage to make new outgoing message with properties {{subject:{json.dumps(subject)}, content:{json.dumps(body)}, visible:false}}
@@ -274,6 +371,19 @@ end tell
     )
     if completed.returncode != 0:
         raise RuntimeError(completed.stderr.strip() or "Mail.app failed to send the alert")
+
+
+def send_email(subject: str, body: str) -> None:
+    if os.environ.get("SMTP_HOST", "").strip():
+        send_email_smtp(subject, body)
+    elif os.environ.get("RESEND_API_KEY", "").strip():
+        send_email_resend(subject, body)
+    elif sys.platform == "darwin" and Path("/usr/bin/osascript").exists():
+        send_email_mac(subject, body)
+    else:
+        raise RuntimeError(
+            "No email transport configured (set SMTP_HOST/SMTP_USERNAME/SMTP_PASSWORD or RESEND_API_KEY)"
+        )
 
 
 def format_alert_body(summary_lines: list[str], failures: list[str]) -> str:
@@ -294,7 +404,7 @@ def format_alert_body(summary_lines: list[str], failures: list[str]) -> str:
             "",
             f"Alert cooldown: at most one email every {ALERT_COOLDOWN_SECONDS // 3600}h while the issue persists.",
             f"Samples: {SAMPLES_PATH}",
-            f"Log: {STATE_DIR / 'latency-probe.launchd.log'}",
+            f"Log: {LOG_HINT}",
         ]
     )
     return "\n".join(lines)
@@ -307,15 +417,15 @@ def maybe_alert(
     failures: list[str],
     alert_key: str,
     dry_run: bool,
-) -> None:
+) -> bool:
     if not alert_key:
         if state.get("lastAlertKey"):
             state["lastAlertKey"] = None
             save_alert_state(state)
-        return
+        return True
     if not alert_due(state, alert_key):
         print(f"Alert already sent for [{alert_key}]; cooldown active, skipping email.")
-        return
+        return True
     summary_parts = []
     for name in alert_key.split(","):
         rows = sample_rows(name, recent_samples)
@@ -327,12 +437,17 @@ def maybe_alert(
     if dry_run:
         print(f"dry-run email skipped: {subject}")
         print(body)
-        return
-    send_mail(subject, body)
+        return True
+    try:
+        send_email(subject, body)
+    except Exception as exc:  # noqa: BLE001 - surface any transport failure in the log
+        print(f"email alert failed: {exc}", file=sys.stderr)
+        return False
     state["lastAlertAt"] = utc_now()
     state["lastAlertKey"] = alert_key
     save_alert_state(state)
     print(f"emailed latency alert to {ALERT_TO}: {subject}")
+    return True
 
 
 def main() -> int:
@@ -359,7 +474,11 @@ def main() -> int:
             print(f"dry-run email skipped: {subject}")
             print(body)
         else:
-            send_mail(subject, body)
+            try:
+                send_email(subject, body)
+            except Exception as exc:  # noqa: BLE001 - surface any transport failure in the log
+                print(f"test email failed: {exc}", file=sys.stderr)
+                return 1
             print(f"sent test alert email to {ALERT_TO}")
         return 0
 
@@ -431,7 +550,7 @@ def main() -> int:
             flagged.append(name)
 
     state = load_alert_state()
-    maybe_alert(
+    alert_ok = maybe_alert(
         state,
         summary_lines,
         alert_samples,
@@ -440,7 +559,7 @@ def main() -> int:
         dry_run=args.dry_run,
     )
 
-    if failures:
+    if failures or not alert_ok:
         return 1
     return 0
 

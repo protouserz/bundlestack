@@ -2,7 +2,7 @@
 
 Paste these into **Partners → Apps → BundleStack → Distribution → App Store listing**. Save after each field. Listing edits usually go live without a full re-review.
 
-Keep the **app name** as `BundleStack` so it matches `shopify.app.toml` (name-mismatch check). Put keywords in the tagline and intro instead.
+Keep the **app name** as `BundleStack: Quantity Breaks` so it matches `shopify.app.toml` (name-mismatch check). Put the remaining keywords in the tagline and intro.
 
 **Production URLs:**
 
@@ -15,29 +15,29 @@ Keep the **app name** as `BundleStack` so it matches `shopify.app.toml` (name-mi
 
 Shopify auto-translates this English listing into Brazilian Portuguese, Danish, Dutch, French, German, Simplified Chinese, Spanish, and Swedish unless you supply your own copy. Paste the translations in [`app-store-listing-i18n.md`](./app-store-listing-i18n.md) so those pages match **Free + Pro**, then add Italian, Japanese, Korean, and Traditional Chinese.
 
-Keep the **app name** `BundleStack` in every language.
+Keep the **app name** `BundleStack: Quantity Breaks` in every language.
 
-## App name
+## App name (max 30 characters)
 
-BundleStack
+BundleStack: Quantity Breaks
 
 ## Tagline (Basic app information — not on the listing-content page; keep under 60 chars)
 
-Quantity breaks & volume discounts that boost AOV
+Quantity breaks, volume discounts & bundles that boost AOV
 
 ## App introduction (max 100 characters)
 
-Quantity breaks and volume discounts that grow order value. Buy 2 save 10%, Buy 3 save 15%, and more
+Quantity breaks, volume discounts & bundle deals. Buy 2 save 10%, Buy 3 save 15%, BOGO & free gifts.
 
 ## App details (max 500 characters) — paragraphs only, NO bullet lists
 
 Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on the product page, then the discount applies at checkout.
 
-Create an offer for products or collections. After Buy 2 or more, shoppers can mix items from those collections. BOGO, free gifts, mix and match, bundle builders, upsells, and discount codes are included. Discounts sync automatically. Unlimited offers. Free to install.
+Create an offer for products or collections. From Buy 2, shoppers can mix items from those collections. BOGO, free gifts, mix and match, bundle builders, product bundles, tiered pricing, buy more save more, bulk discounts, upsells, and discount codes are included. Discounts sync automatically. Unlimited offers. Free to install.
 
 ## Search keywords
 
-quantity breaks, volume discount, volume discounts, bundle discounts, buy more save more, tiered pricing, AOV, upsell, bulk discount, quantity break
+quantity breaks, volume discount, bundle discounts, tiered pricing, buy more save more, bulk discounts, product bundles, bundle builder, bogo, free gifts
 
 ## Support
 
@@ -56,7 +56,7 @@ Each plan has a short description plus a **Features** list (one feature per line
 
 **Features (max 40 characters each):**
 ```
-Quantity breaks, BOGO, and free gifts
+Quantity breaks, volume discounts & BOGO
 Mix and match with piece picker
 Bundle builders
 Upsells on product pages and cart
@@ -79,19 +79,19 @@ Email customer support
 ## Feature list (max 5, 80 characters each)
 
 ```
-Quantity breaks, BOGO, free gifts, and coupons
-Theme widget for product pages
-Product picker — no manual IDs
+Quantity breaks, volume discounts, and tiered pricing
+BOGO, free gifts, mix and match, and bundle builder
+Cart upsells and checkout discount codes
 Store health monitor with one-click fixes
 Clean uninstall removes discounts and data
 ```
 
 ## Screenshot captions
 
-1. BundleStack dashboard with live offer preview and store health
-2. Offers list with collection mix and layout options
-3. Product page mix and match picker after Buy 2
-4. Cart drawer upsell after adding a product
+1. BundleStack dashboard — quantity breaks, volume discounts, and store health
+2. Offers list with bundle deals, collection mix, and quantity break layouts
+3. Product page quantity breaks — Buy 2 save 10% and mix-and-match picker
+4. Cart upsell and bundle discounts after adding a quantity break product
 
 ## Feature video
 

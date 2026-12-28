@@ -32,7 +32,7 @@
   --bs-emerald-soft: #f3f3f3;
   --bs-emerald-border: #121212;
   --bs-surface: #ffffff;
-  --bs-border: color-mix(in srgb, var(--bs-emerald) 22%, var(--bs-surface));
+  --bs-border: color-mix(in srgb, var(--bs-emerald) 10%, var(--bs-surface));
   --bs-text-muted: color-mix(in srgb, var(--bs-navy) 64%, var(--bs-surface));
   --bs-radius: 12px;
 

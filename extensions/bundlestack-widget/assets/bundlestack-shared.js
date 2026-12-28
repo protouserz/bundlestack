@@ -323,11 +323,11 @@
       muted: mutedCss,
       soft:
         accentCss && surfaceCss
-          ? "color-mix(in srgb, " + accentCss + " 12%, " + surfaceCss + ")"
+          ? "color-mix(in srgb, " + accentCss + " 5%, " + surfaceCss + ")"
           : "",
       border:
         accentCss && surfaceCss
-          ? "color-mix(in srgb, " + accentCss + " 22%, " + surfaceCss + ")"
+          ? "color-mix(in srgb, " + accentCss + " 10%, " + surfaceCss + ")"
           : "",
       ring:
         accentCss

@@ -36,6 +36,7 @@
   data-proxy-path="/apps/bundlestack/offers"
   data-layout="{{ block.settings.layout | default: 'stack' }}"
   data-placement="{{ block.settings.placement | default: 'theme' }}"
+  style="--bs-emerald: {{ block.settings.accent | default: '#121212' }}; --bs-emerald-border: {{ block.settings.accent | default: '#121212' }}; --bs-surface: {{ block.settings.background | default: '#ffffff' }}; --bs-navy: {{ block.settings.text_color | default: '#121212' }}; --bs-emerald-soft: {{ block.settings.selected_background | default: '#f3f3f3' }};"
 >
   {% assign bs_heading = block.settings.heading | strip %}
   {% if bs_heading == blank or bs_heading == 'Buy more, save more' %}
@@ -102,7 +103,7 @@
       "type": "color",
       "id": "accent",
       "label": "Accent",
-      "default": "#059669"
+      "default": "#121212"
     },
     {
       "type": "color",
@@ -114,13 +115,13 @@
       "type": "color",
       "id": "text_color",
       "label": "Text",
-      "default": "#0f172a"
+      "default": "#121212"
     },
     {
       "type": "color",
       "id": "selected_background",
       "label": "Selected tier background",
-      "default": "#ecfdf5"
+      "default": "#f3f3f3"
     }
   ]
 }

@@ -365,7 +365,11 @@
 
   function directProductRoot(root) {
     return (
-      (root && (root.closest("product-info") || root.closest(".product"))) ||
+      (root &&
+        (root.closest("product-info") ||
+          root.closest("product-component") ||
+          root.closest(".product-information") ||
+          root.closest(".product"))) ||
       null
     );
   }
@@ -874,11 +878,33 @@
     if (look.accent) {
       root.style.setProperty("--bs-emerald", look.accent);
       root.style.setProperty("--bs-emerald-border", look.accent);
+      root.style.setProperty(
+        "--bs-on-accent",
+        isLightAccent(look.accent) ? "#0f172a" : "#ffffff",
+      );
     }
     if (look.selectedBackground) {
       root.style.setProperty("--bs-emerald-soft", look.selectedBackground);
     }
   };
+
+  function isLightAccent(color) {
+    var match = /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(String(color || "").trim());
+    if (!match) return false;
+    var hex = match[1];
+    if (hex.length === 3) {
+      hex = hex[0] + hex[0] + hex[1] + hex[1] + hex[2] + hex[2];
+    }
+    function channel(value) {
+      var n = parseInt(value, 16) / 255;
+      return n <= 0.03928 ? n / 12.92 : Math.pow((n + 0.055) / 1.055, 2.4);
+    }
+    var luminance =
+      0.2126 * channel(hex.slice(0, 2)) +
+      0.7152 * channel(hex.slice(2, 4)) +
+      0.0722 * channel(hex.slice(4, 6));
+    return luminance > 0.42;
+  }
 
   function decodeHtml(value) {
     if (!value || value.indexOf("&") < 0) return value;

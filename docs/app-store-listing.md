@@ -104,6 +104,9 @@ Listing media (1600×900 PNG, Shopify App Store order) in `docs/app-store/screen
   Caption: `Turn every cart into a bigger order with cart upsells`
 - Screenshot 6 — `06-free-to-start-1600x900.png`  
   Caption: `Start free. Pro is just $2/month. Clean uninstall.`
+- Additional library asset — `07-layouts-and-colors-1600x900.png`  
+  Caption: `Any layout. Any palette. Row, wrap and custom brand colors.`  
+  Use on the listing, website or social when highlighting widget layout and theme-color options.
 
 Uploaded alt text:
 
@@ -114,6 +117,9 @@ Uploaded alt text:
 - Screenshot 4: `No-code offer builder with catalog targeting and tiers`
 - Screenshot 5: `Cart drawer upsell with frequently bought together offer`
 - Screenshot 6: `Free plan and $2 Pro billing with clean uninstall`
+- Additional library asset: `Row, wrap and custom midnight widget layouts on Shopify product pages`
+
+Fresh full-width demo-store captures for the three new styling sections live in `docs/demo-store-showcase/` (`section-08-row-layout.png`, `section-09-wrap-layout.png`, `section-10-custom-colors.png`, 3840px wide).
 
 Note: Shopify media rules forbid star ratings, review counts, or testimonial quotes, so the graphics use product UI, benefit headlines, and feature pills only. Raw 2× renders are in `raw-2x/`.
 

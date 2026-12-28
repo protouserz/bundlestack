@@ -98,15 +98,15 @@ Listing media (1600×900 PNG, Shopify App Store order) in `docs/app-store/screen
   Caption: `Mix & match bundles shoppers build piece by piece`
 - Screenshot 3 — `03-all-offers-1600x900.png`  
   Caption: `Quantity breaks, BOGO, free gifts, mix & match & more`
-- Screenshot 4 — `04-offer-builder-1600x900.png`  
-  Caption: `Launch a no-code offer in minutes with tiered discounts`
+- Screenshot 4 — `07-layouts-and-colors-1600x900.png`  
+  Caption: `Any layout. Any palette. Row, wrap and custom brand colors.`
 - Screenshot 5 — `05-cart-upsells-1600x900.png`  
   Caption: `Turn every cart into a bigger order with cart upsells`
 - Screenshot 6 — `06-free-to-start-1600x900.png`  
   Caption: `Start free. Pro is just $2/month. Clean uninstall.`
-- Additional library asset — `07-layouts-and-colors-1600x900.png`  
-  Caption: `Any layout. Any palette. Row, wrap and custom brand colors.`  
-  Use on the listing, website or social when highlighting widget layout and theme-color options.
+- Additional library asset — `04-offer-builder-1600x900.png`  
+  Caption: `Launch a no-code offer in minutes with tiered discounts`  
+  Use on the website or social when highlighting the no-code offer builder.
 
 Uploaded alt text:
 
@@ -114,10 +114,10 @@ Uploaded alt text:
 - Screenshot 1: `Product page quantity breaks: Buy 2 save 10%, Buy 3 15%`
 - Screenshot 2: `Mix and match bundle picker with live savings and total`
 - Screenshot 3: `Promotions dashboard with all BundleStack offer types`
-- Screenshot 4: `No-code offer builder with catalog targeting and tiers`
+- Screenshot 4: `Row, wrap and custom brand-color widget layouts on product pages`
 - Screenshot 5: `Cart drawer upsell with frequently bought together offer`
 - Screenshot 6: `Free plan and $2 Pro billing with clean uninstall`
-- Additional library asset: `Row, wrap and custom midnight widget layouts on Shopify product pages`
+- Additional library asset: `No-code offer builder with catalog targeting and tiers`
 
 Fresh full-width demo-store captures for the three new styling sections live in `docs/demo-store-showcase/` (`section-08-row-layout.png`, `section-09-wrap-layout.png`, `section-10-custom-colors.png`, 3840px wide).
 

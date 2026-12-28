@@ -72,14 +72,34 @@
     );
   }
 
+  function isVisible(el) {
+    if (!el || !el.getBoundingClientRect) return false;
+    var rect = el.getBoundingClientRect();
+    if (rect.width <= 0 && rect.height <= 0) return false;
+    var style = getComputedStyle(el);
+    return style.display !== "none" && style.visibility !== "hidden";
+  }
+
   function findPrice(root) {
     var ctx = productRoot(root);
-    return (
-      ctx.querySelector(".price") ||
-      ctx.querySelector(".product__price") ||
-      ctx.querySelector(".product-price") ||
-      ctx.querySelector('[id^="price-"]')
-    );
+    var selectors = [
+      ".price",
+      ".product__price",
+      ".product-price",
+      '[id^="price-"]',
+    ];
+    for (var i = 0; i < selectors.length; i++) {
+      var match = ctx.querySelector(selectors[i]);
+      if (match) return match;
+    }
+    // Custom themes (for example a product builder card) often render price
+    // rows inside generic blocks. Use the last visible row nearest the buy box.
+    var rows = ctx.querySelectorAll(".qkb-builder-price-row");
+    var last = null;
+    for (var j = 0; j < rows.length; j++) {
+      if (isVisible(rows[j])) last = rows[j];
+    }
+    return last || rows[0] || null;
   }
 
   function findAddButton(root) {
@@ -102,12 +122,19 @@
       var price = findPrice(root);
       if (price && price.parentNode) {
         var node = price;
-        var parent = price.parentElement;
-        if (
-          parent &&
-          /price/i.test((parent.className || "") + " " + (parent.id || ""))
-        ) {
-          node = parent;
+        if (price.matches && price.matches(".qkb-builder-price-row")) {
+          // Keep the widget full-width under the price + tax block rather than
+          // dropping it inside a nested flex/grid row.
+          var priceBlock = price.closest(".qkb-block");
+          if (priceBlock) node = priceBlock;
+        } else {
+          var parent = price.parentElement;
+          if (
+            parent &&
+            /price/i.test((parent.className || "") + " " + (parent.id || ""))
+          ) {
+            node = parent;
+          }
         }
         if (node.parentNode && node.nextSibling !== root) {
           node.parentNode.insertBefore(root, node.nextSibling);
@@ -116,8 +143,20 @@
       }
     }
     var add = findAddButton(root);
-    if (add && add.parentNode && add.previousSibling !== root) {
-      add.parentNode.insertBefore(root, add);
+    if (add && add.parentNode) {
+      var anchor = add;
+      var addParent = add.parentElement;
+      if (
+        addParent &&
+        addParent.matches &&
+        addParent.matches(".qkb-builder-actions")
+      ) {
+        // Insert above the two-button grid so the widget spans the card width.
+        anchor = addParent;
+      }
+      if (anchor.parentNode && anchor.previousSibling !== root) {
+        anchor.parentNode.insertBefore(root, anchor);
+      }
     }
   }
 

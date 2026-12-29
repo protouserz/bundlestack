@@ -250,18 +250,21 @@ export async function runAgentRequest(
     "- Offer, promotion, and coupon IDs are internal IDs returned by list_* tools, never titles or codes. If the merchant names one, call the matching list tool first and use an exact id from its result.",
     "- Call exactly one tool at a time and wait for its result before choosing the next tool.",
     "- For reads, call the list or get tool first.",
-    confirm
-      ? "- The merchant has confirmed writes for this request, so approved write tools will apply."
-      : "- The merchant has not confirmed writes yet. Write tools return a preview (needsConfirm) instead of applying. Show the preview and ask the merchant to approve it.",
-    "- If a write tool result has needsConfirm:true, never say it was created, updated, paused, or applied; say it is a preview awaiting confirmation.",
+    "- Write tools return a preview (needsConfirm) until the merchant confirms. When a write tool result has needsConfirm:true, never say it was created, updated, paused, or applied; show the preview and ask for approval. When writes are confirmed for the request, approved write tools apply.",
     "- If a tool returns ok:false, correct the call or tell the merchant what failed. Never claim success for a failed step.",
     "- Never claim a change was applied unless the tool result shows it was applied.",
     "- Keep the final reply short and clear about what you found or did.",
   ].join("\n");
+  const confirmNote = confirm
+    ? "The merchant has confirmed writes for this request, so approved write tools will apply."
+    : "The merchant has not confirmed writes yet; write tools return a preview (needsConfirm) instead of applying.";
 
   const messages: ChatMessage[] = [
     { role: "system", content: systemPrompt },
-    { role: "user", content: `Shop: ${shop}\nRequest: ${instruction}` },
+    {
+      role: "user",
+      content: `${confirmNote}\nShop: ${shop}\nRequest: ${instruction}`,
+    },
   ];
   const steps: AgentStep[] = [];
   let pendingConfirmation = false;

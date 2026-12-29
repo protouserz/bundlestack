@@ -1,5 +1,15 @@
 {
   "languageLabel": "Idioma",
+  "skipLink": "Saltar al contenido",
+  "nav": {
+    "label": "Navegación primaria",
+    "new": "Nuevo",
+    "demo": "Demo",
+    "features": "Funciones",
+    "layouts": "Diseños",
+    "pricing": "Precios",
+    "compare": "Comparar"
+  },
   "meta": {
     "title": "BundleStack: Descuentos por cantidad y descuentos por volumen",
     "description": "Descuentos por cantidad, BOGO, regalos, mezcla y combina, armador de packs y ventas adicionales del carrito en el plan Gratis. Compra 2 ahorra un 10%, compra 3 ahorra un 15%. Pro cuesta $2/mes para atención por email."

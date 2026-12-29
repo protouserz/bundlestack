@@ -1,5 +1,15 @@
 {
   "languageLabel": "Nyelv",
+  "skipLink": "Ugrás a tartalomhoz",
+  "nav": {
+    "label": "Elsődleges navigáció",
+    "new": "Új",
+    "demo": "Demó",
+    "features": "Funkciók",
+    "layouts": "Elrendezések",
+    "pricing": "Árak",
+    "compare": "Összehasonlítás"
+  },
   "meta": {
     "title": "BundleStack: Mennyiségi kedvezmények és mennyiségi kedvezmények",
     "description": "A(z) mennyiségi kedvezmények, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és a kosár további értékesítése a Ingyenes csomagban. 2 vásárlás 10%, 3 vásárlás 15% megtakarítás. A Pro ára 2 USD/hó a következőért: E-mailes támogatás."

@@ -1,5 +1,15 @@
 {
   "languageLabel": "Bahasa",
+  "skipLink": "Langkau ke kandungan",
+  "nav": {
+    "label": "Navigasi utama",
+    "new": "Baharu",
+    "demo": "Demo",
+    "features": "Ciri-ciri",
+    "layouts": "Susun atur",
+    "pricing": "Harga",
+    "compare": "Bandingkan"
+  },
   "meta": {
     "title": "BundleStack: Diskaun kuantiti dan diskaun volum",
     "description": "Diskaun kuantiti, BOGO, hadiah percuma, campur & padan, pembina himpunan dan cart upsells pada rancangan Percuma. Beli 2 jimat 10%, Beli 3 jimat 15%. Pro ialah $2/bulan untuk sokongan e-mel."

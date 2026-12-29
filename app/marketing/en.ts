@@ -1,9 +1,19 @@
 export const en = {
   languageLabel: "Language",
+  skipLink: "Skip to content",
+  nav: {
+    label: "Primary navigation",
+    new: "New",
+    demo: "Demo",
+    features: "Features",
+    layouts: "Layouts",
+    pricing: "Pricing",
+    compare: "Compare",
+  },
   meta: {
     title: "BundleStack: Quantity breaks and volume discounts",
     description:
-      "Quantity breaks, BOGO, free gifts, mix and match, bundle builders, and cart upsells on Free. Buy 2 save 10%, Buy 3 save 15%. Pro is $2/month for email support.",
+      "BundleStack adds quantity breaks, BOGO, free gifts, mix & match & Subscribe & Save to Shopify. Ribbon badges, progressive gifts, custom layouts. Free plan.",
   },
   hero: {
     titleBefore: "Turn single orders into ",

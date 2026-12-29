@@ -22,8 +22,16 @@ describe("localized structured data", () => {
     expect(schema.inLanguage).toBe("de");
     expect(schema.operatingSystem).toBe("Shopify");
     expect(schema.sameAs).toContain(APP_STORE_URL);
-    expect(schema.screenshot.length).toBeGreaterThan(0);
-    expect(schema.featureList).toEqual(en.features.items.map((f) => f.title));
+    expect(schema.screenshot).toContain(
+      "https://bundlestack.jitechnologysolutions.com/marketing/storefront-features.jpg",
+    );
+    expect(schema.featureList).toEqual(
+      [...en.features.items, ...en.showcase.items].map((f) => f.title),
+    );
+    expect(schema.datePublished).toBe("2026-07-13");
+    expect(schema.isAccessibleForFree).toBe(true);
+    expect(schema.video["@type"]).toBe("VideoObject");
+    expect(schema.video.contentUrl).toContain("/bundlestack-listing.mp4");
     expect(schema.offers.map((offer) => offer.price)).toEqual(["0", "2"]);
     expect(schema.offers.every((offer) => offer.priceCurrency === "USD")).toBe(
       true,
@@ -38,7 +46,7 @@ describe("localized structured data", () => {
   });
 
   it("builds organization and website entities with stable ids", () => {
-    const org = organizationSchema("fr");
+    const org = organizationSchema();
     const site = websiteSchema("fr", en);
     expect(org["@id"]).toBe("https://bundlestack.jitechnologysolutions.com/#organization");
     expect(site["@id"]).toBe("https://bundlestack.jitechnologysolutions.com/#website");

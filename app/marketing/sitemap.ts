@@ -11,7 +11,7 @@ export const SITEMAP_LAST_MODIFIED: Record<
   (typeof SITEMAP_PATHS)[number],
   string
 > = {
-  "/": "2026-12-28",
+  "/": "2026-12-29",
   "/privacy": "2026-12-29",
   "/support": "2026-12-29",
 };

@@ -1,5 +1,15 @@
 {
   "languageLabel": "Bahasa",
+  "skipLink": "Lewati ke konten",
+  "nav": {
+    "label": "Navigasi utama",
+    "new": "Baru",
+    "demo": "Demo",
+    "features": "Fitur",
+    "layouts": "Tata Letak",
+    "pricing": "Harga",
+    "compare": "Bandingkan"
+  },
   "meta": {
     "title": "BundleStack: Diskon kuantitas dan diskon volume",
     "description": "Diskon kuantitas, BOGO, hadiah gratis, campur & cocokkan, pembuat bundel, dan peningkatan penjualan keranjang pada paket Gratis. Beli 2 hemat 10%, Beli 3 hemat 15%. Pro adalah $2/bulan untuk dukungan email."

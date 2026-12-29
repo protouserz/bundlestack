@@ -1,5 +1,15 @@
 {
   "languageLabel": "Jezik",
+  "skipLink": "Preskoči na vsebino",
+  "nav": {
+    "label": "Primarna navigacija",
+    "new": "Novo",
+    "demo": "Demo",
+    "features": "Funkcije",
+    "layouts": "Postavitve",
+    "pricing": "Cene",
+    "compare": "Primerjaj"
+  },
   "meta": {
     "title": "BundleStack: Količinski popusti in stopenjske cene",
     "description": "Količinski popusti, BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalnik paketov in dražje v vozičku v načrtu Brezplačno. Pri nakupu 2 prihranite 10 %, pri nakupu 3 prihranite 15 %. Pro je 2 USD/mesec za podpora po e-pošti."

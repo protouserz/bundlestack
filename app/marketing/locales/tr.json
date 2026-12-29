@@ -1,5 +1,15 @@
 {
   "languageLabel": "Dil",
+  "skipLink": "İçeriğe atla",
+  "nav": {
+    "label": "Birincil gezinme",
+    "new": "Yeni",
+    "demo": "Demo",
+    "features": "Özellikler",
+    "layouts": "Düzenler",
+    "pricing": "Fiyatlandırma",
+    "compare": "Karşılaştır"
+  },
   "meta": {
     "title": "BundleStack: Miktar indirimleri ve toplu indirimler",
     "description": "Miktar indirimleri, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucu ve Ücretsiz planında sepette ek satışlar. 2 alana %10 tasarruf edin, 3 alana %15 tasarruf edin. Pro, e-posta desteği için ayda 2 ABD dolarıdır."

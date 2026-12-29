@@ -1,5 +1,15 @@
 {
   "languageLabel": "Sprog",
+  "skipLink": "Gå til indhold",
+  "nav": {
+    "label": "Primær navigation",
+    "new": "Nyt",
+    "demo": "Demo",
+    "features": "Funktioner",
+    "layouts": "Layouts",
+    "pricing": "Priser",
+    "compare": "Sammenlign"
+  },
   "meta": {
     "title": "BundleStack: Mængderabatter og volumenerabatter",
     "description": "Mængderabatter, BOGO, gratis gaver, mix & match, bundle-bygger og indkøbskurv i abonnementet Gratis. Køb 2 spar 10%, Køb 3 spar 15%. Pro er $2/måned for e-mailsupport."

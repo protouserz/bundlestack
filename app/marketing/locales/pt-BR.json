@@ -1,5 +1,15 @@
 {
   "languageLabel": "Linguagem",
+  "skipLink": "Pular para o conteúdo",
+  "nav": {
+    "label": "Navegação primária",
+    "new": "Novo",
+    "demo": "Demo",
+    "features": "Recursos",
+    "layouts": "Layouts",
+    "pricing": "Preços",
+    "compare": "Comparar"
+  },
   "meta": {
     "title": "BundleStack: Descontos por quantidade e descontos por volume",
     "description": "Descontos por quantidade, BOGO, brindes, mix and match, montador de kits e vendas adicionais de carrinho no plano Grátis. Compre 2 economize 10%, Compre 3 economize 15%. Pro custa US$ 2/mês por suporte por e-mail."

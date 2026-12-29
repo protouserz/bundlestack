@@ -1,5 +1,15 @@
 {
   "languageLabel": "Język",
+  "skipLink": "Przejdź do treści",
+  "nav": {
+    "label": "Podstawowa nawigacja",
+    "new": "Nowości",
+    "demo": "Demo",
+    "features": "Funkcje",
+    "layouts": "Układy",
+    "pricing": "Ceny",
+    "compare": "Porównanie"
+  },
   "meta": {
     "title": "BundleStack: Rabaty ilościowe i rabaty ilościowe",
     "description": "Rabaty ilościowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i sprzedaż dodatkowa koszyka w planie Bezpłatny. Kup 2 oszczędzaj 10%, kup 3 oszczędzaj 15%. Pro to 2 USD miesięcznie za wsparcie e-mail."

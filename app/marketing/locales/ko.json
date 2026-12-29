@@ -1,5 +1,15 @@
 {
   "languageLabel": "언어",
+  "skipLink": "콘텐츠로 건너뛰기",
+  "nav": {
+    "label": "기본 탐색",
+    "new": "새 기능",
+    "demo": "데모",
+    "features": "기능",
+    "layouts": "레이아웃",
+    "pricing": "요금",
+    "compare": "비교"
+  },
   "meta": {
     "title": "BundleStack: 수량 할인 및 대량 구매 할인",
     "description": "수량 할인, BOGO, 무료 사은품, 믹스 앤 매치, 번들 빌더 및 장바구니는 무료 요금제에서 상향 판매됩니다. 2개 구매시 10% 할인, 3개 구매시 15% 할인됩니다. Pro은(는) 이메일 지원에 ​​대해 월 $2입니다."

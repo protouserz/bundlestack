@@ -27,13 +27,13 @@ Quantity breaks, volume discounts & bundles that boost AOV
 
 ## App introduction (max 100 characters)
 
-Quantity breaks, BOGO & free gifts with ribbon badges, Subscribe & Save & progressive gifts.
+Quantity breaks, bundles, mix & match, BOGO, free gifts, ribbon badges & Subscribe & Save.
 
 ## App details (max 500 characters) — paragraphs only, NO bullet lists
 
-Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on product pages, plus Most Popular, Best Seller, or Trending ribbon badges. Enable Subscribe & Save for recurring deliveries with extra discount.
+Quantity breaks and volume discounts that grow order value. Buy 2 save 10% or Buy 3 save 15%, plus Most Popular, Best Seller, or Trending ribbon badges. Enable Subscribe & Save for recurring deliveries with extra discount.
 
-Create offers for products or collections. From Buy 2, shoppers can mix items. BOGO, free gifts, progressive gifts with milestones, mix and match, bundle builders, upsells, and coupons are included. Discounts sync automatically. Free to install.
+Offer products or collections: BOGO, free gifts, progressive gifts with milestones, mix & match, bundle builders, upsells, and coupons. Style with row or wrap layouts, custom brand colors, and photo tags. Discounts sync automatically. Free to install.
 
 ## Search keywords
 
@@ -63,7 +63,7 @@ Upsells on product pages and cart
 Checkout discount codes (coupons)
 Product-page theme widget
 Automatic Shopify discount sync
-Ribbon badges & Subscribe & Save
+Ribbon badges, Subscribe & Save & gifts
 ```
 
 ### Pro — $2 / month

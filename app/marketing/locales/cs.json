@@ -1,5 +1,15 @@
 {
   "languageLabel": "Jazyk",
+  "skipLink": "Přejít na obsah",
+  "nav": {
+    "label": "Primární navigace",
+    "new": "Novinky",
+    "demo": "Ukázka",
+    "features": "Funkce",
+    "layouts": "Rozvržení",
+    "pricing": "Ceník",
+    "compare": "Porovnání"
+  },
   "meta": {
     "title": "BundleStack: Množstevní slevy a objemové slevy",
     "description": "Množstevní slevy, BOGO, dárky zdarma, mix and match, sestavovač balíčků a další prodej košíku v plánu Zdarma. Kupte 2 a ušetřete 10 %, Kupte 3 a ušetřete 15 %. Pro je 2 $ měsíčně za e-mailová podpora."

@@ -1,5 +1,15 @@
 {
   "languageLabel": "Sprache",
+  "skipLink": "Zum Inhalt springen",
+  "nav": {
+    "label": "Primäre Navigation",
+    "new": "Neu",
+    "demo": "Demo",
+    "features": "Funktionen",
+    "layouts": "Layouts",
+    "pricing": "Preise",
+    "compare": "Vergleich"
+  },
   "meta": {
     "title": "BundleStack: Mengenstaffeln und Mengenrabatte",
     "description": "Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Warenkorb-Upsells im Kostenlos-Plan. Beim Kauf von 2 sparen Sie 10 %, beim Kauf von 3 sparen Sie 15 %. Pro beträgt 2 $/Monat für E-Mail-Support."

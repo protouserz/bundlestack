@@ -1,5 +1,15 @@
 {
   "languageLabel": "Taal",
+  "skipLink": "Ga naar de inhoud",
+  "nav": {
+    "label": "Primaire navigatie",
+    "new": "Nieuw",
+    "demo": "Demo",
+    "features": "Functies",
+    "layouts": "Indelingen",
+    "pricing": "Prijzen",
+    "compare": "Vergelijken"
+  },
   "meta": {
     "title": "BundleStack: Staffelkortingen en volumekortingen",
     "description": "Staffelkortingen, BOGO, gratis cadeaus, mix & match, bundelbouwer en upsells voor winkelwagentjes met het Gratis-abonnement. Koop er 2 en bespaar 10%, Koop er 3 en bespaar 15%. Pro kost $ 2/maand voor e-mailondersteuning."

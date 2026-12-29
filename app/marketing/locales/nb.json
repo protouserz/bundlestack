@@ -1,5 +1,15 @@
 {
   "languageLabel": "Språk",
+  "skipLink": "Gå til innhold",
+  "nav": {
+    "label": "Primær navigasjon",
+    "new": "Ny",
+    "demo": "Demo",
+    "features": "Funksjoner",
+    "layouts": "Oppsett",
+    "pricing": "Priser",
+    "compare": "Sammenlign"
+  },
   "meta": {
     "title": "BundleStack: Kvantumsrabatter og volumrabatter",
     "description": "Kvantumsrabatter, BOGO, gratisgaver, mix & match, pakkebygger og handlekurv på Gratis-planen. Kjøp 2 spar 10 %, kjøp 3 spar 15 %. Pro er $2/måned for e-poststøtte."

@@ -1,5 +1,15 @@
 {
   "languageLabel": "Språk",
+  "skipLink": "Hoppa till innehållet",
+  "nav": {
+    "label": "Primär navigering",
+    "new": "Nytt",
+    "demo": "Demo",
+    "features": "Funktioner",
+    "layouts": "Layouter",
+    "pricing": "Priser",
+    "compare": "Jämför"
+  },
   "meta": {
     "title": "BundleStack: Mängdrabatter och volymrabatter",
     "description": "Mängdrabatter, BOGO, gratisgåvor, mix & match, paketbyggare och merförsäljning i kundvagnen på Gratis-planen. Köp 2 spara 10%, Köp 3 spara 15%. Pro är $2/månad för e-postsupport."

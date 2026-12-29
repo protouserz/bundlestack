@@ -1,5 +1,15 @@
 {
   "languageLabel": "Ngôn ngữ",
+  "skipLink": "Chuyển đến nội dung",
+  "nav": {
+    "label": "Điều hướng chính",
+    "new": "Mới",
+    "demo": "Demo",
+    "features": "Tính năng",
+    "layouts": "Bố cục",
+    "pricing": "Bảng giá",
+    "compare": "So sánh"
+  },
   "meta": {
     "title": "BundleStack: Giảm giá theo số lượng và giá bán theo bậc",
     "description": "Giảm giá theo số lượng, BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo và bán thêm hàng theo gói Miễn phí. Mua 2 giảm 10%, mua 3 giảm 15%. Pro là $2/tháng cho hỗ trợ email."

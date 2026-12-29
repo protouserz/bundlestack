@@ -1,5 +1,15 @@
 {
   "languageLabel": "语言",
+  "skipLink": "跳至内容",
+  "nav": {
+    "label": "主要导航",
+    "new": "新功能",
+    "demo": "演示",
+    "features": "功能",
+    "layouts": "布局",
+    "pricing": "定价",
+    "compare": "对比"
+  },
   "meta": {
     "title": "BundleStack：数量折扣和批量折扣",
     "description": "数量折扣、BOGO、赠品、混搭、套装组合以及免费版计划中的购物车追加销售。买 2 件节省 10%，买 3 件节省 15%。专业版的价格为邮件支持每月 2 美元。"

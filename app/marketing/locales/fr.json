@@ -1,5 +1,15 @@
 {
   "languageLabel": "Langue",
+  "skipLink": "Passer au contenu",
+  "nav": {
+    "label": "Navigation principale",
+    "new": "Nouveautés",
+    "demo": "Démo",
+    "features": "Fonctionnalités",
+    "layouts": "Mises en page",
+    "pricing": "Tarifs",
+    "compare": "Comparer"
+  },
   "meta": {
     "title": "BundleStack : Remises par quantité et remises sur volume",
     "description": "Remises par quantité, BOGO, cadeaux, mix and match, créateur de lots et ventes incitatives de panier sur le plan Gratuit. Achetez-en 2, économisez 10 %, achetez-en 3, économisez 15 %. Pro coûte 2 $/mois pour assistance par e-mail."

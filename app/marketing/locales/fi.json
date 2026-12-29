@@ -1,5 +1,15 @@
 {
   "languageLabel": "Kieli",
+  "skipLink": "Siirry sisältöön",
+  "nav": {
+    "label": "Ensisijainen navigointi",
+    "new": "Uutta",
+    "demo": "Demo",
+    "features": "Ominaisuudet",
+    "layouts": "Asettelut",
+    "pricing": "Hinnoittelu",
+    "compare": "Vertaa"
+  },
   "meta": {
     "title": "BundleStack: Määräalennukset ja määräalennukset",
     "description": "Määräalennukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja ja ostoskori lisää myyntiä Ilmainen-suunnitelmassa. Osta 2, säästä 10%, osta 3, säästä 15%. Pro on 2 $/kk hintaan sähköpostituki."

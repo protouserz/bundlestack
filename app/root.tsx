@@ -137,13 +137,13 @@ export default function App() {
         {verificationMeta.map((meta) => (
           <meta key={meta.name} name={meta.name} content={meta.content} />
         ))}
-        <link rel="preconnect" href="https://cdn.shopify.com/" />
-        <link
-          rel="stylesheet"
-          href="https://cdn.shopify.com/static/fonts/inter/v4/styles.css"
-        />
         {apiKey ? (
           <>
+            <link rel="preconnect" href="https://cdn.shopify.com/" />
+            <link
+              rel="stylesheet"
+              href="https://cdn.shopify.com/static/fonts/inter/v4/styles.css"
+            />
             <meta name="shopify-api-key" content={apiKey} />
             <script src="https://cdn.shopify.com/shopifycloud/app-bridge.js" />
             <script src="https://cdn.shopify.com/shopifycloud/polaris-2.js" />

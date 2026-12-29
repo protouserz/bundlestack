@@ -18,6 +18,9 @@ export type SchemaCopy = {
   readonly features: {
     readonly items: ReadonlyArray<{ readonly title: string }>;
   };
+  readonly showcase: {
+    readonly items: ReadonlyArray<{ readonly title: string }>;
+  };
   readonly pricing: {
     readonly plans: ReadonlyArray<{
       readonly name: string;
@@ -50,7 +53,7 @@ function planPrice(price: string): string {
   return digits.length > 0 ? digits : "0";
 }
 
-export function organizationSchema(_locale: AppLocale) {
+export function organizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -93,11 +96,14 @@ export function softwareApplicationSchema(
       `${SITE_URL}/marketing/dashboard.jpg`,
       `${SITE_URL}/marketing/offers.jpg`,
       `${SITE_URL}/marketing/layouts-colors.jpg`,
+      `${SITE_URL}/marketing/storefront-features.jpg`,
     ],
     applicationCategory: "BusinessApplication",
     applicationSubCategory: "Shopify app",
     operatingSystem: "Shopify",
     inLanguage: locale,
+    datePublished: "2026-07-13",
+    isAccessibleForFree: true,
     offers: copy.pricing.plans.map((plan) => ({
       "@type": "Offer",
       name: plan.name,
@@ -107,7 +113,20 @@ export function softwareApplicationSchema(
       availability: "https://schema.org/InStock",
       url: storeUrl,
     })),
-    featureList: copy.features.items.map((feature) => feature.title),
+    featureList: [
+      ...copy.features.items,
+      ...copy.showcase.items,
+    ].map((feature) => feature.title),
+    video: {
+      "@type": "VideoObject",
+      name: copy.meta.title,
+      description: copy.meta.description,
+      thumbnailUrl: [`${SITE_URL}/marketing/og.jpg`],
+      contentUrl: `${SITE_URL}/bundlestack-listing.mp4`,
+      uploadDate: "2026-12-26",
+      duration: "PT1M59S",
+      inLanguage: locale,
+    },
     publisher: { "@id": ORGANIZATION_ID },
     provider: { "@id": ORGANIZATION_ID },
     sameAs: [APP_STORE_URL],

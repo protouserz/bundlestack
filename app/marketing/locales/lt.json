@@ -1,5 +1,15 @@
 {
   "languageLabel": "Kalba",
+  "skipLink": "Pereiti prie turinio",
+  "nav": {
+    "label": "Pirminė navigacija",
+    "new": "Naujienos",
+    "demo": "Demo",
+    "features": "Funkcijos",
+    "layouts": "Išdėstymai",
+    "pricing": "Kainos",
+    "compare": "Palyginti"
+  },
   "meta": {
     "title": "BundleStack: Kiekio nuolaidos ir apimties nuolaidos",
     "description": "Kiekio nuolaidos, BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas ir krepšelis papildomai parduodami pagal Nemokama planą. Pirk 2 sutaupyk 10%, pirk 3 sutaupyk 15%. Pro kainuoja 2 USD per mėnesį už pagalba el. paštu."

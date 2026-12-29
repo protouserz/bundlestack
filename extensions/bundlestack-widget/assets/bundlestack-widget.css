@@ -1099,6 +1099,7 @@
 }
 
 .bundlestack-widget__gift--progressive {
+  display: block;
   padding: 0.9rem 1rem;
   border: 1px solid var(--bs-border);
   border-radius: 10px;

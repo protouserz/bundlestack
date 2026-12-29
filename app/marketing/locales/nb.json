@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Språk",
+  "meta": {
+    "title": "BundleStack: Kvantumsrabatter og volumrabatter",
+    "description": "Kvantumsrabatter, BOGO, gratisgaver, mix & match, pakkebygger og handlekurv på Gratis-planen. Kjøp 2 spar 10 %, kjøp 3 spar 15 %. Pro er $2/måned for e-poststøtte."
+  },
+  "hero": {
+    "titleBefore": "Gjør enkeltordrer til ",
+    "titleHighlight": "større handlekurver",
+    "text": "Kvantumsrabatter, BOGO, gratisgaver, mix & match, pakkebygger og mersalg i handlekurv på Gratis-planen – Kjøp 2 spar 10 %, Kjøp 3 spar 15 % – med en produktside-widget, bildeetiketter og automatisk Shopify rabattsynkronisering. Pro er $2/måned for e-poststøtte.",
+    "imageAlt": "Produktside med Kjøp 2 og Kjøp 3 kvantumsrabatter-nivåer og en miks-og-match-velger",
+    "stats": [
+      {
+        "value": "Gratis",
+        "label": "kjernetilbud, ingen tak"
+      },
+      {
+        "value": "Pro $2",
+        "label": "E-poststøtte"
+      },
+      {
+        "value": "Ubegrenset",
+        "label": "lagdelte kvantumsrabatttilbud"
+      }
+    ],
+    "installTitle": "Installer på Shopify",
+    "installSubtitle": "Legg til BundleStack fra Shopify App Store, og åpne den fra Apps i administratoren din. Installasjon og autentisering forblir på Shopify.",
+    "installCta": "Installer på Shopify App Store",
+    "installSecondary": "Se produktgjennomgangen"
+  },
+  "demo": {
+    "heading": "Se tilbudet på en ekte produktside",
+    "subheading": "Shoppere velger et mengdelag, blander stykker etter Kjøp 2, og rabatten gjelder i kassen. Gjennomgangen er de samme flytselgerne som er satt opp i admin.",
+    "codesTitle": "Prøv det live: SAVE10 eller FLAT50 i kassen",
+    "codesText": "Åpne demobutikken fra Se demobutikk-knappen på vår Shopify App Store-oppføring, legg til produkter i handlekurven og bruk en kupong i kassen. SAVE10 gir 10 % rabatt på bestillingen; FLAT50 tar $50 i rabatt.",
+    "codesCta": "Åpne App Store-oppføringen for å se demobutikken",
+    "codesLabel": "Demo kupongkoder",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "10 % rabatt på bestillingen din"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "$50 rabatt på bestillingen din"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Alt du trenger for å vokse AOV",
+    "subheading": "BundleStack beholder kvantumsrabatter, BOGO, gratisgaver, mix & match, pakkebygger og ofte kjøpt sammen på Gratis-planen. Pro er $2/måned for e-poststøtte.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Kvantumsrabatter, BOGO og gratisgaver",
+        "text": "Lagdelte rabatter som Kjøp 2 spar 10 %, Kjøp 1 få 1 eller en gratis gave. Målrett produkter eller samlinger, planlegg en start- og sluttdato, og synkroniser Shopify Function rabatter i kassen."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, oppsett og bildeetiketter",
+        "text": "Slipp BundleStack-blokken på produktsiden. Kunder velger et nivå med ett klikk. Velg stablede, rad- eller wrap-oppsett, stil tilbud med dine egne merkefarger, og vis tilbudstagger på samling og produktbilder."
+      },
+      {
+        "icon": "🛒",
+        "title": "Miks, match, byggere og mersalg",
+        "text": "BOGO, gratisgaver, mix & match, pakkebygger, ofte kjøpt sammen og kuponger forblir på Gratis-planen. Kjøpere kan legge til matchende mersalg fra produktsiden eller handlekurven."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack-oversikt med butikkhelse og en forhåndsvisning av direkte tilbud",
+        "caption": "Dashboard, butikkhelse og forhåndsvisning"
+      },
+      {
+        "alt": "Tilbyr liste med samlingsmålretting og layoutalternativer",
+        "caption": "Samlingsmålretting og layoutalternativer"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Enhver layout. Enhver palett.",
+    "subheading": "Sammenlign hvert nivå side ved side i en horisontal rad, la kortene pakkes inn på smale skjermer, eller stil ethvert tilbud med dine egne merkefarger – tilgjengelig kontrast innebygd.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Radoppsett",
+        "text": "Vis alle kvantitetsnivåer side ved side slik at kunder kan sammenligne rabatter med et øyeblikk."
+      },
+      {
+        "color": "#be123c",
+        "title": "Wrap layout",
+        "text": "Kortene flyter automatisk tilbake på smale skjermer og produktsider med mindre bredde."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Egendefinerte merkefarger",
+        "text": "Angi aksent-, bakgrunns-, tekst- og utvalgte farger per tilbud, med lesbar kontrast innebygd."
+      }
+    ],
+    "figureAlt": "Rad-, bryter- og egendefinerte widget-oppsett for merkevarefarger på Shopify produktsider"
+  },
+  "pricing": {
+    "heading": "Prissetting",
+    "subheading": "Start på Gratis-planen. Oppgrader til Pro bare hvis du vil ha e-poststøtte.",
+    "forever": "for alltid",
+    "month": "måned",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Gratis",
+        "price": "$0",
+        "blurb": "Kjernetilbud uten månedlig avgift og uten inntektstak.",
+        "features": [
+          "Ubegrensede tilbud for kvantumsrabatter, BOGO og gratisgaver",
+          "Mersalg på produktsider og i handlekurven",
+          "Mix & match med delvelger på produktsiden",
+          "Pakkebygger",
+          "Rabattkoder i kassen (kuponger)",
+          "Temawidget på produktsiden og fototagger",
+          "Automatisk synkronisering av Shopify-rabatter",
+          "Produktvelger – ingen manuelle IDer",
+          "Overvåking av butikkstatus"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Behold hver Gratis funksjon og legg til e-poststøtte.",
+        "features": [
+          "Alt i Gratis",
+          "E-postkundestøtte"
+        ]
+      }
+    ],
+    "cta": "Installer på Shopify App Store"
+  },
+  "compare": {
+    "heading": "Hvordan vi sammenligner med andre apper",
+    "subheading": "De fleste kvantumsrabattapper tar $7–30 per måned eller begrenser gratisplanen etter inntekt. Alt-i-ett AOV-apper koster mer og tar lengre tid å konfigurere. BundleStack holder kvantumsrabatter, BOGO, gratisgaver, mix & match og pakkebygger fri.",
+    "columns": {
+      "whatYouGet": "Hva du får",
+      "bundleStack": "BundleStack",
+      "specialists": "Kvantumsrabattapper",
+      "suites": "Alt-i-ett AOV-apper"
+    },
+    "rows": [
+      {
+        "label": "Typisk pris",
+        "us": "Gratis plan; Pro $2/md",
+        "specialists": "Ofte $7–30/mnd, eller en gratis plan med begrenset inntekt",
+        "suites": "Ofte $20–100+/md"
+      },
+      {
+        "label": "Kvantumsrabatter",
+        "us": "Ubegrenset på Gratis-planen, ingen inntektsgrense",
+        "specialists": "Ja - dette er kjerneproduktet",
+        "suites": "Ja, pluss mange andre tilbudstyper"
+      },
+      {
+        "label": "BOGO",
+        "us": "Inkludert i Gratis-planen, inkludert forskjellige produkter BOGO",
+        "specialists": "Vanligvis på en betalt plan",
+        "suites": "Vanligvis inkludert"
+      },
+      {
+        "label": "Mersalg av produktside og handlekurv",
+        "us": "Inkludert i Gratis-planen",
+        "specialists": "Noen ganger",
+        "suites": "Vanligvis et flaggskip"
+      },
+      {
+        "label": "Mix & match",
+        "us": "Inkludert i Gratis-planen, med en produktsidevelger",
+        "specialists": "Vanligvis på en betalt plan",
+        "suites": "Vanligvis inkludert"
+      },
+      {
+        "label": "Kuponger",
+        "us": "Inkludert i Gratis-planen",
+        "specialists": "Varierer etter app",
+        "suites": "Vanligvis inkludert"
+      },
+      {
+        "label": "Gratisgaver",
+        "us": "Inkludert i Gratis-planen, med valgfri automatisk tillegging",
+        "specialists": "Varierer etter app",
+        "suites": "Vanligvis inkludert"
+      },
+      {
+        "label": "Pakkebygger",
+        "us": "Inkludert i Gratis-planen",
+        "specialists": "Varierer etter app",
+        "suites": "Vanligvis inkludert"
+      },
+      {
+        "label": "Kasserabatter",
+        "us": "Shopify Function – automatisk",
+        "specialists": "Funksjoner på noen planer; andre bruker fortsatt koder",
+        "suites": "Vanligvis automatisk"
+      },
+      {
+        "label": "Produktside-widget",
+        "us": "Temablokk, innbygging av apper og bildeetiketter",
+        "specialists": "Vanligvis",
+        "suites": "Vanligvis ofte flere maler"
+      },
+      {
+        "label": "E-poststøtte",
+        "us": "Pro",
+        "specialists": "Vanligvis betalt",
+        "suites": "Vanligvis på høyere nivåer"
+      },
+      {
+        "label": "Anmeldelser og installasjoner",
+        "us": "Ny oppføring – anmeldelser live på App Store",
+        "specialists": "Ofte tusenvis av anmeldelser",
+        "suites": "Ofte tusenvis av anmeldelser"
+      }
+    ],
+    "note": "Spesialapper inkluderer oppføringer som Bundler og Kaching. AOV apper inkluderer bredere verktøy som Bold, Pumper og Rebuy. Konkurrentpriser og funksjoner endres – sjekk hver App Store-oppføring. BundleStack anmeldelser er på {link}.",
+    "noteLink": "Shopify App Store-oppføring",
+    "winsTitle": "Der BundleStack vinner",
+    "wins": [
+      "Ingen inntektstak på Gratis-planen for kvantumsrabatter, BOGO, gratisgaver, mix & match, pakkebygger, oppsalg i handlekurv og kuponger.",
+      "Pro er $2/måned for e-poststøtte.",
+      "Rabatter gjelder ved kassen gjennom en Shopify Function, ikke en kode som kjøpere må angi.",
+      "Avinstallering fjerner rabattene BundleStack som er opprettet.",
+      "Administratoren forblir liten: velg produkter, sett nivåer, gå live."
+    ],
+    "consTitle": "Der andre er sterkere",
+    "cons": [
+      "Oppføringen er ny, så offentlige anmeldelser og antall installasjoner er fortsatt i takt med Bundler, Kaching, Bold og Rebuy.",
+      "BundleStack er en tilbudsapp, ikke en varepakke med e-postflyter eller A/B-tester."
+    ]
+  },
+  "steps": {
+    "heading": "Oppe og går i 3 trinn",
+    "items": [
+      {
+        "title": "Installer og koble til",
+        "text": "Legg til BundleStack fra Shopify App Store og godkjenn tilgang gjennom Shopify."
+      },
+      {
+        "title": "Lag et tilbud",
+        "text": "Velg produkter eller samlinger, angi antall nivåer og aktiver. Rabatter synkroniseres automatisk til Shopify."
+      },
+      {
+        "title": "Lagre widgeten",
+        "text": "Åpne temaredigeringsprogrammet, aktiver BundleStack-blokken eller app-innbyggingen, og klikk deretter på Lagre. Store helse i appen sjekker at widgeten er aktiv."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Kvantumsrabatter, BOGO, gratis gaver og mersalg for Shopify · Start gratis, Pro $2/måned",
+    "appStore": "Shopify App Store",
+    "privacy": "Personvernerklæring",
+    "support": "Støtte"
+  },
+  "public": {
+    "navAria": "Offentlige sider",
+    "appStore": "App Store",
+    "privacy": "Privatliv",
+    "support": "Støtte",
+    "home": "Hjem",
+    "footerLine": "**BundleStack** · Kvantumsrabatter for Shopify"
+  },
+  "support": {
+    "metaTitle": "Støtte · BundleStack",
+    "metaDescription": "Få BundleStack hjelp fra Shopify administrator, fiks en manglende produktside-widget, og bekreft kvantumsrabatter rabatter i kassen.",
+    "title": "Støtte",
+    "subtitle": "BundleStack · kvantumsrabatter for Shopify",
+    "helpHeading": "Få hjelp i Shopify admin",
+    "helpBody": "Åpne **BundleStack** fra Shopify-administratorsidefeltet og gå til **Support**. Meldinger er knyttet til Shopify-personalkontoen din – vi svarer på e-posten på Shopify-påloggingsinformasjonen din, ikke en offentlig innboks.",
+    "faqHeading": "Vanlige spørsmål",
+    "q1": "Rabatten vises ikke i kassen?",
+    "a1": "Bekreft at tilbudet er **Aktivt**, at produktet er inkludert i tilbudet, og at handlekurven oppfyller minimumsnivået ditt. Automatiske rabatter gjelder i kassen — ikke på handlekurvsiden i alle temaer.",
+    "q2": "Widget er ikke synlig på produktsiden?",
+    "a2": "Åpne temaredigering → produktmal → legg til **BundleStack**-appblokken eller aktiver app-innbyggingen, og klikk deretter på **Lagre**. Shopify krever at du lagrer før modulen vises i live-butikken. Bruk Store helse-panelet i appen for ett-klikks kontroller.",
+    "q3": "Avinstallerer appen",
+    "a3": "Avinstallering fjerner BundleStack rabatter og tilbudsdata automatisk. Fjern temablokken fra produktmalen din hvis du ikke lenger trenger den.",
+    "bugsHeading": "Feilrapporter og funksjonsforespørsler",
+    "bugsBody": "Bruk støttesiden i appen fra Shopify-administratoren din. Inkluder butikkdomenet ditt, fremgangsmåten for å reprodusere og hva du forventet – ingen kundepersonopplysninger, takk."
+  },
+  "privacy": {
+    "metaTitle": "Personvernregler · BundleStack",
+    "metaDescription": "Hvordan BundleStack lagrer butikkøkter, tilbudskonfigurasjon og rabatt-ID-er, og hvilke kundedata appen ikke beholder.",
+    "title": "Personvernerklæring",
+    "subtitle": "Sist oppdatert: juli 2026 · BundleStack Shopify App",
+    "overviewHeading": "Oversikt",
+    "overviewBody": "BundleStack (“we”, “the app”) helps Shopify merchants create kvantumsrabatter and bundle discount offers. Denne policyen beskriver hvilke data appen behandler og hvordan vi håndterer personvernforespørsler.",
+    "storeHeading": "Data vi lagrer",
+    "storeBullets": [
+      "Shopdomene og OAuth-økttokens (påkrevd for å betjene appen)",
+      "Tilbudskonfigurasjon (titler, produkt-ID-er, rabattnivåer, status)",
+      "Rabattinnløsningsteller fra synkroniserte automatiske Shopify-rabatter",
+      "Shopify rabatt-ID-er opprettet av appen"
+    ],
+    "noStoreHeading": "Data vi ikke lagrer",
+    "noStoreBullets": [
+      "Kundenavn, e-post eller telefonnumre",
+      "Individuelle ordredetaljer eller linjeelementinnhold",
+      "Betalings- eller faktureringskortinformasjon (Shopify håndterer fakturering)"
+    ],
+    "retentionHeading": "Oppbevaring og sletting av data",
+    "retentionBody": "Når du avinstallerer BundleStack, sletter vi Shopify rabatter opprettet av appen og fjerner OAuth-økter. Tilbudskonfigurasjonen beholdes en kort stund slik at en reinstallering kan gjenopprette den, og deretter sletter en webhook for samsvar med `shop/redact` gjenværende butikkposter (inkludert tilbud) innen 48 timer etter avinstallering.",
+    "requestsHeading": "Forespørsler om kundedata",
+    "requestsBody": "Fordi BundleStack ikke lagrer kundens personlige data, er det vanligvis ingenting å eksportere eller redigere per kunde. Hvis du mottar en forespørsel om kundedata, kan du informere kunden om at denne appen ikke beholder personopplysningene deres.",
+    "contactHeading": "Kontakt",
+    "contactBody": "For spørsmål om personvern, åpne BundleStack i Shopify-administratoren og gå til **Support**. Vi svarer med e-posten på Shopify-personalkontoen din."
+  }
+}

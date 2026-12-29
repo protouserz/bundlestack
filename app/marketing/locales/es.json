@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Idioma",
+  "meta": {
+    "title": "BundleStack: Descuentos por cantidad y descuentos por volumen",
+    "description": "Descuentos por cantidad, BOGO, regalos, mezcla y combina, armador de packs y ventas adicionales del carrito en el plan Gratis. Compra 2 ahorra un 10%, compra 3 ahorra un 15%. Pro cuesta $2/mes para atención por email."
+  },
+  "hero": {
+    "titleBefore": "Convierta pedidos individuales en ",
+    "titleHighlight": "carritos más grandes",
+    "text": "Descuentos por cantidad, BOGO, regalos, mezcla y combina, armador de packs y ventas adicionales del carrito en el plan Gratis: compre 2 y ahorre un 10 %; compre 3, ahorre un 15 %; con un widget de página de producto, etiquetas de fotos y sincronización automática de descuentos Shopify. Pro cuesta $2/mes para atención por email.",
+    "imageAlt": "Página de producto con niveles Compre 2 y Compre 3 descuentos por cantidad y un selector de combinaciones",
+    "stats": [
+      {
+        "value": "Gratis",
+        "label": "ofertas principales, sin límite"
+      },
+      {
+        "value": "Pro $2",
+        "label": "Atención por email"
+      },
+      {
+        "value": "Ilimitado",
+        "label": "ofertas de descuento por cantidad escalonada"
+      }
+    ],
+    "installTitle": "Instalar en Shopify",
+    "installSubtitle": "Agrega BundleStack de la Shopify App Store y luego ábrelo desde Aplicaciones en tu administrador. La instalación y la autenticación permanecen en Shopify.",
+    "installCta": "Instalar en Shopify App Store",
+    "installSecondary": "Mira el tutorial del producto"
+  },
+  "demo": {
+    "heading": "Vea la oferta en una página de producto real",
+    "subheading": "Los compradores eligen un nivel de cantidad, mezclan piezas después de comprar 2 y el descuento se aplica al finalizar la compra. El tutorial es el mismo que los comerciantes de flujo configuraron en el administrador.",
+    "codesTitle": "Pruébelo en vivo: SAVE10 o FLAT50 al finalizar la compra",
+    "codesText": "Abra la tienda de demostración desde el botón Ver tienda de demostración en nuestra Shopify lista de App Store, agregue productos al carrito y aplique un cupón al finalizar la compra. SAVE10 obtiene un 10 % de descuento en el pedido; FLAT50 obtiene $50 de descuento.",
+    "codesCta": "Abra la lista de App Store para ver la tienda de demostración",
+    "codesLabel": "Códigos de cupón de demostración",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "10% de descuento en tu pedido"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "$50 de descuento en tu pedido"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Todo lo que necesitas para crecer AOV",
+    "subheading": "BundleStack mantiene a descuentos por cantidad, BOGO, regalos, mezcla y combina, armador de packs y comprados juntos en el plan Gratis. Pro cuesta $2/mes para atención por email.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Descuentos por cantidad, BOGO y regalos",
+        "text": "Descuentos escalonados como Compre 2 y ahorre un 10%, Compre 1 y obtenga 1 o un regalo gratis. Oriente productos o colecciones, programe una fecha de inicio y finalización y sincronice Shopify Function descuentos al finalizar la compra."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, diseños y etiquetas de fotografías.",
+        "text": "Suelta el bloque BundleStack en la página del producto. Los compradores eligen un nivel con un solo clic. Elija diseños apilados, en filas o envolventes, diseñe ofertas con los colores de su propia marca y muestre etiquetas de oferta en fotografías de colecciones y productos."
+      },
+      {
+        "icon": "🛒",
+        "title": "Mezclar, combinar, construir y aumentar las ventas",
+        "text": "BOGO, regalos, mezcla y combina, armador de packs, comprados juntos y los cupones permanecen en el plan Gratis. Los compradores pueden agregar la venta adicional correspondiente desde la página del producto o el carrito."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack panel con el estado de la tienda y una vista previa de la oferta en vivo",
+        "caption": "Panel de control, estado de la tienda y vista previa de la oferta"
+      },
+      {
+        "alt": "Lista de ofertas con opciones de diseño y orientación de colección",
+        "caption": "Opciones de diseño y orientación de la colección"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Cualquier diseño. Cualquier paleta.",
+    "subheading": "Compare cada nivel uno al lado del otro en una fila horizontal, deje que las tarjetas se ajusten en pantallas estrechas o diseñe cualquier oferta con los colores de su propia marca: contraste accesible integrado.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Diseño de fila",
+        "text": "Muestre cada nivel de cantidad uno al lado del otro para que los compradores comparen los descuentos de un vistazo."
+      },
+      {
+        "color": "#be123c",
+        "title": "Diseño de envoltura",
+        "text": "Las tarjetas se redistribuyen automáticamente en pantallas estrechas y páginas de productos con menos ancho."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Colores de marca personalizados",
+        "text": "Establezca colores de acento, fondo, texto y niveles seleccionados por oferta, con contraste legible integrado."
+      }
+    ],
+    "figureAlt": "Diseños de widgets de filas, envolturas y colores de marca personalizados en Shopify páginas de productos"
+  },
+  "pricing": {
+    "heading": "Precios",
+    "subheading": "Comience con el plan Gratis. Actualice a Pro solo si desea atención por email.",
+    "forever": "para siempre",
+    "month": "mes",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Gratis",
+        "price": "$0",
+        "blurb": "Ofertas principales sin tarifa mensual ni límite de ingresos.",
+        "features": [
+          "Ofertas ilimitadas para descuentos por cantidad, BOGO y regalos",
+          "Ventas adicionales en las páginas de productos y en el carrito",
+          "Mezcla y combina con selector de piezas en la página de producto",
+          "Armador de packs",
+          "Códigos de descuento en el pago (cupones)",
+          "Widget de tema en la página de producto y etiquetas en fotos",
+          "Sincronización automática de descuentos de Shopify",
+          "Selector de productos: sin identificaciones manuales",
+          "Monitor de salud de la tienda"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Mantenga todas las funciones de Gratis y agregue atención por email.",
+        "features": [
+          "Todo lo de Gratis",
+          "Atención al cliente por correo"
+        ]
+      }
+    ],
+    "cta": "Instalar en Shopify App Store"
+  },
+  "compare": {
+    "heading": "Cómo nos comparamos con otras aplicaciones",
+    "subheading": "La mayoría de las aplicaciones de descuento por cantidad cobran entre 7 y 30 dólares al mes o limitan el plan gratuito según los ingresos. Las aplicaciones todo en uno AOV cuestan más y tardan más en configurarse. BundleStack mantiene a descuentos por cantidad, BOGO, regalos, mezcla y combina y armador de packs gratis.",
+    "columns": {
+      "whatYouGet": "lo que obtienes",
+      "bundleStack": "BundleStack",
+      "specialists": "Aplicaciones de descuento por cantidad",
+      "suites": "Aplicaciones todo en uno AOV"
+    },
+    "rows": [
+      {
+        "label": "Precio típico",
+        "us": "plan Gratis; Pro $2/mes",
+        "specialists": "A menudo, entre 7 y 30 dólares al mes, o un plan gratuito con límite de ingresos",
+        "suites": "A menudo $20-100+/mes"
+      },
+      {
+        "label": "Descuentos por cantidad",
+        "us": "Ilimitado en el plan Gratis, sin límite de ingresos",
+        "specialists": "Sí, este es el producto principal.",
+        "suites": "Sí, además de muchos otros tipos de ofertas."
+      },
+      {
+        "label": "BOGO",
+        "us": "Incluido en el plan Gratis, incluido el producto diferente BOGO",
+        "specialists": "Generalmente en un plan pago",
+        "suites": "Generalmente incluido"
+      },
+      {
+        "label": "Ventas adicionales en la página del producto y en el carrito",
+        "us": "Incluido en el plan Gratis",
+        "specialists": "A veces",
+        "suites": "Generalmente una característica emblemática"
+      },
+      {
+        "label": "Mezcla y combina",
+        "us": "Incluido en el plan Gratis, con un selector de piezas en la página del producto",
+        "specialists": "Generalmente en un plan pago",
+        "suites": "Generalmente incluido"
+      },
+      {
+        "label": "Cupones",
+        "us": "Incluido en el plan Gratis",
+        "specialists": "Varía según la aplicación",
+        "suites": "Generalmente incluido"
+      },
+      {
+        "label": "Regalos",
+        "us": "Incluido en el plan Gratis, con adición automática opcional",
+        "specialists": "Varía según la aplicación",
+        "suites": "Generalmente incluido"
+      },
+      {
+        "label": "Armador de packs",
+        "us": "Incluido en el plan Gratis",
+        "specialists": "Varía según la aplicación",
+        "suites": "Generalmente incluido"
+      },
+      {
+        "label": "Descuentos por pago",
+        "us": "Shopify Function - automático",
+        "specialists": "Funciones en algunos planes; Otros todavía usan códigos.",
+        "suites": "Generalmente automático"
+      },
+      {
+        "label": "Widget de página de producto",
+        "us": "Bloque de temas, inserción de aplicaciones y etiquetas de fotos",
+        "specialists": "Generalmente",
+        "suites": "Generalmente, a menudo más plantillas."
+      },
+      {
+        "label": "Atención por email",
+        "us": "Pro",
+        "specialists": "Generalmente pagado",
+        "suites": "Generalmente en niveles más altos"
+      },
+      {
+        "label": "Reseñas e instalaciones",
+        "us": "Nuevo anuncio: reseñas publicadas en App Store",
+        "specialists": "A menudo miles de reseñas.",
+        "suites": "A menudo miles de reseñas."
+      }
+    ],
+    "note": "Las aplicaciones especializadas incluyen listados como Bundler y Kaching. Las aplicaciones AOV incluyen herramientas más amplias como Bold, Pumper y Rebuy. Los precios y las características de la competencia cambian: consulte cada listado de la App Store. BundleStack reseñas están en el {enlace}.",
+    "noteLink": "Shopify Listado de la tienda de aplicaciones",
+    "winsTitle": "Donde gana BundleStack",
+    "wins": [
+      "No hay límite de ingresos en el plan Gratis para descuentos por cantidad, BOGO, regalos, mezcla y combina, armador de packs, ventas adicionales de carrito y cupones.",
+      "Pro cuesta $2/mes para atención por email.",
+      "Los descuentos se aplican al finalizar la compra mediante un Shopify Function, no un código que los compradores deben ingresar.",
+      "La desinstalación elimina los descuentos BundleStack creados.",
+      "La administración se mantiene pequeña: seleccione productos, establezca niveles y comience a funcionar."
+    ],
+    "consTitle": "Donde otros son más fuertes",
+    "cons": [
+      "La lista es nueva, por lo que las revisiones públicas y el recuento de instalaciones aún se están poniendo al día con Bundler, Kaching, Bold y Rebuy.",
+      "BundleStack es una aplicación de ofertas, no un paquete de comercialización con flujos de correo electrónico o pruebas A/B."
+    ]
+  },
+  "steps": {
+    "heading": "En funcionamiento en 3 pasos",
+    "items": [
+      {
+        "title": "Instalar y conectar",
+        "text": "Añade BundleStack de la Shopify App Store y autoriza el acceso a través de Shopify."
+      },
+      {
+        "title": "Crear una oferta",
+        "text": "Elija productos o colecciones, establezca niveles de cantidad y actívelos. Los descuentos se sincronizan con Shopify automáticamente."
+      },
+      {
+        "title": "guardar el widget",
+        "text": "Abra el editor de temas, habilite el bloque BundleStack o la inserción de la aplicación y luego haga clic en Guardar. La salud de la tienda en la aplicación verifica que el widget esté activo."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Descuentos por cantidad, BOGO, obsequios y ventas adicionales por Shopify · Comienza gratis, Pro $2/mes",
+    "appStore": "Shopify Tienda de aplicaciones",
+    "privacy": "política de privacidad",
+    "support": "Apoyo"
+  },
+  "public": {
+    "navAria": "Paginas publicas",
+    "appStore": "Tienda de aplicaciones",
+    "privacy": "Privacidad",
+    "support": "Apoyo",
+    "home": "Hogar",
+    "footerLine": "**BundleStack** · Descuentos por cantidad para Shopify"
+  },
+  "support": {
+    "metaTitle": "Soporte · BundleStack",
+    "metaDescription": "Obtenga BundleStack ayuda del administrador Shopify, corrija un widget de página de producto que falta y confirme descuentos por cantidad descuentos al finalizar la compra.",
+    "title": "Apoyo",
+    "subtitle": "BundleStack · descuentos por cantidad para Shopify",
+    "helpHeading": "Obtén ayuda en Shopify administrador",
+    "helpBody": "Abra **BundleStack** desde la barra lateral de administración de Shopify y vaya a **Soporte**. Los mensajes están vinculados a su cuenta de personal de Shopify: respondemos al correo electrónico en su inicio de sesión de Shopify, no a una bandeja de entrada pública.",
+    "faqHeading": "Preguntas comunes",
+    "q1": "¿El descuento no se muestra al finalizar la compra?",
+    "a1": "Confirme que la oferta esté **Activa**, que el producto esté incluido en la oferta y que la cantidad del carrito cumpla con su nivel mínimo. Los descuentos automáticos se aplican al finalizar la compra, no en la página del carrito en todos los temas.",
+    "q2": "¿El widget no está visible en la página del producto?",
+    "a2": "Abra el editor de temas → plantilla de producto → agregue el bloque de aplicación **BundleStack** o habilite la inserción de la aplicación, luego haga clic en **Guardar**. Shopify requiere guardar antes de que el widget se muestre en la tienda en vivo. Utilice el panel de estado de la tienda en la aplicación para realizar comprobaciones con un solo clic.",
+    "q3": "Desinstalar la aplicación",
+    "a3": "La desinstalación elimina BundleStack descuentos y datos de ofertas automáticamente. Elimine el bloque de tema de la plantilla de su producto si ya no lo necesita.",
+    "bugsHeading": "Informes de errores y solicitudes de funciones",
+    "bugsBody": "Utilice la página de soporte en la aplicación de su administrador Shopify. Incluya el dominio de su tienda, los pasos para reproducirlo y lo que esperaba; no incluya datos personales del cliente, por favor."
+  },
+  "privacy": {
+    "metaTitle": "Política de privacidad · BundleStack",
+    "metaDescription": "Cómo BundleStack almacena la sesión de compra, la configuración de la oferta y los ID de descuento, y qué datos del cliente no guarda la aplicación.",
+    "title": "política de privacidad",
+    "subtitle": "Última actualización: julio de 2026 · Aplicación BundleStack Shopify",
+    "overviewHeading": "Descripción general",
+    "overviewBody": "BundleStack (\"nosotros\", \"la aplicación\") ayuda a los Shopify comerciantes a crear descuentos por cantidad y agrupar ofertas de descuento. Esta política describe qué datos procesa la aplicación y cómo manejamos las solicitudes de privacidad.",
+    "storeHeading": "Datos que almacenamos",
+    "storeBullets": [
+      "Comprar tokens de dominio y sesión de OAuth (requeridos para operar la aplicación)",
+      "Configuración de la oferta (títulos, ID de productos, niveles de descuento, estado)",
+      "El canje de descuentos cuenta a partir de Shopify descuentos automáticos sincronizados",
+      "Shopify ID de descuento creados por la aplicación"
+    ],
+    "noStoreHeading": "Datos que no almacenamos",
+    "noStoreBullets": [
+      "Nombres de clientes, correos electrónicos o números de teléfono",
+      "Detalles de pedidos individuales o contenidos de artículos en línea",
+      "Información de la tarjeta de pago o facturación (Shopify se encarga de la facturación)"
+    ],
+    "retentionHeading": "Retención y eliminación de datos",
+    "retentionBody": "Cuando desinstalas BundleStack, eliminamos Shopify descuentos creados por la aplicación y eliminamos las sesiones de OAuth. La configuración de la oferta se conserva brevemente para que una reinstalación pueda restaurarla, luego un webhook de cumplimiento `shop/redact` borra los registros restantes de la tienda (incluidas las ofertas) dentro de las 48 horas posteriores a la desinstalación.",
+    "requestsHeading": "Solicitudes de datos de clientes",
+    "requestsBody": "Debido a que BundleStack no almacena datos personales de los clientes, normalmente no hay nada que exportar o redactar por cliente. Si recibe una solicitud de datos de un cliente, puede informarle que esta aplicación no conserva su información personal.",
+    "contactHeading": "Contacto",
+    "contactBody": "Si tiene preguntas sobre privacidad, abra BundleStack en su administrador de Shopify y vaya a **Soporte**. Respondemos utilizando el correo electrónico de su cuenta de personal de Shopify."
+  }
+}

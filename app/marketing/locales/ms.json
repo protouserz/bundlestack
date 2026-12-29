@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Bahasa",
+  "meta": {
+    "title": "BundleStack: Diskaun kuantiti dan diskaun volum",
+    "description": "Diskaun kuantiti, BOGO, hadiah percuma, campur & padan, pembina himpunan dan cart upsells pada rancangan Percuma. Beli 2 jimat 10%, Beli 3 jimat 15%. Pro ialah $2/bulan untuk sokongan e-mel."
+  },
+  "hero": {
+    "titleBefore": "Tukar pesanan tunggal kepada ",
+    "titleHighlight": "troli yang lebih besar",
+    "text": "Diskaun kuantiti, BOGO, hadiah percuma, campur & padan, pembina himpunan dan cart upsells on the Percuma plan — Beli 2 jimat 10%, Beli 3 jimat 15% — dengan widget halaman produk, tag foto dan penyegerakan diskaun automatik Shopify. Pro ialah $2/bulan untuk sokongan e-mel.",
+    "imageAlt": "Halaman produk dengan Beli 2 dan Beli 3 diskaun kuantiti peringkat dan pemilih campuran dan padan",
+    "stats": [
+      {
+        "value": "Percuma",
+        "label": "tawaran teras, tiada had"
+      },
+      {
+        "value": "Pro $2",
+        "label": "Sokongan e-mel"
+      },
+      {
+        "value": "Tidak terhad",
+        "label": "tawaran diskaun kuantiti berperingkat"
+      }
+    ],
+    "installTitle": "Pasang pada Shopify",
+    "installSubtitle": "Tambahkan BundleStack daripada Shopify App Store, kemudian bukanya daripada Apps dalam pentadbir anda. Pemasangan dan pengesahan kekal pada Shopify.",
+    "installCta": "Pasang pada Shopify App Store",
+    "installSecondary": "Tonton panduan produk"
+  },
+  "demo": {
+    "heading": "Lihat tawaran pada halaman produk sebenar",
+    "subheading": "Pembeli memilih peringkat kuantiti, campurkan bahagian selepas Beli 2 dan diskaun dikenakan semasa pembayaran. Panduan ini ialah pedagang aliran yang sama yang disediakan dalam pentadbir.",
+    "codesTitle": "Cuba secara langsung: SAVE10 atau FLAT50 semasa pembayaran",
+    "codesText": "Buka gedung demo daripada butang Lihat kedai demo pada penyenaraian Shopify App Store kami, tambahkan produk pada troli dan gunakan kupon semasa pembayaran. SAVE10 mengambil potongan 10% daripada pesanan; FLAT50 mengambil potongan $50.",
+    "codesCta": "Buka penyenaraian App Store untuk melihat gedung demo",
+    "codesLabel": "Kod kupon demo",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "Diskaun 10% untuk pesanan anda"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "Diskaun $50 untuk pesanan anda"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Semua yang anda perlukan untuk mengembangkan AOV",
+    "subheading": "BundleStack menyimpan diskaun kuantiti, BOGO, hadiah percuma, campur & padan, pembina himpunan dan kerap dibeli bersama pada rancangan Percuma. Pro ialah $2/bulan untuk sokongan e-mel.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Diskaun kuantiti, BOGO dan hadiah percuma",
+        "text": "Diskaun berperingkat seperti Beli 2 jimat 10%, Beli 1 dapat 1 atau hadiah percuma. Sasarkan produk atau koleksi, jadualkan tarikh mula dan tamat, dan segerakkan Shopify Function diskaun semasa pembayaran."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, reka letak dan tag foto",
+        "text": "Lepaskan blok BundleStack pada halaman produk. Pembeli memilih peringkat dalam satu klik. Pilih susun atur bertindan, baris atau bungkus, gayakan tawaran dengan warna jenama anda sendiri dan tunjukkan teg tawaran pada koleksi dan foto produk."
+      },
+      {
+        "icon": "🛒",
+        "title": "Campurkan, padankan, pembina dan jual naik",
+        "text": "BOGO, hadiah percuma, campur & padan, pembina himpunan, kerap dibeli bersama dan kupon kekal pada rancangan Percuma. Pembeli boleh menambah jualan padanan daripada halaman produk atau troli."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack papan pemuka dengan kesihatan kedai dan pratonton tawaran langsung",
+        "caption": "Papan pemuka, kesihatan kedai dan pratonton tawaran"
+      },
+      {
+        "alt": "Senarai tawaran dengan pilihan penyasaran koleksi dan susun atur",
+        "caption": "Pilihan penyasaran dan reka letak koleksi"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Sebarang susun atur. Mana-mana palet.",
+    "subheading": "Bandingkan setiap peringkat sebelah menyebelah dalam baris mendatar, biarkan kad dibalut pada skrin sempit atau gayakan mana-mana tawaran dengan warna jenama anda sendiri — kontras yang boleh diakses terbina dalam.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Susun atur baris",
+        "text": "Tunjukkan setiap peringkat kuantiti sebelah menyebelah supaya pembeli membandingkan diskaun dengan pantas."
+      },
+      {
+        "color": "#be123c",
+        "title": "Balut susun atur",
+        "text": "Kad mengalir semula secara automatik pada skrin sempit dan halaman produk dengan lebar yang kurang."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Warna jenama tersuai",
+        "text": "Tetapkan aksen, latar belakang, teks dan warna peringkat terpilih bagi setiap tawaran, dengan kontras yang boleh dibaca terbina dalam."
+      }
+    ],
+    "figureAlt": "Susun atur widget baris, balut dan warna jenama tersuai pada Shopify halaman produk"
+  },
+  "pricing": {
+    "heading": "penentuan harga",
+    "subheading": "Mulakan pada rancangan Percuma. Naik taraf kepada Pro hanya jika anda mahu sokongan e-mel.",
+    "forever": "selama-lamanya",
+    "month": "bulan",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Percuma",
+        "price": "$0",
+        "blurb": "Tawaran teras tanpa yuran bulanan dan tiada had hasil.",
+        "features": [
+          "Tawaran tanpa had untuk diskaun kuantiti, BOGO dan hadiah percuma",
+          "Jualan naik pada halaman produk dan dalam troli",
+          "Campur & padan dengan pemilih keping pada halaman produk",
+          "Pembina himpunan",
+          "Kod diskaun daftar keluar (kupon)",
+          "Widget tema halaman produk dan tag foto",
+          "Penyegerakan diskaun Shopify automatik",
+          "Pemilih produk — tiada ID manual",
+          "Pemantau kesihatan kedai"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Simpan setiap Percuma ciri dan tambah sokongan e-mel.",
+        "features": [
+          "Semua dalam Percuma",
+          "Sokongan pelanggan e-mel"
+        ]
+      }
+    ],
+    "cta": "Pasang pada Shopify App Store"
+  },
+  "compare": {
+    "heading": "Bagaimana kita membandingkan dengan apl lain",
+    "subheading": "Kebanyakan apl diskaun kuantiti mengenakan bayaran $7–30/bulan atau hadkan pelan percuma mengikut hasil. Apl semua-dalam-satu AOV lebih mahal dan mengambil masa yang lebih lama untuk disediakan. BundleStack memastikan diskaun kuantiti, BOGO, hadiah percuma, campur & padan dan pembina himpunan percuma.",
+    "columns": {
+      "whatYouGet": "Apa yang anda dapat",
+      "bundleStack": "BundleStack",
+      "specialists": "Apl diskaun kuantiti",
+      "suites": "Semua-dalam-satu AOV apl"
+    },
+    "rows": [
+      {
+        "label": "Harga biasa",
+        "us": "Percuma rancangan; Pro $2/bln",
+        "specialists": "Selalunya $7–30/bln, atau pelan percuma dihadkan hasil",
+        "suites": "Selalunya $20–100+/bln"
+      },
+      {
+        "label": "Diskaun kuantiti",
+        "us": "Tidak terhad pada pelan Percuma, tiada had hasil",
+        "specialists": "Ya — ini adalah produk teras",
+        "suites": "Ya, ditambah dengan banyak jenis tawaran lain"
+      },
+      {
+        "label": "BOGO",
+        "us": "Termasuk dalam rancangan Percuma, termasuk produk berbeza BOGO",
+        "specialists": "Biasanya pada pelan berbayar",
+        "suites": "Biasanya disertakan"
+      },
+      {
+        "label": "Halaman produk dan troli meningkat",
+        "us": "Termasuk dalam rancangan Percuma.",
+        "specialists": "Kadang-kadang",
+        "suites": "Biasanya ciri utama"
+      },
+      {
+        "label": "Campur & padan",
+        "us": "Termasuk dalam pelan Percuma, dengan pemilih bahagian halaman produk",
+        "specialists": "Biasanya pada pelan berbayar",
+        "suites": "Biasanya disertakan"
+      },
+      {
+        "label": "kupon",
+        "us": "Termasuk dalam rancangan Percuma.",
+        "specialists": "Berbeza mengikut apl",
+        "suites": "Biasanya disertakan"
+      },
+      {
+        "label": "Hadiah percuma",
+        "us": "Termasuk dalam pelan Percuma, dengan autotambah pilihan",
+        "specialists": "Berbeza mengikut apl",
+        "suites": "Biasanya disertakan"
+      },
+      {
+        "label": "Pembina himpunan",
+        "us": "Termasuk dalam rancangan Percuma.",
+        "specialists": "Berbeza mengikut apl",
+        "suites": "Biasanya disertakan"
+      },
+      {
+        "label": "Diskaun pembayaran",
+        "us": "Shopify Function — automatik",
+        "specialists": "Berfungsi pada beberapa pelan; yang lain masih menggunakan kod",
+        "suites": "Biasanya automatik"
+      },
+      {
+        "label": "Widget halaman produk",
+        "us": "Blok tema, benaman apl dan tanda nama foto",
+        "specialists": "Biasanya",
+        "suites": "Biasanya, selalunya lebih banyak templat"
+      },
+      {
+        "label": "Sokongan e-mel",
+        "us": "Pro",
+        "specialists": "Biasanya dibayar",
+        "suites": "Biasanya pada peringkat yang lebih tinggi"
+      },
+      {
+        "label": "Semakan dan pemasangan",
+        "us": "Penyenaraian baharu — ulasan secara langsung di App Store",
+        "specialists": "Selalunya beribu-ribu ulasan",
+        "suites": "Selalunya beribu-ribu ulasan"
+      }
+    ],
+    "note": "Apl pakar termasuk penyenaraian seperti Bundler dan Kaching. AOV apl termasuk alatan yang lebih luas seperti Bold, Pumper dan Rebuy. Harga dan ciri pesaing berubah — semak setiap penyenaraian App Store. BundleStack ulasan ada pada {link}.",
+    "noteLink": "Shopify Penyenaraian App Store",
+    "winsTitle": "Di mana BundleStack menang",
+    "wins": [
+      "Tiada had hasil pada rancangan Percuma untuk diskaun kuantiti, BOGO, hadiah percuma, campur & padan, pembina himpunan, jual beli troli dan kupon.",
+      "Pro ialah $2/bulan untuk sokongan e-mel.",
+      "Diskaun dikenakan semasa pembayaran melalui Shopify Function, bukan kod yang perlu dimasukkan oleh pembeli.",
+      "Nyahpasang mengalih keluar diskaun BundleStack yang dibuat.",
+      "Pentadbir kekal kecil: pilih produk, tetapkan peringkat, buat siaran langsung."
+    ],
+    "consTitle": "Di mana orang lain lebih kuat",
+    "cons": [
+      "Penyenaraian itu baharu, jadi kiraan ulasan dan pemasangan awam masih mengejar Bundler, Kaching, Bold dan Rebuy.",
+      "BundleStack ialah apl tawaran, bukan suite dagangan dengan aliran e-mel atau ujian A/B."
+    ]
+  },
+  "steps": {
+    "heading": "Berdiri dan berjalan dalam 3 langkah",
+    "items": [
+      {
+        "title": "Pasang dan sambungkan",
+        "text": "Tambahkan BundleStack daripada Shopify App Store dan benarkan akses melalui Shopify."
+      },
+      {
+        "title": "Buat tawaran",
+        "text": "Pilih produk atau koleksi, tetapkan peringkat kuantiti dan aktifkan. Diskaun disegerakkan ke Shopify secara automatik."
+      },
+      {
+        "title": "Simpan widget",
+        "text": "Buka editor tema, dayakan blok BundleStack atau benaman apl, kemudian klik Simpan. Simpan kesihatan dalam apl menyemak bahawa widget itu disiarkan secara langsung."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Diskaun kuantiti, BOGO, hadiah percuma dan jualan tinggi untuk Shopify · Mulakan percuma, Pro $2/bulan",
+    "appStore": "Shopify App Store",
+    "privacy": "Dasar Privasi",
+    "support": "Sokongan"
+  },
+  "public": {
+    "navAria": "Halaman awam",
+    "appStore": "App Store",
+    "privacy": "Privasi",
+    "support": "Sokongan",
+    "home": "Rumah",
+    "footerLine": "**BundleStack** · Diskaun kuantiti untuk Shopify"
+  },
+  "support": {
+    "metaTitle": "Sokongan · BundleStack",
+    "metaDescription": "Dapatkan bantuan BundleStack daripada pentadbir Shopify, betulkan widget halaman produk yang hilang dan sahkan diskaun diskaun kuantiti semasa pembayaran.",
+    "title": "Sokongan",
+    "subtitle": "BundleStack · diskaun kuantiti untuk Shopify",
+    "helpHeading": "Dapatkan bantuan dalam Shopify pentadbir",
+    "helpBody": "Buka **BundleStack** dari bar sisi pentadbir Shopify anda dan pergi ke **Sokongan**. Mesej terikat pada akaun kakitangan Shopify anda — kami membalas e-mel pada log masuk Shopify anda, bukan peti masuk awam.",
+    "faqHeading": "Soalan biasa",
+    "q1": "Diskaun tidak dipaparkan semasa pembayaran?",
+    "a1": "Sahkan tawaran adalah **Aktif**, produk disertakan dalam tawaran dan kuantiti troli memenuhi tahap minimum anda. Diskaun automatik dikenakan semasa pembayaran — bukan pada halaman troli dalam semua tema.",
+    "q2": "Widget tidak kelihatan pada halaman produk?",
+    "a2": "Buka editor tema → templat produk → tambah blok apl **BundleStack** atau dayakan benaman apl, kemudian klik **Simpan**. Shopify memerlukan Simpan sebelum widget dipaparkan di kedai langsung. Gunakan panel kesihatan Kedai dalam apl untuk semakan satu klik.",
+    "q3": "Menyahpasang apl",
+    "a3": "Menyahpasang mengalih keluar BundleStack diskaun dan menawarkan data secara automatik. Alih keluar blok tema daripada templat produk anda jika anda tidak memerlukannya lagi.",
+    "bugsHeading": "Laporan pepijat & permintaan ciri",
+    "bugsBody": "Gunakan halaman Sokongan dalam apl daripada pentadbir Shopify anda. Sertakan domain kedai anda, langkah untuk menghasilkan semula dan perkara yang anda jangkakan — tiada data peribadi pelanggan, sila."
+  },
+  "privacy": {
+    "metaTitle": "Dasar Privasi · BundleStack",
+    "metaDescription": "Cara BundleStack menyimpan sesi kedai, konfigurasi tawaran dan ID diskaun serta data pelanggan yang tidak disimpan oleh apl.",
+    "title": "Dasar Privasi",
+    "subtitle": "Terakhir dikemas kini: Julai 2026 · BundleStack Shopify Apl",
+    "overviewHeading": "Gambaran keseluruhan",
+    "overviewBody": "BundleStack (“kami”, “apl”) membantu Shopify pedagang membuat diskaun kuantiti dan menggabungkan tawaran diskaun. Dasar ini menerangkan data yang diproses oleh apl dan cara kami mengendalikan permintaan privasi.",
+    "storeHeading": "Data yang kami simpan",
+    "storeBullets": [
+      "Beli domain dan token sesi OAuth (diperlukan untuk mengendalikan apl)",
+      "Konfigurasi tawaran (tajuk, ID produk, peringkat diskaun, status)",
+      "Kiraan penebusan diskaun daripada diskaun automatik Shopify yang disegerakkan",
+      "Shopify ID diskaun yang dibuat oleh apl"
+    ],
+    "noStoreHeading": "Data yang kami tidak simpan",
+    "noStoreBullets": [
+      "Nama pelanggan, e-mel atau nombor telefon",
+      "Butiran pesanan individu atau kandungan item baris",
+      "Maklumat pembayaran atau kad pengebilan (Shopify mengendalikan pengebilan)"
+    ],
+    "retentionHeading": "Pengekalan & pemadaman data",
+    "retentionBody": "Apabila anda menyahpasang BundleStack, kami memadamkan Shopify diskaun yang dibuat oleh apl dan mengalih keluar sesi OAuth. Konfigurasi tawaran dikekalkan sebentar supaya pemasangan semula boleh memulihkannya, kemudian `shop/redact` webhook pematuhan memadamkan baki rekod kedai (termasuk tawaran) dalam masa 48 jam selepas penyahpasangan.",
+    "requestsHeading": "Permintaan data pelanggan",
+    "requestsBody": "Oleh kerana BundleStack tidak menyimpan data peribadi pelanggan, biasanya tiada apa-apa untuk dieksport atau disunting bagi setiap pelanggan. Jika anda menerima permintaan data pelanggan, anda boleh memaklumkan kepada pelanggan bahawa aplikasi ini tidak menyimpan maklumat peribadi mereka.",
+    "contactHeading": "Kenalan",
+    "contactBody": "Untuk soalan privasi, buka BundleStack dalam pentadbir Shopify anda dan pergi ke **Sokongan**. Kami membalas menggunakan e-mel pada akaun kakitangan Shopify anda."
+  }
+}

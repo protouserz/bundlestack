@@ -42,6 +42,16 @@ export const SUPPORTED_LOCALES = [
 
 export type AppLocale = (typeof SUPPORTED_LOCALES)[number];
 
+export const RTL_LOCALES: ReadonlySet<AppLocale> = new Set<AppLocale>([
+  "ar",
+  "he",
+  "ur",
+]);
+
+export function isRtlLocale(locale: string | null | undefined): boolean {
+  return RTL_LOCALES.has(negotiateLocale(locale));
+}
+
 const ALIASES: Record<string, AppLocale> = {
   en: "en",
   "en-us": "en",

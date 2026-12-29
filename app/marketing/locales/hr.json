@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Jezik",
+  "meta": {
+    "title": "BundleStack: Količinski popusti i cjenovni razredi",
+    "description": "Količinski popusti, BOGO, besplatni pokloni, miješaj i kombiniraj, sastavljač paketa i skuplje cijene u košarici na planu Besplatno. Kupite 2 uštedite 10%, kupite 3 uštedite 15%. Pro je 2 USD mjesečno za podrška e-poštom."
+  },
+  "hero": {
+    "titleBefore": "Pretvorite pojedinačne narudžbe u ",
+    "titleHighlight": "veće kolica",
+    "text": "Količinski popusti, BOGO, besplatni pokloni, miješaj i kombiniraj, sastavljač paketa i skuplje cijene u košarici na planu Besplatno — Kupite 2 uštedite 10%, Kupite 3 uštedite 15% — s widgetom na stranici proizvoda, oznakama fotografija i automatskom sinkronizacijom popusta Shopify. Pro je 2 USD mjesečno za podrška e-poštom.",
+    "imageAlt": "Stranica proizvoda s razinama Kupi 2 i Kupi 3 količinski popusti i alatom za odabir kombinacije",
+    "stats": [
+      {
+        "value": "Besplatno",
+        "label": "osnovne ponude, bez ograničenja"
+      },
+      {
+        "value": "Pro $2",
+        "label": "Podrška e-poštom"
+      },
+      {
+        "value": "Neograničen",
+        "label": "višestruke ponude popusta na količinu"
+      }
+    ],
+    "installTitle": "Instaliraj na Shopify",
+    "installSubtitle": "Dodajte BundleStack iz Shopify App Storea, a zatim ga otvorite iz Apps u vašem administratoru. Instalacija i provjera autentičnosti ostaju na Shopify.",
+    "installCta": "Instalirajte na Shopify App Store",
+    "installSecondary": "Pogledajte upute za proizvod"
+  },
+  "demo": {
+    "heading": "Pogledajte ponudu na stranici pravog proizvoda",
+    "subheading": "Kupci biraju razinu količine, miješaju komade nakon kupnje 2, a popust se primjenjuje na blagajni. Uputa je isti protok trgovaca postavljen u admin.",
+    "codesTitle": "Isprobajte uživo: SAVE10 ili FLAT50 na blagajni",
+    "codesText": "Otvorite demo trgovinu pomoću gumba Prikaži demo trgovinu na našem popisu Shopify App Store, dodajte proizvode u košaricu i primijenite kupon na blagajni. SAVE10 uzima 10% popusta na narudžbu; FLAT50 uzima 50 USD popusta.",
+    "codesCta": "Otvorite unos u App Storeu da vidite demo trgovinu",
+    "codesLabel": "Demo kodovi kupona",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "10% popusta na vašu narudžbu"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "50 USD popusta na narudžbu"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Sve što vam je potrebno za rast AOV",
+    "subheading": "BundleStack zadržava količinski popusti, BOGO, besplatni pokloni, miješaj i kombiniraj, sastavljač paketa i često kupovano zajedno na planu Besplatno. Pro je 2 USD mjesečno za podrška e-poštom.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Količinski popusti, BOGO i besplatni pokloni",
+        "text": "Višestruki popusti kao što su Kupite 2 uštedite 10%, Kupite 1 dobivate 1 ili besplatni dar. Ciljajte proizvode ili kolekcije, zakažite datum početka i završetka i sinkronizirajte Shopify Function popusta na blagajni."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, izgledi i oznake fotografija",
+        "text": "Ispustite blok BundleStack na stranicu proizvoda. Kupci biraju razinu jednim klikom. Odaberite složene, redove ili omotane rasporede, stilizirajte ponude bojama vlastite robne marke i prikažite oznake ponude na fotografijama kolekcije i proizvoda."
+      },
+      {
+        "icon": "🛒",
+        "title": "Miješajte, spajajte, gradite i povećavajte prodaju",
+        "text": "BOGO, besplatni pokloni, miješaj i kombiniraj, sastavljač paketa, često kupovano zajedno i kuponi ostaju na planu Besplatno. Kupci mogu dodati odgovarajuću skuplju prodaju sa stranice proizvoda ili iz košarice."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack nadzorna ploča sa stanjem trgovine i pregledom ponude uživo",
+        "caption": "Nadzorna ploča, stanje trgovine i pregled ponude"
+      },
+      {
+        "alt": "Popis ponuda s opcijama ciljanja zbirke i izgleda",
+        "caption": "Ciljanje zbirke i opcije izgleda"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Bilo koji raspored. Bilo koja paleta.",
+    "subheading": "Usporedite svaku razinu jednu do druge u vodoravnom redu, dopustite da se kartice prelamaju na uske zaslone ili stilizirajte bilo koju ponudu bojama vlastite robne marke — ugrađen je pristupačan kontrast.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Raspored redova",
+        "text": "Prikažite svaku razinu količine jednu do druge kako bi kupci na prvi pogled usporedili popuste."
+      },
+      {
+        "color": "#be123c",
+        "title": "Wrap raspored",
+        "text": "Kartice se automatski mijenjaju na uskim zaslonima i stranicama proizvoda manje širine."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Prilagođene boje robne marke",
+        "text": "Postavite akcent, pozadinu, tekst i odabrane boje po ponudi, s ugrađenim čitljivim kontrastom."
+      }
+    ],
+    "figureAlt": "Redovi, prelomi i prilagođeni rasporedi widgeta u boji marke na stranicama proizvoda Shopify"
+  },
+  "pricing": {
+    "heading": "Cijene",
+    "subheading": "Počnite s planom Besplatno. Nadogradite na Pro samo ako želite podrška e-poštom.",
+    "forever": "zauvijek",
+    "month": "mjesec",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Besplatno",
+        "price": "$0",
+        "blurb": "Osnovne ponude bez mjesečne naknade i ograničenja prihoda.",
+        "features": [
+          "Neograničene ponude za količinski popusti, BOGO i besplatni pokloni",
+          "Upsells na stranicama proizvoda i u košarici",
+          "Miješaj i kombiniraj s odabirom dijelova na stranici proizvoda",
+          "Sastavljač paketa",
+          "Kodovi za popust pri naplati (kuponi)",
+          "Widget teme na stranici proizvoda i oznake na fotografijama",
+          "Automatska sinkronizacija popusta u Shopifyju",
+          "Alat za odabir proizvoda — nema ručnih ID-ova",
+          "Nadzor stanja trgovine"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Zadrži svaku značajku Besplatno i dodaj podrška e-poštom.",
+        "features": [
+          "Sve iz Besplatnog",
+          "Korisnička podrška e-poštom"
+        ]
+      }
+    ],
+    "cta": "Instalirajte na Shopify App Store"
+  },
+  "compare": {
+    "heading": "Kako se uspoređujemo s drugim aplikacijama",
+    "subheading": "Većina aplikacija za količinski popust naplaćuje 7–30 USD mjesečno ili ograničava besplatni plan prema prihodu. Sve-u-jednom AOV aplikacije koštaju više i zahtijevaju više vremena za postavljanje. BundleStack ostavlja količinski popusti, BOGO, besplatni pokloni, miješaj i kombiniraj i sastavljač paketa slobodnima.",
+    "columns": {
+      "whatYouGet": "Što dobijete",
+      "bundleStack": "BundleStack",
+      "specialists": "Aplikacije za količinski popust",
+      "suites": "Sve-u-jednom AOV aplikacije"
+    },
+    "rows": [
+      {
+        "label": "Tipična cijena",
+        "us": "Besplatno plan; Pro 2 USD mjesečno",
+        "specialists": "Često 7–30 USD mjesečno ili besplatni plan s ograničenjem prihoda",
+        "suites": "Često $20-100+/mj"
+      },
+      {
+        "label": "Količinski popusti",
+        "us": "Neograničeno na planu Besplatno, bez ograničenja prihoda",
+        "specialists": "Da — ovo je osnovni proizvod",
+        "suites": "Da, plus mnoge druge vrste ponuda"
+      },
+      {
+        "label": "BOGO",
+        "us": "Uključeno u plan Besplatno, uključujući različite proizvode BOGO",
+        "specialists": "Obično na plaćenom planu",
+        "suites": "Obično uključeno"
+      },
+      {
+        "label": "Dodatna prodaja na stranici proizvoda i u košarici",
+        "us": "Uključeno u plan Besplatno",
+        "specialists": "Ponekad",
+        "suites": "Obično glavna značajka"
+      },
+      {
+        "label": "Miješaj i kombiniraj",
+        "us": "Uključeno u Besplatno plan, s alatom za odabir komada na stranici proizvoda",
+        "specialists": "Obično na plaćenom planu",
+        "suites": "Obično uključeno"
+      },
+      {
+        "label": "Kuponi",
+        "us": "Uključeno u plan Besplatno",
+        "specialists": "Razlikuje se ovisno o aplikaciji",
+        "suites": "Obično uključeno"
+      },
+      {
+        "label": "Besplatni pokloni",
+        "us": "Uključeno u plan Besplatno, s izbornim automatskim dodavanjem",
+        "specialists": "Razlikuje se ovisno o aplikaciji",
+        "suites": "Obično uključeno"
+      },
+      {
+        "label": "Sastavljač paketa",
+        "us": "Uključeno u plan Besplatno",
+        "specialists": "Razlikuje se ovisno o aplikaciji",
+        "suites": "Obično uključeno"
+      },
+      {
+        "label": "Popusti na blagajni",
+        "us": "Shopify Function — automatski",
+        "specialists": "Funkcije na nekim planovima; drugi još uvijek koriste šifre",
+        "suites": "Obično automatski"
+      },
+      {
+        "label": "Widget stranice proizvoda",
+        "us": "Blok teme, ugradnja aplikacije i oznake fotografija",
+        "specialists": "Obično",
+        "suites": "Obično, često više šablona"
+      },
+      {
+        "label": "Podrška e-poštom",
+        "us": "Pro",
+        "specialists": "Obično se plaća",
+        "suites": "Obično na višim razinama"
+      },
+      {
+        "label": "Recenzije i instalacije",
+        "us": "Novi popis — recenzije uživo na App Storeu",
+        "specialists": "Često tisuće recenzija",
+        "suites": "Često tisuće recenzija"
+      }
+    ],
+    "note": "Specijalizirane aplikacije uključuju popise kao što su Bundler i Kaching. AOV aplikacije uključuju šire alate kao što su Bold, Pumper i Rebuy. Cijene i značajke konkurenata se mijenjaju — provjerite svaki unos u App Storeu. BundleStack recenzija nalazi se na {link}.",
+    "noteLink": "Shopify Popis u App Storeu",
+    "winsTitle": "Gdje BundleStack pobjeđuje",
+    "wins": [
+      "Nema ograničenja prihoda u planu Besplatno za količinski popusti, BOGO, besplatni pokloni, miješaj i kombiniraj, sastavljač paketa, skuplje cijene košarica i kupone.",
+      "Pro je 2 USD mjesečno za podrška e-poštom.",
+      "Popusti se primjenjuju pri naplati putem Shopify Function, a ne koda koji kupci moraju unijeti.",
+      "Deinstalacija uklanja stvorene popuste BundleStack.",
+      "Administrator ostaje mali: odaberite proizvode, postavite razine, krenite uživo."
+    ],
+    "consTitle": "Gdje su drugi jači",
+    "cons": [
+      "Popis je nov, tako da javne recenzije i brojevi instaliranja još uvijek sustižu Bundler, Kaching, Bold i Rebuy.",
+      "BundleStack je aplikacija za ponudu, a ne paket za prodaju s tokovima e-pošte ili A/B testovima."
+    ]
+  },
+  "steps": {
+    "heading": "Pokretanje u 3 koraka",
+    "items": [
+      {
+        "title": "Instalirajte i povežite",
+        "text": "Dodajte BundleStack iz Shopify App Storea i autorizirajte pristup putem Shopify."
+      },
+      {
+        "title": "Napravite ponudu",
+        "text": "Odaberite proizvode ili kolekcije, postavite razine količine i aktivirajte. Popusti se automatski sinkroniziraju s Shopify."
+      },
+      {
+        "title": "Spremite widget",
+        "text": "Otvorite uređivač teme, omogućite blok BundleStack ili ugradite aplikaciju, zatim kliknite Spremi. Zdravlje pohrane u aplikaciji provjerava je li widget aktivan."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Količinski popusti, BOGO, besplatni darovi i skuplje cijene za Shopify · Počnite besplatno, Pro $2 mjesečno",
+    "appStore": "Shopify App Store",
+    "privacy": "Politika privatnosti",
+    "support": "podrška"
+  },
+  "public": {
+    "navAria": "Javne stranice",
+    "appStore": "App Store",
+    "privacy": "Privatnost",
+    "support": "podrška",
+    "home": "Dom",
+    "footerLine": "**BundleStack** · Količinski popusti za Shopify"
+  },
+  "support": {
+    "metaTitle": "Podrška · BundleStack",
+    "metaDescription": "Dobijte BundleStack pomoć od Shopify administratora, popravite nedostajući widget na stranici proizvoda i potvrdite količinski popusti popusta na blagajni.",
+    "title": "podrška",
+    "subtitle": "BundleStack · količinski popusti za Shopify",
+    "helpHeading": "Potražite pomoć u Shopify admin",
+    "helpBody": "Otvorite **BundleStack** na Shopify administratorskoj bočnoj traci i idite na **Podrška**. Poruke su povezane s vašim Shopify računom osoblja — odgovaramo na e-poštu na vašoj Shopify prijavi, a ne javnoj pristigloj pošti.",
+    "faqHeading": "Uobičajena pitanja",
+    "q1": "Popust se ne prikazuje na blagajni?",
+    "a1": "Potvrdite da je ponuda **Aktivna**, da je proizvod uključen u ponudu i da količina košarice odgovara vašem minimumu razine. Automatski popusti primjenjuju se prilikom naplate — ne na stranici košarice u svim temama.",
+    "q2": "Widget nije vidljiv na stranici proizvoda?",
+    "a2": "Otvorite uređivač tema → predložak proizvoda → dodajte blok aplikacije **BundleStack** ili omogućite ugradnju aplikacije, zatim kliknite **Spremi**. Shopify zahtijeva Spremi prije nego što se widget prikaže u trgovini uživo. Koristite zdravstvenu ploču trgovine u aplikaciji za provjere jednim klikom.",
+    "q3": "Deinstaliranje aplikacije",
+    "a3": "Deinstaliranje automatski uklanja BundleStack popuste i podatke o ponudi. Uklonite blok teme iz predloška proizvoda ako vam više nije potreban.",
+    "bugsHeading": "Izvješća o pogreškama i zahtjevi za značajke",
+    "bugsBody": "Upotrijebite stranicu za podršku unutar aplikacije vašeg Shopify administratora. Uključite svoju domenu trgovine, korake za reprodukciju i ono što ste očekivali - bez osobnih podataka kupaca, molimo."
+  },
+  "privacy": {
+    "metaTitle": "Pravila o privatnosti · BundleStack",
+    "metaDescription": "Kako BundleStack pohranjuje sesiju kupnje, konfiguraciju ponude i ID-ove popusta te koje podatke o korisnicima aplikacija ne čuva.",
+    "title": "Politika privatnosti",
+    "subtitle": "Zadnje ažuriranje: srpanj 2026. · BundleStack Shopify Aplikacija",
+    "overviewHeading": "Pregled",
+    "overviewBody": "BundleStack (\"mi\", \"aplikacija\") pomaže Shopify trgovcima u stvaranju količinski popusti i grupiranju ponuda popusta. Ova pravila opisuju koje podatke aplikacija obrađuje i kako obrađujemo zahtjeve za privatnošću.",
+    "storeHeading": "Podaci koje pohranjujemo",
+    "storeBullets": [
+      "Kupnja domene i tokena sesije OAuth (potrebno za rad aplikacije)",
+      "Konfiguracija ponude (naslovi, ID-ovi proizvoda, razine popusta, status)",
+      "Iskorištavanje popusta računa se od sinkroniziranih Shopify automatskih popusta",
+      "Shopify ID-ova popusta koje je izradila aplikacija"
+    ],
+    "noStoreHeading": "Podatke ne pohranjujemo",
+    "noStoreBullets": [
+      "Imena kupaca, adrese e-pošte ili telefonski brojevi",
+      "Detalji pojedinačne narudžbe ili sadržaj stavke",
+      "Podaci o kartici za plaćanje ili naplatu (Shopify upravlja naplatom)"
+    ],
+    "retentionHeading": "Zadržavanje i brisanje podataka",
+    "retentionBody": "Kada deinstalirate BundleStack, brišemo Shopify popuste koje je stvorila aplikacija i uklanjamo OAuth sesije. Konfiguracija ponude kratko se zadržava tako da je ponovna instalacija može vratiti, a zatim `shop/redact` web-dojavnik za usklađenost briše preostale zapise trgovine (uključujući ponude) unutar 48 sati od deinstalacije.",
+    "requestsHeading": "Zahtjevi za podatke kupaca",
+    "requestsBody": "Budući da BundleStack ne pohranjuje osobne podatke korisnika, obično nema ništa za izvoz ili uređivanje po korisniku. Ako primite zahtjev za korisničke podatke, možete obavijestiti kupca da ova aplikacija ne zadržava njegove osobne podatke.",
+    "contactHeading": "Kontakt",
+    "contactBody": "Za pitanja o privatnosti otvorite BundleStack u Shopify administratoru i idite na **Podršku**. Odgovaramo putem e-pošte na vašem Shopify računu osoblja."
+  }
+}

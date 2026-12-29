@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Bahasa",
+  "meta": {
+    "title": "BundleStack: Diskon kuantitas dan diskon volume",
+    "description": "Diskon kuantitas, BOGO, hadiah gratis, campur & cocokkan, pembuat bundel, dan peningkatan penjualan keranjang pada paket Gratis. Beli 2 hemat 10%, Beli 3 hemat 15%. Pro adalah $2/bulan untuk dukungan email."
+  },
+  "hero": {
+    "titleBefore": "Ubah pesanan tunggal menjadi ",
+    "titleHighlight": "keranjang yang lebih besar",
+    "text": "Diskon kuantitas, BOGO, hadiah gratis, campur & cocokkan, pembuat bundel, dan peningkatan penjualan keranjang pada paket Gratis — Beli 2 hemat 10%, Beli 3 hemat 15% — dengan widget halaman produk, tag foto, dan sinkronisasi diskon Shopify otomatis. Pro adalah $2/bulan untuk dukungan email.",
+    "imageAlt": "Halaman produk dengan tingkatan Beli 2 dan Beli 3 diskon kuantitas dan pemilih padu padan",
+    "stats": [
+      {
+        "value": "Gratis",
+        "label": "penawaran inti, tanpa batas"
+      },
+      {
+        "value": "Pro $2",
+        "label": "Dukungan email"
+      },
+      {
+        "value": "Tak terbatas",
+        "label": "penawaran diskon kuantitas berjenjang"
+      }
+    ],
+    "installTitle": "Instal di Shopify",
+    "installSubtitle": "Tambahkan BundleStack dari Shopify App Store, lalu buka dari Aplikasi di admin Anda. Instalasi dan autentikasi tetap di Shopify.",
+    "installCta": "Instal di Shopify App Store",
+    "installSecondary": "Tonton panduan produk"
+  },
+  "demo": {
+    "heading": "Lihat penawaran di halaman produk sebenarnya",
+    "subheading": "Pembeli memilih tingkat kuantitas, mencampur barang setelah Beli 2, dan diskon berlaku saat checkout. Panduannya adalah alur yang sama yang diatur pedagang di admin.",
+    "codesTitle": "Cobalah langsung: SAVE10 atau FLAT50 saat checkout",
+    "codesText": "Buka toko demo dari tombol Lihat toko demo di daftar App Store Shopify kami, tambahkan produk ke keranjang, dan gunakan kupon saat checkout. SAVE10 mengambil diskon 10% untuk pesanan; FLAT50 mendapat diskon $50.",
+    "codesCta": "Buka daftar App Store untuk melihat toko demo",
+    "codesLabel": "Kode kupon demo",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "Diskon 10% untuk pesanan Anda"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "Diskon $50 untuk pesanan Anda"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Semua yang Anda perlukan untuk berkembang AOV",
+    "subheading": "BundleStack mempertahankan diskon kuantitas, BOGO, hadiah gratis, campur & cocokkan, pembuat bundel, dan sering dibeli bersama pada paket Gratis. Pro adalah $2/bulan untuk dukungan email.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Diskon kuantitas, BOGO, dan hadiah gratis",
+        "text": "Diskon berjenjang seperti Beli 2 hemat 10%, Beli 1 gratis 1, atau hadiah gratis. Targetkan produk atau koleksi, jadwalkan tanggal mulai dan berakhir, dan sinkronkan Shopify Function diskon saat checkout."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, tata letak, dan tag foto",
+        "text": "Hilangkan blok BundleStack pada halaman produk. Pembeli memilih tingkatan dalam satu klik. Pilih tata letak bertumpuk, baris, atau bungkus, gaya penawaran dengan warna merek Anda sendiri, dan tampilkan tag penawaran pada koleksi dan foto produk."
+      },
+      {
+        "icon": "🛒",
+        "title": "Padu padankan, cocokkan, pembuat, dan tingkatkan penjualan",
+        "text": "BOGO, hadiah gratis, campur & cocokkan, pembuat bundel, sering dibeli bersama, dan kupon tetap pada paket Gratis. Pembeli dapat menambahkan upsell yang cocok dari halaman produk atau keranjang."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack dasbor dengan kesehatan toko dan pratinjau penawaran langsung",
+        "caption": "Dasbor, kesehatan toko, dan pratinjau penawaran"
+      },
+      {
+        "alt": "Daftar penawaran dengan penargetan koleksi dan opsi tata letak",
+        "caption": "Opsi penargetan koleksi dan tata letak"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Tata letak apa pun. Palet apa pun.",
+    "subheading": "Bandingkan setiap tingkatan secara berdampingan dalam baris horizontal, biarkan kartu terbungkus di layar sempit, atau gaya penawaran apa pun dengan warna merek Anda sendiri — kontras yang mudah diakses sudah ada di dalamnya.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Tata letak baris",
+        "text": "Tampilkan setiap tingkat kuantitas secara berdampingan sehingga pembeli dapat membandingkan diskon secara sekilas."
+      },
+      {
+        "color": "#be123c",
+        "title": "Bungkus tata letak",
+        "text": "Kartu dialirkan ulang secara otomatis pada layar sempit dan halaman produk dengan lebar lebih kecil."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Warna merek khusus",
+        "text": "Tetapkan aksen, latar belakang, teks, dan warna tingkat yang dipilih per penawaran, dengan kontras bawaan yang dapat dibaca."
+      }
+    ],
+    "figureAlt": "Tata letak widget baris, bungkus, dan warna merek khusus di Shopify halaman produk"
+  },
+  "pricing": {
+    "heading": "Harga",
+    "subheading": "Mulai dengan rencana Gratis. Tingkatkan ke Pro hanya jika Anda ingin dukungan email.",
+    "forever": "selamanya",
+    "month": "bulan",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Gratis",
+        "price": "$0",
+        "blurb": "Penawaran inti tanpa biaya bulanan dan tanpa batasan pendapatan.",
+        "features": [
+          "Penawaran tak terbatas untuk diskon kuantitas, BOGO, dan hadiah gratis",
+          "Upsell di halaman produk dan di keranjang",
+          "Campur & cocokkan dengan pemilih potongan di halaman produk",
+          "Pembuat bundel",
+          "Kode diskon checkout (kupon)",
+          "Widget tema halaman produk dan tag foto",
+          "Sinkronisasi diskon Shopify otomatis",
+          "Pemilih produk — tanpa ID manual",
+          "Pemantau kesehatan toko"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Pertahankan setiap fitur Gratis dan tambahkan dukungan email.",
+        "features": [
+          "Semua yang ada di Gratis",
+          "Dukungan pelanggan email"
+        ]
+      }
+    ],
+    "cta": "Instal di Shopify App Store"
+  },
+  "compare": {
+    "heading": "Bagaimana kami membandingkannya dengan aplikasi lain",
+    "subheading": "Sebagian besar aplikasi diskon kuantitas mengenakan biaya $7–30/bulan atau membatasi paket gratis berdasarkan pendapatan. Aplikasi AOV all-in-one lebih mahal dan membutuhkan waktu lebih lama untuk disiapkan. BundleStack membuat diskon kuantitas, BOGO, hadiah gratis, campur & cocokkan, dan pembuat bundel tetap gratis.",
+    "columns": {
+      "whatYouGet": "Apa yang Anda dapatkan",
+      "bundleStack": "BundleStack",
+      "specialists": "Aplikasi diskon kuantitas",
+      "suites": "AOV aplikasi lengkap"
+    },
+    "rows": [
+      {
+        "label": "Harga khas",
+        "us": "Gratis rencana; Pro $2/bln",
+        "specialists": "Seringkali $7–30/bln, atau paket gratis dengan batasan pendapatan",
+        "suites": "Seringkali $20–100+/bln"
+      },
+      {
+        "label": "Diskon kuantitas",
+        "us": "Tidak terbatas pada paket Gratis, tanpa batas pendapatan",
+        "specialists": "Ya — ini adalah produk inti",
+        "suites": "Ya, ditambah banyak jenis penawaran lainnya"
+      },
+      {
+        "label": "BOGO",
+        "us": "Termasuk dalam paket Gratis, termasuk produk berbeda BOGO",
+        "specialists": "Biasanya pada paket berbayar",
+        "suites": "Biasanya disertakan"
+      },
+      {
+        "label": "Peningkatan penjualan halaman produk dan keranjang",
+        "us": "Termasuk dalam paket Gratis",
+        "specialists": "Kadang-kadang",
+        "suites": "Biasanya merupakan fitur andalan"
+      },
+      {
+        "label": "Campur & cocokkan",
+        "us": "Termasuk dalam paket Gratis, dengan pemilih bagian halaman produk",
+        "specialists": "Biasanya pada paket berbayar",
+        "suites": "Biasanya disertakan"
+      },
+      {
+        "label": "Kupon",
+        "us": "Termasuk dalam paket Gratis",
+        "specialists": "Bervariasi berdasarkan aplikasi",
+        "suites": "Biasanya disertakan"
+      },
+      {
+        "label": "Hadiah gratis",
+        "us": "Termasuk dalam paket Gratis, dengan penambahan otomatis opsional",
+        "specialists": "Bervariasi berdasarkan aplikasi",
+        "suites": "Biasanya disertakan"
+      },
+      {
+        "label": "Pembuat bundel",
+        "us": "Termasuk dalam paket Gratis",
+        "specialists": "Bervariasi berdasarkan aplikasi",
+        "suites": "Biasanya disertakan"
+      },
+      {
+        "label": "Diskon pembayaran",
+        "us": "Shopify Function — otomatis",
+        "specialists": "Berfungsi pada beberapa rencana; yang lain masih menggunakan kode",
+        "suites": "Biasanya otomatis"
+      },
+      {
+        "label": "Widget halaman produk",
+        "us": "Blok tema, penyematan aplikasi, dan tag foto",
+        "specialists": "Biasanya",
+        "suites": "Biasanya, seringkali lebih banyak template"
+      },
+      {
+        "label": "Dukungan email",
+        "us": "Pro",
+        "specialists": "Biasanya berbayar",
+        "suites": "Biasanya pada tingkatan yang lebih tinggi"
+      },
+      {
+        "label": "Ulasan dan pemasangan",
+        "us": "Daftar baru — ulasan langsung di App Store",
+        "specialists": "Seringkali ribuan ulasan",
+        "suites": "Seringkali ribuan ulasan"
+      }
+    ],
+    "note": "Aplikasi spesialis menyertakan listingan seperti Bundler dan Kaching. AOV aplikasi menyertakan alat yang lebih luas seperti Bold, Pumper, dan Rebuy. Harga dan fitur pesaing berubah — periksa setiap daftar App Store. BundleStack ulasan ada di {link}.",
+    "noteLink": "Shopify Daftar App Store",
+    "winsTitle": "Dimana BundleStack menang",
+    "wins": [
+      "Tidak ada batasan pendapatan pada paket Gratis untuk diskon kuantitas, BOGO, hadiah gratis, campur & cocokkan, pembuat bundel, peningkatan penjualan keranjang, dan kupon.",
+      "Pro adalah $2/bulan untuk dukungan email.",
+      "Diskon berlaku saat checkout melalui Shopify Function, bukan kode yang harus dimasukkan pembeli.",
+      "Uninstall akan menghapus diskon yang BundleStack dibuat.",
+      "Admin tetap kecil: pilih produk, tetapkan tingkatan, tayangkan."
+    ],
+    "consTitle": "Dimana orang lain lebih kuat",
+    "cons": [
+      "Listingannya masih baru, jadi ulasan publik dan jumlah pemasangan masih sama dengan Bundler, Kaching, Bold, dan Rebuy.",
+      "BundleStack adalah aplikasi penawaran, bukan rangkaian merchandising dengan alur email atau pengujian A/B."
+    ]
+  },
+  "steps": {
+    "heading": "Aktif dan berjalan dalam 3 langkah",
+    "items": [
+      {
+        "title": "Instal dan sambungkan",
+        "text": "Tambahkan BundleStack dari Shopify App Store dan otorisasi akses melalui Shopify."
+      },
+      {
+        "title": "Buat penawaran",
+        "text": "Pilih produk atau koleksi, tetapkan tingkatan kuantitas, dan aktifkan. Diskon disinkronkan ke Shopify secara otomatis."
+      },
+      {
+        "title": "Simpan widgetnya",
+        "text": "Buka editor tema, aktifkan blok BundleStack atau penyematan aplikasi, lalu klik Simpan. Simpan kesehatan di aplikasi memeriksa apakah widget aktif."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Diskon kuantitas, BOGO, hadiah gratis, dan peningkatan penjualan untuk Shopify · Mulai gratis, Pro $2/bulan",
+    "appStore": "Shopify Toko Aplikasi",
+    "privacy": "Kebijakan Privasi",
+    "support": "Mendukung"
+  },
+  "public": {
+    "navAria": "Halaman publik",
+    "appStore": "Toko Aplikasi",
+    "privacy": "Pribadi",
+    "support": "Mendukung",
+    "home": "Rumah",
+    "footerLine": "**BundleStack** · Diskon kuantitas untuk Shopify"
+  },
+  "support": {
+    "metaTitle": "Dukungan · BundleStack",
+    "metaDescription": "Dapatkan bantuan BundleStack dari admin Shopify, perbaiki widget halaman produk yang hilang, dan konfirmasi diskon diskon kuantitas saat checkout.",
+    "title": "Mendukung",
+    "subtitle": "BundleStack · diskon kuantitas untuk Shopify",
+    "helpHeading": "Dapatkan bantuan di Shopify admin",
+    "helpBody": "Buka **BundleStack** dari sidebar admin Shopify Anda dan buka **Support**. Pesan terkait dengan akun staf Shopify Anda — kami membalas email saat login Shopify Anda, bukan kotak masuk publik.",
+    "faqHeading": "Pertanyaan umum",
+    "q1": "Diskon tidak muncul saat checkout?",
+    "a1": "Konfirmasikan bahwa penawaran tersebut **Aktif**, produk disertakan dalam penawaran, dan jumlah keranjang memenuhi minimum tingkatan Anda. Diskon otomatis berlaku saat checkout — bukan di halaman keranjang di semua tema.",
+    "q2": "Widget tidak terlihat di halaman produk?",
+    "a2": "Buka editor tema → template produk → tambahkan blok aplikasi **BundleStack** atau aktifkan penyematan aplikasi, lalu klik **Simpan**. Shopify mengharuskan Simpan sebelum widget ditampilkan di toko langsung. Gunakan panel kesehatan Store di aplikasi untuk pemeriksaan sekali klik.",
+    "q3": "Mencopot pemasangan aplikasi",
+    "a3": "Mencopot pemasangan akan menghapus BundleStack diskon dan data penawaran secara otomatis. Hapus blok tema dari template produk Anda jika Anda tidak lagi membutuhkannya.",
+    "bugsHeading": "Laporan bug & permintaan fitur",
+    "bugsBody": "Gunakan halaman Dukungan dalam aplikasi dari admin Shopify Anda. Sertakan domain toko Anda, langkah-langkah untuk mereproduksi, dan apa yang Anda harapkan — harap jangan ada data pribadi pelanggan."
+  },
+  "privacy": {
+    "metaTitle": "Kebijakan Privasi · BundleStack",
+    "metaDescription": "Bagaimana BundleStack menyimpan sesi toko, konfigurasi penawaran, dan ID diskon, serta data pelanggan apa yang tidak disimpan aplikasi.",
+    "title": "Kebijakan Privasi",
+    "subtitle": "Terakhir diperbarui: Juli 2026 · BundleStack Shopify Aplikasi",
+    "overviewHeading": "Ringkasan",
+    "overviewBody": "BundleStack (“kami”, “aplikasi”) membantu Shopify penjual membuat diskon kuantitas dan menawarkan paket diskon. Kebijakan ini menjelaskan data apa yang diproses aplikasi dan cara kami menangani permintaan privasi.",
+    "storeHeading": "Data yang kami simpan",
+    "storeBullets": [
+      "Beli domain dan token sesi OAuth (diperlukan untuk mengoperasikan aplikasi)",
+      "Konfigurasi penawaran (judul, ID produk, tingkat diskon, status)",
+      "Penukaran diskon dihitung dari Shopify diskon otomatis yang disinkronkan",
+      "Shopify ID diskon yang dibuat oleh aplikasi"
+    ],
+    "noStoreHeading": "Data tidak kami simpan",
+    "noStoreBullets": [
+      "Nama pelanggan, email, atau nomor telepon",
+      "Detail pesanan individual atau konten item baris",
+      "Informasi kartu pembayaran atau penagihan (Shopify menangani penagihan)"
+    ],
+    "retentionHeading": "Retensi & penghapusan data",
+    "retentionBody": "Saat Anda mencopot pemasangan BundleStack, kami menghapus Shopify diskon yang dibuat oleh aplikasi dan menghapus sesi OAuth. Konfigurasi penawaran dipertahankan sebentar sehingga pemasangan ulang dapat memulihkannya, lalu webhook kepatuhan `shop/redact` menghapus catatan toko yang tersisa (termasuk penawaran) dalam waktu 48 jam setelah pencopotan pemasangan.",
+    "requestsHeading": "Permintaan data pelanggan",
+    "requestsBody": "Karena BundleStack tidak menyimpan data pribadi pelanggan, biasanya tidak ada data yang dapat diekspor atau disunting per pelanggan. Jika Anda menerima permintaan data pelanggan, Anda dapat memberi tahu pelanggan bahwa aplikasi ini tidak menyimpan informasi pribadi mereka.",
+    "contactHeading": "Kontak",
+    "contactBody": "Untuk pertanyaan privasi, buka BundleStack di admin Shopify Anda dan buka **Dukungan**. Kami membalas menggunakan email di akun staf Shopify Anda."
+  }
+}

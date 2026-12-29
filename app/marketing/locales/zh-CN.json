@@ -1,0 +1,312 @@
+{
+  "languageLabel": "语言",
+  "meta": {
+    "title": "BundleStack：数量折扣和批量折扣",
+    "description": "数量折扣、BOGO、赠品、混搭、套装组合以及免费版计划中的购物车追加销售。买 2 件节省 10%，买 3 件节省 15%。专业版的价格为邮件支持每月 2 美元。"
+  },
+  "hero": {
+    "titleBefore": "将单个订单变成",
+    "titleHighlight": "更大的购物车",
+    "text": "数量折扣、BOGO、赠品、混搭、套装组合和免费版计划的购物车追加销售 — 购买 2 节省 10%，购买 3 节省 15% — 带有产品页面小部件、照片标签和自动Shopify折扣同步。专业版的价格为邮件支持每月 2 美元。",
+    "imageAlt": "包含 Buy 2 和 Buy 3数量折扣层以及混合搭配选择器的产品页面",
+    "stats": [
+      {
+        "value": "免费版",
+        "label": "核心优惠，无上限"
+      },
+      {
+        "value": "专业版 $2",
+        "label": "邮件支持"
+      },
+      {
+        "value": "无限",
+        "label": "分级数量折扣优惠"
+      }
+    ],
+    "installTitle": "安装在Shopify",
+    "installSubtitle": "从ShopifyApp Store 添加BundleStack，然后从管理员中的应用程序将其打开。安装和身份验证停留在Shopify。",
+    "installCta": "在ShopifyApp Store 上安装",
+    "installSecondary": "观看产品演练"
+  },
+  "demo": {
+    "heading": "在真实产品页面上查看报价",
+    "subheading": "购物者选择数量等级，购买 2 件后混合购买，并在结账时享受折扣。该演练与商家在后台设置的流程相同。",
+    "codesTitle": "现场试用：结账时SAVE10或FLAT50",
+    "codesText": "通过我们的ShopifyApp Store 列表中的“查看演示商店”按钮打开演示商店，将产品添加到购物车，然后在结账时应用优惠券。SAVE10订单享受 10% 折扣；FLAT50立减 50 美元。",
+    "codesCta": "打开 App Store 列表以查看演示商店",
+    "codesLabel": "演示优惠券代码",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "订单优惠 10%"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "订单立减 50 美元"
+      }
+    ]
+  },
+  "features": {
+    "heading": "成长所需的一切AOV",
+    "subheading": "BundleStack将数量折扣、BOGO、赠品、混搭、套装组合和经常一起购买保留在免费版计划中。专业版的价格为邮件支持每月 2 美元。",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "数量折扣、BOGO和赠品",
+        "text": "分级折扣，例如买 2 节省 10%、买 1 送 1 或免费礼品。定位产品或系列，安排开始和结束日期，并在结账时同步Shopify Function折扣。"
+      },
+      {
+        "icon": "🎨",
+        "title": "小部件、布局和照片标签",
+        "text": "将BundleStack块拖放到产品页面上。购物者只需点击一下即可选择一个级别。选择堆叠式、行式或环绕式布局，使用您自己的品牌颜色设计优惠，并在系列和产品照片上显示优惠标签。"
+      },
+      {
+        "icon": "🛒",
+        "title": "混合、匹配、构建和追加销售",
+        "text": "BOGO、赠品、混搭、套装组合、经常一起购买和优惠券保留在免费版计划中。购物者可以从产品页面或购物车添加匹配的追加销售。"
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack仪表板，包含商店健康状况和实时优惠预览",
+        "caption": "仪表板、商店运行状况和优惠预览"
+      },
+      {
+        "alt": "提供包含集合定位和布局选项的列表",
+        "caption": "集合定位和布局选项"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "任何布局。任何调色板。",
+    "subheading": "在水平行中并排比较每一层，让卡片在窄屏幕上环绕，或者使用您自己的品牌颜色设计任何报价 - 内置易于访问的对比度。",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "行布局",
+        "text": "并排显示每个数量等级，以便购物者一目了然地比较折扣。"
+      },
+      {
+        "color": "#be123c",
+        "title": "换行布局",
+        "text": "卡片会在窄屏幕和宽度较小的产品页面上自动重排。"
+      },
+      {
+        "color": "#38bdf8",
+        "title": "定制品牌颜色",
+        "text": "设置每个优惠的强调、背景、文本和选定层颜色，并内置可读对比度。"
+      }
+    ],
+    "figureAlt": "Shopify产品页面上的行、换行和自定义品牌颜色小部件布局"
+  },
+  "pricing": {
+    "heading": "定价",
+    "subheading": "从免费版计划开始。仅当您需要邮件支持时才升级到专业版。",
+    "forever": "永远",
+    "month": "月",
+    "plans": [
+      {
+        "id": "free",
+        "name": "免费版",
+        "price": "$0",
+        "blurb": "核心优惠不收取月费，也没有收入上限。",
+        "features": [
+          "数量折扣、BOGO和赠品无限优惠",
+          "产品页面和购物车上的追加销售",
+          "带商品页件数选择器的混搭",
+          "套装组合",
+          "结账优惠码",
+          "商品页主题小组件和图片标签",
+          "自动同步 Shopify 折扣",
+          "产品选择器 — 无手动 ID",
+          "店铺状态监控"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "专业版",
+        "price": "$2",
+        "blurb": "保留每个免费版功能并添加邮件支持。",
+        "features": [
+          "包含免费版全部功能",
+          "邮件客户支持"
+        ]
+      }
+    ],
+    "cta": "在ShopifyApp Store 上安装"
+  },
+  "compare": {
+    "heading": "我们与其他应用程序的比较",
+    "subheading": "大多数数量折扣应用程序的收费为 7-30 美元/月，或者根据收入限制免费计划。一体化的AOV应用程序成本更高，设置时间也更长。BundleStack使数量折扣、BOGO、赠品、混搭和套装组合保持免费。",
+    "columns": {
+      "whatYouGet": "你得到什么",
+      "bundleStack": "BundleStack",
+      "specialists": "数量折扣应用程序",
+      "suites": "一体化AOV应用程序"
+    },
+    "rows": [
+      {
+        "label": "典型价格",
+        "us": "免费版计划；专业版$2/月",
+        "specialists": "通常为 7-30 美元/月，或有收入上限的免费计划",
+        "suites": "通常每月 20–100 美元以上"
+      },
+      {
+        "label": "数量折扣",
+        "us": "免费版计划无限制，无收入上限",
+        "specialists": "是的——这是核心产品",
+        "suites": "是的，还有许多其他优惠类型"
+      },
+      {
+        "label": "BOGO",
+        "us": "包含在免费版计划中，包括不同产品BOGO",
+        "specialists": "通常采用付费计划",
+        "suites": "通常包括在内"
+      },
+      {
+        "label": "产品页面和购物车追加销售",
+        "us": "包含在免费版计划中",
+        "specialists": "有时",
+        "suites": "通常是旗舰功能"
+      },
+      {
+        "label": "混搭",
+        "us": "包含在免费版计划中，带有产品页面片段选择器",
+        "specialists": "通常采用付费计划",
+        "suites": "通常包括在内"
+      },
+      {
+        "label": "优惠券",
+        "us": "包含在免费版计划中",
+        "specialists": "因应用程序而异",
+        "suites": "通常包括在内"
+      },
+      {
+        "label": "赠品",
+        "us": "包含在免费版计划中，可选择自动添加",
+        "specialists": "因应用程序而异",
+        "suites": "通常包括在内"
+      },
+      {
+        "label": "套装组合",
+        "us": "包含在免费版计划中",
+        "specialists": "因应用程序而异",
+        "suites": "通常包括在内"
+      },
+      {
+        "label": "结账折扣",
+        "us": "Shopify Function— 自动",
+        "specialists": "某些计划的功能；其他人仍然使用代码",
+        "suites": "通常是自动的"
+      },
+      {
+        "label": "产品页面小部件",
+        "us": "主题块、应用程序嵌入和照片标签",
+        "specialists": "通常",
+        "suites": "通常，往往有更多的模板"
+      },
+      {
+        "label": "邮件支持",
+        "us": "专业版",
+        "specialists": "通常是付费的",
+        "suites": "通常在较高层"
+      },
+      {
+        "label": "评论和安装",
+        "us": "新列表 - App Store 上实时评论",
+        "specialists": "通常有数千条评论",
+        "suites": "通常有数千条评论"
+      }
+    ],
+    "note": "专业应用程序包括Bundler和Kaching等列表。AOV应用包括更广泛的工具，例如Bold、Pumper和Rebuy。竞争对手的价格和功能发生变化 - 检查每个 App Store 列表。BundleStack条评论位于{link}。",
+    "noteLink": "Shopify应用商店列表",
+    "winsTitle": "BundleStack获胜",
+    "wins": [
+      "免费版计划的数量折扣、BOGO、赠品、混搭、套装组合、购物车追加销售和优惠券没有收入上限。",
+      "专业版的价格为邮件支持每月 2 美元。",
+      "折扣在结帐时通过Shopify Function进行，而不是购物者必须输入的代码。",
+      "卸载会删除创建的折扣BundleStack。",
+      "管理员规模较小：选择产品、设置层级、上线。"
+    ],
+    "consTitle": "别人更强的地方",
+    "cons": [
+      "该列表是新的，因此公众评论和安装计数仍在追赶Bundler、Kaching、Bold和Rebuy。",
+      "BundleStack是一款优惠应用，而不是带有电子邮件流或 A/B 测试的营销套件。"
+    ]
+  },
+  "steps": {
+    "heading": "只需 3 步即可启动并运行",
+    "items": [
+      {
+        "title": "安装并连接",
+        "text": "从ShopifyApp Store 添加BundleStack并通过Shopify授权访问。"
+      },
+      {
+        "title": "创建报价",
+        "text": "选择产品或系列，设置数量等级并激活。折扣自动同步到Shopify。"
+      },
+      {
+        "title": "保存小部件",
+        "text": "打开主题编辑器，启用BundleStack块或应用程序嵌入，然后单击“保存”。在应用程序中存储健康状况会检查小部件是否处于活动状态。"
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · 数量折扣、BOGO、免费礼品以及Shopify的追加销售 · 免费开始，专业版每月 2 美元",
+    "appStore": "Shopify应用商店",
+    "privacy": "隐私政策",
+    "support": "支持"
+  },
+  "public": {
+    "navAria": "公共页面",
+    "appStore": "应用商店",
+    "privacy": "隐私",
+    "support": "支持",
+    "home": "家",
+    "footerLine": "**BundleStack** ·Shopify的数量折扣"
+  },
+  "support": {
+    "metaTitle": "支持·BundleStack",
+    "metaDescription": "从Shopify管理员处获取BundleStack帮助，修复缺失的产品页面小部件，并在结账时确认数量折扣折扣。",
+    "title": "支持",
+    "subtitle": "BundleStack·数量折扣为Shopify",
+    "helpHeading": "在Shopify管理中获取帮助",
+    "helpBody": "从您的Shopify管理侧边栏打开 **BundleStack** 并转到 **支持**。消息与您的Shopify员工帐户绑定 - 我们会在您的Shopify登录名（而不是公共收件箱）上回复电子邮件。",
+    "faqHeading": "常见问题",
+    "q1": "结帐时未显示折扣？",
+    "a1": "确认优惠处于**有效**，产品包含在优惠中，并且购物车数量满足您的最低等级要求。自动折扣适用于结帐时 - 不适用于所有主题的购物车页面。",
+    "q2": "小部件在产品页面上不可见？",
+    "a2": "打开主题编辑器→产品模板→添加**BundleStack**应用程序块或启用应用程序嵌入，然后单击**保存**。Shopify要求在小部件显示在实时商店之前保存。使用应用程序中的商店运行状况面板进行一键检查。",
+    "q3": "卸载应用程序",
+    "a3": "卸载会自动删除BundleStack折扣和优惠数据。如果您不再需要该主题块，请从产品模板中删除它。",
+    "bugsHeading": "错误报告和功能请求",
+    "bugsBody": "使用您的Shopify管理员的应用内支持页面。包括您的商店域名、复制步骤以及您的期望 - 请不要提供客户个人数据。"
+  },
+  "privacy": {
+    "metaTitle": "隐私政策 ·BundleStack",
+    "metaDescription": "BundleStack如何存储商店会话、优惠配置和折扣 ID，以及应用不保留哪些客户数据。",
+    "title": "隐私政策",
+    "subtitle": "最后更新时间：2026 年 7 月 ·BundleStackShopify应用",
+    "overviewHeading": "概述",
+    "overviewBody": "BundleStack（“我们”、“应用程序”）帮助Shopify商家创建数量折扣和捆绑折扣优惠。本政策描述了应用程序处理哪些数据以及我们如何处理隐私请求。",
+    "storeHeading": "我们存储的数据",
+    "storeBullets": [
+      "商店域和 OAuth 会话令牌（操作应用程序所需）",
+      "优惠配置（标题、产品 ID、折扣等级、状态）",
+      "折扣兑换计数来自同步的Shopify自动折扣",
+      "应用创建的Shopify个折扣 ID"
+    ],
+    "noStoreHeading": "我们不存储的数据",
+    "noStoreBullets": [
+      "客户姓名、电子邮件或电话号码",
+      "单个订单详细信息或行项目内容",
+      "付款或帐单卡信息（Shopify处理帐单）"
+    ],
+    "retentionHeading": "数据保留和删除",
+    "retentionBody": "当您卸载BundleStack时，我们会删除该应用创建的Shopify折扣并删除 OAuth 会话。优惠配置会短暂保留，以便重新安装可以恢复它，然后`shop/redact`合规性 Webhook 会在卸载后 48 小时内删除剩余的商店记录（包括优惠）。",
+    "requestsHeading": "客户数据请求",
+    "requestsBody": "由于BundleStack不存储客户个人数据，因此通常无需为每个客户导出或编辑任何数据。如果您收到客户数据请求，您可以告知客户此应用程序不会保留他们的个人信息。",
+    "contactHeading": "接触",
+    "contactBody": "对于隐私问题，请在您的Shopify管理员中打开BundleStack并转到 **支持**。我们使用您的Shopify员工帐户上的电子邮件进行回复。"
+  }
+}

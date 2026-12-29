@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import {
   isRouteErrorResponse,
   Links,
@@ -8,6 +9,7 @@ import {
   useLoaderData,
   useRouteError,
 } from "react-router";
+import { isRtlLocale, localeFromRequest } from "./i18n";
 
 function needsShopifyAppBridge(request: Request) {
   const url = new URL(request.url);
@@ -20,7 +22,9 @@ function needsShopifyAppBridge(request: Request) {
 }
 
 export const loader = async ({ request }: { request: Request }) => {
+  const locale = localeFromRequest(request);
   return {
+    locale,
     apiKey: needsShopifyAppBridge(request)
       ? process.env.SHOPIFY_API_KEY || ""
       : "",
@@ -88,10 +92,16 @@ export function ErrorBoundary() {
 }
 
 export default function App() {
-  const { apiKey } = useLoaderData<typeof loader>();
+  const { apiKey, locale } = useLoaderData<typeof loader>();
+  const rtl = isRtlLocale(locale);
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+    document.documentElement.dir = rtl ? "rtl" : "ltr";
+  }, [locale, rtl]);
 
   return (
-    <html lang="en">
+    <html lang={locale} dir={rtl ? "rtl" : "ltr"}>
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width,initial-scale=1" />

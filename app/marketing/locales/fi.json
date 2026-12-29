@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Kieli",
+  "meta": {
+    "title": "BundleStack: Määräalennukset ja määräalennukset",
+    "description": "Määräalennukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja ja ostoskori lisää myyntiä Ilmainen-suunnitelmassa. Osta 2, säästä 10%, osta 3, säästä 15%. Pro on 2 $/kk hintaan sähköpostituki."
+  },
+  "hero": {
+    "titleBefore": "Muuta yksittäiset tilaukset ",
+    "titleHighlight": "isommiksi kärryiksi",
+    "text": "Määräalennukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja ja ostoskori lisää myyntiä Ilmainen-suunnitelmassa – osta 2, säästä 10 %, osta 3, säästä 15 % – tuotesivun widgetin, valokuvatunnisteiden ja automaattisen Shopify alennussynkronoinnin avulla. Pro on 2 $/kk hintaan sähköpostituki.",
+    "imageAlt": "Tuotesivu, jossa on Osta 2 ja Osta 3 määräalennukset tasot ja sekoitus-valitsin",
+    "stats": [
+      {
+        "value": "Ilmainen",
+        "label": "perustarjoukset, ei ylärajaa"
+      },
+      {
+        "value": "Pro $2",
+        "label": "Sähköpostituki"
+      },
+      {
+        "value": "Rajoittamaton",
+        "label": "porrastetut alennustarjoukset"
+      }
+    ],
+    "installTitle": "Asenna Shopify",
+    "installSubtitle": "Lisää BundleStack Shopify App Storesta ja avaa se sitten järjestelmänvalvojan Appsista. Asennus ja todennus pysyvät päällä Shopify.",
+    "installCta": "Asenna Shopify App Storesta",
+    "installSecondary": "Katso tuotteen esittely"
+  },
+  "demo": {
+    "heading": "Katso tarjous oikealta tuotesivulta",
+    "subheading": "Ostajat valitsevat määrätason, sekoittavat kappaleet Osta 2:n jälkeen, ja alennus on voimassa kassalla. Ohjaus on samat virtauskauppiaat, jotka on asetettu järjestelmänvalvojaan.",
+    "codesTitle": "Kokeile livenä: SAVE10 tai FLAT50 kassalla",
+    "codesText": "Avaa demokauppa Näytä demokauppa -painikkeesta Shopify App Store -listallamme, lisää tuotteita ostoskoriin ja käytä kuponki kassalla. SAVE10 saa 10 % alennuksen tilauksesta; FLAT50 saa 50 dollaria alennusta.",
+    "codesCta": "Avaa App Store -listaus nähdäksesi esittelykaupan",
+    "codesLabel": "Demo kuponkikoodit",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "10% alennus tilauksestasi"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "50 dollaria tilauksestasi"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Kaikki mitä tarvitset kasvuun AOV",
+    "subheading": "BundleStack pitää määräalennukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja ja usein yhdessä ostetut Ilmainen-suunnitelmassa. Pro on 2 $/kk hintaan sähköpostituki.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Määräalennukset, BOGO ja ilmaiset lahjat",
+        "text": "Porrastetut alennukset, kuten Osta 2, säästä 10%, Osta 1 saat 1 tai ilmainen lahja. Kohdista tuotteisiin tai kokoelmiin, ajoita aloitus- ja lopetuspäivä ja synkronoi Shopify Function alennusta kassalla."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, asettelut ja valokuvatunnisteet",
+        "text": "Pudota BundleStack-lohko tuotesivulle. Ostajat valitsevat tason yhdellä napsautuksella. Valitse pinottu, rivi- tai rivitysasettelu, muotoile tarjoukset omilla merkkiväreilläsi ja näytä tarjoustunnisteet kokoelma- ja tuotekuvissa."
+      },
+      {
+        "icon": "🛒",
+        "title": "Sekoita, yhdistä, rakentajia ja lisää myyntiä",
+        "text": "BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja, usein yhdessä ostetut ja kupongit pysyvät Ilmainen-paketissa. Ostajat voivat lisätä vastaavan lisämyynnin tuotesivulta tai ostoskoriin."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack hallintapaneeli, jossa on myymälän kunto ja tarjouksen esikatselu",
+        "caption": "Kojelauta, myymälän kunto ja tarjouksen esikatselu"
+      },
+      {
+        "alt": "Tarjousluettelo, jossa on kokoelmakohdistus ja asetteluvaihtoehtoja",
+        "caption": "Kokoelman kohdistus- ja asetteluvaihtoehdot"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Mikä tahansa asettelu. Mikä tahansa paletti.",
+    "subheading": "Vertaa jokaista tasoa vierekkäin vaakasuorassa rivissä, anna korttien kääriä kapeille näytöille tai muotoilla mitä tahansa tarjousta omilla merkkiväreilläsi – sisäänrakennettu esteetön kontrasti.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Rivien asettelu",
+        "text": "Näytä kaikki määrät vierekkäin, jotta ostajat voivat vertailla alennuksia yhdellä silmäyksellä."
+      },
+      {
+        "color": "#be123c",
+        "title": "Kääritty asettelu",
+        "text": "Kortit sulautuvat automaattisesti kapeilla näytöillä ja tuotesivuilla, joiden leveys on pienempi."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Mukautetut merkkivärit",
+        "text": "Aseta korostus-, tausta-, teksti- ja valitun tason värit tarjouskohtaisesti sisäänrakennetulla luettavalla kontrastilla."
+      }
+    ],
+    "figureAlt": "Rivi-, rivitys- ja mukautetut merkkiväriset widget-asettelut Shopify tuotesivulla"
+  },
+  "pricing": {
+    "heading": "Hinnoittelu",
+    "subheading": "Aloita suunnitelmalla Ilmainen. Päivitä versioon Pro vain, jos haluat sähköpostituki.",
+    "forever": "ikuisesti",
+    "month": "kuukausi",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Ilmainen",
+        "price": "$0",
+        "blurb": "Ydintarjoukset ilman kuukausimaksua ja tulokattoa.",
+        "features": [
+          "Rajoittamattomat tarjoukset: Määräalennukset, BOGO ja ilmaiset lahjat",
+          "Lisämyynti tuotesivuilla ja ostoskorissa",
+          "Yhdistele ja sovita tuotesivun osavalitsimella",
+          "Paketin rakentaja",
+          "Kassan alennuskoodit (kupongit)",
+          "Tuotesivun teemawidget ja kuvatunnisteet",
+          "Automaattinen Shopify-alennusten synkronointi",
+          "Tuotevalitsin – ei manuaalisia tunnuksia",
+          "Kaupan kunnon seuranta"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Säilytä jokainen Ilmainen ominaisuus ja lisää sähköpostituki.",
+        "features": [
+          "Kaikki ilmaisesta",
+          "Sähköpostiasiakastuki"
+        ]
+      }
+    ],
+    "cta": "Asenna Shopify App Storesta"
+  },
+  "compare": {
+    "heading": "Miten vertaamme muihin sovelluksiin",
+    "subheading": "Useimmat määräalennussovellukset veloittavat 7–30 dollaria kuukaudessa tai rajoittavat ilmaisen suunnitelman tulojen mukaan. All-in-one-sovellukset AOV maksavat enemmän ja niiden määrittäminen kestää kauemmin. BundleStack pitää määräalennukset, BOGO, ilmaiset lahjat, yhdistele ja sovita ja paketin rakentaja vapaina.",
+    "columns": {
+      "whatYouGet": "Mitä saat",
+      "bundleStack": "BundleStack",
+      "specialists": "Määräalennussovellukset",
+      "suites": "All-in-one AOV sovellusta"
+    },
+    "rows": [
+      {
+        "label": "Tyypillinen hinta",
+        "us": "Ilmainen suunnitelma; Pro 2 $/kk",
+        "specialists": "Usein 7–30 dollaria kuukaudessa tai tulorajoitettu ilmainen paketti",
+        "suites": "Usein $20-100+/kk"
+      },
+      {
+        "label": "Määräalennukset",
+        "us": "Rajoittamaton Ilmainen-suunnitelmassa, ei tulorajaa",
+        "specialists": "Kyllä – tämä on ydintuote",
+        "suites": "Kyllä, sekä monia muita tarjoustyyppejä"
+      },
+      {
+        "label": "BOGO",
+        "us": "Sisältyy sopimukseen Ilmainen, joka sisältää eri tuotteen BOGO",
+        "specialists": "Yleensä maksullisella suunnitelmalla",
+        "suites": "Yleensä mukana"
+      },
+      {
+        "label": "Tuotesivujen ja kärryjen lisämyynti",
+        "us": "Sisältyy Ilmainen-suunnitelmaan",
+        "specialists": "Joskus",
+        "suites": "Yleensä lippulaivaominaisuus"
+      },
+      {
+        "label": "Yhdistele ja sovita",
+        "us": "Sisältyy Ilmainen-suunnitelmaan tuotesivun kappalevalitsimella",
+        "specialists": "Yleensä maksullisella suunnitelmalla",
+        "suites": "Yleensä mukana"
+      },
+      {
+        "label": "Kupongit",
+        "us": "Sisältyy Ilmainen-suunnitelmaan",
+        "specialists": "Vaihtelee sovelluksen mukaan",
+        "suites": "Yleensä mukana"
+      },
+      {
+        "label": "Ilmaiset lahjat",
+        "us": "Sisältyy Ilmainen-pakettiin, valinnaisella automaattisella lisäyksellä",
+        "specialists": "Vaihtelee sovelluksen mukaan",
+        "suites": "Yleensä mukana"
+      },
+      {
+        "label": "Paketin rakentaja",
+        "us": "Sisältyy Ilmainen-suunnitelmaan",
+        "specialists": "Vaihtelee sovelluksen mukaan",
+        "suites": "Yleensä mukana"
+      },
+      {
+        "label": "Kassalla alennukset",
+        "us": "Shopify Function – automaattinen",
+        "specialists": "Toiminnot joissakin suunnitelmissa; toiset käyttävät edelleen koodeja",
+        "suites": "Yleensä automaattinen"
+      },
+      {
+        "label": "Tuotesivu-widget",
+        "us": "Teemalohko, sovelluksen upotus ja valokuvatunnisteet",
+        "specialists": "Yleensä",
+        "suites": "Yleensä usein enemmän malleja"
+      },
+      {
+        "label": "Sähköpostituki",
+        "us": "Pro",
+        "specialists": "Yleensä maksettu",
+        "suites": "Yleensä korkeammalla tasolla"
+      },
+      {
+        "label": "Arvostelut ja asennukset",
+        "us": "Uusi listaus – arvostelut ovat saatavilla App Storessa",
+        "specialists": "Usein tuhansia arvosteluja",
+        "suites": "Usein tuhansia arvosteluja"
+      }
+    ],
+    "note": "Erikoissovellukset sisältävät listauksia, kuten Bundler ja Kaching. AOV-sovellukset sisältävät laajempia työkaluja, kuten Bold, Pumper ja Rebuy. Kilpailijahinnat ja ominaisuudet muuttuvat – tarkista jokainen App Store -listaus. BundleStack arvostelua on osoitteessa {link}.",
+    "noteLink": "Shopify App Store -listaus",
+    "winsTitle": "Missä BundleStack voittaa",
+    "wins": [
+      "Ei tulorajaa Ilmainen-suunnitelmassa: Määräalennukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja, ostoskorin lisämyynti ja kupongit.",
+      "Pro on 2 $/kk hintaan sähköpostituki.",
+      "Alennukset koskevat kassalla Shopify Function:n kautta, ei koodia, jota ostajan tarvitse syöttää.",
+      "Uninstall poistaa luodut alennukset BundleStack.",
+      "Järjestelmänvalvoja pysyy pienenä: valitse tuotteet, aseta tasot ja aloita lähetys."
+    ],
+    "consTitle": "Siellä missä muut ovat vahvempia",
+    "cons": [
+      "Tiedot ovat uusia, joten julkiset arvostelut ja asennusten määrät ovat edelleen perässä Bundler, Kaching, Bold ja Rebuy.",
+      "BundleStack on tarjoussovellus, ei tuotepaketti sähköpostivirralla tai A/B-testeillä."
+    ]
+  },
+  "steps": {
+    "heading": "Käyttöön 3 vaiheessa",
+    "items": [
+      {
+        "title": "Asenna ja liitä",
+        "text": "Lisää BundleStack Shopify App Storesta ja valtuuta käyttö Shopify kautta."
+      },
+      {
+        "title": "Luo tarjous",
+        "text": "Valitse tuotteet tai kokoelmat, aseta määrätasot ja aktivoi. Alennukset synkronoidaan automaattisesti kohteeseen Shopify."
+      },
+      {
+        "title": "Tallenna widget",
+        "text": "Avaa teemaeditori, ota käyttöön BundleStack-lohko tai sovelluksen upotus ja napsauta sitten Tallenna. Store-terveys sovelluksessa tarkistaa, että widget on käytössä."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Määräalennuksia, BOGO, ilmaisia ​​lahjoja ja lisämyyntiä hintaan Shopify · Aloita ilmaiseksi, Pro $2/kk",
+    "appStore": "Shopify App Store",
+    "privacy": "Tietosuojakäytäntö",
+    "support": "Tukea"
+  },
+  "public": {
+    "navAria": "Julkiset sivut",
+    "appStore": "App Storesta",
+    "privacy": "Yksityisyys",
+    "support": "Tukea",
+    "home": "Kotiin",
+    "footerLine": "**BundleStack** · Määräalennukset: Shopify"
+  },
+  "support": {
+    "metaTitle": "Tuki · BundleStack",
+    "metaDescription": "Pyydä BundleStack apua Shopify järjestelmänvalvojalta, korjaa puuttuva tuotesivun widget ja vahvista määräalennukset alennusta kassalla.",
+    "title": "Tukea",
+    "subtitle": "BundleStack · määräalennukset, Shopify",
+    "helpHeading": "Pyydä apua Shopify järjestelmänvalvojalta",
+    "helpBody": "Avaa **BundleStack** Shopify-järjestelmänvalvojan sivupalkista ja siirry kohtaan **Tuki**. Viestit on sidottu henkilökunnan Shopify tiliisi – vastaamme sähköpostiin Shopify kirjautumistunnuksellasi, emme julkiseen postilaatikkoon.",
+    "faqHeading": "Yleisiä kysymyksiä",
+    "q1": "Alennus ei näy kassalla?",
+    "a1": "Varmista, että tarjous on **Aktiivinen**, tuote sisältyy tarjoukseen ja ostoskorin määrä vastaa vähimmäistasoasi. Automaattiset alennukset ovat voimassa kassalla – ei kaikkien teemojen ostoskorisivulla.",
+    "q2": "Widget ei näy tuotesivulla?",
+    "a2": "Avaa teemaeditori → tuotemalli → lisää **BundleStack**-sovelluslohko tai ota sovelluksen upotus käyttöön ja napsauta sitten **Tallenna**. Shopify vaatii Tallenna, ennen kuin widget näkyy live-kaupassa. Käytä sovelluksen Store-terveyspaneelia tarkistaaksesi yhdellä napsautuksella.",
+    "q3": "Sovelluksen asennuksen poistaminen",
+    "a3": "Asennuksen poistaminen poistaa automaattisesti BundleStack alennusta ja tarjousta. Poista teemalohko tuotemallistasi, jos et enää tarvitse sitä.",
+    "bugsHeading": "Virheraportit ja ominaisuuspyynnöt",
+    "bugsBody": "Käytä Shopify-järjestelmänvalvojasi sovelluksen sisäistä tukisivua. Liitä mukaan myymäläsi verkkotunnus, kopiointivaiheet ja odotukset – ei asiakkaan henkilötietoja, kiitos."
+  },
+  "privacy": {
+    "metaTitle": "Tietosuojakäytäntö · BundleStack",
+    "metaDescription": "Miten BundleStack tallentaa kauppaistunnon, tarjousmääritykset ja alennustunnukset ja mitä asiakastietoja sovellus ei säilytä.",
+    "title": "Tietosuojakäytäntö",
+    "subtitle": "Viimeksi päivitetty: heinäkuussa 2026 · BundleStack Shopify Sovellus",
+    "overviewHeading": "Yleiskatsaus",
+    "overviewBody": "BundleStack (\"me\", \"sovellus\") auttaa Shopify kauppiaita luomaan määräalennukset ja yhdistämään alennustarjouksia. Tämä käytäntö kuvaa, mitä tietoja sovellus käsittelee ja kuinka käsittelemme tietosuojapyyntöjä.",
+    "storeHeading": "Tallentamamme tiedot",
+    "storeBullets": [
+      "Osta verkkotunnusta ja OAuth-istuntotunnuksia (tarvitaan sovelluksen käyttämiseen)",
+      "Tarjouksen määritykset (nimikkeet, tuotetunnukset, alennustasot, tila)",
+      "Alennusten lunastusmäärät synkronoiduista Shopify automaattisista alennuksista",
+      "Shopify sovelluksen luomaa alennustunnusta"
+    ],
+    "noStoreHeading": "Tiedot, joita emme tallenna",
+    "noStoreBullets": [
+      "Asiakkaiden nimet, sähköpostiosoitteet tai puhelinnumerot",
+      "Yksittäisen tilauksen tiedot tai rivikohdan sisältö",
+      "Maksu- tai laskutuskortin tiedot (Shopify hoitaa laskutuksen)"
+    ],
+    "retentionHeading": "Tietojen säilyttäminen ja poistaminen",
+    "retentionBody": "Kun poistat BundleStack-asennuksen, poistamme Shopify sovelluksen luomaa alennusta ja OAuth-istuntoja. Tarjouksen määritykset säilyvät hetken aikaa, jotta uudelleenasennus voi palauttaa sen, ja sitten `shop/redact`-yhteensopivuus Webhook poistaa jäljellä olevat kauppatietueet (mukaan lukien tarjoukset) 48 tunnin kuluessa asennuksen poistamisesta.",
+    "requestsHeading": "Asiakastietopyynnöt",
+    "requestsBody": "Koska BundleStack ei tallenna asiakkaiden henkilökohtaisia ​​tietoja, asiakasta kohti ei yleensä ole mitään vietävää tai muokattavaa. Jos saat asiakastietopyynnön, voit ilmoittaa asiakkaalle, että tämä sovellus ei säilytä hänen henkilötietojaan.",
+    "contactHeading": "Ota yhteyttä",
+    "contactBody": "Jos sinulla on tietosuojakysymyksiä, avaa BundleStack Shopify-järjestelmänvalvojassasi ja siirry kohtaan **Tuki**. Vastaamme käyttämällä Shopify henkilöstötilisi sähköpostiviestiä."
+  }
+}

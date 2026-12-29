@@ -1,19 +1,30 @@
 import type { ReactNode } from "react";
 import { Link, useLocation } from "react-router";
+import type { AppLocale } from "../../i18n";
+import { appStoreUrl, localizedPath, type MarketingCopy } from "../../marketing";
+import { LocaleSwitcher } from "../LocaleSwitcher";
+import { RichText } from "../RichText";
 import styles from "./public.module.css";
 
 type PublicPageLayoutProps = {
   title: string;
   subtitle?: string;
+  locale: AppLocale;
+  copy: MarketingCopy;
   children: ReactNode;
 };
 
 export function PublicPageLayout({
   title,
   subtitle,
+  locale,
+  copy,
   children,
 }: PublicPageLayoutProps) {
   const location = useLocation();
+  const homeHref = localizedPath("/", locale);
+  const privacyHref = localizedPath("/privacy", locale);
+  const supportHref = localizedPath("/support", locale);
 
   const navClass = (path: string) =>
     location.pathname === path
@@ -24,25 +35,23 @@ export function PublicPageLayout({
     <div className={styles.page}>
       <header className={styles.header}>
         <div className={styles.headerInner}>
-          <Link to="/" className={styles.brand}>
+          <Link to={homeHref} className={styles.brand}>
             <span className={styles.logo} aria-hidden="true">
               B
             </span>
             <span className={styles.brandName}>BundleStack</span>
           </Link>
-          <nav className={styles.nav} aria-label="Public pages">
-            <a
-              href="https://apps.shopify.com/bundlestack"
-              className={styles.navLink}
-            >
-              App Store
+          <nav className={styles.nav} aria-label={copy.public.navAria}>
+            <a href={appStoreUrl(locale)} className={styles.navLink}>
+              {copy.public.appStore}
             </a>
-            <Link to="/privacy" className={navClass("/privacy")}>
-              Privacy
+            <Link to={privacyHref} className={navClass("/privacy")}>
+              {copy.public.privacy}
             </Link>
-            <Link to="/support" className={navClass("/support")}>
-              Support
+            <Link to={supportHref} className={navClass("/support")}>
+              {copy.public.support}
             </Link>
+            <LocaleSwitcher locale={locale} label={copy.languageLabel} />
           </nav>
         </div>
       </header>
@@ -55,26 +64,23 @@ export function PublicPageLayout({
 
       <footer className={styles.footer}>
         <p>
-          <strong>BundleStack</strong> · Quantity breaks for Shopify
+          <RichText text={copy.public.footerLine} />
         </p>
         <p>
-          <a
-            href="https://apps.shopify.com/bundlestack"
-            className={styles.footerLink}
-          >
-            App Store
+          <a href={appStoreUrl(locale)} className={styles.footerLink}>
+            {copy.public.appStore}
           </a>
           {" · "}
-          <Link to="/" className={styles.footerLink}>
-            Home
+          <Link to={homeHref} className={styles.footerLink}>
+            {copy.public.home}
           </Link>
           {" · "}
-          <Link to="/privacy" className={styles.footerLink}>
-            Privacy
+          <Link to={privacyHref} className={styles.footerLink}>
+            {copy.public.privacy}
           </Link>
           {" · "}
-          <Link to="/support" className={styles.footerLink}>
-            Support
+          <Link to={supportHref} className={styles.footerLink}>
+            {copy.public.support}
           </Link>
         </p>
       </footer>

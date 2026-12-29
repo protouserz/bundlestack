@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Nyelv",
+  "meta": {
+    "title": "BundleStack: Mennyiségi kedvezmények és mennyiségi kedvezmények",
+    "description": "A(z) mennyiségi kedvezmények, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és a kosár további értékesítése a Ingyenes csomagban. 2 vásárlás 10%, 3 vásárlás 15% megtakarítás. A Pro ára 2 USD/hó a következőért: E-mailes támogatás."
+  },
+  "hero": {
+    "titleBefore": "Az egyes rendeléseket ",
+    "titleHighlight": "nagyobb kosarakká alakíthatja",
+    "text": "A(z) mennyiségi kedvezmények, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és a kosár további értékesítése a Ingyenes csomagban – 2 vásárlás 10%, 3 vásárlás 15% megtakarítás – termékoldali widgettel, fotócímkékkel és automatikus Shopify kedvezményszinkronizálással. A Pro ára 2 USD/hó a következőért: E-mailes támogatás.",
+    "imageAlt": "Termékoldal a 2. vásárlás és 3. vásárlás mennyiségi kedvezmények szinttel és egy mix-és-match választóval",
+    "stats": [
+      {
+        "value": "Ingyenes",
+        "label": "alap ajánlatok, nincs sapka"
+      },
+      {
+        "value": "Pro $2",
+        "label": "E-mailes támogatás"
+      },
+      {
+        "value": "Korlátlan",
+        "label": "lépcsőzetes mennyiségi kedvezményes ajánlatok"
+      }
+    ],
+    "installTitle": "Telepítés itt: Shopify",
+    "installSubtitle": "Adja hozzá a(z) BundleStack alkalmazást az Shopify App Store áruházból, majd nyissa meg az Alkalmazásokból az adminisztrátorban. A telepítés és a hitelesítés a következőn marad: Shopify.",
+    "installCta": "Telepítse az Shopify App Store-ból",
+    "installSecondary": "Nézze meg a termék bemutatását"
+  },
+  "demo": {
+    "heading": "Tekintse meg az ajánlatot egy valódi termékoldalon",
+    "subheading": "A vásárlók kiválasztanak egy mennyiségi szintet, a 2. vásárlás után összekeverik a darabokat, és a kedvezmény a pénztárnál érvényes. A végigjátszás ugyanaz, mint az adminisztrátorban beállított folyamatkereskedők.",
+    "codesTitle": "Próbálja ki élőben: SAVE10 vagy FLAT50 fizetéskor",
+    "codesText": "Nyissa meg a demóboltot a Shopify App Store adatlapunkon található bemutatóbolt megtekintése gombbal, tegyen termékeket a kosárba, és alkalmazzon kupont a fizetéskor. SAVE10 10% kedvezményt ad a rendelésből; FLAT50 50 USD kedvezményt kap.",
+    "codesCta": "A bemutató áruház megtekintéséhez nyissa meg az App Store adatlapját",
+    "codesLabel": "Demo kuponkódok",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "10% kedvezmény a rendelésedből"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "50 dollár kedvezmény a rendelésből"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Minden, ami a növekedéshez kell AOV",
+    "subheading": "BundleStack megtartja a következőket: Mennyiségi kedvezmények, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és gyakran együtt vásárolt a Ingyenes csomagban. A Pro ára 2 USD/hó a következőért: E-mailes támogatás.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Mennyiségi lépcsők, BOGO és ingyenes ajándékok",
+        "text": "Többszintű kedvezmények, például 2 vásárlás 10% megtakarítás, 1 vásárlás 1 kap 1, vagy ajándék ajándék. Célozzon meg termékeket vagy kollekciókat, ütemezze be a kezdési és befejezési dátumot, és szinkronizáljon Shopify Function kedvezményt a fizetéskor."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, elrendezések és fotócímkék",
+        "text": "Drop the BundleStack block on the product page. A vásárlók egyetlen kattintással kiválaszthatnak egy szintet. Válasszon halmozott, soros vagy burkolt elrendezéseket, stílusos ajánlatokat készítsen saját márkájának színeivel, és mutasson ajánlatcímkéket a gyűjtemény- és termékfotókon."
+      },
+      {
+        "icon": "🛒",
+        "title": "Keverés, párosítás, építők és upsells",
+        "text": "A BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő, gyakran együtt vásárolt és a kuponok a Ingyenes csomagban maradnak. A vásárlók hozzáadhatják a megfelelő felárat a termékoldalról vagy a kosárból."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack irányítópult az üzlet állapotával és az ajánlat élő előnézetével",
+        "caption": "Irányítópult, üzlet állapota és ajánlat előnézete"
+      },
+      {
+        "alt": "Ajánlatok listája gyűjteménycélzással és elrendezési lehetőségekkel",
+        "caption": "Gyűjteménycélzás és elrendezési lehetőségek"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Bármilyen elrendezés. Bármilyen paletta.",
+    "subheading": "Hasonlítsa össze az összes szintet egymás mellett egy vízszintes sorban, hagyja, hogy a kártyák a keskeny képernyőkre kerüljenek, vagy bármilyen ajánlatot stílusozzon saját márkájának színeivel – a beépített hozzáférhető kontraszt.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Sorelrendezés",
+        "text": "Mutasson minden mennyiségi szintet egymás mellett, így a vásárlók egy pillantással összehasonlíthatják a kedvezményeket."
+      },
+      {
+        "color": "#be123c",
+        "title": "Burkolatok elrendezése",
+        "text": "A kártyák automatikusan újrafolynak keskeny képernyőkön és kisebb szélességű termékoldalakon."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Egyedi márka színek",
+        "text": "Állítsa be ajánlatonként a hangsúlyt, a hátteret, a szöveget és a kiválasztott szintszíneket, beépített kontraszttal."
+      }
+    ],
+    "figureAlt": "Sorok, tördelések és egyéni márkaszín-modul-elrendezések Shopify termékoldalon"
+  },
+  "pricing": {
+    "heading": "Árképzés",
+    "subheading": "Kezdje a Ingyenes csomagot. Csak akkor frissítsen a(z) Pro verzióra, ha e-mailes támogatás szeretné.",
+    "forever": "örökre",
+    "month": "hónap",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Ingyenes",
+        "price": "$0",
+        "blurb": "Alapvető ajánlatok havidíj és bevételi korlát nélkül.",
+        "features": [
+          "Korlátlan ajánlatok: Mennyiségi kedvezmények, BOGO és ingyenes ajándékok",
+          "Feláradás a termékoldalakon és a kosárban",
+          "Kombináld és párosítsd termékoldali darabválasztóval",
+          "Csomagkészítő",
+          "Pénztári kedvezménykódok (kuponok)",
+          "Termékoldali témwidget és fotócímkék",
+          "Automatikus Shopify kedvezményszinkron",
+          "Termékválasztó – nincs kézi azonosító",
+          "Áruházállapot-figyelő"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Tartsa meg az összes Ingyenes funkciót, és adja hozzá a e-mailes támogatás elemet.",
+        "features": [
+          "Minden, ami az Ingyenesben van",
+          "E-mailes ügyfélszolgálat"
+        ]
+      }
+    ],
+    "cta": "Telepítse az Shopify App Store-ból"
+  },
+  "compare": {
+    "heading": "Hogyan viszonyulunk más alkalmazásokhoz",
+    "subheading": "A legtöbb mennyiségi kedvezményes alkalmazás havi 7–30 USD-t számol fel, vagy az ingyenes csomagot a bevétel korlátozza. A többfunkciós AOV alkalmazások többe kerülnek, és hosszabb ideig tart a beállítás. A BundleStack szabadon tartja a következőket: Mennyiségi kedvezmények, BOGO, ingyenes ajándékok, kombináld és párosítsd és csomagkészítő.",
+    "columns": {
+      "whatYouGet": "Amit kapsz",
+      "bundleStack": "BundleStack",
+      "specialists": "Mennyiségi kedvezményes alkalmazások",
+      "suites": "All-in-one AOV alkalmazás"
+    },
+    "rows": [
+      {
+        "label": "Tipikus ár",
+        "us": "Ingyenes terv; Pro 2 USD/hó",
+        "specialists": "Gyakran 7–30 USD/hó, vagy bevételkorlátozott ingyenes csomag",
+        "suites": "Gyakran 20-100 USD/hó"
+      },
+      {
+        "label": "Mennyiségi kedvezmények",
+        "us": "Korlátlan a Ingyenes csomagban, nincs bevételi korlát",
+        "specialists": "Igen – ez az alaptermék",
+        "suites": "Igen, plusz sok más típusú ajánlat"
+      },
+      {
+        "label": "BOGO",
+        "us": "Tartalmazza a(z) Ingyenes csomagot, amely magában foglalja a különböző terméket BOGO",
+        "specialists": "Általában fizetős csomaggal",
+        "suites": "Általában benne van"
+      },
+      {
+        "label": "Termékoldalak és kosárfeláruk",
+        "us": "A Ingyenes csomag tartalmazza",
+        "specialists": "Néha",
+        "suites": "Általában zászlóshajó funkció"
+      },
+      {
+        "label": "Kombináld és párosítsd",
+        "us": "Tartalmazza a Ingyenes tervben, termékoldali darabválasztóval",
+        "specialists": "Általában fizetős csomaggal",
+        "suites": "Általában benne van"
+      },
+      {
+        "label": "Kuponok",
+        "us": "A Ingyenes csomag tartalmazza",
+        "specialists": "Alkalmazásonként változik",
+        "suites": "Általában benne van"
+      },
+      {
+        "label": "Ingyenes ajándékok",
+        "us": "Tartalmazza a Ingyenes csomagot, opcionális automatikus hozzáadással",
+        "specialists": "Alkalmazásonként változik",
+        "suites": "Általában benne van"
+      },
+      {
+        "label": "Csomagkészítő",
+        "us": "A Ingyenes csomag tartalmazza",
+        "specialists": "Alkalmazásonként változik",
+        "suites": "Általában benne van"
+      },
+      {
+        "label": "Pénztári kedvezmények",
+        "us": "Shopify Function – automatikus",
+        "specialists": "Funkciók egyes terveken; mások még mindig kódokat használnak",
+        "suites": "Általában automatikus"
+      },
+      {
+        "label": "Termékoldal widget",
+        "us": "Témablokk, alkalmazásbeágyazás és fotócímkék",
+        "specialists": "Általában",
+        "suites": "Általában gyakran több sablon"
+      },
+      {
+        "label": "E-mailes támogatás",
+        "us": "Pro",
+        "specialists": "Általában fizetős",
+        "suites": "Általában magasabb szinteken"
+      },
+      {
+        "label": "Felülvizsgálatok és telepítések",
+        "us": "Új adatlap – az App Store-ban élő vélemények",
+        "specialists": "Gyakran több ezer vélemény",
+        "suites": "Gyakran több ezer vélemény"
+      }
+    ],
+    "note": "A speciális alkalmazások között olyan adatok szerepelnek, mint a Bundler és a Kaching. A AOV alkalmazások szélesebb körű eszközöket tartalmaznak, mint például a Bold, Pumper és Rebuy. Változnak a versenytársak árai és szolgáltatásai – ellenőrizze az egyes App Store-adatokat. BundleStack vélemény található a {link} oldalon.",
+    "noteLink": "Shopify App Store adatlap",
+    "winsTitle": "Ahol BundleStack nyer",
+    "wins": [
+      "A(z) Ingyenes csomagban nincs bevételi korlát: Mennyiségi kedvezmények, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő, kosár-felárértékesítés és kupon.",
+      "A Pro ára 2 USD/hó a következőért: E-mailes támogatás.",
+      "A kedvezmények fizetéskor érvényesek a Shopify Function kódon keresztül, a vásárlóknak nem kell kódot megadniuk.",
+      "Az eltávolítás eltávolítja a létrehozott BundleStack kedvezményeket.",
+      "Az adminisztrátor kicsi marad: válasszon termékeket, állítson be szinteket, és élesítsen."
+    ],
+    "consTitle": "Ahol mások erősebbek",
+    "cons": [
+      "Az adatlap új, így a nyilvános vélemények és a telepítések száma továbbra is utoléri a következőt: Bundler, Kaching, Bold és Rebuy.",
+      "A BundleStack egy ajánlatalkalmazás, nem egy kereskedelmi csomag e-mail-folyamatokkal vagy A/B-tesztekkel."
+    ]
+  },
+  "steps": {
+    "heading": "Üzembe helyezés 3 lépésben",
+    "items": [
+      {
+        "title": "Telepítse és csatlakoztassa",
+        "text": "Adja hozzá a(z) BundleStack alkalmazást az Shopify App Store-ból, és engedélyezze a hozzáférést a következőn keresztül: Shopify."
+      },
+      {
+        "title": "Hozzon létre egy ajánlatot",
+        "text": "Válasszon termékeket vagy kollekciókat, állítson be mennyiségi szinteket, és aktiválja. A kedvezmények automatikusan szinkronizálódnak a(z) Shopify szolgáltatással."
+      },
+      {
+        "title": "Mentse el a widgetet",
+        "text": "Nyissa meg a témaszerkesztőt, engedélyezze a BundleStack blokkot vagy alkalmazás beágyazását, majd kattintson a Mentés gombra. A Store állapot az alkalmazásban ellenőrzi, hogy a widget él-e."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Mennyiségi kedvezmények, BOGO, ingyenes ajándékok és felárértékesítések Shopify áron · Kezdje ingyen, Pro $2/hó",
+    "appStore": "Shopify App Store",
+    "privacy": "Adatvédelmi szabályzat",
+    "support": "Támogatás"
+  },
+  "public": {
+    "navAria": "Nyilvános oldalak",
+    "appStore": "App Store",
+    "privacy": "Magánélet",
+    "support": "Támogatás",
+    "home": "Otthon",
+    "footerLine": "**BundleStack** · Mennyiségi kedvezmények a következőre: Shopify"
+  },
+  "support": {
+    "metaTitle": "Támogatás · BundleStack",
+    "metaDescription": "Kérjen segítséget BundleStack Shopify adminisztrátortól, javítson ki egy hiányzó termékoldali widgetet, és erősítse meg mennyiségi kedvezmények kedvezményt a fizetéskor.",
+    "title": "Támogatás",
+    "subtitle": "BundleStack · mennyiségi kedvezmények – Shopify",
+    "helpHeading": "Kérjen segítséget: Shopify admin",
+    "helpBody": "Nyissa meg a **BundleStack** webhelyet a Shopify rendszergazdai oldalsávjáról, és lépjen a **Támogatás** oldalra. Az üzenetek a(z) Shopify személyzeti fiókjához vannak kötve – az e-mailre a(z) Shopify bejelentkezési adatain válaszolunk, nem nyilvános postafiókra.",
+    "faqHeading": "Gyakori kérdések",
+    "q1": "A kedvezmény nem jelenik meg a pénztárnál?",
+    "a1": "Erősítse meg, hogy az ajánlat **Aktív**-e, a termék benne van az ajánlatban, és a kosár mennyisége eléri az Ön minimális mennyiségét. Az automatikus kedvezmények fizetéskor érvényesek – nem minden témában a kosár oldalon.",
+    "q2": "A widget nem látható a termékoldalon?",
+    "a2": "Nyissa meg a témaszerkesztőt → terméksablon → adja hozzá a **BundleStack** alkalmazásblokkot, vagy engedélyezze az alkalmazás beágyazását, majd kattintson a **Mentés** gombra. A Shopify megköveteli, hogy a Mentés, mielőtt a widget megjelenne az élő áruházban. Használja az alkalmazás Store állapotpaneljét az egykattintásos ellenőrzésekhez.",
+    "q3": "Az alkalmazás eltávolítása",
+    "a3": "Az eltávolítás automatikusan eltávolítja BundleStack kedvezményt és ajánlatadatokat. Távolítsa el a témablokkot a terméksablonból, ha már nincs rá szüksége.",
+    "bugsHeading": "Hibajelentések és funkciókérések",
+    "bugsBody": "Használja a(z) Shopify adminisztrátor alkalmazáson belüli támogatási oldalát. Adja meg az üzlet domainjét, a reprodukálás lépéseit és azt, amit várt – kérjük, ne adja meg az ügyfél személyes adatait."
+  },
+  "privacy": {
+    "metaTitle": "Adatvédelmi irányelvek · BundleStack",
+    "metaDescription": "Hogyan tárolja a BundleStack a bolti munkamenetet, az ajánlatkonfigurációt és a kedvezményazonosítókat, és milyen ügyféladatokat nem tárol az alkalmazás.",
+    "title": "Adatvédelmi szabályzat",
+    "subtitle": "Utolsó frissítés: 2026. július · BundleStack Shopify App",
+    "overviewHeading": "Áttekintés",
+    "overviewBody": "A BundleStack („mi”, „az alkalmazás”) segít a(z) Shopify kereskedőknek létrehozni mennyiségi kedvezmények és kedvezményes ajánlatokat kötni. Ez a szabályzat leírja, hogy az alkalmazás milyen adatokat dolgoz fel, és hogyan kezeljük az adatvédelmi kéréseket.",
+    "storeHeading": "Az általunk tárolt adatok",
+    "storeBullets": [
+      "Domain- és OAuth-munkamenet-tokenek vásárlása (szükséges az alkalmazás működéséhez)",
+      "Az ajánlat konfigurációja (címek, termékazonosítók, kedvezményes szintek, állapot)",
+      "A kedvezményes beváltások száma a szinkronizált Shopify automatikus engedményekből",
+      "Shopify kedvezményazonosítót hozott létre az alkalmazás"
+    ],
+    "noStoreHeading": "Adatok, amelyeket nem tárolunk",
+    "noStoreBullets": [
+      "Ügyfelek neve, e-mail címe vagy telefonszáma",
+      "Egyedi megrendelés részletei vagy a sor tartalma",
+      "Fizetési vagy számlázási kártya adatai (Shopify kezeli a számlázást)"
+    ],
+    "retentionHeading": "Adatmegőrzés és törlés",
+    "retentionBody": "A(z) BundleStack eltávolításakor töröljük az alkalmazás által létrehozott Shopify kedvezményt, és eltávolítjuk az OAuth-munkameneteket. Az ajánlat konfigurációja rövid ideig megmarad, így az újratelepítés visszaállíthatja, majd a `shop/redact` megfelelőségi webhook törli a bolt fennmaradó rekordjait (beleértve az ajánlatokat is) az eltávolítást követő 48 órán belül.",
+    "requestsHeading": "Ügyfél adatigénylések",
+    "requestsBody": "Mivel a(z) BundleStack nem tárolja az ügyfelek személyes adatait, általában nincs mit exportálni vagy szerkeszteni vásárlónként. Ha ügyféladatokra vonatkozó kérést kap, tájékoztathatja az ügyfelet, hogy ez az alkalmazás nem őrzi meg személyes adatait.",
+    "contactHeading": "Érintkezés",
+    "contactBody": "Ha adatvédelmi kérdései vannak, nyissa meg a(z) BundleStack webhelyet a(z) Shopify rendszergazdájában, és lépjen a **Támogatás** oldalra. A(z) Shopify személyzeti fiókjában található e-mailben válaszolunk."
+  }
+}

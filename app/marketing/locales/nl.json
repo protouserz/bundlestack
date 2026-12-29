@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Taal",
+  "meta": {
+    "title": "BundleStack: Staffelkortingen en volumekortingen",
+    "description": "Staffelkortingen, BOGO, gratis cadeaus, mix & match, bundelbouwer en upsells voor winkelwagentjes met het Gratis-abonnement. Koop er 2 en bespaar 10%, Koop er 3 en bespaar 15%. Pro kost $ 2/maand voor e-mailondersteuning."
+  },
+  "hero": {
+    "titleBefore": "Zet afzonderlijke bestellingen om in ",
+    "titleHighlight": "grotere winkelwagens",
+    "text": "Staffelkortingen, BOGO, gratis cadeaus, mix & match, bundelbouwer en upsells voor winkelwagentjes met het Gratis-abonnement — Koop er 2 en bespaar 10%, Koop er 3 en bespaar 15% — met een productpaginawidget, fototags en automatische Shopify kortingssynchronisatie. Pro kost $ 2/maand voor e-mailondersteuning.",
+    "imageAlt": "Productpagina met Koop 2- en Koop 3-niveaus staffelkortingen en een mix-en-match-kiezer",
+    "stats": [
+      {
+        "value": "Gratis",
+        "label": "kernaanbiedingen, geen limiet"
+      },
+      {
+        "value": "Pro $2",
+        "label": "E-mailondersteuning"
+      },
+      {
+        "value": "Onbeperkt",
+        "label": "gelaagde hoeveelheidskortingsaanbiedingen"
+      }
+    ],
+    "installTitle": "Installeren op Shopify",
+    "installSubtitle": "Voeg BundleStack toe vanuit de Shopify App Store en open het vervolgens vanuit Apps in uw beheerder. Installatie en authenticatie blijven op Shopify.",
+    "installCta": "Installeer in de Shopify App Store",
+    "installSecondary": "Bekijk de productuitleg"
+  },
+  "demo": {
+    "heading": "Bekijk het aanbod op een echte productpagina",
+    "subheading": "Shoppers kiezen een hoeveelheidsniveau, mixen stukken na aankoop 2 en de korting wordt toegepast bij het afrekenen. De walkthrough is dezelfde stroom die verkopers hebben ingesteld in admin.",
+    "codesTitle": "Probeer het live: SAVE10 of FLAT50 bij het afrekenen",
+    "codesText": "Open de demowinkel via de knop Demowinkel bekijken in onze Shopify App Store-vermelding, voeg producten toe aan de winkelwagen en pas een kortingsbon toe bij het afrekenen. SAVE10 krijgt 10% korting op de bestelling; FLAT50 krijgt $ 50 korting.",
+    "codesCta": "Open de App Store-lijst om de demowinkel te bekijken",
+    "codesLabel": "Demo couponcodes",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "10% korting op uw bestelling"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "$ 50 korting op uw bestelling"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Alles wat je nodig hebt om te groeien AOV",
+    "subheading": "BundleStack behoudt staffelkortingen, BOGO, gratis cadeaus, mix & match, bundelbouwer en vaak samen gekocht in het Gratis-abonnement. Pro kost $ 2/maand voor e-mailondersteuning.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Staffelkortingen, BOGO en gratis cadeaus",
+        "text": "Gedifferentieerde kortingen zoals Koop 2, bespaar 10%, Koop 1, krijg er 1 of een gratis geschenk. Target producten of collecties, plan een begin- en einddatum en synchroniseer Shopify Function kortingen bij het afrekenen."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, lay-outs en fototags",
+        "text": "Zet het blok BundleStack neer op de productpagina. Shoppers kiezen met één klik een niveau. Kies gestapelde, rij- of wikkellay-outs, stijl aanbiedingen met uw eigen merkkleuren en toon aanbiedingstags op collectie- en productfoto's."
+      },
+      {
+        "icon": "🛒",
+        "title": "Mix, match, bouwers en upsells",
+        "text": "BOGO, gratis cadeaus, mix & match, bundelbouwer, vaak samen gekocht en kortingsbonnen blijven geldig in het Gratis-abonnement. Shoppers kunnen de bijpassende upsell toevoegen vanaf de productpagina of het winkelwagentje."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack dashboard met winkelstatus en een live aanbiedingsvoorbeeld",
+        "caption": "Dashboard, winkelstatus en aanbiedingsvoorbeeld"
+      },
+      {
+        "alt": "Biedt een lijst met targeting- en lay-outopties voor collecties",
+        "caption": "Targeting- en lay-outopties voor collecties"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Elke indeling. Elk palet.",
+    "subheading": "Vergelijk elke laag naast elkaar in een horizontale rij, laat kaarten op smalle schermen wikkelen of style elke aanbieding met uw eigen merkkleuren - toegankelijk contrast ingebouwd.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Rij-indeling",
+        "text": "Toon alle aantallenniveaus naast elkaar, zodat shoppers de kortingen in één oogopslag kunnen vergelijken."
+      },
+      {
+        "color": "#be123c",
+        "title": "Wikkel lay-out",
+        "text": "Kaarten worden automatisch opnieuw geplaatst op smalle schermen en productpagina's met minder breedte."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Aangepaste merkkleuren",
+        "text": "Stel accent-, achtergrond-, tekst- en geselecteerde laagkleuren in per aanbieding, met ingebouwd leesbaar contrast."
+      }
+    ],
+    "figureAlt": "Rij-, omloop- en aangepaste widgetlay-outs met merkkleuren op Shopify productpagina's"
+  },
+  "pricing": {
+    "heading": "Prijzen",
+    "subheading": "Begin met het Gratis-abonnement. Upgrade alleen naar Pro als u e-mailondersteuning wilt.",
+    "forever": "voor altijd",
+    "month": "maand",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Gratis",
+        "price": "$0",
+        "blurb": "Kernaanbiedingen zonder maandelijkse kosten en zonder omzetlimiet.",
+        "features": [
+          "Onbeperkte aanbiedingen voor staffelkortingen, BOGO en gratis cadeaus",
+          "Upsells op productpagina's en in de winkelwagen",
+          "Mix & match met een stukkiezer op de productpagina",
+          "Bundelbouwer",
+          "Kortingscodes bij het afrekenen (coupons)",
+          "Themawidget op de productpagina en fototags",
+          "Automatische synchronisatie van Shopify-kortingen",
+          "Productkiezer - geen handmatige ID's",
+          "Monitor voor winkelstatus"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Behoud elk Gratis-element en voeg e-mailondersteuning toe.",
+        "features": [
+          "Alles van Gratis",
+          "Klantenservice per e-mail"
+        ]
+      }
+    ],
+    "cta": "Installeer in de Shopify App Store"
+  },
+  "compare": {
+    "heading": "Hoe we het vergelijken met andere apps",
+    "subheading": "De meeste apps met kwantumkorting brengen € 7-30 per maand in rekening, of beperken het gratis abonnement op omzet. Alles-in-één AOV apps kosten meer en het duurt langer om ze in te stellen. BundleStack houdt staffelkortingen, BOGO, gratis cadeaus, mix & match en bundelbouwer gratis.",
+    "columns": {
+      "whatYouGet": "Wat je krijgt",
+      "bundleStack": "BundleStack",
+      "specialists": "Kwantumkorting-apps",
+      "suites": "Alles-in-één AOV apps"
+    },
+    "rows": [
+      {
+        "label": "Typische prijs",
+        "us": "Gratis abonnement; Pro $2/maand",
+        "specialists": "Vaak $ 7-30 per maand, of een gratis abonnement met beperkte omzet",
+        "suites": "Vaak $ 20–100+/maand"
+      },
+      {
+        "label": "Staffelkortingen",
+        "us": "Onbeperkt bij het Gratis-abonnement, geen opbrengstlimiet",
+        "specialists": "Ja – dit is het kernproduct",
+        "suites": "Ja, plus vele andere soorten aanbiedingen"
+      },
+      {
+        "label": "BOGO",
+        "us": "Inbegrepen in het Gratis-abonnement, inclusief ander product BOGO",
+        "specialists": "Meestal met een betaald abonnement",
+        "suites": "Meestal inbegrepen"
+      },
+      {
+        "label": "Upsells van productpagina's en winkelwagens",
+        "us": "Inbegrepen in het Gratis-abonnement",
+        "specialists": "Soms",
+        "suites": "Meestal een vlaggenschipfunctie"
+      },
+      {
+        "label": "Mix & match",
+        "us": "Inbegrepen in het Gratis-abonnement, met een stukkiezer voor productpagina's",
+        "specialists": "Meestal met een betaald abonnement",
+        "suites": "Meestal inbegrepen"
+      },
+      {
+        "label": "Coupons",
+        "us": "Inbegrepen in het Gratis-abonnement",
+        "specialists": "Verschilt per app",
+        "suites": "Meestal inbegrepen"
+      },
+      {
+        "label": "Gratis cadeaus",
+        "us": "Inbegrepen in het Gratis-abonnement, met optionele automatische toevoeging",
+        "specialists": "Verschilt per app",
+        "suites": "Meestal inbegrepen"
+      },
+      {
+        "label": "Bundelbouwer",
+        "us": "Inbegrepen in het Gratis-abonnement",
+        "specialists": "Verschilt per app",
+        "suites": "Meestal inbegrepen"
+      },
+      {
+        "label": "Kortingen bij het afrekenen",
+        "us": "Shopify Function — automatisch",
+        "specialists": "Functies op sommige abonnementen; anderen gebruiken nog steeds codes",
+        "suites": "Meestal automatisch"
+      },
+      {
+        "label": "Productpaginawidget",
+        "us": "Themablok, app-insluiting en fototags",
+        "specialists": "Gebruikelijk",
+        "suites": "Meestal, vaak meer sjablonen"
+      },
+      {
+        "label": "E-mailondersteuning",
+        "us": "Pro",
+        "specialists": "Meestal betaald",
+        "suites": "Meestal op hogere niveaus"
+      },
+      {
+        "label": "Recensies en installaties",
+        "us": "Nieuwe aanbieding: recensies live in de App Store",
+        "specialists": "Vaak duizenden recensies",
+        "suites": "Vaak duizenden recensies"
+      }
+    ],
+    "note": "Gespecialiseerde apps omvatten vermeldingen als Bundler en Kaching. AOV apps bevatten bredere tools zoals Bold, Pumper en Rebuy. Prijzen en functies van concurrenten veranderen – controleer elke vermelding in de App Store. BundleStack recensies staan ​​op de {link}.",
+    "noteLink": "Shopify App Store-vermelding",
+    "winsTitle": "Waar BundleStack wint",
+    "wins": [
+      "Geen opbrengstlimiet voor het Gratis-abonnement voor staffelkortingen, BOGO, gratis cadeaus, mix & match, bundelbouwer, winkelwagen-upsells en kortingsbonnen.",
+      "Pro kost $ 2/maand voor e-mailondersteuning.",
+      "Kortingen zijn van toepassing bij het afrekenen via een Shopify Function, geen code die shoppers hoeven in te voeren.",
+      "Als u de installatie ongedaan maakt, worden de gemaakte kortingen BundleStack verwijderd.",
+      "De beheerder blijft klein: producten kiezen, niveaus instellen, live gaan."
+    ],
+    "consTitle": "Waar anderen sterker zijn",
+    "cons": [
+      "De vermelding is nieuw, dus de openbare recensies en het aantal installaties lopen nog steeds achter op Bundler, Kaching, Bold en Rebuy.",
+      "BundleStack is een aanbiedingsapp, geen merchandisingpakket met e-mailstromen of A/B-tests."
+    ]
+  },
+  "steps": {
+    "heading": "In 3 stappen aan de slag",
+    "items": [
+      {
+        "title": "Installeren en verbinden",
+        "text": "Voeg BundleStack toe vanuit de Shopify App Store en autoriseer toegang via Shopify."
+      },
+      {
+        "title": "Maak een aanbieding",
+        "text": "Kies producten of collecties, stel hoeveelheidsniveaus in en activeer. Kortingen worden automatisch gesynchroniseerd met Shopify."
+      },
+      {
+        "title": "Sla de widget op",
+        "text": "Open de thema-editor, schakel het BundleStack-blok of de app-insluiting in en klik vervolgens op Opslaan. Store Health in de app controleert of de widget live is."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Kwantumkortingen, BOGO, gratis geschenken en upsells voor Shopify · Begin gratis, Pro $ 2/maand",
+    "appStore": "Shopify App Store",
+    "privacy": "Privacybeleid",
+    "support": "Steun"
+  },
+  "public": {
+    "navAria": "Openbare pagina's",
+    "appStore": "App Store",
+    "privacy": "Privacy",
+    "support": "Steun",
+    "home": "Thuis",
+    "footerLine": "**BundleStack** · Kwantumkortingen voor Shopify"
+  },
+  "support": {
+    "metaTitle": "Ondersteuning · BundleStack",
+    "metaDescription": "Krijg BundleStack hulp van de Shopify beheerder, repareer een ontbrekende productpaginawidget en bevestig staffelkortingen kortingen bij het afrekenen.",
+    "title": "Steun",
+    "subtitle": "BundleStack · staffelkortingen voor Shopify",
+    "helpHeading": "Krijg hulp in het beheer van Shopify",
+    "helpBody": "Open **BundleStack** vanuit de zijbalk van uw Shopify beheerder en ga naar **Ondersteuning**. Berichten zijn gekoppeld aan uw Shopify personeelsaccount. We beantwoorden de e-mail via uw Shopify login, niet via een openbare inbox.",
+    "faqHeading": "Veelgestelde vragen",
+    "q1": "Korting wordt niet weergegeven bij het afrekenen?",
+    "a1": "Bevestig dat de aanbieding **Actief** is, dat het product bij de aanbieding is inbegrepen en dat het aantal winkelwagentjes voldoet aan uw minimumniveau. Automatische kortingen zijn van toepassing bij het afrekenen – niet op de winkelwagenpagina in alle thema’s.",
+    "q2": "Widget niet zichtbaar op de productpagina?",
+    "a2": "Open de thema-editor → productsjabloon → voeg het app-blok **BundleStack** toe of schakel het insluiten van de app in en klik vervolgens op **Opslaan**. Shopify vereist Opslaan voordat de widget in de live winkel wordt weergegeven. Gebruik het Store Health-paneel in de app voor controles met één klik.",
+    "q3": "De app verwijderen",
+    "a3": "Als u de installatie ongedaan maakt, worden BundleStack kortingen en aanbiedingsgegevens automatisch verwijderd. Verwijder het themablok uit uw productsjabloon als u het niet langer nodig heeft.",
+    "bugsHeading": "Bugrapporten en functieverzoeken",
+    "bugsBody": "Gebruik de in-app-ondersteuningspagina van uw Shopify beheerder. Vermeld uw winkeldomein, stappen om te reproduceren en wat u verwachtte. Geen persoonlijke klantgegevens alstublieft."
+  },
+  "privacy": {
+    "metaTitle": "Privacybeleid · BundleStack",
+    "metaDescription": "Hoe BundleStack winkelsessies, aanbiedingsconfiguraties en kortings-ID's opslaat, en welke klantgegevens de app niet bewaart.",
+    "title": "Privacybeleid",
+    "subtitle": "Laatst bijgewerkt: juli 2026 · BundleStack Shopify App",
+    "overviewHeading": "Overzicht",
+    "overviewBody": "BundleStack (\"wij\", \"de app\") helpt Shopify verkopers bij het maken van staffelkortingen en bundelkortingsaanbiedingen. Dit beleid beschrijft welke gegevens de app verwerkt en hoe wij omgaan met privacyverzoeken.",
+    "storeHeading": "Gegevens die wij opslaan",
+    "storeBullets": [
+      "Winkeldomein en OAuth-sessietokens (vereist om de app te bedienen)",
+      "Aanbiedingsconfiguratie (titels, product-ID's, kortingsniveaus, status)",
+      "Het aantal ingewisselde kortingen van gesynchroniseerde Shopify automatische kortingen",
+      "Shopify kortings-ID's gemaakt door de app"
+    ],
+    "noStoreHeading": "Gegevens die wij niet opslaan",
+    "noStoreBullets": [
+      "Namen, e-mailadressen of telefoonnummers van klanten",
+      "Individuele orderdetails of inhoud van regelitems",
+      "Betalings- of factuurkaartgegevens (Shopify verwerkt de facturering)"
+    ],
+    "retentionHeading": "Bewaren en verwijderen van gegevens",
+    "retentionBody": "Wanneer u BundleStack verwijdert, verwijderen we Shopify kortingen die door de app zijn gemaakt en verwijderen we OAuth-sessies. De aanbiedingsconfiguratie wordt kort bewaard, zodat deze bij een herinstallatie kan worden hersteld. Vervolgens wist een `shop/redact` compliance-webhook de resterende winkelgegevens (inclusief aanbiedingen) binnen 48 uur na de verwijdering.",
+    "requestsHeading": "Opvragen van klantgegevens",
+    "requestsBody": "Omdat BundleStack geen persoonlijke gegevens van klanten opslaat, valt er doorgaans niets per klant te exporteren of te redigeren. Als u een verzoek om klantgegevens ontvangt, kunt u de klant informeren dat deze app zijn persoonlijke gegevens niet bewaart.",
+    "contactHeading": "Contact",
+    "contactBody": "Voor privacyvragen opent u BundleStack in uw Shopify beheerder en gaat u naar **Ondersteuning**. We antwoorden via de e-mail op uw Shopify personeelsaccount."
+  }
+}

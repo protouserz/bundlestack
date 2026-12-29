@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Limbă",
+  "meta": {
+    "title": "BundleStack: Reduceri de cantitate și reduceri de volum",
+    "description": "Reduceri de cantitate, BOGO, cadouri, mix and match, constructor de pachete și vânzări suplimentare pentru coșul de cumpărături pe planul Gratuit. Cumpărați 2 economisiți 10%, Cumpărați 3 economisiți 15%. Pro este 2 USD/lună pentru asistență pe e-mail."
+  },
+  "hero": {
+    "titleBefore": "Transformați comenzile individuale în cărucioare ",
+    "titleHighlight": "mai mari",
+    "text": "Reduceri de cantitate, BOGO, cadouri, mix and match, constructor de pachete și coșul de cumpărături sporesc vânzările în planul Gratuit — Cumpărați 2 economisiți 10%, Cumpărați 3 economisiți 15% — cu un widget pentru pagina de produs, etichete foto și sincronizare automată cu reduceri Shopify. Pro este 2 USD/lună pentru asistență pe e-mail.",
+    "imageAlt": "Pagina de produs cu niveluri Cumpărați 2 și Cumpărați 3 reduceri de cantitate și un selector de combinare",
+    "stats": [
+      {
+        "value": "Gratuit",
+        "label": "oferte de bază, fără plafon"
+      },
+      {
+        "value": "Pro $2",
+        "label": "Asistență pe e-mail"
+      },
+      {
+        "value": "Nelimitat",
+        "label": "oferte de reduceri pe niveluri"
+      }
+    ],
+    "installTitle": "Instalați pe Shopify",
+    "installSubtitle": "Adăugați BundleStack din Shopify App Store, apoi deschideți-l din Aplicații în administratorul dvs. Instalarea și autentificarea rămân pe Shopify.",
+    "installCta": "Instalați în Shopify App Store",
+    "installSecondary": "Urmărește prezentarea produsului"
+  },
+  "demo": {
+    "heading": "Vezi oferta pe o pagina de produs real",
+    "subheading": "Cumpărătorii aleg un nivel de cantitate, amestecă piese după Cumpărați 2, iar reducerea se aplică la finalizarea comenzii. Soluția este aceeași flux de comercianți configurat în admin.",
+    "codesTitle": "Încercați-l live: SAVE10 sau FLAT50 la finalizarea comenzii",
+    "codesText": "Deschideți magazinul demonstrativ din butonul Vizualizați magazinul demonstrativ din lista noastră din Shopify App Store, adăugați produse în coș și aplicați un cupon la finalizarea comenzii. SAVE10 primește o reducere de 10% la comandă; FLAT50 primește o reducere de 50 USD.",
+    "codesCta": "Deschideți lista App Store pentru a vedea magazinul demonstrativ",
+    "codesLabel": "Coduri de cupon demo",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "10% reducere la comanda dvs"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "50 USD reducere la comanda dvs"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Tot ce aveți nevoie pentru a crește AOV",
+    "subheading": "BundleStack păstrează reduceri de cantitate, BOGO, cadouri, mix and match, constructor de pachete și cumpărate frecvent împreună în planul Gratuit. Pro este 2 USD/lună pentru asistență pe e-mail.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Reduceri de cantitate, BOGO și cadouri",
+        "text": "Reduceri diferite, cum ar fi Cumpărați 2 economisiți 10%, Cumpărați 1 obțineți 1 sau un cadou gratuit. Vizați produse sau colecții, programați o dată de începere și de încheiere și sincronizați Shopify Function reduceri la finalizarea comenzii."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, machete și etichete foto",
+        "text": "Aruncă blocul BundleStack pe pagina produsului. Cumpărătorii aleg un nivel cu un singur clic. Alegeți machete stivuite, rânduite sau înfășurate, stilați ofertele cu propriile culori ale mărcii și afișați etichete de ofertă în fotografiile colecțiilor și ale produselor."
+      },
+      {
+        "icon": "🛒",
+        "title": "Amestecați, potriviți, constructori și vânzări suplimentare",
+        "text": "BOGO, cadouri, mix and match, constructor de pachete, cumpărate frecvent împreună și cupoanele rămân pe planul Gratuit. Cumpărătorii pot adăuga vânzările suplimentare potrivite din pagina produsului sau din coș."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack tablou de bord cu starea magazinului și o previzualizare live a ofertei",
+        "caption": "Tabloul de bord, starea magazinului și previzualizarea ofertei"
+      },
+      {
+        "alt": "Listă de oferte cu opțiuni de direcționare și de aspect al colecțiilor",
+        "caption": "Opțiuni de direcționare și de aspect al colecțiilor"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Orice aspect. Orice paletă.",
+    "subheading": "Comparați fiecare nivel unul lângă altul într-un rând orizontal, lăsați cardurile să se înfășoare pe ecrane înguste sau modelați orice ofertă cu propriile culori ale mărcii dvs. - contrast accesibil încorporat.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Dispunerea rândurilor",
+        "text": "Afișați fiecare nivel de cantitate una lângă alta, astfel încât cumpărătorii să compare reducerile dintr-o privire."
+      },
+      {
+        "color": "#be123c",
+        "title": "Wrap layout",
+        "text": "Cardurile revin automat pe ecrane înguste și pagini de produse cu lățime mai mică."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Culori personalizate de brand",
+        "text": "Setați accent, fundal, text și culori ale nivelului selectat pentru fiecare ofertă, cu contrast lizibil încorporat."
+      }
+    ],
+    "figureAlt": "Aspecte de widget-uri, înfășurare și personalizate cu culoarea mărcii pe paginile de produse Shopify"
+  },
+  "pricing": {
+    "heading": "Prețuri",
+    "subheading": "Începeți cu planul Gratuit. Faceți upgrade la Pro numai dacă doriți asistență pe e-mail.",
+    "forever": "pentru totdeauna",
+    "month": "lună",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Gratuit",
+        "price": "$0",
+        "blurb": "Oferte de bază fără taxă lunară și fără plafon de venit.",
+        "features": [
+          "Oferte nelimitate pentru reduceri de cantitate, BOGO și cadouri",
+          "Upsells pe paginile produselor și în coș",
+          "Mix and match cu selector de piese pe pagina de produs",
+          "Constructor de pachete",
+          "Coduri de reducere la finalizarea comenzii (cupoane)",
+          "Widget de temă pe pagina de produs și etichete foto",
+          "Sincronizare automată a reducerilor Shopify",
+          "Selector de produse — fără ID-uri manuale",
+          "Monitorizarea stării magazinului"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Păstrați fiecare funcție Gratuit și adăugați asistență pe e-mail.",
+        "features": [
+          "Tot ce e în Gratuit",
+          "Asistență clienți pe e-mail"
+        ]
+      }
+    ],
+    "cta": "Instalați în Shopify App Store"
+  },
+  "compare": {
+    "heading": "Cum ne comparăm cu alte aplicații",
+    "subheading": "Majoritatea aplicațiilor cu reduceri de cantitate percepe 7–30 USD/lună sau limitează planul gratuit în funcție de venituri. Aplicațiile all-in-one AOV costă mai mult și durează mai mult pentru a fi configurate. BundleStack păstrează gratuit reduceri de cantitate, BOGO, cadouri, mix and match și constructor de pachete.",
+    "columns": {
+      "whatYouGet": "Ce primești",
+      "bundleStack": "BundleStack",
+      "specialists": "Aplicații cu reduceri de cantitate",
+      "suites": "AOV aplicații all-in-one"
+    },
+    "rows": [
+      {
+        "label": "Prețul tipic",
+        "us": "Gratuit plan; Pro 2 USD/lună",
+        "specialists": "Adesea 7–30 USD/lună sau un plan gratuit cu plafonare a veniturilor",
+        "suites": "Adesea 20–100 USD+/lună"
+      },
+      {
+        "label": "Reduceri de cantitate",
+        "us": "Nelimitat în planul Gratuit, fără plafon de venit",
+        "specialists": "Da, acesta este produsul de bază",
+        "suites": "Da, plus multe alte tipuri de oferte"
+      },
+      {
+        "label": "BOGO",
+        "us": "Inclus în planul Gratuit, inclusiv cu produse diferite BOGO",
+        "specialists": "De obicei, pe un plan plătit",
+        "suites": "De obicei incluse"
+      },
+      {
+        "label": "Vânzări suplimentare din pagina de produs și coș",
+        "us": "Inclus în planul Gratuit",
+        "specialists": "Uneori",
+        "suites": "De obicei, o caracteristică emblematică"
+      },
+      {
+        "label": "Mix and match",
+        "us": "Inclus în planul Gratuit, cu un selector de piese pentru pagina de produs",
+        "specialists": "De obicei, pe un plan plătit",
+        "suites": "De obicei incluse"
+      },
+      {
+        "label": "Cupoane",
+        "us": "Inclus în planul Gratuit",
+        "specialists": "Variază în funcție de aplicație",
+        "suites": "De obicei incluse"
+      },
+      {
+        "label": "Cadouri",
+        "us": "Inclus în planul Gratuit, cu adăugare automată opțională",
+        "specialists": "Variază în funcție de aplicație",
+        "suites": "De obicei incluse"
+      },
+      {
+        "label": "Constructor de pachete",
+        "us": "Inclus în planul Gratuit",
+        "specialists": "Variază în funcție de aplicație",
+        "suites": "De obicei incluse"
+      },
+      {
+        "label": "Reduceri la checkout",
+        "us": "Shopify Function — automat",
+        "specialists": "Funcții pe unele planuri; alții încă folosesc coduri",
+        "suites": "De obicei automat"
+      },
+      {
+        "label": "Widget pentru pagina de produs",
+        "us": "Bloc temă, încorporare a aplicației și etichete foto",
+        "specialists": "De obicei",
+        "suites": "De obicei, adesea mai multe șabloane"
+      },
+      {
+        "label": "Asistență pe e-mail",
+        "us": "Pro",
+        "specialists": "De obicei plătit",
+        "suites": "De obicei pe nivelurile superioare"
+      },
+      {
+        "label": "Recenzii și instalări",
+        "us": "Listare nouă — recenzii live pe App Store",
+        "specialists": "Adesea mii de recenzii",
+        "suites": "Adesea mii de recenzii"
+      }
+    ],
+    "note": "Aplicațiile specializate includ înregistrări precum Bundler și Kaching. AOV aplicațiile includ instrumente mai ample precum Bold, Pumper și Rebuy. Prețurile și caracteristicile concurenților se modifică - verificați fiecare înregistrare din App Store. BundleStack recenzii sunt pe {link}.",
+    "noteLink": "Shopify Listarea în App Store",
+    "winsTitle": "Unde BundleStack câștigă",
+    "wins": [
+      "Fără plafon de venit pentru planul Gratuit pentru reduceri de cantitate, BOGO, cadouri, mix and match, constructor de pachete, vânzări suplimentare în coș și cupoane.",
+      "Pro este 2 USD/lună pentru asistență pe e-mail.",
+      "Reducerile se aplică la finalizarea comenzii printr-un Shopify Function, nu un cod pe care cumpărătorii trebuie să îl introducă.",
+      "Dezinstalarea elimină reducerile BundleStack create.",
+      "Administratorul rămâne mic: alege produse, setează niveluri, lansează live."
+    ],
+    "consTitle": "Unde alții sunt mai puternici",
+    "cons": [
+      "Lista este nouă, așa că recenziile publice și numărul de instalări încă ajung din urmă cu Bundler, Kaching, Bold și Rebuy.",
+      "BundleStack este o aplicație de ofertă, nu o suită de comercializare cu fluxuri de e-mail sau teste A/B."
+    ]
+  },
+  "steps": {
+    "heading": "Funcționează în 3 pași",
+    "items": [
+      {
+        "title": "Instalați și conectați",
+        "text": "Adăugați BundleStack din Shopify App Store și autorizați accesul prin Shopify."
+      },
+      {
+        "title": "Creați o ofertă",
+        "text": "Alegeți produse sau colecții, setați niveluri de cantitate și activați. Reducerile se sincronizează automat cu Shopify."
+      },
+      {
+        "title": "Salvați widgetul",
+        "text": "Deschideți editorul de teme, activați blocarea BundleStack sau încorporarea aplicației, apoi faceți clic pe Salvați. Stocarea sănătății în aplicație verifică dacă widgetul este activ."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Reduceri la cantitate, BOGO, cadouri gratuite și vânzări suplimentare pentru Shopify · Începe gratuit, Pro 2 USD/lună",
+    "appStore": "Shopify Magazin de aplicații",
+    "privacy": "Politica de confidențialitate",
+    "support": "Sprijin"
+  },
+  "public": {
+    "navAria": "Pagini publice",
+    "appStore": "App Store",
+    "privacy": "Confidențialitate",
+    "support": "Sprijin",
+    "home": "Acasă",
+    "footerLine": "**BundleStack** · Reduceri de cantitate pentru Shopify"
+  },
+  "support": {
+    "metaTitle": "Asistență · BundleStack",
+    "metaDescription": "Obțineți ajutor BundleStack de la administratorul Shopify, remediați un widget lipsă din pagina de produs și confirmați reduceri de cantitate reduceri la finalizarea comenzii.",
+    "title": "Sprijin",
+    "subtitle": "BundleStack · reduceri de cantitate pentru Shopify",
+    "helpHeading": "Obțineți ajutor în Shopify administrator",
+    "helpBody": "Deschideți **BundleStack** din bara laterală de administrator Shopify și accesați **Asistență**. Mesajele sunt legate de contul dvs. de personal Shopify — răspundem la e-mail în datele dvs. de conectare Shopify, nu într-o căsuță de e-mail publică.",
+    "faqHeading": "Întrebări comune",
+    "q1": "Reducerea nu se afișează la casă?",
+    "a1": "Confirmați că oferta este **Activă**, produsul este inclus în ofertă și cantitatea coșului îndeplinește nivelul minim. Reducerile automate se aplică la finalizarea comenzii — nu pe pagina coșului în toate temele.",
+    "q2": "Widgetul nu este vizibil pe pagina produsului?",
+    "a2": "Deschideți editorul de teme → șablon de produs → adăugați blocul de aplicație **BundleStack** sau activați încorporarea aplicației, apoi faceți clic pe **Salvați**. Shopify necesită Salvarea înainte ca widgetul să apară în magazinul live. Utilizați panoul de sănătate Magazin din aplicație pentru verificări cu un singur clic.",
+    "q3": "Dezinstalarea aplicației",
+    "a3": "Dezinstalarea elimină automat BundleStack reduceri și date despre oferte. Eliminați blocul tematic din șablonul de produs dacă nu mai aveți nevoie de el.",
+    "bugsHeading": "Rapoarte de erori și solicitări de funcții",
+    "bugsBody": "Utilizați pagina de asistență în aplicație de la administratorul dvs. Shopify. Includeți domeniul magazinului dvs., pașii de reproducere și ceea ce vă așteptați - fără date personale ale clienților, vă rugăm."
+  },
+  "privacy": {
+    "metaTitle": "Politica de confidențialitate · BundleStack",
+    "metaDescription": "Cum stochează BundleStack sesiunile de magazin, configurația ofertelor și codurile de reducere și ce date despre clienți nu le păstrează aplicația.",
+    "title": "Politica de confidențialitate",
+    "subtitle": "Ultima actualizare: iulie 2026 · BundleStack Shopify Aplicația",
+    "overviewHeading": "Prezentare generală",
+    "overviewBody": "BundleStack („noi”, „aplicația”) îi ajută pe Shopify comercianți să creeze reduceri de cantitate și să grupeze oferte de reduceri. Această politică descrie ce date procesează aplicația și cum gestionăm solicitările de confidențialitate.",
+    "storeHeading": "Datele pe care le stocăm",
+    "storeBullets": [
+      "Domeniul magazinului și jetoanele de sesiune OAuth (necesare pentru a opera aplicația)",
+      "Configurarea ofertei (titluri, ID-uri de produs, niveluri de reduceri, stare)",
+      "Valorificarea reducerilor contează din reducerile automate sincronizate Shopify",
+      "Shopify ID-uri de reducere create de aplicație"
+    ],
+    "noStoreHeading": "Date pe care nu le stocăm",
+    "noStoreBullets": [
+      "Numele clienților, e-mailurile sau numerele de telefon",
+      "Detalii individuale ale comenzii sau conținut al articolului rând",
+      "Informații de plată sau card de facturare (Shopify se ocupă de facturare)"
+    ],
+    "retentionHeading": "Păstrarea și ștergerea datelor",
+    "retentionBody": "Când dezinstalați BundleStack, ștergem Shopify reduceri create de aplicație și eliminăm sesiunile OAuth. Configurația ofertei este păstrată pentru scurt timp, astfel încât o reinstalare o poate restabili, apoi un webhook de conformitate `shop/redact` șterge înregistrările rămase din magazin (inclusiv oferte) în decurs de 48 de ore de la dezinstalare.",
+    "requestsHeading": "Solicitări de date ale clienților",
+    "requestsBody": "Deoarece BundleStack nu stochează datele personale ale clienților, de obicei nu există nimic de exportat sau de redactat pentru fiecare client. Dacă primiți o solicitare de date despre client, îl puteți informa pe client că această aplicație nu își păstrează informațiile personale.",
+    "contactHeading": "Contact",
+    "contactBody": "Pentru întrebări privind confidențialitatea, deschideți BundleStack în administratorul dvs. Shopify și accesați **Asistență**. Vă răspundem folosind e-mailul din contul dvs. de personal Shopify."
+  }
+}

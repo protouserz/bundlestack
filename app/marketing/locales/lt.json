@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Kalba",
+  "meta": {
+    "title": "BundleStack: Kiekio nuolaidos ir apimties nuolaidos",
+    "description": "Kiekio nuolaidos, BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas ir krepšelis papildomai parduodami pagal Nemokama planą. Pirk 2 sutaupyk 10%, pirk 3 sutaupyk 15%. Pro kainuoja 2 USD per mėnesį už pagalba el. paštu."
+  },
+  "hero": {
+    "titleBefore": "Paverskite pavienius užsakymus į ",
+    "titleHighlight": "didesnius krepšelius",
+    "text": "Kiekio nuolaidos, BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas ir krepšelis papildomai parduodami pagal Nemokama planą – pirkite 2 sutaupykite 10%, pirkite 3 sutaupykite 15% su produkto puslapio valdikliu, nuotraukų žymomis ir automatiniu Shopify nuolaidų sinchronizavimu. Pro kainuoja 2 USD per mėnesį už pagalba el. paštu.",
+    "imageAlt": "Produkto puslapis su „Pirkti 2“ ir „Pirkti 3“ Kiekio nuolaidos lygiais ir derinimo ir derinimo rinkikliu",
+    "stats": [
+      {
+        "value": "Nemokama",
+        "label": "pagrindiniai pasiūlymai, be viršutinės ribos"
+      },
+      {
+        "value": "Pro $2",
+        "label": "Pagalba el. paštu"
+      },
+      {
+        "value": "Neribota",
+        "label": "pakopinio kiekio nuolaidų pasiūlymai"
+      }
+    ],
+    "installTitle": "Įdiegti Shopify",
+    "installSubtitle": "Pridėkite BundleStack iš Shopify „App Store“, tada atidarykite jį administratoriaus skiltyje „Apps“. Diegimas ir autentifikavimas lieka Shopify.",
+    "installCta": "Įdiekite Shopify App Store",
+    "installSecondary": "Peržiūrėkite produkto aprašymą"
+  },
+  "demo": {
+    "heading": "Žiūrėkite pasiūlymą tikro produkto puslapyje",
+    "subheading": "Pirkėjai pasirenka kiekio pakopą, sumaišo gabalus po Pirkti 2 ir nuolaida taikoma atsiskaitant. Peržiūra yra ta pati srauto prekybininkai, kuriuos nustatė administratorius.",
+    "codesTitle": "Išbandykite tiesiogiai: SAVE10 arba FLAT50 atsiskaitydami",
+    "codesText": "Atidarykite demonstracinę parduotuvę naudodami mygtuką Peržiūrėti demonstracinę parduotuvę mūsų Shopify App Store sąraše, pridėkite produktų į krepšelį ir atsiskaitydami pritaikykite kuponą. SAVE10 užsakymui taikoma 10 % nuolaida; FLAT50 gauna 50 USD nuolaidą.",
+    "codesCta": "Atidarykite „App Store“ sąrašą, kad peržiūrėtumėte demonstracinę parduotuvę",
+    "codesLabel": "Demonstraciniai kuponų kodai",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "10% nuolaida jūsų užsakymui"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "50 USD nuolaida užsakymui"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Viskas, ko reikia augimui AOV",
+    "subheading": "BundleStack išlaiko kiekio nuolaidos, BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas ir dažnai perkami kartu pagal Nemokama planą. Pro kainuoja 2 USD per mėnesį už pagalba el. paštu.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Kiekio nuolaidos, BOGO ir nemokamos dovanos",
+        "text": "Pakopinės nuolaidos, pvz., perkant 2, sutaupote 10%, perkant 1, gaukite 1 arba nemokama dovana. Taikykite produktus arba kolekcijas, suplanuokite pradžios ir pabaigos datas ir sinchronizuokite Shopify Function nuolaidas atsiskaitydami."
+      },
+      {
+        "icon": "🎨",
+        "title": "Valdiklis, maketai ir nuotraukų žymos",
+        "text": "Produkto puslapyje numeskite bloką BundleStack. Pirkėjai vienu paspaudimu pasirenka pakopą. Pasirinkite sukrautus, eilučių arba apvijimo išdėstymus, stilizuokite pasiūlymus savo prekės ženklo spalvomis ir rodykite pasiūlymų žymas kolekcijų ir produktų nuotraukose."
+      },
+      {
+        "icon": "🛒",
+        "title": "Maišykite, derinkite, statykite ir parduodate",
+        "text": "BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas, dažnai perkami kartu ir kuponai lieka Nemokama plane. Pirkėjai gali pridėti atitinkamą papildomą pardavimą iš produkto puslapio arba krepšelio."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack informacijos suvestinė su parduotuvės būsena ir tiesiogine pasiūlymo peržiūra",
+        "caption": "Prietaisų skydelis, parduotuvės būklė ir pasiūlymo peržiūra"
+      },
+      {
+        "alt": "Pasiūlymų sąrašas su taikymo pagal kolekciją ir išdėstymo parinktimis",
+        "caption": "Taikymo pagal kolekciją ir išdėstymo parinktys"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Bet koks išdėstymas. Bet kokia paletė.",
+    "subheading": "Palyginkite kiekvieną pakopą horizontalioje eilėje, leiskite kortoms apvynioti siauruose ekranuose arba stilizuokite bet kurį pasiūlymą naudodami savo prekės ženklo spalvas – įtaisytas pasiekiamas kontrastas.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Eilučių išdėstymas",
+        "text": "Rodyti kiekvieną kiekio pakopą greta, kad pirkėjai galėtų greitai palyginti nuolaidas."
+      },
+      {
+        "color": "#be123c",
+        "title": "Apvyniojimo išdėstymas",
+        "text": "Kortelės automatiškai keičiasi siauruose ekranuose ir mažesnio pločio produktų puslapiuose."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Individualios prekės ženklo spalvos",
+        "text": "Kiekvienam pasiūlymui nustatykite akcentą, foną, tekstą ir pasirinktos pakopos spalvas su integruotu skaitomu kontrastu."
+      }
+    ],
+    "figureAlt": "Eilučių, apvyniojimo ir tinkintų prekės ženklo spalvų valdiklių išdėstymai Shopify produktų puslapiuose"
+  },
+  "pricing": {
+    "heading": "Kainodara",
+    "subheading": "Pradėkite nuo Nemokama plano. Naujovinkite į Pro, tik jei norite pagalba el. paštu.",
+    "forever": "amžinai",
+    "month": "mėnuo",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Nemokama",
+        "price": "$0",
+        "blurb": "Pagrindiniai pasiūlymai be mėnesinio mokesčio ir pajamų ribos.",
+        "features": [
+          "Neriboti pasiūlymai kiekio nuolaidos, BOGO ir nemokamos dovanos",
+          "Papildomas pardavimas produktų puslapiuose ir krepšelyje",
+          "Maišykite ir derinkite su dalių pasirinkimu produkto puslapyje",
+          "Rinkinio kūrėjas",
+          "Atsiskaitymo nuolaidų kodai (kuponai)",
+          "Produkto puslapio temos valdiklis ir nuotraukų žymos",
+          "Automatinis Shopify nuolaidų sinchronizavimas",
+          "Produktų rinkiklis – nėra rankinių ID",
+          "Parduotuvės būklės stebėjimas"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Išsaugokite kiekvieną Nemokama funkciją ir pridėkite pagalba el. paštu.",
+        "features": [
+          "Viskas iš Nemokamo",
+          "Klientų pagalba el. paštu"
+        ]
+      }
+    ],
+    "cta": "Įdiekite Shopify App Store"
+  },
+  "compare": {
+    "heading": "Kaip mes palyginame su kitomis programomis",
+    "subheading": "Dauguma nuolaidų programų apmokestina 7–30 USD per mėnesį arba apriboja nemokamą planą pagal pajamas. „Viskas viename“ AOV programos kainuoja daugiau ir užtrunka ilgiau. BundleStack išlaiko kiekio nuolaidos, BOGO, nemokamos dovanos, maišykite ir derinkite ir rinkinio kūrėjas laisvus.",
+    "columns": {
+      "whatYouGet": "Ką gauni",
+      "bundleStack": "BundleStack",
+      "specialists": "Kiekio nuolaidų programos",
+      "suites": "Visapusiškos AOV programos"
+    },
+    "rows": [
+      {
+        "label": "Tipinė kaina",
+        "us": "Nemokama planas; Pro 2 USD/mėn",
+        "specialists": "Dažnai 7–30 USD per mėnesį arba nemokamas planas, ribojantis pajamas",
+        "suites": "Dažnai 20–100 USD per mėnesį"
+      },
+      {
+        "label": "Kiekio nuolaidos",
+        "us": "Neribotas Nemokama planas, nėra pajamų ribos",
+        "specialists": "Taip – ​​tai pagrindinis produktas",
+        "suites": "Taip, ir daugelis kitų pasiūlymų tipų"
+      },
+      {
+        "label": "BOGO",
+        "us": "Įtraukta į Nemokama planą, įskaitant kitokį produktą BOGO",
+        "specialists": "Paprastai pagal mokamą planą",
+        "suites": "Paprastai įtraukiama"
+      },
+      {
+        "label": "Prekių puslapių ir krepšelio papildymas",
+        "us": "Įtraukta į Nemokama planą",
+        "specialists": "Kartais",
+        "suites": "Paprastai pavyzdinė funkcija"
+      },
+      {
+        "label": "Maišykite ir derinkite",
+        "us": "Įtraukta į Nemokama planą su produkto puslapio dalių rinkikliu",
+        "specialists": "Paprastai pagal mokamą planą",
+        "suites": "Paprastai įtraukiama"
+      },
+      {
+        "label": "Kuponai",
+        "us": "Įtraukta į Nemokama planą",
+        "specialists": "Skiriasi priklausomai nuo programos",
+        "suites": "Paprastai įtraukiama"
+      },
+      {
+        "label": "Nemokamos dovanos",
+        "us": "Įtraukta į Nemokama planą su pasirenkamu automatiniu pridėjimu",
+        "specialists": "Skiriasi priklausomai nuo programos",
+        "suites": "Paprastai įtraukiama"
+      },
+      {
+        "label": "Rinkinio kūrėjas",
+        "us": "Įtraukta į Nemokama planą",
+        "specialists": "Skiriasi priklausomai nuo programos",
+        "suites": "Paprastai įtraukiama"
+      },
+      {
+        "label": "Patikrinimo nuolaidos",
+        "us": "Shopify Function – automatinis",
+        "specialists": "Funkcijos pagal kai kuriuos planus; kiti vis dar naudoja kodus",
+        "suites": "Paprastai automatinis"
+      },
+      {
+        "label": "Produkto puslapio valdiklis",
+        "us": "Temų blokas, programos įterpimas ir nuotraukų žymos",
+        "specialists": "Paprastai",
+        "suites": "Paprastai dažnai daugiau šablonų"
+      },
+      {
+        "label": "Pagalba el. paštu",
+        "us": "Pro",
+        "specialists": "Paprastai mokama",
+        "suites": "Paprastai aukštesnėse pakopose"
+      },
+      {
+        "label": "Atsiliepimai ir diegimas",
+        "us": "Naujas įrašas – apžvalgos tiesiogiai „App Store“.",
+        "specialists": "Dažnai tūkstančiai atsiliepimų",
+        "suites": "Dažnai tūkstančiai atsiliepimų"
+      }
+    ],
+    "note": "Specializuotose programose yra tokių sąrašų kaip Bundler ir Kaching. AOV programose yra platesnių įrankių, pvz., Bold, Pumper ir Rebuy. Keičiasi konkurentų kainos ir funkcijos – patikrinkite kiekvieną „App Store“ sąrašą. BundleStack atsiliepimai yra {link}.",
+    "noteLink": "Shopify „App Store“ įrašas",
+    "winsTitle": "Kur BundleStack laimi",
+    "wins": [
+      "Plane Nemokama, kiekio nuolaidos, BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas, krepšelio papildomo pardavimo ir kuponų, pajamų ribos nėra.",
+      "Pro kainuoja 2 USD per mėnesį už pagalba el. paštu.",
+      "Nuolaidos taikomos atsiskaitant per Shopify Function, o ne pirkėjai turi įvesti kodą.",
+      "Pašalinus pašalinamos sukurtos nuolaidos BundleStack.",
+      "Administratorius išlieka mažas: išsirinkite produktus, nustatykite pakopas ir paskelbkite."
+    ],
+    "consTitle": "Kur kiti stipresni",
+    "cons": [
+      "Sąrašas yra naujas, todėl viešų atsiliepimų ir įdiegimų skaičius vis dar vejasi Bundler, Kaching, Bold ir Rebuy.",
+      "BundleStack yra pasiūlymo programa, o ne prekybos rinkinys su el. pašto srautais ar A/B testais."
+    ]
+  },
+  "steps": {
+    "heading": "Paleidžiama ir veikia 3 etapais",
+    "items": [
+      {
+        "title": "Įdiekite ir prijunkite",
+        "text": "Pridėkite BundleStack iš Shopify App Store ir suteikite prieigą per Shopify."
+      },
+      {
+        "title": "Sukurti pasiūlymą",
+        "text": "Pasirinkite produktus ar kolekcijas, nustatykite kiekio pakopas ir suaktyvinkite. Nuolaidos automatiškai sinchronizuojamos su Shopify."
+      },
+      {
+        "title": "Išsaugokite valdiklį",
+        "text": "Atidarykite temų rengyklę, įgalinkite BundleStack bloką arba programos įterpimą, tada spustelėkite Išsaugoti. „Store Health“ programoje patikrina, ar valdiklis veikia."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Kiekio nuolaidos, BOGO, nemokamos dovanos ir papildomas pardavimas už Shopify · Pradėkite nemokamai, Pro 2 USD per mėnesį",
+    "appStore": "Shopify „App Store“.",
+    "privacy": "Privatumo politika",
+    "support": "Palaikymas"
+  },
+  "public": {
+    "navAria": "Vieši puslapiai",
+    "appStore": "App Store",
+    "privacy": "Privatumas",
+    "support": "Palaikymas",
+    "home": "Pradžia",
+    "footerLine": "**BundleStack** · Kiekio nuolaidos Shopify"
+  },
+  "support": {
+    "metaTitle": "Pagalba · BundleStack",
+    "metaDescription": "Gaukite BundleStack pagalbos iš Shopify admin, pataisykite trūkstamą produkto puslapio valdiklį ir patvirtinkite kiekio nuolaidos nuolaidas atsiskaitydami.",
+    "title": "Palaikymas",
+    "subtitle": "BundleStack · kiekio nuolaidos už Shopify",
+    "helpHeading": "Gaukite pagalbos Shopify admin",
+    "helpBody": "Atidarykite **BundleStack** iš Shopify administratoriaus šoninės juostos ir eikite į **Pagalba**. Žinutės susietos su jūsų Shopify personalo paskyra – atsakome į el. laišką naudodami Shopify prisijungimo duomenis, o ne viešą gautųjų aplanką.",
+    "faqHeading": "Dažni klausimai",
+    "q1": "Nuolaida nerodoma atsiskaitant?",
+    "a1": "Patvirtinkite, kad pasiūlymas yra **Aktyvus**, produktas įtrauktas į pasiūlymą, o krepšelio kiekis atitinka jūsų minimalų lygį. Automatinės nuolaidos taikomos atsiskaitant – ne visų temų krepšelio puslapyje.",
+    "q2": "Valdiklio nematote produkto puslapyje?",
+    "a2": "Atidarykite temos rengyklę → produkto šabloną → pridėkite **BundleStack** programos bloką arba įgalinkite programos įdėjimą, tada spustelėkite **Išsaugoti**. Shopify reikalauja Išsaugoti, kol valdiklis bus rodomas tiesioginėje parduotuvėje. Norėdami patikrinti vienu spustelėjimu, naudokite programos „Store Health“ skydelį.",
+    "q3": "Programos pašalinimas",
+    "a3": "Pašalinus automatiškai pašalinami BundleStack nuolaidų ir pasiūlymų duomenys. Pašalinkite temos bloką iš produkto šablono, jei jums jo nebereikia.",
+    "bugsHeading": "Pranešimai apie klaidas ir funkcijų užklausos",
+    "bugsBody": "Naudokite Shopify administratoriaus pateiktą palaikymo programoje puslapį. Įtraukite savo parduotuvės domeną, atkūrimo veiksmus ir tai, ko tikėjotės – be kliento asmeninių duomenų."
+  },
+  "privacy": {
+    "metaTitle": "Privatumo politika · BundleStack",
+    "metaDescription": "Kaip BundleStack saugo parduotuvės seansą, pasiūlymo konfigūraciją ir nuolaidų ID ir kokių klientų duomenų programa nesaugo.",
+    "title": "Privatumo politika",
+    "subtitle": "Paskutinį kartą atnaujinta: 2026 m. liepos mėn. · BundleStack Shopify Program",
+    "overviewHeading": "Apžvalga",
+    "overviewBody": "BundleStack („mes“, „programa“) padeda Shopify prekybininkams sukurti kiekio nuolaidos ir sugrupuoti nuolaidų pasiūlymus. Šioje politikoje aprašoma, kokius duomenis programėlė apdoroja ir kaip tvarkome privatumo užklausas.",
+    "storeHeading": "Duomenys, kuriuos saugome",
+    "storeBullets": [
+      "Įsigykite domeno ir „OAuth“ seanso prieigos raktus (reikalingi programai valdyti)",
+      "Pasiūlymo konfigūracija (pavadinimai, produktų ID, nuolaidų pakopos, būsena)",
+      "Nuolaidų išpirkimo skaičiai iš sinchronizuotų Shopify automatinių nuolaidų",
+      "Shopify nuolaidos ID, kuriuos sukūrė programa"
+    ],
+    "noStoreHeading": "Duomenys, kurių nesaugome",
+    "noStoreBullets": [
+      "Klientų vardai, el. pašto adresai arba telefonų numeriai",
+      "Individuali užsakymo informacija arba eilutės elemento turinys",
+      "Mokėjimo arba atsiskaitymo kortelės informacija (Shopify tvarko atsiskaitymą)"
+    ],
+    "retentionHeading": "Duomenų saugojimas ir ištrynimas",
+    "retentionBody": "Kai pašalinate BundleStack, ištriname Shopify programos sukurtas nuolaidas ir pašaliname OAuth seansus. Pasiūlymo konfigūracija išsaugoma trumpai, kad ją būtų galima atkurti įdiegus iš naujo, tada `shop/redact` atitikties žiniatinklio kabliukas ištrina likusius parduotuvės įrašus (įskaitant pasiūlymus) per 48 valandas nuo pašalinimo.",
+    "requestsHeading": "Klientų duomenų užklausos",
+    "requestsBody": "Kadangi BundleStack nesaugo klientų asmeninių duomenų, paprastai vienam klientui nereikia nieko eksportuoti ar redaguoti. Jei gaunate kliento duomenų užklausą, galite informuoti klientą, kad ši programėlė nesaugo jo asmeninės informacijos.",
+    "contactHeading": "Susisiekite",
+    "contactBody": "Jei turite klausimų dėl privatumo, atidarykite BundleStack savo Shopify administratorių ir eikite į **Pagalba**. Atsakome naudodami el. laišką jūsų Shopify personalo paskyroje."
+  }
+}

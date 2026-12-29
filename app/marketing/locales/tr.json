@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Dil",
+  "meta": {
+    "title": "BundleStack: Miktar indirimleri ve toplu indirimler",
+    "description": "Miktar indirimleri, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucu ve Ücretsiz planında sepette ek satışlar. 2 alana %10 tasarruf edin, 3 alana %15 tasarruf edin. Pro, e-posta desteği için ayda 2 ABD dolarıdır."
+  },
+  "hero": {
+    "titleBefore": "Tekli siparişleri ",
+    "titleHighlight": "daha büyük sepetlere dönüştürün",
+    "text": "Miktar indirimleri, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucu ve sepet satışları Ücretsiz planında — 2 alana %10 tasarruf edin, 3 alana %15 tasarruf edin — bir ürün sayfası widget'ı, fotoğraf etiketleri ve otomatik Shopify indirim senkronizasyonu ile. Pro, e-posta desteği için ayda 2 ABD dolarıdır.",
+    "imageAlt": "2 Satın Al ve 3 Satın Al miktar indirimleri katmanı ve karıştır ve eşleştir seçici içeren ürün sayfası",
+    "stats": [
+      {
+        "value": "Ücretsiz",
+        "label": "temel teklifler, sınır yok"
+      },
+      {
+        "value": "Pro $2",
+        "label": "E-posta desteği"
+      },
+      {
+        "value": "Sınırsız",
+        "label": "kademeli miktar indirim teklifleri"
+      }
+    ],
+    "installTitle": "Shopify tarihinde yükle",
+    "installSubtitle": "Shopify App Store'dan BundleStack ekleyin, ardından yöneticinizdeki Uygulamalar'dan açın. Kurulum ve kimlik doğrulama Shopify tarihinde kalır.",
+    "installCta": "Shopify App Store'a yükleyin",
+    "installSecondary": "Ürünün açıklamalı anlatımını izleyin"
+  },
+  "demo": {
+    "heading": "Teklifi gerçek bir ürün sayfasında görün",
+    "subheading": "Alışveriş yapanlar bir miktar katmanı seçer, 2 Satın Al'dan sonra parçaları karıştırır ve indirim ödeme sırasında uygulanır. İzlenecek yol, admin'de ayarlanan akış satıcılarının aynısıdır.",
+    "codesTitle": "Canlı olarak deneyin: Ödeme sırasında SAVE10 veya FLAT50",
+    "codesText": "Shopify App Store listemizdeki Demo mağazasını görüntüle düğmesinden demo mağazasını açın, ürünleri sepete ekleyin ve ödeme sırasında bir kupon uygulayın. SAVE10 siparişte %10 indirim alır; FLAT50 50$ indirim alır.",
+    "codesCta": "Demo mağazasını görüntülemek için App Store listesini açın",
+    "codesLabel": "Demo kupon kodları",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "Siparişinizde %10 indirim"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "Siparişinizde 50$ indirim"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Büyümek için ihtiyacınız olan her şey AOV",
+    "subheading": "BundleStack, miktar indirimleri, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucu ve sık birlikte alınanlar'yi Ücretsiz planında tutar. Pro, e-posta desteği için ayda 2 ABD dolarıdır.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Miktar indirimleri, BOGO ve ücretsiz hediyeler",
+        "text": "2 alana %10 tasarruf, 1 alana 1 bedava veya ücretsiz hediye gibi kademeli indirimler. Ürünleri veya koleksiyonları hedefleyin, bir başlangıç ​​ve bitiş tarihi planlayın ve ödeme sırasında Shopify Function indirimi senkronize edin."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, düzenler ve fotoğraf etiketleri",
+        "text": "BundleStack bloğunu ürün sayfasına bırakın. Alışveriş yapanlar tek tıklamayla bir seviye seçer. Yığılmış, sıralı veya sarma düzenlerini seçin, teklifleri kendi marka renklerinizle şekillendirin ve koleksiyon ve ürün fotoğraflarında teklif etiketlerini gösterin."
+      },
+      {
+        "icon": "🛒",
+        "title": "Karıştırın, eşleştirin, inşaatçılar ve ek satışlar yapın",
+        "text": "BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucu, sık birlikte alınanlar ve kuponlar, Ücretsiz planında kalır. Alışveriş yapanlar eşleşen ek satışı ürün sayfasından veya sepetten ekleyebilir."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "Mağaza durumunu ve canlı teklif önizlemesini içeren BundleStack kontrol paneli",
+        "caption": "Kontrol paneli, mağaza durumu ve teklif önizlemesi"
+      },
+      {
+        "alt": "Koleksiyon hedefleme ve düzen seçeneklerini içeren teklif listesi",
+        "caption": "Koleksiyon hedefleme ve düzen seçenekleri"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Herhangi bir düzen. Herhangi bir palet.",
+    "subheading": "Her katmanı yatay bir sırada yan yana karşılaştırın, kartların dar ekranlara sarılmasını sağlayın veya herhangi bir teklifi kendi marka renklerinizle (yerleşik erişilebilir kontrastla) şekillendirin.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Satır düzeni",
+        "text": "Alışveriş yapanların indirimleri bir bakışta karşılaştırması için her miktar katmanını yan yana gösterin."
+      },
+      {
+        "color": "#be123c",
+        "title": "Sarma düzeni",
+        "text": "Kartlar, dar ekranlarda ve daha az genişliğe sahip ürün sayfalarında otomatik olarak yeniden akar."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Özel marka renkleri",
+        "text": "Yerleşik okunabilir kontrastla vurguyu, arka planı, metni ve seçili katman renklerini teklif başına ayarlayın."
+      }
+    ],
+    "figureAlt": "Shopify ürün sayfasında satır, sarma ve özel marka rengi widget düzenleri"
+  },
+  "pricing": {
+    "heading": "Fiyatlandırma",
+    "subheading": "Ücretsiz planıyla başlayın. Yalnızca e-posta desteği istiyorsanız Pro sürümüne yükseltin.",
+    "forever": "sonsuza kadar",
+    "month": "ay",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Ücretsiz",
+        "price": "$0",
+        "blurb": "Aylık ücret ve gelir sınırı olmayan temel teklifler.",
+        "features": [
+          "Miktar indirimleri, BOGO ve ücretsiz hediyeler için sınırsız teklifler",
+          "Ürün sayfalarında ve sepette ek satışlar",
+          "Ürün sayfası parça seçicili karıştır ve eşleştir",
+          "Paket oluşturucu",
+          "Ödeme indirim kodları (kuponlar)",
+          "Ürün sayfası tema widget'ı ve fotoğraf etiketleri",
+          "Otomatik Shopify indirim senkronizasyonu",
+          "Ürün seçici — manuel kimlik yok",
+          "Mağaza sağlığı izleyicisi"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Tüm Ücretsiz özelliklerini koruyun ve e-posta desteği ekleyin.",
+        "features": [
+          "Ücretsiz'deki her şey",
+          "E-posta müşteri desteği"
+        ]
+      }
+    ],
+    "cta": "Shopify App Store'a yükleyin"
+  },
+  "compare": {
+    "heading": "Diğer uygulamalarla karşılaştırmamız",
+    "subheading": "Çoğu miktar indirimi uygulaması ayda 7-30 ABD doları tutarında ücret alır veya ücretsiz planı gelire göre sınırlandırır. Hepsi bir arada AOV uygulamanın maliyeti daha yüksektir ve kurulumu daha uzun sürer. BundleStack, miktar indirimleri, BOGO, ücretsiz hediyeler, karıştır ve eşleştir ve paket oluşturucu'yi ücretsiz tutar.",
+    "columns": {
+      "whatYouGet": "Ne elde edeceksin",
+      "bundleStack": "BundleStack",
+      "specialists": "Adet indirimi uygulamaları",
+      "suites": "Hepsi bir arada AOV uygulamaları"
+    },
+    "rows": [
+      {
+        "label": "Tipik fiyat",
+        "us": "Ücretsiz planı; Pro $2/ay",
+        "specialists": "Genellikle ayda 7-30 ABD Doları veya gelir sınırı olan ücretsiz bir plan",
+        "suites": "Genellikle 20–100$+/ay"
+      },
+      {
+        "label": "Miktar indirimleri",
+        "us": "Ücretsiz planında sınırsız, gelir sınırı yok",
+        "specialists": "Evet — bu temel üründür",
+        "suites": "Evet ve diğer birçok teklif türü"
+      },
+      {
+        "label": "BOGO",
+        "us": "Farklı ürün BOGO dahil olmak üzere Ücretsiz planına dahildir",
+        "specialists": "Genellikle ücretli bir planda",
+        "suites": "Genellikle dahil"
+      },
+      {
+        "label": "Ürün sayfası ve sepette ek satışlar",
+        "us": "Ücretsiz planına dahil",
+        "specialists": "Bazen",
+        "suites": "Genellikle amiral gemisi özelliği"
+      },
+      {
+        "label": "Karıştır ve eşleştir",
+        "us": "Ürün sayfası parça seçiciyle Ücretsiz planına dahildir",
+        "specialists": "Genellikle ücretli bir planda",
+        "suites": "Genellikle dahil"
+      },
+      {
+        "label": "Kuponlar",
+        "us": "Ücretsiz planına dahil",
+        "specialists": "Uygulamaya göre değişir",
+        "suites": "Genellikle dahil"
+      },
+      {
+        "label": "Ücretsiz hediyeler",
+        "us": "İsteğe bağlı otomatik eklemeyle Ücretsiz planına dahildir",
+        "specialists": "Uygulamaya göre değişir",
+        "suites": "Genellikle dahil"
+      },
+      {
+        "label": "Paket oluşturucu",
+        "us": "Ücretsiz planına dahil",
+        "specialists": "Uygulamaya göre değişir",
+        "suites": "Genellikle dahil"
+      },
+      {
+        "label": "Ödeme indirimleri",
+        "us": "Shopify Function — otomatik",
+        "specialists": "Bazı planlardaki işlevler; diğerleri hala kodları kullanıyor",
+        "suites": "Genellikle otomatik"
+      },
+      {
+        "label": "Ürün sayfası widget'ı",
+        "us": "Tema bloğu, uygulama yerleştirme ve fotoğraf etiketleri",
+        "specialists": "Genellikle",
+        "suites": "Genellikle daha fazla şablon"
+      },
+      {
+        "label": "E-posta desteği",
+        "us": "Pro",
+        "specialists": "Genellikle ödenir",
+        "suites": "Genellikle daha yüksek kademelerde"
+      },
+      {
+        "label": "İncelemeler ve yüklemeler",
+        "us": "Yeni listeleme — incelemeler App Store'da yayında",
+        "specialists": "Genellikle binlerce yorum",
+        "suites": "Genellikle binlerce yorum"
+      }
+    ],
+    "note": "Uzman uygulamalar arasında Bundler ve Kaching gibi listeler bulunur. AOV uygulama, Bold, Pumper ve Rebuy gibi daha geniş araçları içerir. Rakip fiyatları ve özellikleri değişir; her App Store girişini kontrol edin. BundleStack yorum {link}'te.",
+    "noteLink": "Shopify App Store girişi",
+    "winsTitle": "BundleStack nerede kazanır",
+    "wins": [
+      "Miktar indirimleri, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucu, sepette ek satışlar ve kuponlar için Ücretsiz planında gelir sınırı yoktur.",
+      "Pro, e-posta desteği için ayda 2 ABD dolarıdır.",
+      "İndirimler, alışveriş yapanların girmesi gereken bir kod değil, bir Shopify Function aracılığıyla ödeme sırasında uygulanır.",
+      "Kaldırma işlemi, BundleStack oluşturulan indirimleri kaldırır.",
+      "Yönetici küçük kalır: ürünleri seçin, katmanları belirleyin, yayına başlayın."
+    ],
+    "consTitle": "Başkalarının daha güçlü olduğu yer",
+    "cons": [
+      "Liste yeni olduğu için genel incelemeler ve yükleme sayıları hâlâ Bundler, Kaching, Bold ve Rebuy ile aynı seviyede.",
+      "BundleStack bir teklif uygulamasıdır; e-posta akışları veya A/B testleri içeren bir ürün satışı paketi değildir."
+    ]
+  },
+  "steps": {
+    "heading": "3 adımda devreye alma ve çalıştırma",
+    "items": [
+      {
+        "title": "Kurun ve bağlanın",
+        "text": "Shopify App Store'dan BundleStack ekleyin ve Shopify aracılığıyla erişime izin verin."
+      },
+      {
+        "title": "Teklif oluştur",
+        "text": "Ürünleri veya koleksiyonları seçin, miktar katmanlarını ayarlayın ve etkinleştirin. İndirimler otomatik olarak Shopify ile senkronize edilir."
+      },
+      {
+        "title": "Widget'ı kaydet",
+        "text": "Tema düzenleyiciyi açın, BundleStack bloğunu veya uygulama yerleştirmeyi etkinleştirin ve ardından Kaydet'i tıklayın. Uygulamadaki mağaza sağlığı, widget'ın yayında olup olmadığını kontrol eder."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Miktar indirimleri, BOGO, ücretsiz hediyeler ve Shopify için ek satışlar · Ücretsiz başlangıç, Pro $2/ay",
+    "appStore": "Shopify Uygulama Mağazası",
+    "privacy": "Gizlilik Politikası",
+    "support": "Destek"
+  },
+  "public": {
+    "navAria": "Herkese açık sayfalar",
+    "appStore": "Uygulama Mağazası",
+    "privacy": "Mahremiyet",
+    "support": "Destek",
+    "home": "Ev",
+    "footerLine": "**BundleStack** · Shopify için miktar indirimleri"
+  },
+  "support": {
+    "metaTitle": "Destek · BundleStack",
+    "metaDescription": "Shopify yöneticisinden BundleStack yardım alın, eksik bir ürün sayfası widget'ını düzeltin ve ödeme sırasında miktar indirimleri indirimleri onaylayın.",
+    "title": "Destek",
+    "subtitle": "BundleStack · miktar indirimleri, Shopify için",
+    "helpHeading": "Shopify yöneticisi konusunda yardım alın",
+    "helpBody": "Shopify yönetici kenar çubuğunuzdan **BundleStack** uygulamasını açın ve **Destek**'e gidin. Mesajlar Shopify personel hesabınıza bağlıdır; e-postayı genel gelen kutunuza değil, Shopify giriş bilgilerinize yanıtlıyoruz.",
+    "faqHeading": "Sık sorulan sorular",
+    "q1": "Ödeme sırasında indirim görünmüyor mu?",
+    "a1": "Teklifin **Etkin** olduğunu, ürünün teklife dahil olduğunu ve sepet miktarının seviyenizin minimumunu karşıladığını doğrulayın. Otomatik indirimler tüm temalarda sepet sayfasında değil, ödeme sırasında uygulanır.",
+    "q2": "Widget ürün sayfasında görünmüyor mu?",
+    "a2": "Tema düzenleyiciyi → ürün şablonunu açın → **BundleStack** uygulama bloğunu ekleyin veya uygulama yerleştirmeyi etkinleştirin ve ardından **Kaydet**'i tıklayın. Shopify, widget'ın canlı mağazada gösterilmesinden önce Kaydet'in yapılmasını gerektirir. Tek tıklamayla kontroller için uygulamadaki Mağaza sağlığı panelini kullanın.",
+    "q3": "Uygulamanın kaldırılması",
+    "a3": "Yüklemeyi kaldırmak, BundleStack indirimi ve teklif verilerini otomatik olarak kaldırır. Artık ihtiyacınız yoksa tema bloğunu ürün şablonunuzdan kaldırın.",
+    "bugsHeading": "Hata raporları ve özellik istekleri",
+    "bugsBody": "Shopify yöneticinizin uygulama içi Destek sayfasını kullanın. Mağaza alan adınızı, çoğaltma adımlarını ve beklentilerinizi ekleyin; lütfen müşterinin kişisel verilerini eklemeyin."
+  },
+  "privacy": {
+    "metaTitle": "Gizlilik Politikası · BundleStack",
+    "metaDescription": "BundleStack'ın alışveriş oturumunu, teklif yapılandırmasını ve indirim kimliklerini nasıl sakladığı ve uygulamanın hangi müşteri verilerini saklamadığı.",
+    "title": "Gizlilik Politikası",
+    "subtitle": "Son güncelleme: Temmuz 2026 · BundleStack Shopify Uygulama",
+    "overviewHeading": "Genel Bakış",
+    "overviewBody": "BundleStack (\"biz\", \"uygulama\"), Shopify satıcılarının miktar indirimleri oluşturmasına ve indirim tekliflerini paketlemesine yardımcı olur. Bu politika, uygulamanın hangi verileri işlediğini ve gizlilik isteklerini nasıl ele aldığımızı açıklar.",
+    "storeHeading": "Sakladığımız veriler",
+    "storeBullets": [
+      "Alan adı ve OAuth oturum belirteçlerini satın alın (uygulamayı çalıştırmak için gereklidir)",
+      "Teklif yapılandırması (başlıklar, ürün kimlikleri, indirim katmanları, durum)",
+      "Senkronize edilen Shopify otomatik indirimden elde edilen indirim kullanım sayıları",
+      "Uygulama tarafından oluşturulan Shopify indirim kimliği"
+    ],
+    "noStoreHeading": "Saklamadığımız veriler",
+    "noStoreBullets": [
+      "Müşteri adları, e-postaları veya telefon numaraları",
+      "Bireysel sipariş ayrıntıları veya satır öğesi içerikleri",
+      "Ödeme veya fatura kartı bilgileri (Shopify faturalandırmayı yönetir)"
+    ],
+    "retentionHeading": "Veri saklama ve silme",
+    "retentionBody": "BundleStack uygulamasını kaldırdığınızda, uygulama tarafından oluşturulan Shopify indirimi siler ve OAuth oturumlarını kaldırırız. Teklif yapılandırması kısa süreliğine korunur, böylece yeniden yükleme işlemi onu geri yükleyebilir, ardından bir `shop/redact` uyumluluğu web kancası, kaldırma işleminden sonraki 48 saat içinde kalan mağaza kayıtlarını (teklifler dahil) siler.",
+    "requestsHeading": "Müşteri veri talepleri",
+    "requestsBody": "BundleStack, müşterinin kişisel verilerini saklamadığından, genellikle müşteri başına dışa aktarılacak veya çıkarılacak hiçbir şey yoktur. Müşteri verileri talebi alırsanız müşteriye, bu uygulamanın kişisel bilgilerini saklamadığını bildirebilirsiniz.",
+    "contactHeading": "Temas etmek",
+    "contactBody": "Gizlilikle ilgili sorularınız için Shopify yöneticinizde BundleStack uygulamasını açın ve **Destek**'e gidin. Shopify personel hesabınızdaki e-postayı kullanarak yanıt veriyoruz."
+  }
+}

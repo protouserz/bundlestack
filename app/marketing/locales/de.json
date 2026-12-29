@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Sprache",
+  "meta": {
+    "title": "BundleStack: Mengenstaffeln und Mengenrabatte",
+    "description": "Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Warenkorb-Upsells im Kostenlos-Plan. Beim Kauf von 2 sparen Sie 10 %, beim Kauf von 3 sparen Sie 15 %. Pro beträgt 2 $/Monat für E-Mail-Support."
+  },
+  "hero": {
+    "titleBefore": "Verwandeln Sie einzelne Bestellungen in ",
+    "titleHighlight": "größere Warenkörbe",
+    "text": "Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Warenkorb-Upsells im Kostenlos-Plan – Kaufen Sie 2, sparen Sie 10 %, kaufen Sie 3, sparen Sie 15 % – mit einem Produktseiten-Widget, Foto-Tags und automatischer Shopify-Rabattsynchronisierung. Pro beträgt 2 $/Monat für E-Mail-Support.",
+    "imageAlt": "Produktseite mit den Stufen „2 kaufen“ und „3 kaufen“ Mengenrabatte und einer Mix-and-Match-Auswahl",
+    "stats": [
+      {
+        "value": "Kostenlos",
+        "label": "Kernangebote, keine Obergrenze"
+      },
+      {
+        "value": "Pro $2",
+        "label": "E-Mail-Support"
+      },
+      {
+        "value": "Unbegrenzt",
+        "label": "gestaffelte Mengenrabattangebote"
+      }
+    ],
+    "installTitle": "Installieren auf Shopify",
+    "installSubtitle": "Fügen Sie BundleStack aus dem Shopify App Store hinzu und öffnen Sie es dann über Apps in Ihrem Admin. Installation und Authentifizierung bleiben am Shopify.",
+    "installCta": "Im Shopify App Store installieren",
+    "installSecondary": "Sehen Sie sich die Produktanleitung an"
+  },
+  "demo": {
+    "heading": "Sehen Sie sich das Angebot auf einer echten Produktseite an",
+    "subheading": "Käufer wählen eine Mengenstufe, mischen die Teile nach „Kauf 2“ und der Rabatt wird an der Kasse abgezogen. Die exemplarische Vorgehensweise entspricht dem Ablauf, den Händler im Administratorbereich eingerichtet haben.",
+    "codesTitle": "Probieren Sie es live aus: SAVE10 oder FLAT50 an der Kasse",
+    "codesText": "Öffnen Sie den Demo-Store über die Schaltfläche „Demo-Store anzeigen“ in unserem Shopify App Store-Eintrag, legen Sie Produkte in den Warenkorb und lösen Sie an der Kasse einen Gutschein ein. SAVE10 nimmt 10 % Rabatt auf die Bestellung; FLAT50 spart 50 $ Rabatt.",
+    "codesCta": "Öffnen Sie den App Store-Eintrag, um den Demo-Store anzuzeigen",
+    "codesLabel": "Demo-Gutscheincodes",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "10 % Rabatt auf Ihre Bestellung"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "50 $ Rabatt auf Ihre Bestellung"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Alles, was Sie zum Wachsen brauchen AOV",
+    "subheading": "BundleStack behält Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Häufig zusammen gekauft im Kostenlos-Plan. Pro beträgt 2 $/Monat für E-Mail-Support.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Mengenrabatte, BOGO und Gratisgeschenke",
+        "text": "Gestaffelte Rabatte wie „2 kaufen, 10 % sparen“, „1 kaufen, 1 erhalten“ oder ein kostenloses Geschenk. Zielen Sie auf Produkte oder Kollektionen ab, legen Sie ein Start- und Enddatum fest und synchronisieren Sie Shopify Function Rabatte an der Kasse."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, Layouts und Foto-Tags",
+        "text": "Löschen Sie den BundleStack-Block auf der Produktseite. Käufer wählen mit einem Klick eine Stufe aus. Wählen Sie gestapelte, Reihen- oder Wrap-Layouts, gestalten Sie Angebote mit Ihren eigenen Markenfarben und zeigen Sie Angebots-Tags auf Kollektions- und Produktfotos an."
+      },
+      {
+        "icon": "🛒",
+        "title": "Mix, Match, Builder und Upsells",
+        "text": "BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, Häufig zusammen gekauft und Coupons bleiben im Kostenlos-Plan. Käufer können den passenden Upsell über die Produktseite oder den Warenkorb hinzufügen."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack Dashboard mit Shop-Status und einer Live-Angebotsvorschau",
+        "caption": "Dashboard, Shop-Status und Angebotsvorschau"
+      },
+      {
+        "alt": "Angebotsliste mit Sammlungs-Targeting und Layoutoptionen",
+        "caption": "Sammlungs-Targeting- und Layout-Optionen"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Beliebiges Layout. Jede Palette.",
+    "subheading": "Vergleichen Sie jede Ebene nebeneinander in einer horizontalen Reihe, lassen Sie Karten auf schmalen Bildschirmen einwickeln oder gestalten Sie jedes Angebot mit Ihren eigenen Markenfarben – zugänglicher Kontrast integriert.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Zeilenlayout",
+        "text": "Zeigen Sie jede Mengenstufe nebeneinander an, damit Käufer Rabatte auf einen Blick vergleichen können."
+      },
+      {
+        "color": "#be123c",
+        "title": "Wrap-Layout",
+        "text": "Auf schmalen Bildschirmen und Produktseiten mit geringerer Breite werden Karten automatisch neu angezeigt."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Benutzerdefinierte Markenfarben",
+        "text": "Legen Sie Akzent-, Hintergrund-, Text- und ausgewählte Farben pro Angebot fest, mit integriertem lesbaren Kontrast."
+      }
+    ],
+    "figureAlt": "Zeilen-, Umbruch- und benutzerdefinierte Widget-Layouts in Markenfarben auf Shopify Produktseiten"
+  },
+  "pricing": {
+    "heading": "Preise",
+    "subheading": "Beginnen Sie mit dem Kostenlos-Plan. Upgraden Sie nur auf Pro, wenn Sie E-Mail-Support möchten.",
+    "forever": "für immer",
+    "month": "Monat",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Kostenlos",
+        "price": "$0",
+        "blurb": "Kernangebote ohne monatliche Gebühr und ohne Umsatzobergrenze.",
+        "features": [
+          "Unbegrenzte Angebote für Mengenrabatte, BOGO und Gratisgeschenke",
+          "Upsells auf Produktseiten und im Warenkorb",
+          "Mix & Match mit Stückauswahl auf der Produktseite",
+          "Bundle-Builder",
+          "Rabattcodes an der Kasse (Gutscheine)",
+          "Theme-Widget auf der Produktseite und Foto-Tags",
+          "Automatische Synchronisierung von Shopify-Rabatten",
+          "Produktauswahl – keine manuellen IDs",
+          "Shop-Statusüberwachung"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Behalten Sie alle Kostenlos-Funktionen bei und fügen Sie E-Mail-Support hinzu.",
+        "features": [
+          "Alles aus Kostenlos",
+          "E-Mail-Kundensupport"
+        ]
+      }
+    ],
+    "cta": "Im Shopify App Store installieren"
+  },
+  "compare": {
+    "heading": "Wie wir uns mit anderen Apps vergleichen",
+    "subheading": "Die meisten Mengenrabatt-Apps verlangen 7–30 $/Monat oder begrenzen den kostenlosen Tarif nach Umsatz. All-in-One-AOV-Apps kosten mehr und die Einrichtung dauert länger. BundleStack hält Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match und Bundle-Builder frei.",
+    "columns": {
+      "whatYouGet": "Was Sie bekommen",
+      "bundleStack": "BundleStack",
+      "specialists": "Mengenrabatt-Apps",
+      "suites": "All-in-One-AOV-Apps"
+    },
+    "rows": [
+      {
+        "label": "Typischer Preis",
+        "us": "Kostenlos planen; Pro 2 $/Monat",
+        "specialists": "Oft 7–30 $/Monat oder ein umsatzbegrenzter kostenloser Plan",
+        "suites": "Oft 20–100+/Monat"
+      },
+      {
+        "label": "Mengenrabatte",
+        "us": "Unbegrenzt im Kostenlos-Plan, keine Umsatzobergrenze",
+        "specialists": "Ja – das ist das Kernprodukt",
+        "suites": "Ja, und viele weitere Angebotsarten"
+      },
+      {
+        "label": "BOGO",
+        "us": "Im Kostenlos-Plan enthalten, einschließlich BOGO für verschiedene Produkte",
+        "specialists": "Normalerweise mit einem kostenpflichtigen Plan",
+        "suites": "Normalerweise enthalten"
+      },
+      {
+        "label": "Produktseiten- und Warenkorb-Upsells",
+        "us": "Im Kostenlos-Plan enthalten",
+        "specialists": "Manchmal",
+        "suites": "Normalerweise ein Flaggschiff-Feature"
+      },
+      {
+        "label": "Mix & Match",
+        "us": "Im Kostenlos-Plan enthalten, mit einer Produktseiten-Stückauswahl",
+        "specialists": "Normalerweise mit einem kostenpflichtigen Plan",
+        "suites": "Normalerweise enthalten"
+      },
+      {
+        "label": "Gutscheine",
+        "us": "Im Kostenlos-Plan enthalten",
+        "specialists": "Variiert je nach App",
+        "suites": "Normalerweise enthalten"
+      },
+      {
+        "label": "Gratisgeschenke",
+        "us": "Im Kostenlos-Plan enthalten, mit optionaler automatischer Hinzufügung",
+        "specialists": "Variiert je nach App",
+        "suites": "Normalerweise enthalten"
+      },
+      {
+        "label": "Bundle-Builder",
+        "us": "Im Kostenlos-Plan enthalten",
+        "specialists": "Variiert je nach App",
+        "suites": "Normalerweise enthalten"
+      },
+      {
+        "label": "Rabatte an der Kasse",
+        "us": "Shopify Function – automatisch",
+        "specialists": "Funktionen bei einigen Plänen; andere verwenden immer noch Codes",
+        "suites": "Normalerweise automatisch"
+      },
+      {
+        "label": "Produktseiten-Widget",
+        "us": "Themenblock, App-Einbettung und Foto-Tags",
+        "specialists": "Normalerweise",
+        "suites": "Normalerweise oft mehr Vorlagen"
+      },
+      {
+        "label": "E-Mail-Support",
+        "us": "Pro",
+        "specialists": "Normalerweise bezahlt",
+        "suites": "Normalerweise auf höheren Ebenen"
+      },
+      {
+        "label": "Rezensionen und Installationen",
+        "us": "Neuer Eintrag – Rezensionen live im App Store",
+        "specialists": "Oft Tausende von Bewertungen",
+        "suites": "Oft Tausende von Bewertungen"
+      }
+    ],
+    "note": "Zu den Spezial-Apps gehören Einträge wie Bundler und Kaching. AOV-Apps umfassen umfassendere Tools wie Bold, Pumper und Rebuy. Preise und Funktionen der Mitbewerber ändern sich – sehen Sie sich jeden Eintrag im App Store an. BundleStack Rezensionen finden Sie unter {link}.",
+    "noteLink": "Shopify App Store-Eintrag",
+    "winsTitle": "Wo BundleStack gewinnt",
+    "wins": [
+      "Keine Umsatzobergrenze für den Kostenlos-Plan für Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, Warenkorb-Upsells und Coupons.",
+      "Pro beträgt 2 $/Monat für E-Mail-Support.",
+      "Rabatte gelten an der Kasse über ein Shopify Function, nicht über einen Code, den Käufer eingeben müssen.",
+      "Durch die Deinstallation werden die erstellten Rabatte BundleStack entfernt.",
+      "Der Administrator bleibt klein: Produkte auswählen, Stufen festlegen, live gehen."
+    ],
+    "consTitle": "Wo andere stärker sind",
+    "cons": [
+      "Der Eintrag ist neu, sodass öffentliche Bewertungen und Installationszahlen immer noch mit Bundler, Kaching, Bold und Rebuy mithalten können.",
+      "BundleStack ist eine Angebots-App, keine Merchandising-Suite mit E-Mail-Flows oder A/B-Tests."
+    ]
+  },
+  "steps": {
+    "heading": "In 3 Schritten betriebsbereit",
+    "items": [
+      {
+        "title": "Installieren und anschließen",
+        "text": "Fügen Sie BundleStack aus dem Shopify App Store hinzu und autorisieren Sie den Zugriff über Shopify."
+      },
+      {
+        "title": "Erstellen Sie ein Angebot",
+        "text": "Wählen Sie Produkte oder Kollektionen aus, legen Sie Mengenstufen fest und aktivieren Sie sie. Rabatte werden automatisch mit Shopify synchronisiert."
+      },
+      {
+        "title": "Speichern Sie das Widget",
+        "text": "Öffnen Sie den Theme-Editor, aktivieren Sie den BundleStack-Block oder die App-Einbettung und klicken Sie dann auf Speichern. Der Store Health in der App prüft, ob das Widget aktiv ist."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Mengenrabatte, BOGO, Gratisgeschenke und Upsells für Shopify · Kostenlos starten, Pro 2 $/Monat",
+    "appStore": "Shopify App Store",
+    "privacy": "Datenschutzrichtlinie",
+    "support": "Unterstützung"
+  },
+  "public": {
+    "navAria": "Öffentliche Seiten",
+    "appStore": "App Store",
+    "privacy": "Privatsphäre",
+    "support": "Unterstützung",
+    "home": "Heim",
+    "footerLine": "**BundleStack** · Mengenrabatte für Shopify"
+  },
+  "support": {
+    "metaTitle": "Unterstützung · BundleStack",
+    "metaDescription": "Holen Sie sich BundleStack Hilfe vom Shopify-Administrator, reparieren Sie ein fehlendes Produktseiten-Widget und bestätigen Sie Mengenrabatte Rabatte an der Kasse.",
+    "title": "Unterstützung",
+    "subtitle": "BundleStack · Mengenrabatte für Shopify",
+    "helpHeading": "Holen Sie sich Hilfe im Shopify-Administratorbereich",
+    "helpBody": "Öffnen Sie **BundleStack** in Ihrer Shopify Admin-Seitenleiste und gehen Sie zu **Support**. Nachrichten sind an Ihr Shopify-Mitarbeiterkonto gebunden – wir antworten auf die E-Mail unter Ihrem Shopify-Login, nicht über einen öffentlichen Posteingang.",
+    "faqHeading": "Häufige Fragen",
+    "q1": "Rabatt wird an der Kasse nicht angezeigt?",
+    "a1": "Bestätigen Sie, dass das Angebot **Aktiv** ist, das Produkt im Angebot enthalten ist und die Warenkorbmenge Ihrer Mindeststufe entspricht. Automatische Rabatte gelten an der Kasse – nicht in allen Themes auf der Warenkorbseite.",
+    "q2": "Widget auf der Produktseite nicht sichtbar?",
+    "a2": "Öffnen Sie den Theme-Editor → Produktvorlage → fügen Sie den App-Block **BundleStack** hinzu oder aktivieren Sie die App-Einbettung und klicken Sie dann auf **Speichern**. Shopify erfordert das Speichern, bevor das Widget im Live-Shop angezeigt wird. Verwenden Sie das Store-Gesundheitsfenster in der App für Überprüfungen mit einem Klick.",
+    "q3": "Deinstallation der App",
+    "a3": "Durch die Deinstallation werden BundleStack Rabatte und Angebotsdaten automatisch entfernt. Entfernen Sie den Themenblock aus Ihrer Produktvorlage, wenn Sie ihn nicht mehr benötigen.",
+    "bugsHeading": "Fehlerberichte und Funktionsanfragen",
+    "bugsBody": "Verwenden Sie die In-App-Supportseite Ihres Shopify-Administrators. Geben Sie Ihre Shop-Domain, Schritte zur Reproduktion und Ihre Erwartungen an – bitte keine personenbezogenen Kundendaten."
+  },
+  "privacy": {
+    "metaTitle": "Datenschutzrichtlinie · BundleStack",
+    "metaDescription": "Wie BundleStack Shop-Sitzung, Angebotskonfiguration und Rabatt-IDs speichert und welche Kundendaten die App nicht speichert.",
+    "title": "Datenschutzrichtlinie",
+    "subtitle": "Letzte Aktualisierung: Juli 2026 · BundleStack Shopify App",
+    "overviewHeading": "Überblick",
+    "overviewBody": "BundleStack („wir“, „die App“) hilft Shopify Händlern, Mengenrabatte Rabattangebote zu erstellen und zu bündeln. Diese Richtlinie beschreibt, welche Daten die App verarbeitet und wie wir mit Datenschutzanfragen umgehen.",
+    "storeHeading": "Daten, die wir speichern",
+    "storeBullets": [
+      "Shop-Domain und OAuth-Sitzungstoken (erforderlich für den Betrieb der App)",
+      "Angebotskonfiguration (Titel, Produkt-IDs, Rabattstufen, Status)",
+      "Die Rabatteinlösung zählt von synchronisierten Shopify automatischen Rabatten",
+      "Shopify Rabatt-IDs, die von der App erstellt wurden"
+    ],
+    "noStoreHeading": "Daten speichern wir nicht",
+    "noStoreBullets": [
+      "Kundennamen, E-Mails oder Telefonnummern",
+      "Individuelle Bestelldetails oder Einzelposteninhalte",
+      "Zahlungs- oder Rechnungskarteninformationen (Shopify kümmert sich um die Abrechnung)"
+    ],
+    "retentionHeading": "Datenaufbewahrung und -löschung",
+    "retentionBody": "Wenn Sie BundleStack deinstallieren, löschen wir Shopify von der App erstellte Rabatte und entfernen OAuth-Sitzungen. Die Angebotskonfiguration bleibt kurzzeitig erhalten, sodass sie durch eine Neuinstallation wiederhergestellt werden kann. Anschließend löscht ein `shop/redact` Compliance-Webhook verbleibende Shop-Datensätze (einschließlich Angebote) innerhalb von 48 Stunden nach der Deinstallation.",
+    "requestsHeading": "Anfragen zu Kundendaten",
+    "requestsBody": "Da BundleStack keine personenbezogenen Kundendaten speichert, muss pro Kunde normalerweise nichts exportiert oder geschwärzt werden. Wenn Sie eine Kundendatenanfrage erhalten, können Sie den Kunden darüber informieren, dass diese App seine persönlichen Daten nicht speichert.",
+    "contactHeading": "Kontakt",
+    "contactBody": "Bei Fragen zum Datenschutz öffnen Sie BundleStack in Ihrem Shopify-Administrator und gehen Sie zu **Support**. Wir antworten mit der E-Mail-Adresse Ihres Shopify-Mitarbeiterkontos."
+  }
+}

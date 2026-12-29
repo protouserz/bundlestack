@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Ngôn ngữ",
+  "meta": {
+    "title": "BundleStack: Giảm giá theo số lượng và giá bán theo bậc",
+    "description": "Giảm giá theo số lượng, BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo và bán thêm hàng theo gói Miễn phí. Mua 2 giảm 10%, mua 3 giảm 15%. Pro là $2/tháng cho hỗ trợ email."
+  },
+  "hero": {
+    "titleBefore": "Biến các đơn đặt hàng đơn lẻ thành ",
+    "titleHighlight": "giỏ hàng lớn hơn",
+    "text": "Giảm giá theo số lượng, BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo và bán thêm hàng trong gói Miễn phí — Mua 2 tiết kiệm 10%, Mua 3 tiết kiệm 15% — với tiện ích trang sản phẩm, thẻ ảnh và đồng bộ hóa giảm giá Shopify tự động. Pro là $2/tháng cho hỗ trợ email.",
+    "imageAlt": "Trang sản phẩm có cấp độ Mua 2 và Mua 3 giảm giá theo số lượng và bộ chọn kết hợp",
+    "stats": [
+      {
+        "value": "Miễn phí",
+        "label": "ưu đãi cốt lõi, không giới hạn"
+      },
+      {
+        "value": "Pro $2",
+        "label": "Hỗ trợ email"
+      },
+      {
+        "value": "Không giới hạn",
+        "label": "Ưu đãi giảm giá theo số lượng theo cấp độ"
+      }
+    ],
+    "installTitle": "Cài đặt trên Shopify",
+    "installSubtitle": "Thêm BundleStack từ App Store Shopify, sau đó mở ứng dụng đó từ Ứng dụng trong quản trị viên của bạn. Quá trình cài đặt và xác thực vẫn diễn ra trên Shopify.",
+    "installCta": "Cài đặt trên App Store Shopify",
+    "installSecondary": "Xem hướng dẫn sử dụng sản phẩm"
+  },
+  "demo": {
+    "heading": "Xem ưu đãi trên trang sản phẩm thực",
+    "subheading": "Người mua hàng chọn cấp số lượng, trộn các sản phẩm sau Mua 2 và áp dụng giảm giá khi thanh toán. Hướng dẫn này giống như quy trình mà người bán đã thiết lập trong quản trị viên.",
+    "codesTitle": "Dùng thử trực tiếp: SAVE10 hoặc FLAT50 khi thanh toán",
+    "codesText": "Mở cửa hàng demo từ nút Xem cửa hàng demo trên danh sách Shopify App Store của chúng tôi, thêm sản phẩm vào giỏ hàng và áp dụng phiếu giảm giá khi thanh toán. SAVE10 giảm 10% đơn hàng; FLAT50 được giảm $50.",
+    "codesCta": "Mở danh sách App Store để xem cửa hàng demo",
+    "codesLabel": "Mã phiếu giảm giá demo",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "Giảm 10% cho đơn hàng của bạn"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "Giảm $50 cho đơn hàng của bạn"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Mọi thứ bạn cần để phát triển AOV",
+    "subheading": "BundleStack giữ giảm giá theo số lượng, BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo và thường mua cùng nhau trong gói Miễn phí. Pro là $2/tháng cho hỗ trợ email.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Giảm giá theo số lượng, BOGO và quà tặng",
+        "text": "Các chương trình giảm giá theo cấp độ như Mua 2 tiết kiệm 10%, Mua 1 tặng 1 hoặc quà tặng miễn phí. Nhắm mục tiêu các sản phẩm hoặc bộ sưu tập, lên lịch ngày bắt đầu và ngày kết thúc, đồng thời đồng bộ hóa các khoản chiết khấu Shopify Function khi thanh toán."
+      },
+      {
+        "icon": "🎨",
+        "title": "Tiện ích, bố cục và thẻ ảnh",
+        "text": "Thả khối BundleStack trên trang sản phẩm. Người mua hàng chọn cấp độ chỉ bằng một cú nhấp chuột. Chọn bố cục xếp chồng, hàng hoặc gói, tạo kiểu ưu đãi với màu sắc thương hiệu của riêng bạn và hiển thị thẻ ưu đãi trên bộ sưu tập và ảnh sản phẩm."
+      },
+      {
+        "icon": "🛒",
+        "title": "Trộn, kết hợp, xây dựng và bán thêm",
+        "text": "BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo, thường mua cùng nhau và phiếu giảm giá vẫn thuộc gói Miễn phí. Người mua hàng có thể thêm sản phẩm bán thêm phù hợp từ trang sản phẩm hoặc giỏ hàng."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "Trang tổng quan BundleStack có tình trạng cửa hàng và bản xem trước ưu đãi trực tiếp",
+        "caption": "Trang tổng quan, tình trạng cửa hàng và bản xem trước ưu đãi"
+      },
+      {
+        "alt": "Danh sách ưu đãi với các tùy chọn bố cục và nhắm mục tiêu theo bộ sưu tập",
+        "caption": "Tùy chọn nhắm mục tiêu và bố cục bộ sưu tập"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Bất kỳ bố cục nào. Bất kỳ bảng màu nào.",
+    "subheading": "So sánh từng cấp cạnh nhau trong một hàng ngang, để thẻ bọc trên màn hình hẹp hoặc tạo kiểu cho bất kỳ ưu đãi nào bằng màu sắc thương hiệu của riêng bạn — độ tương phản dễ tiếp cận được tích hợp sẵn.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Bố cục hàng",
+        "text": "Hiển thị mọi cấp số lượng cạnh nhau để người mua hàng so sánh nhanh các mức giảm giá."
+      },
+      {
+        "color": "#be123c",
+        "title": "Bố cục gói",
+        "text": "Thẻ tự động hiển thị lại trên màn hình hẹp và các trang sản phẩm có chiều rộng nhỏ hơn."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Màu sắc thương hiệu tùy chỉnh",
+        "text": "Đặt màu nhấn, nền, văn bản và cấp độ đã chọn cho mỗi ưu đãi với độ tương phản dễ đọc được tích hợp sẵn."
+      }
+    ],
+    "figureAlt": "Bố cục tiện ích hàng, gói và màu thương hiệu tùy chỉnh trên Shopify trang sản phẩm"
+  },
+  "pricing": {
+    "heading": "Định giá",
+    "subheading": "Bắt đầu với kế hoạch Miễn phí. Chỉ nâng cấp lên Pro nếu bạn muốn hỗ trợ email.",
+    "forever": "mãi mãi",
+    "month": "tháng",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Miễn phí",
+        "price": "$0",
+        "blurb": "Ưu đãi cốt lõi không có phí hàng tháng và không có giới hạn doanh thu.",
+        "features": [
+          "Ưu đãi không giới hạn cho giảm giá theo số lượng, BOGO và quà tặng",
+          "Bán thêm trên trang sản phẩm và trong giỏ hàng",
+          "Phối hợp sản phẩm với bộ chọn món trên trang sản phẩm",
+          "Bộ dựng combo",
+          "Mã giảm giá khi thanh toán",
+          "Widget giao diện trang sản phẩm và thẻ ảnh",
+          "Đồng bộ giảm giá Shopify tự động",
+          "Bộ chọn sản phẩm - không có ID thủ công",
+          "Theo dõi tình trạng cửa hàng"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Giữ lại mọi tính năng Miễn phí và thêm hỗ trợ email.",
+        "features": [
+          "Mọi thứ trong gói miễn phí",
+          "Hỗ trợ khách hàng qua email"
+        ]
+      }
+    ],
+    "cta": "Cài đặt trên App Store Shopify"
+  },
+  "compare": {
+    "heading": "Cách chúng tôi so sánh với các ứng dụng khác",
+    "subheading": "Hầu hết các ứng dụng giảm giá theo số lượng đều tính phí từ 7–30 USD/tháng hoặc giới hạn gói miễn phí theo doanh thu. AOV ứng dụng tất cả trong một có chi phí cao hơn và mất nhiều thời gian thiết lập hơn. BundleStack giữ cho giảm giá theo số lượng, BOGO, quà tặng, phối hợp sản phẩm và bộ dựng combo miễn phí.",
+    "columns": {
+      "whatYouGet": "Những gì bạn nhận được",
+      "bundleStack": "BundleStack",
+      "specialists": "Ứng dụng giảm giá số lượng",
+      "suites": "Ứng dụng AOV tất cả trong một"
+    },
+    "rows": [
+      {
+        "label": "Giá điển hình",
+        "us": "kế hoạch Miễn phí; Pro $2/tháng",
+        "specialists": "Thường là $7–30/tháng hoặc gói miễn phí có giới hạn doanh thu",
+        "suites": "Thường $20–100+/tháng"
+      },
+      {
+        "label": "Giảm giá theo số lượng",
+        "us": "Không giới hạn trên gói Miễn phí, không có giới hạn doanh thu",
+        "specialists": "Có - đây là sản phẩm cốt lõi",
+        "suites": "Có, cộng với nhiều loại ưu đãi khác"
+      },
+      {
+        "label": "BOGO",
+        "us": "Bao gồm trong gói Miễn phí, bao gồm cả sản phẩm khác BOGO",
+        "specialists": "Thông thường trên gói trả phí",
+        "suites": "Thường bao gồm"
+      },
+      {
+        "label": "Bán thêm trang sản phẩm và giỏ hàng",
+        "us": "Bao gồm trong gói Miễn phí",
+        "specialists": "Thỉnh thoảng",
+        "suites": "Thường là một tính năng hàng đầu"
+      },
+      {
+        "label": "Phối hợp sản phẩm",
+        "us": "Được bao gồm trong gói Miễn phí, với bộ chọn phần trên trang sản phẩm",
+        "specialists": "Thông thường trên gói trả phí",
+        "suites": "Thường bao gồm"
+      },
+      {
+        "label": "Phiếu giảm giá",
+        "us": "Bao gồm trong gói Miễn phí",
+        "specialists": "Khác nhau tùy theo ứng dụng",
+        "suites": "Thường bao gồm"
+      },
+      {
+        "label": "Quà tặng",
+        "us": "Bao gồm trong gói Miễn phí, với tính năng tự động thêm tùy chọn",
+        "specialists": "Khác nhau tùy theo ứng dụng",
+        "suites": "Thường bao gồm"
+      },
+      {
+        "label": "Bộ dựng combo",
+        "us": "Bao gồm trong gói Miễn phí",
+        "specialists": "Khác nhau tùy theo ứng dụng",
+        "suites": "Thường bao gồm"
+      },
+      {
+        "label": "Giảm giá thanh toán",
+        "us": "Shopify Function — tự động",
+        "specialists": "Chức năng trên một số kế hoạch; những người khác vẫn sử dụng mã",
+        "suites": "Thường tự động"
+      },
+      {
+        "label": "Tiện ích trang sản phẩm",
+        "us": "Khối chủ đề, nhúng ứng dụng và thẻ ảnh",
+        "specialists": "Thường xuyên",
+        "suites": "Thông thường, thường có nhiều mẫu hơn"
+      },
+      {
+        "label": "Hỗ trợ email",
+        "us": "Pro",
+        "specialists": "Thường được trả tiền",
+        "suites": "Thông thường ở cấp độ cao hơn"
+      },
+      {
+        "label": "Đánh giá và cài đặt",
+        "us": "Danh sách mới - đánh giá trực tiếp trên App Store",
+        "specialists": "Thường có hàng ngàn đánh giá",
+        "suites": "Thường có hàng ngàn đánh giá"
+      }
+    ],
+    "note": "Các ứng dụng chuyên biệt bao gồm các danh sách như Bundler và Kaching. Ứng dụng AOV bao gồm các công cụ rộng hơn như Bold, Pumper và Rebuy. Giá và tính năng của đối thủ cạnh tranh thay đổi - hãy kiểm tra từng danh sách trên App Store. BundleStack bài đánh giá có trên {link}.",
+    "noteLink": "Shopify danh sách App Store",
+    "winsTitle": "Nơi BundleStack thắng",
+    "wins": [
+      "Không có giới hạn doanh thu đối với gói Miễn phí dành cho giảm giá theo số lượng, BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo, bán thêm hàng trong giỏ hàng và phiếu giảm giá.",
+      "Pro là $2/tháng cho hỗ trợ email.",
+      "Giảm giá áp dụng khi thanh toán thông qua Shopify Function, không phải mã mà người mua hàng phải nhập.",
+      "Gỡ cài đặt sẽ xóa các ưu đãi giảm giá BundleStack đã tạo.",
+      "Quản trị viên vẫn ở quy mô nhỏ: chọn sản phẩm, đặt cấp độ, đưa vào hoạt động."
+    ],
+    "consTitle": "Nơi người khác mạnh hơn",
+    "cons": [
+      "Danh sách này mới nên các bài đánh giá công khai và số lượt cài đặt vẫn đang bắt kịp với Bundler, Kaching, Bold và Rebuy.",
+      "BundleStack là một ứng dụng ưu đãi, không phải là bộ sản phẩm bán hàng với các luồng email hoặc thử nghiệm A/B."
+    ]
+  },
+  "steps": {
+    "heading": "Thiết lập và chạy trong 3 bước",
+    "items": [
+      {
+        "title": "Cài đặt và kết nối",
+        "text": "Thêm BundleStack từ App Store Shopify và cấp quyền truy cập thông qua Shopify."
+      },
+      {
+        "title": "Tạo ưu đãi",
+        "text": "Chọn sản phẩm hoặc bộ sưu tập, đặt mức số lượng và kích hoạt. Giảm giá tự động đồng bộ hóa với Shopify."
+      },
+      {
+        "title": "Lưu tiện ích",
+        "text": "Mở trình chỉnh sửa chủ đề, bật khối BundleStack hoặc nhúng ứng dụng, sau đó nhấp vào Lưu. Lưu trữ tình trạng trong ứng dụng để kiểm tra xem tiện ích có đang hoạt động hay không."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Giảm giá theo số lượng, BOGO, quà tặng miễn phí và bán thêm cho Shopify · Bắt đầu miễn phí, Pro $2/tháng",
+    "appStore": "Cửa hàng ứng dụng Shopify",
+    "privacy": "Chính sách bảo mật",
+    "support": "Ủng hộ"
+  },
+  "public": {
+    "navAria": "Trang công khai",
+    "appStore": "Cửa hàng ứng dụng",
+    "privacy": "Sự riêng tư",
+    "support": "Ủng hộ",
+    "home": "Trang chủ",
+    "footerLine": "**BundleStack** · Giảm giá theo số lượng cho Shopify"
+  },
+  "support": {
+    "metaTitle": "Hỗ trợ · BundleStack",
+    "metaDescription": "Nhận trợ giúp BundleStack từ quản trị viên Shopify, sửa tiện ích trang sản phẩm bị thiếu và xác nhận mức giảm giá giảm giá theo số lượng khi thanh toán.",
+    "title": "Ủng hộ",
+    "subtitle": "BundleStack · giảm giá theo số lượng cho Shopify",
+    "helpHeading": "Nhận trợ giúp từ quản trị viên Shopify",
+    "helpBody": "Mở **BundleStack** từ thanh bên quản trị viên Shopify của bạn và đi tới **Hỗ trợ**. Tin nhắn được liên kết với tài khoản nhân viên Shopify của bạn — chúng tôi trả lời email trên thông tin đăng nhập Shopify của bạn chứ không phải hộp thư đến công khai.",
+    "faqHeading": "Câu hỏi thường gặp",
+    "q1": "Giảm giá không hiển thị khi thanh toán?",
+    "a1": "Xác nhận ưu đãi là **Đang hoạt động**, sản phẩm được bao gồm trong ưu đãi và số lượng giỏ hàng đáp ứng mức tối thiểu của cấp độ của bạn. Giảm giá tự động áp dụng khi thanh toán — không phải trên trang giỏ hàng ở tất cả các chủ đề.",
+    "q2": "Widget không hiển thị trên trang sản phẩm?",
+    "a2": "Mở trình chỉnh sửa chủ đề → mẫu sản phẩm → thêm khối ứng dụng **BundleStack** hoặc bật tính năng nhúng ứng dụng, sau đó nhấp vào **Lưu**. Shopify yêu cầu Lưu trước khi tiện ích hiển thị trên cửa hàng trực tuyến. Sử dụng bảng trạng thái Store trong ứng dụng để kiểm tra bằng một cú nhấp chuột.",
+    "q3": "Gỡ cài đặt ứng dụng",
+    "a3": "Việc gỡ cài đặt sẽ tự động xóa BundleStack dữ liệu giảm giá và ưu đãi. Xóa khối chủ đề khỏi mẫu sản phẩm của bạn nếu bạn không cần nó nữa.",
+    "bugsHeading": "Báo cáo lỗi và yêu cầu tính năng",
+    "bugsBody": "Sử dụng trang Hỗ trợ trong ứng dụng từ quản trị viên Shopify của bạn. Bao gồm miền cửa hàng của bạn, các bước tái tạo và những gì bạn mong đợi — vui lòng không cung cấp dữ liệu cá nhân của khách hàng."
+  },
+  "privacy": {
+    "metaTitle": "Chính sách quyền riêng tư · BundleStack",
+    "metaDescription": "Cách BundleStack lưu trữ phiên mua sắm, cấu hình ưu đãi và ID giảm giá cũng như dữ liệu khách hàng nào mà ứng dụng không lưu giữ.",
+    "title": "Chính sách bảo mật",
+    "subtitle": "Cập nhật lần cuối: Tháng 7 năm 2026 · Ứng dụng BundleStack Shopify",
+    "overviewHeading": "Tổng quan",
+    "overviewBody": "BundleStack (“chúng tôi”, “ứng dụng”) giúp người bán Shopify tạo giảm giá theo số lượng và cung cấp các ưu đãi giảm giá theo gói. Chính sách này mô tả dữ liệu nào ứng dụng xử lý và cách chúng tôi xử lý các yêu cầu về quyền riêng tư.",
+    "storeHeading": "Dữ liệu chúng tôi lưu trữ",
+    "storeBullets": [
+      "Mua miền và mã thông báo phiên OAuth (bắt buộc để vận hành ứng dụng)",
+      "Cấu hình ưu đãi (tiêu đề, ID sản phẩm, bậc giảm giá, trạng thái)",
+      "Số lần đổi quà giảm giá từ khoản giảm giá tự động Shopify đã được đồng bộ hóa",
+      "Shopify ID giảm giá do ứng dụng tạo"
+    ],
+    "noStoreHeading": "Dữ liệu chúng tôi không lưu trữ",
+    "noStoreBullets": [
+      "Tên khách hàng, email hoặc số điện thoại",
+      "Chi tiết đơn hàng riêng lẻ hoặc nội dung chi tiết đơn hàng",
+      "Thông tin thanh toán hoặc thẻ thanh toán (Shopify xử lý việc thanh toán)"
+    ],
+    "retentionHeading": "Lưu giữ và xóa dữ liệu",
+    "retentionBody": "Khi bạn gỡ cài đặt BundleStack, chúng tôi sẽ xóa Shopify ưu đãi giảm giá do ứng dụng tạo và xóa các phiên OAuth. Cấu hình ưu đãi được giữ lại trong thời gian ngắn để quá trình cài đặt lại có thể khôi phục cấu hình đó, sau đó webhook tuân thủ `shop/redact` sẽ xóa các bản ghi cửa hàng còn lại (bao gồm cả ưu đãi) trong vòng 48 giờ kể từ khi gỡ cài đặt.",
+    "requestsHeading": "Yêu cầu dữ liệu khách hàng",
+    "requestsBody": "Vì BundleStack không lưu trữ dữ liệu cá nhân của khách hàng nên thường không có gì để xuất hoặc biên tập lại cho mỗi khách hàng. Nếu bạn nhận được yêu cầu dữ liệu khách hàng, bạn có thể thông báo cho khách hàng rằng ứng dụng này không lưu giữ thông tin cá nhân của họ.",
+    "contactHeading": "Liên hệ",
+    "contactBody": "Đối với các câu hỏi về quyền riêng tư, hãy mở BundleStack trong quản trị viên Shopify của bạn và đi tới **Hỗ trợ**. Chúng tôi trả lời bằng email trên tài khoản nhân viên Shopify của bạn."
+  }
+}

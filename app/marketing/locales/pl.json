@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Język",
+  "meta": {
+    "title": "BundleStack: Rabaty ilościowe i rabaty ilościowe",
+    "description": "Rabaty ilościowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i sprzedaż dodatkowa koszyka w planie Bezpłatny. Kup 2 oszczędzaj 10%, kup 3 oszczędzaj 15%. Pro to 2 USD miesięcznie za wsparcie e-mail."
+  },
+  "hero": {
+    "titleBefore": "Zamień pojedyncze zamówienia w ",
+    "titleHighlight": "większe koszyki",
+    "text": "Rabaty ilościowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i sprzedaż dodatkowa koszyka w planie Bezpłatny — Kup 2 oszczędzaj 10%, kup 3 oszczędzaj 15% — z widżetem na stronie produktu, tagami zdjęć i automatyczną synchronizacją rabatów Shopify. Pro to 2 USD miesięcznie za wsparcie e-mail.",
+    "imageAlt": "Strona produktu z poziomami Kup 2 i Kup 3 rabaty ilościowe oraz selektorem łączenia i dopasowywania",
+    "stats": [
+      {
+        "value": "Bezpłatny",
+        "label": "oferty podstawowe, bez limitu"
+      },
+      {
+        "value": "Pro $2",
+        "label": "Wsparcie e-mail"
+      },
+      {
+        "value": "Nieograniczony",
+        "label": "oferty wielopoziomowych rabatów ilościowych"
+      }
+    ],
+    "installTitle": "Zainstaluj na Shopify",
+    "installSubtitle": "Dodaj BundleStack z Shopify App Store, a następnie otwórz go w aplikacji w panelu administracyjnym. Instalacja i uwierzytelnianie pozostają na Shopify.",
+    "installCta": "Zainstaluj w Shopify App Store",
+    "installSecondary": "Obejrzyj opis produktu"
+  },
+  "demo": {
+    "heading": "Zobacz ofertę na stronie prawdziwego produktu",
+    "subheading": "Kupujący wybierają poziom ilościowy, mieszają elementy po zakupie 2, a rabat obowiązuje przy kasie. Przewodnik dotyczy tych samych sprzedawców przepływu skonfigurowanych w panelu administracyjnym.",
+    "codesTitle": "Wypróbuj na żywo: SAVE10 lub FLAT50 przy kasie",
+    "codesText": "Otwórz sklep demonstracyjny za pomocą przycisku Wyświetl sklep demonstracyjny na naszej stronie z Shopify App Store, dodaj produkty do koszyka i zastosuj kupon przy kasie. SAVE10 pobiera 10% zniżki na zamówienie; FLAT50 kosztuje 50 USD zniżki.",
+    "codesCta": "Otwórz listę App Store, aby wyświetlić sklep demonstracyjny",
+    "codesLabel": "Kody kuponów demonstracyjnych",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "10% zniżki na Twoje zamówienie"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "50 $ zniżki na Twoje zamówienie"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Wszystko, czego potrzebujesz do rozwoju AOV",
+    "subheading": "BundleStack trzyma rabaty ilościowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i często kupowane razem w abonamencie Bezpłatny. Pro to 2 USD miesięcznie za wsparcie e-mail.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Rabaty ilościowe, BOGO i prezenty",
+        "text": "Zniżki warstwowe, takie jak Kup 2, oszczędzaj 10%, Kup 1, a otrzymasz 1 lub darmowy prezent. Kieruj reklamy na produkty lub kolekcje, planuj datę początkową i końcową oraz synchronizuj rabaty Shopify Function przy kasie."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widżety, układy i znaczniki zdjęć",
+        "text": "Upuść blok BundleStack na stronie produktu. Kupujący wybierają poziom jednym kliknięciem. Wybieraj układy piętrowe, rzędowe lub zawijane, stylizuj oferty za pomocą kolorów własnej marki i pokazuj znaczniki ofert na zdjęciach kolekcji i produktów."
+      },
+      {
+        "icon": "🛒",
+        "title": "Mieszaj, dopasowuj, buduj i sprzedawaj",
+        "text": "BOGO, prezenty, mieszaj i łącz, kreator zestawów, często kupowane razem i kupony pozostają w planie Bezpłatny. Kupujący mogą dodać pasującą ofertę dodatkową ze strony produktu lub koszyka."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "Panel BundleStack ze stanem sklepu i podglądem oferty na żywo",
+        "caption": "Panel, stan sklepu i podgląd oferty"
+      },
+      {
+        "alt": "Lista ofert z opcjami kierowania kolekcji i układu",
+        "caption": "Opcje kierowania kolekcji i układu"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Dowolny układ. Dowolna paleta.",
+    "subheading": "Porównaj każdy poziom obok siebie w poziomym rzędzie, pozwól kartom zawinąć się na wąskich ekranach lub stylizuj dowolną ofertę za pomocą kolorów własnej marki — wbudowany dostępny kontrast.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Układ rzędowy",
+        "text": "Wyświetlaj obok siebie wszystkie poziomy ilościowe, aby kupujący mogli szybko porównać rabaty."
+      },
+      {
+        "color": "#be123c",
+        "title": "Układ zawinięcia",
+        "text": "Karty wyświetlają się automatycznie na wąskich ekranach i stronach produktów o mniejszej szerokości."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Niestandardowe kolory marki",
+        "text": "Ustaw akcenty, tło, tekst i kolory wybranych poziomów dla każdej oferty, z wbudowanym czytelnym kontrastem."
+      }
+    ],
+    "figureAlt": "Wiersz, zawijaj i niestandardowe układy widżetów w kolorze marki na stronach produktów Shopify"
+  },
+  "pricing": {
+    "heading": "Wycena",
+    "subheading": "Zacznij od planu Bezpłatny. Uaktualnij do wersji Pro tylko wtedy, gdy chcesz wsparcie e-mail.",
+    "forever": "na zawsze",
+    "month": "miesiąc",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Bezpłatny",
+        "price": "$0",
+        "blurb": "Oferty podstawowe bez opłat miesięcznych i bez limitu przychodów.",
+        "features": [
+          "Nielimitowane oferty dla rabaty ilościowe, BOGO i prezenty",
+          "Dosprzedaż na stronach produktów i w koszyku",
+          "Mieszaj i łącz z wyborem elementów na stronie produktu",
+          "Kreator zestawów",
+          "Kody rabatowe przy kasie (kupony)",
+          "Widget motywu na stronie produktu i tagi na zdjęciach",
+          "Automatyczna synchronizacja rabatów Shopify",
+          "Selektor produktów — brak ręcznych identyfikatorów",
+          "Monitor stanu sklepu"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Zachowaj każdą funkcję Bezpłatny i dodaj wsparcie e-mail.",
+        "features": [
+          "Wszystko z planu bezpłatnego",
+          "Obsługa klienta e-mail"
+        ]
+      }
+    ],
+    "cta": "Zainstaluj w Shopify App Store"
+  },
+  "compare": {
+    "heading": "Porównanie z innymi aplikacjami",
+    "subheading": "Większość aplikacji ze zniżkami ilościowymi pobiera opłatę w wysokości 7–30 USD miesięcznie lub ogranicza bezpłatny plan według przychodów. Aplikacje typu „wszystko w jednym” AOV kosztują więcej, a ich konfiguracja zajmuje więcej czasu. Dzięki BundleStack rabaty ilościowe, BOGO, prezenty, mieszaj i łącz i kreator zestawów są bezpłatne.",
+    "columns": {
+      "whatYouGet": "Co dostajesz",
+      "bundleStack": "BundleStack",
+      "specialists": "Aplikacje ze zniżkami ilościowymi",
+      "suites": "Kompleksowe aplikacje AOV"
+    },
+    "rows": [
+      {
+        "label": "Typowa cena",
+        "us": "plan Bezpłatny; Pro 2 USD/mies",
+        "specialists": "Często 7–30 USD miesięcznie lub bezpłatny plan z ograniczonymi przychodami",
+        "suites": "Często 20–100 USD +/mies"
+      },
+      {
+        "label": "Rabaty ilościowe",
+        "us": "Bez ograniczeń w abonamencie Bezpłatny, bez limitu przychodów",
+        "specialists": "Tak – to jest produkt podstawowy",
+        "suites": "Tak, a także wiele innych typów ofert"
+      },
+      {
+        "label": "BOGO",
+        "us": "Zawarte w planie Bezpłatny, obejmującym różne produkty BOGO",
+        "specialists": "Zwykle w płatnym planie",
+        "suites": "Zwykle uwzględnione"
+      },
+      {
+        "label": "Dosprzedaż na stronie produktu i w koszyku",
+        "us": "Zawarte w planie Bezpłatny",
+        "specialists": "Czasami",
+        "suites": "Zwykle flagowa funkcja"
+      },
+      {
+        "label": "Mieszaj i łącz",
+        "us": "Zawarte w planie Bezpłatny, z selektorem elementów na stronie produktu",
+        "specialists": "Zwykle w płatnym planie",
+        "suites": "Zwykle uwzględnione"
+      },
+      {
+        "label": "Kupony",
+        "us": "Zawarte w planie Bezpłatny",
+        "specialists": "Różni się w zależności od aplikacji",
+        "suites": "Zwykle uwzględnione"
+      },
+      {
+        "label": "Prezenty",
+        "us": "Zawarte w planie Bezpłatny, z opcjonalnym automatycznym dodawaniem",
+        "specialists": "Różni się w zależności od aplikacji",
+        "suites": "Zwykle uwzględnione"
+      },
+      {
+        "label": "Kreator zestawów",
+        "us": "Zawarte w planie Bezpłatny",
+        "specialists": "Różni się w zależności od aplikacji",
+        "suites": "Zwykle uwzględnione"
+      },
+      {
+        "label": "Rabaty kasowe",
+        "us": "Shopify Function — automatycznie",
+        "specialists": "Funkcje na niektórych planach; inni nadal używają kodów",
+        "suites": "Zwykle automatyczne"
+      },
+      {
+        "label": "Widżet strony produktu",
+        "us": "Blok motywów, osadzanie aplikacji i tagi zdjęć",
+        "specialists": "Zazwyczaj",
+        "suites": "Zwykle często więcej szablonów"
+      },
+      {
+        "label": "Wsparcie e-mail",
+        "us": "Pro",
+        "specialists": "Zwykle płatne",
+        "suites": "Zwykle na wyższych poziomach"
+      },
+      {
+        "label": "Recenzje i instalacje",
+        "us": "Nowa oferta — recenzje są dostępne w App Store",
+        "specialists": "Często tysiące recenzji",
+        "suites": "Często tysiące recenzji"
+      }
+    ],
+    "note": "Do aplikacji specjalistycznych należą takie wpisy, jak Bundler i Kaching. Aplikacje AOV zawierają szersze narzędzia, takie jak Bold, Pumper i Rebuy. Ceny i funkcje konkurencji ulegają zmianie — sprawdź każdą ofertę w App Store. BundleStack recenzji znajduje się pod adresem {link}.",
+    "noteLink": "Shopify Lista aplikacji w App Store",
+    "winsTitle": "Gdzie BundleStack wygrywa",
+    "wins": [
+      "Brak limitu przychodów w planie Bezpłatny dla rabaty ilościowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów, dodatkowej sprzedaży koszyka i kuponów.",
+      "Pro to 2 USD miesięcznie za wsparcie e-mail.",
+      "Zniżki obowiązują przy kasie za pomocą Shopify Function, a nie kodu, który kupujący muszą wprowadzać.",
+      "Odinstalowanie usuwa utworzone rabaty BundleStack.",
+      "Administrator pozostaje mały: wybieraj produkty, ustawiaj poziomy, uruchamiaj."
+    ],
+    "consTitle": "Gdzie inni są silniejsi",
+    "cons": [
+      "Informacje są nowe, więc liczba publicznych recenzji i instalacji nadal dorównuje Bundler, Kaching, Bold i Rebuy.",
+      "BundleStack to aplikacja oferująca, a nie pakiet merchandisingowy z przepływem poczty e-mail lub testami A/B."
+    ]
+  },
+  "steps": {
+    "heading": "Uruchomienie w 3 krokach",
+    "items": [
+      {
+        "title": "Zainstaluj i podłącz",
+        "text": "Dodaj BundleStack z Shopify App Store i autoryzuj dostęp przez Shopify."
+      },
+      {
+        "title": "Utwórz ofertę",
+        "text": "Wybierz produkty lub kolekcje, ustaw poziomy ilościowe i aktywuj. Rabaty synchronizują się automatycznie z Shopify."
+      },
+      {
+        "title": "Zapisz widżet",
+        "text": "Otwórz edytor motywów, włącz blok BundleStack lub osadzanie aplikacji, a następnie kliknij Zapisz. Store Health w aplikacji sprawdza, czy widżet jest aktywny."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Rabaty ilościowe, BOGO, darmowe prezenty i wyprzedaże za Shopify · Zacznij bezpłatnie, Pro 2 USD/miesiąc",
+    "appStore": "Shopify Sklep z aplikacjami",
+    "privacy": "Polityka prywatności",
+    "support": "Wsparcie"
+  },
+  "public": {
+    "navAria": "Strony publiczne",
+    "appStore": "Sklep z aplikacjami",
+    "privacy": "Prywatność",
+    "support": "Wsparcie",
+    "home": "Dom",
+    "footerLine": "**BundleStack** · Rabaty ilościowe dla Shopify"
+  },
+  "support": {
+    "metaTitle": "Wsparcie · BundleStack",
+    "metaDescription": "Uzyskaj pomoc BundleStack od administratora Shopify, napraw brakujący widżet na stronie produktu i potwierdź rabaty rabaty ilościowe przy kasie.",
+    "title": "Wsparcie",
+    "subtitle": "BundleStack · rabaty ilościowe dla Shopify",
+    "helpHeading": "Uzyskaj pomoc w panelu administracyjnym Shopify",
+    "helpBody": "Otwórz **BundleStack** na pasku bocznym panelu administracyjnego Shopify i przejdź do **Wsparcia**. Wiadomości są powiązane z Twoim kontem pracownika Shopify — odpowiadamy na e-maile podane na Twoim koncie Shopify, a nie w publicznej skrzynce odbiorczej.",
+    "faqHeading": "Często zadawane pytania",
+    "q1": "Rabat nie wyświetla się przy kasie?",
+    "a1": "Potwierdź, że oferta jest **Aktywna**, produkt jest objęty ofertą, a ilość w koszyku odpowiada Twojemu minimum. Automatyczne rabaty obowiązują przy kasie — nie na stronie koszyka we wszystkich motywach.",
+    "q2": "Widżet nie jest widoczny na stronie produktu?",
+    "a2": "Otwórz edytor motywów → szablon produktu → dodaj blok aplikacji **BundleStack** lub włącz osadzanie aplikacji, a następnie kliknij **Zapisz**. Shopify wymaga zapisania, zanim widżet pojawi się w aktywnym sklepie. Skorzystaj z panelu stanu sklepu w aplikacji, aby sprawdzić stan jednym kliknięciem.",
+    "q3": "Odinstalowanie aplikacji",
+    "a3": "Odinstalowanie automatycznie usuwa BundleStack rabatów i danych ofert. Usuń blok motywu z szablonu produktu, jeśli już go nie potrzebujesz.",
+    "bugsHeading": "Raporty o błędach i prośby o funkcje",
+    "bugsBody": "Skorzystaj ze strony pomocy technicznej w aplikacji dostępnej przez administratora Shopify. Podaj domenę swojego sklepu, kroki potrzebne do odtworzenia i to, czego oczekujesz – proszę nie podawać danych osobowych klienta."
+  },
+  "privacy": {
+    "metaTitle": "Polityka prywatności · BundleStack",
+    "metaDescription": "Jak BundleStack przechowuje sesję sklepu, konfigurację oferty i identyfikatory rabatów oraz jakich danych klientów nie przechowuje aplikacja.",
+    "title": "Polityka prywatności",
+    "subtitle": "Ostatnia aktualizacja: lipiec 2026 r. · BundleStack Shopify Aplikacja",
+    "overviewHeading": "Przegląd",
+    "overviewBody": "BundleStack („my”, „aplikacja”) pomaga Shopify sprzedawcom tworzyć rabaty ilościowe i łączyć oferty rabatowe. Niniejsza polityka opisuje, jakie dane przetwarza aplikacja i w jaki sposób obsługujemy prośby o prywatność.",
+    "storeHeading": "Dane, które przechowujemy",
+    "storeBullets": [
+      "Tokeny domeny sklepu i sesji OAuth (wymagane do obsługi aplikacji)",
+      "Konfiguracja oferty (tytuły, identyfikatory produktów, poziomy rabatów, status)",
+      "Wykorzystanie rabatu liczy się ze zsynchronizowanych Shopify rabatów automatycznych",
+      "Shopify identyfikatorów zniżek utworzonych przez aplikację"
+    ],
+    "noStoreHeading": "Dane, których nie przechowujemy",
+    "noStoreBullets": [
+      "Imiona i nazwiska klientów, adresy e-mail lub numery telefonów",
+      "Szczegóły indywidualnego zamówienia lub zawartość pozycji pojedynczej",
+      "Informacje o karcie płatniczej lub rozliczeniowej (Shopify zajmuje się rozliczeniami)"
+    ],
+    "retentionHeading": "Przechowywanie i usuwanie danych",
+    "retentionBody": "Kiedy odinstalujesz BundleStack, usuniemy Shopify rabatów utworzonych przez aplikację i usuniemy sesje OAuth. Konfiguracja oferty jest zachowywana przez krótki czas, aby ponowna instalacja mogła ją przywrócić, a następnie webhook zgodności `shop/redact` usuwa pozostałe zapisy sklepu (w tym oferty) w ciągu 48 godzin od odinstalowania.",
+    "requestsHeading": "Żądania danych klientów",
+    "requestsBody": "Ponieważ BundleStack nie przechowuje danych osobowych klientów, zazwyczaj nie ma nic do eksportowania ani redagowania w przypadku każdego klienta. Jeśli otrzymasz prośbę o udostępnienie danych klienta, możesz poinformować go, że ta aplikacja nie przechowuje jego danych osobowych.",
+    "contactHeading": "Kontakt",
+    "contactBody": "Jeśli masz pytania dotyczące prywatności, otwórz BundleStack w panelu administracyjnym Shopify i przejdź do **Pomocy**. Odpowiadamy, korzystając z adresu e-mail powiązanego z Twoim kontem pracowniczym Shopify."
+  }
+}

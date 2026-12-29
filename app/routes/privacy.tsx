@@ -1,81 +1,90 @@
-import type { MetaFunction } from "react-router";
+import type { LoaderFunctionArgs, MetaFunction } from "react-router";
+import { useLoaderData } from "react-router";
+import { RichText } from "../components/RichText";
 import { PublicPageLayout } from "../components/public/PublicPageLayout";
+import { localeFromRequest, SUPPORTED_LOCALES } from "../i18n";
+import {
+  alternateLinks,
+  en,
+  loadMarketingCopy,
+  localizedUrl,
+} from "../marketing";
 
-export const meta: MetaFunction = () => [
-  { title: "Privacy Policy · BundleStack" },
-  {
-    name: "description",
-    content:
-      "How BundleStack stores shop session, offer configuration, and discount IDs, and what customer data the app does not keep.",
-  },
-  {
-    tagName: "link",
-    rel: "canonical",
-    href: "https://bundlestack.jitechnologysolutions.com/privacy",
-  },
-];
+export const loader = async ({ request }: LoaderFunctionArgs) => {
+  const locale = localeFromRequest(request);
+  const copy = await loadMarketingCopy(locale);
+  return { locale, copy };
+};
+
+export const meta: MetaFunction<typeof loader> = ({ data }) => {
+  const locale = data?.locale ?? "en";
+  const copy = data?.copy ?? en;
+  return [
+    { title: copy.privacy.metaTitle },
+    { name: "description", content: copy.privacy.metaDescription },
+    { tagName: "link", rel: "canonical", href: localizedUrl("/privacy", locale) },
+    ...alternateLinks("/privacy", SUPPORTED_LOCALES),
+  ];
+};
 
 export default function PrivacyPolicy() {
+  const { locale, copy } = useLoaderData<typeof loader>();
+  const text = copy.privacy;
+
   return (
     <PublicPageLayout
-      title="Privacy Policy"
-      subtitle="Last updated: July 2026 · BundleStack Shopify App"
+      title={text.title}
+      subtitle={text.subtitle}
+      locale={locale}
+      copy={copy}
     >
       <section>
-        <h2>Overview</h2>
+        <h2>{text.overviewHeading}</h2>
         <p>
-          BundleStack (&quot;we&quot;, &quot;the app&quot;) helps Shopify merchants
-          create quantity-break and bundle discount offers. This policy describes
-          what data the app processes and how we handle privacy requests.
+          <RichText text={text.overviewBody} />
         </p>
       </section>
 
       <section>
-        <h2>Data we store</h2>
+        <h2>{text.storeHeading}</h2>
         <ul>
-          <li>Shop domain and OAuth session tokens (required to operate the app)</li>
-          <li>Offer configuration (titles, product IDs, discount tiers, status)</li>
-          <li>Discount redemption counts from synced Shopify automatic discounts</li>
-          <li>Shopify discount IDs created by the app</li>
+          {text.storeBullets.map((bullet) => (
+            <li key={bullet}>
+              <RichText text={bullet} />
+            </li>
+          ))}
         </ul>
       </section>
 
       <section>
-        <h2>Data we do not store</h2>
+        <h2>{text.noStoreHeading}</h2>
         <ul>
-          <li>Customer names, emails, or phone numbers</li>
-          <li>Individual order details or line-item contents</li>
-          <li>Payment or billing card information (Shopify handles billing)</li>
+          {text.noStoreBullets.map((bullet) => (
+            <li key={bullet}>
+              <RichText text={bullet} />
+            </li>
+          ))}
         </ul>
       </section>
 
       <section>
-        <h2>Data retention & deletion</h2>
+        <h2>{text.retentionHeading}</h2>
         <p>
-          When you uninstall BundleStack, we delete Shopify discounts created by
-          the app and remove OAuth sessions. Offer configuration is retained briefly
-          so a reinstall can restore it, then a <code>shop/redact</code> compliance
-          webhook erases remaining shop records (including offers) within 48 hours
-          of uninstall.
+          <RichText text={text.retentionBody} />
         </p>
       </section>
 
       <section>
-        <h2>Customer data requests</h2>
+        <h2>{text.requestsHeading}</h2>
         <p>
-          Because BundleStack does not store customer personal data, there is
-          typically nothing to export or redact per customer. If you receive a
-          customer data request, you may inform the customer that this app does
-          not retain their personal information.
+          <RichText text={text.requestsBody} />
         </p>
       </section>
 
       <section>
-        <h2>Contact</h2>
+        <h2>{text.contactHeading}</h2>
         <p>
-          For privacy questions, open BundleStack in your Shopify admin and go
-          to <strong>Support</strong>. We reply using the email on your Shopify
-          staff account.
+          <RichText text={text.contactBody} />
         </p>
       </section>
     </PublicPageLayout>

@@ -1,0 +1,312 @@
+{
+  "languageLabel": "Jazyk",
+  "meta": {
+    "title": "BundleStack: Množstevní slevy a objemové slevy",
+    "description": "Množstevní slevy, BOGO, dárky zdarma, mix and match, sestavovač balíčků a další prodej košíku v plánu Zdarma. Kupte 2 a ušetřete 10 %, Kupte 3 a ušetřete 15 %. Pro je 2 $ měsíčně za e-mailová podpora."
+  },
+  "hero": {
+    "titleBefore": "Proměňte jednotlivé objednávky na ",
+    "titleHighlight": "větší košíky",
+    "text": "Množstevní slevy, BOGO, dárky zdarma, mix and match, sestavovač balíčků a další nákupy košíku v plánu Zdarma – Kupte 2 a ušetřete 10 %, Kupte 3 a ušetřete 15 % – s widgetem na stránce produktu, štítky s fotografiemi a automatickou Shopify synchronizací slev. Pro je 2 $ měsíčně za e-mailová podpora.",
+    "imageAlt": "Stránka produktu s úrovněmi Koupit 2 a Koupit 3 množstevní slevy a výběrem kombinace",
+    "stats": [
+      {
+        "value": "Zdarma",
+        "label": "základní nabídky, bez čepice"
+      },
+      {
+        "value": "Pro $2",
+        "label": "E-mailová podpora"
+      },
+      {
+        "value": "Neomezený",
+        "label": "množstevní slevové nabídky"
+      }
+    ],
+    "installTitle": "Instalovat na Shopify",
+    "installSubtitle": "Přidejte BundleStack z obchodu Shopify App Store a poté jej otevřete z Apps ve svém administrátorovi. Instalace a ověření zůstávají na Shopify.",
+    "installCta": "Nainstalujte na Shopify App Store",
+    "installSecondary": "Podívejte se na návod k produktu"
+  },
+  "demo": {
+    "heading": "Podívejte se na nabídku na skutečné stránce produktu",
+    "subheading": "Nakupující si vyberou množstevní úroveň, smíchají kusy po nákupu 2 a sleva se uplatní při pokladně. Návod je stejný tok obchodníků nastavený v admin.",
+    "codesTitle": "Vyzkoušejte to naživo: SAVE10 nebo FLAT50 u pokladny",
+    "codesText": "Otevřete ukázkový obchod pomocí tlačítka Zobrazit ukázkový obchod v našem seznamu Shopify App Store, přidejte produkty do košíku a při placení použijte kupón. SAVE10 odebírá 10 % z objednávky; FLAT50 má slevu 50 $.",
+    "codesCta": "Otevřete záznam App Store a zobrazte ukázkový obchod",
+    "codesLabel": "Demo kódy kupónů",
+    "codes": [
+      {
+        "code": "SAVE10",
+        "desc": "10% sleva na vaši objednávku"
+      },
+      {
+        "code": "FLAT50",
+        "desc": "Sleva 50 USD na vaši objednávku"
+      }
+    ]
+  },
+  "features": {
+    "heading": "Vše, co potřebujete k růstu AOV",
+    "subheading": "BundleStack ponechává množstevní slevy, BOGO, dárky zdarma, mix and match, sestavovač balíčků a často kupované spolu v plánu Zdarma. Pro je 2 $ měsíčně za e-mailová podpora.",
+    "items": [
+      {
+        "icon": "📦",
+        "title": "Množstevní slevy, BOGO a dárky zdarma",
+        "text": "Víceúrovňové slevy jako Kupte 2 ušetříte 10 %, Kupte 1 získáte 1 nebo dárek zdarma. Zacilte produkty nebo kolekce, naplánujte datum zahájení a ukončení a synchronizujte Shopify Function slevy při placení."
+      },
+      {
+        "icon": "🎨",
+        "title": "Widget, rozvržení a značky fotografií",
+        "text": "Přetáhněte blok BundleStack na stránku produktu. Nakupující si vyberou úroveň jedním kliknutím. Vyberte si vrstvené, řádkové nebo zalomené rozvržení, upravte nabídky s barvami vlastní značky a ukažte štítky s nabídkou na fotografiích kolekcí a produktů."
+      },
+      {
+        "icon": "🛒",
+        "title": "Mix, match, builders, and upsells",
+        "text": "BOGO, dárky zdarma, mix and match, sestavovač balíčků, často kupované spolu a kupony zůstávají v plánu Zdarma. Nakupující mohou přidat odpovídající upsell ze stránky produktu nebo košíku."
+      }
+    ],
+    "shots": [
+      {
+        "alt": "BundleStack hlavní panel se stavem obchodu a náhledem aktuální nabídky",
+        "caption": "Dashboard, zdraví obchodu a náhled nabídky"
+      },
+      {
+        "alt": "Nabídne seznam s cílením sbírky a možnostmi rozvržení",
+        "caption": "Možnosti cílení a rozvržení sbírky"
+      }
+    ]
+  },
+  "layouts": {
+    "heading": "Jakékoli rozložení. Jakákoli paleta.",
+    "subheading": "Porovnejte každou úroveň vedle sebe ve vodorovné řadě, nechte karty zabalit na úzké obrazovky nebo upravte jakoukoli nabídku pomocí barev vlastní značky – vestavěný přístupný kontrast.",
+    "items": [
+      {
+        "color": "#059669",
+        "title": "Rozložení řádků",
+        "text": "Zobrazte všechna množství vedle sebe, aby si zákazníci mohli slevy na první pohled porovnat."
+      },
+      {
+        "color": "#be123c",
+        "title": "Rozvržení zábalu",
+        "text": "Karty se automaticky přeformátují na úzkých obrazovkách a produktových stránkách s menší šířkou."
+      },
+      {
+        "color": "#38bdf8",
+        "title": "Barvy značky na zakázku",
+        "text": "Nastavte zvýraznění, pozadí, text a vybrané barvy podle nabídky se zabudovaným čitelným kontrastem."
+      }
+    ],
+    "figureAlt": "Řádková, zalamovací a vlastní rozvržení widgetů v barvách značky na Shopify produktových stránkách"
+  },
+  "pricing": {
+    "heading": "Ceny",
+    "subheading": "Začněte s plánem Zdarma. Upgradujte na Pro, pouze pokud chcete e-mailová podpora.",
+    "forever": "navždy",
+    "month": "měsíc",
+    "plans": [
+      {
+        "id": "free",
+        "name": "Zdarma",
+        "price": "$0",
+        "blurb": "Základní nabídky bez měsíčního poplatku a bez omezení příjmů.",
+        "features": [
+          "Neomezené nabídky pro množstevní slevy, BOGO a dárky zdarma",
+          "Upsells na produktových stránkách a v košíku",
+          "Mix and match s výběrem dílů na stránce produktu",
+          "Sestavovač balíčků",
+          "Slevové kódy u pokladny (kupony)",
+          "Widget šablony na stránce produktu a štítky na fotkách",
+          "Automatická synchronizace slev Shopify",
+          "Výběr produktu – žádná ruční ID",
+          "Monitor stavu obchodu"
+        ]
+      },
+      {
+        "id": "starter",
+        "name": "Pro",
+        "price": "$2",
+        "blurb": "Zachovat všechny funkce Zdarma a přidat e-mailová podpora.",
+        "features": [
+          "Vše ze Zdarma",
+          "E-mailová zákaznická podpora"
+        ]
+      }
+    ],
+    "cta": "Nainstalujte na Shopify App Store"
+  },
+  "compare": {
+    "heading": "Jak jsme na tom ve srovnání s jinými aplikacemi",
+    "subheading": "Většina aplikací s množstevními slevami si účtuje 7–30 $ měsíčně nebo omezuje bezplatný plán podle tržeb. Aplikace typu vše v jednom AOV jsou dražší a jejich nastavení trvá déle. BundleStack udržuje množstevní slevy, BOGO, dárky zdarma, mix and match a sestavovač balíčků zdarma.",
+    "columns": {
+      "whatYouGet": "Co získáte",
+      "bundleStack": "BundleStack",
+      "specialists": "Aplikace pro množstevní slevy",
+      "suites": "All-in-one AOV aplikace"
+    },
+    "rows": [
+      {
+        "label": "Obvyklá cena",
+        "us": "Zdarma plán; Pro 2 $ měsíčně",
+        "specialists": "Často 7–30 $ měsíčně nebo bezplatný plán s omezeným příjmem",
+        "suites": "Často 20–100 + měsíčně"
+      },
+      {
+        "label": "Množstevní slevy",
+        "us": "Neomezeno v plánu Zdarma, bez omezení příjmů",
+        "specialists": "Ano – toto je hlavní produkt",
+        "suites": "Ano, plus mnoho dalších typů nabídek"
+      },
+      {
+        "label": "BOGO",
+        "us": "Zahrnuto v plánu Zdarma, včetně jiného produktu BOGO",
+        "specialists": "Obvykle na placeném plánu",
+        "suites": "Obvykle součástí"
+      },
+      {
+        "label": "Upsells produktové stránky a košíku",
+        "us": "Zahrnuto v plánu Zdarma",
+        "specialists": "Někdy",
+        "suites": "Obvykle funkce vlajkové lodi"
+      },
+      {
+        "label": "Mix and match",
+        "us": "Zahrnuto v plánu Zdarma s výběrem kousků na stránce produktu",
+        "specialists": "Obvykle na placeném plánu",
+        "suites": "Obvykle součástí"
+      },
+      {
+        "label": "kupony",
+        "us": "Zahrnuto v plánu Zdarma",
+        "specialists": "Liší se podle aplikace",
+        "suites": "Obvykle součástí"
+      },
+      {
+        "label": "Dárky zdarma",
+        "us": "Zahrnuto v plánu Zdarma s volitelným automatickým přidáním",
+        "specialists": "Liší se podle aplikace",
+        "suites": "Obvykle součástí"
+      },
+      {
+        "label": "Sestavovač balíčků",
+        "us": "Zahrnuto v plánu Zdarma",
+        "specialists": "Liší se podle aplikace",
+        "suites": "Obvykle součástí"
+      },
+      {
+        "label": "Slevy na pokladně",
+        "us": "Shopify Function – automaticky",
+        "specialists": "Funkce na některých plánech; jiní stále používají kódy",
+        "suites": "Obvykle automaticky"
+      },
+      {
+        "label": "Widget stránky produktu",
+        "us": "Tématický blok, vložení aplikace a značky fotografií",
+        "specialists": "Obvykle",
+        "suites": "Obvykle často více šablon"
+      },
+      {
+        "label": "E-mailová podpora",
+        "us": "Pro",
+        "specialists": "Obvykle placené",
+        "suites": "Obvykle na vyšších úrovních"
+      },
+      {
+        "label": "Recenze a instalace",
+        "us": "Nový záznam – recenze živé v App Store",
+        "specialists": "Často tisíce recenzí",
+        "suites": "Často tisíce recenzí"
+      }
+    ],
+    "note": "Specializované aplikace zahrnují záznamy jako Bundler a Kaching. Aplikace AOV zahrnují širší nástroje jako Bold, Pumper a Rebuy. Ceny a funkce konkurentů se mění – zkontrolujte každý záznam v App Store. BundleStack recenzí je na {link}.",
+    "noteLink": "Shopify Záznam v App Store",
+    "winsTitle": "Kde BundleStack vyhrává",
+    "wins": [
+      "Žádné omezení příjmů v plánu Zdarma pro množstevní slevy, BOGO, dárky zdarma, mix and match, sestavovač balíčků, dodatečné prodeje košíku a kupony.",
+      "Pro je 2 $ měsíčně za e-mailová podpora.",
+      "Slevy se uplatňují při placení prostřednictvím Shopify Function, nikoli kód, který musí zákazníci zadávat.",
+      "Odinstalovat odstraní vytvořené slevy BundleStack.",
+      "Administrátor zůstává malý: vybírejte produkty, nastavujte úrovně, spouštějte."
+    ],
+    "consTitle": "Kde jsou ostatní silnější",
+    "cons": [
+      "Seznam je nový, takže veřejné recenze a počty instalací stále dohánějí Bundler, Kaching, Bold a Rebuy.",
+      "BundleStack je aplikace pro nabídky, nikoli reklamní sada s e-mailovými toky nebo A/B testy."
+    ]
+  },
+  "steps": {
+    "heading": "V provozu ve 3 krocích",
+    "items": [
+      {
+        "title": "Nainstalujte a připojte",
+        "text": "Přidejte BundleStack z obchodu Shopify App Store a autorizujte přístup prostřednictvím Shopify."
+      },
+      {
+        "title": "Vytvořte nabídku",
+        "text": "Vyberte produkty nebo kolekce, nastavte úrovně množství a aktivujte. Slevy se automaticky synchronizují s Shopify."
+      },
+      {
+        "title": "Uložte widget",
+        "text": "Otevřete editor motivů, povolte BundleStack vložení bloku nebo aplikace a klikněte na Uložit. Stav úložiště v aplikaci kontroluje, zda je widget aktivní."
+      }
+    ]
+  },
+  "footer": {
+    "line": "**BundleStack** · Množstevní slevy, BOGO, dárky zdarma a doplňkové prodeje za Shopify · Začněte zdarma, Pro $ 2/měsíc",
+    "appStore": "Shopify App Store",
+    "privacy": "Zásady ochrany osobních údajů",
+    "support": "Podpora"
+  },
+  "public": {
+    "navAria": "Veřejné stránky",
+    "appStore": "App Store",
+    "privacy": "Soukromí",
+    "support": "Podpora",
+    "home": "Domov",
+    "footerLine": "**BundleStack** · Množstevní slevy pro Shopify"
+  },
+  "support": {
+    "metaTitle": "Podpora · BundleStack",
+    "metaDescription": "Získejte pomoc BundleStack od správce Shopify, opravte chybějící widget na stránce produktu a potvrďte slevy množstevní slevy u pokladny.",
+    "title": "Podpora",
+    "subtitle": "BundleStack · množstevní slevy pro Shopify",
+    "helpHeading": "Získejte pomoc v Shopify admin",
+    "helpBody": "Otevřete **BundleStack** z postranního panelu administrátora Shopify a přejděte na **Podpora**. Zprávy jsou vázány na váš zaměstnanecký účet Shopify – odpovídáme na e-mail ve vašem přihlášení k Shopify, nikoli na veřejnou doručenou poštu.",
+    "faqHeading": "Běžné otázky",
+    "q1": "Nezobrazuje se sleva u pokladny?",
+    "a1": "Potvrďte, že nabídka je **Aktivní**, produkt je zahrnut v nabídce a množství košíku odpovídá minimu vaší úrovně. Automatické slevy se uplatňují při pokladně – ne na stránce košíku ve všech motivech.",
+    "q2": "Widget není na stránce produktu vidět?",
+    "a2": "Otevřete editor motivů → šablonu produktu → přidejte blok aplikace **BundleStack** nebo povolte vložení aplikace a klikněte na **Uložit**. Shopify vyžaduje uložit před zobrazením widgetu v živém obchodě. Pomocí panelu Stav obchodu v aplikaci můžete kontrolovat jedním kliknutím.",
+    "q3": "Odinstalování aplikace",
+    "a3": "Odinstalováním automaticky odstraníte BundleStack slevy a data nabídek. Odstraňte blok motivu ze šablony produktu, pokud jej již nepotřebujete.",
+    "bugsHeading": "Hlášení chyb a požadavky na funkce",
+    "bugsBody": "Použijte stránku podpory v aplikaci od svého administrátora Shopify. Uveďte doménu svého obchodu, kroky k reprodukci a to, co jste očekávali – žádné osobní údaje zákazníků, prosím."
+  },
+  "privacy": {
+    "metaTitle": "Zásady ochrany osobních údajů · BundleStack",
+    "metaDescription": "Jak BundleStack ukládá relaci obchodu, konfiguraci nabídky a slevová ID a jaké údaje o zákaznících aplikace neuchovává.",
+    "title": "Zásady ochrany osobních údajů",
+    "subtitle": "Poslední aktualizace: červenec 2026 · BundleStack Shopify aplikace",
+    "overviewHeading": "Přehled",
+    "overviewBody": "BundleStack („my“, „aplikace“) pomáhá Shopify obchodníkům vytvářet množstevní slevy a seskupovat slevové nabídky. Tyto zásady popisují, jaké údaje aplikace zpracovává a jak zpracováváme požadavky na ochranu osobních údajů.",
+    "storeHeading": "Data, která uchováváme",
+    "storeBullets": [
+      "Nakupovat tokeny domény a relace OAuth (nutné k provozu aplikace)",
+      "Konfigurace nabídky (názvy, ID produktů, úrovně slev, stav)",
+      "Počty uplatnění slevy ze synchronizovaných Shopify automatických slev",
+      "Shopify slevová ID vytvořená aplikací"
+    ],
+    "noStoreHeading": "Data, která neuchováváme",
+    "noStoreBullets": [
+      "Jména zákazníků, e-maily nebo telefonní čísla",
+      "Podrobnosti o jednotlivých objednávkách nebo obsah řádkových položek",
+      "Údaje o platební nebo fakturační kartě (fakturaci zpracovává Shopify)"
+    ],
+    "retentionHeading": "Uchovávání a mazání dat",
+    "retentionBody": "Když odinstalujete BundleStack, smažeme Shopify slevy vytvořené aplikací a odstraníme relace OAuth. Konfigurace nabídky je krátce uchována, aby ji mohla obnovit přeinstalace, a poté webhook splňující požadavky `shop/redact` vymaže zbývající záznamy obchodu (včetně nabídek) do 48 hodin od odinstalace.",
+    "requestsHeading": "Žádosti o zákaznická data",
+    "requestsBody": "Vzhledem k tomu, že BundleStack neuchovává osobní údaje zákazníků, není obvykle potřeba nic exportovat ani upravovat pro každého zákazníka. Pokud obdržíte žádost o zákaznická data, můžete zákazníka informovat, že tato aplikace neuchovává jeho osobní údaje.",
+    "contactHeading": "Kontakt",
+    "contactBody": "Máte-li dotazy ohledně ochrany soukromí, otevřete BundleStack ve svém Shopify administrátorovi a přejděte na **Podpora**. Odpovídáme pomocí e-mailu na vašem účtu zaměstnanců Shopify."
+  }
+}

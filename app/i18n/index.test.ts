@@ -2,7 +2,13 @@ import { describe, expect, it } from "vitest";
 import {
   interpolate,
   isRtlLocale,
+  LOCALE_COOKIE,
+  LOCALE_COOKIE_MAX_AGE,
+  localeCookie,
+  localeFromCookie,
+  localeFromRequest,
   negotiateLocale,
+  parseLocale,
   RTL_LOCALES,
   SUPPORTED_LOCALES,
   t,
@@ -36,6 +42,86 @@ describe("locale negotiation", () => {
       expect(negotiateLocale(locale.toUpperCase()), locale).toBe(locale);
       expect(isRtlLocale(locale), locale).toBe(RTL_LOCALES.has(locale));
     }
+  });
+
+  it("parses locale details and rejects unknown values", () => {
+    expect(parseLocale("pt_br")).toBe("pt-BR");
+    expect(parseLocale("zh-Hans")).toBe("zh-CN");
+    expect(parseLocale("nonsense")).toBeNull();
+    expect(parseLocale("")).toBeNull();
+    expect(parseLocale(null)).toBeNull();
+  });
+});
+
+describe("locale persistence", () => {
+  it("serializes a long-lived cookie for the selected locale", () => {
+    const header = localeCookie("de");
+    expect(header).toContain(`${LOCALE_COOKIE}=de`);
+    expect(header).toContain("Path=/");
+    expect(header).toContain("SameSite=Lax");
+    expect(header).toContain(`Max-Age=${LOCALE_COOKIE_MAX_AGE}`);
+    expect(LOCALE_COOKIE_MAX_AGE).toBe(31536000);
+  });
+
+  it("reads and validates the locale cookie", () => {
+    expect(localeFromCookie(`${LOCALE_COOKIE}=fr`)).toBe("fr");
+    expect(localeFromCookie(`theme=dark; ${LOCALE_COOKIE}=pt-BR; x=1`)).toBe(
+      "pt-BR",
+    );
+    expect(localeFromCookie(`${LOCALE_COOKIE}=${encodeURIComponent("zh-TW")}`)).toBe(
+      "zh-TW",
+    );
+    expect(localeFromCookie(`${LOCALE_COOKIE}=bogus`)).toBeNull();
+    expect(localeFromCookie("other=de")).toBeNull();
+    expect(localeFromCookie(null)).toBeNull();
+  });
+
+  it("prefers query over cookie over Accept-Language", () => {
+    const request = (url: string, headers: Record<string, string>) =>
+      new Request(url, { headers });
+
+    expect(
+      localeFromRequest(
+        request("https://example.com/", {
+          cookie: `${LOCALE_COOKIE}=fr`,
+          "accept-language": "de-DE,de;q=0.9",
+        }),
+      ),
+    ).toBe("fr");
+
+    expect(
+      localeFromRequest(
+        request("https://example.com/?locale=ja", {
+          cookie: `${LOCALE_COOKIE}=fr`,
+          "accept-language": "de-DE,de;q=0.9",
+        }),
+      ),
+    ).toBe("ja");
+
+    expect(
+      localeFromRequest(
+        request("https://example.com/", { "accept-language": "de-DE,de;q=0.9" }),
+      ),
+    ).toBe("de");
+
+    expect(
+      localeFromRequest(
+        request("https://example.com/", {
+          cookie: `${LOCALE_COOKIE}=fr`,
+          "accept-language": "de-DE,de;q=0.9",
+        }),
+        { useCookie: false },
+      ),
+    ).toBe("de");
+
+    expect(
+      localeFromRequest(
+        request("https://example.com/", {
+          cookie: `${LOCALE_COOKIE}=bogus`,
+          "accept-language": "xx-YY, es-MX;q=0.8",
+        }),
+      ),
+    ).toBe("es");
   });
 });
 

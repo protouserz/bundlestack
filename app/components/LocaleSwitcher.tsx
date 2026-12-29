@@ -1,5 +1,5 @@
 import { useLocation, useNavigate } from "react-router";
-import { SUPPORTED_LOCALES, type AppLocale } from "../i18n";
+import { localeCookie, SUPPORTED_LOCALES, type AppLocale } from "../i18n";
 import { LOCALE_NAMES } from "../marketing";
 import styles from "./LocaleSwitcher.module.css";
 
@@ -22,6 +22,7 @@ export function LocaleSwitcher({
         aria-label={label}
         onChange={(event) => {
           const next = event.target.value as AppLocale;
+          document.cookie = localeCookie(next);
           const params = new URLSearchParams(location.search);
           if (next === "en") params.delete("locale");
           else params.set("locale", next);

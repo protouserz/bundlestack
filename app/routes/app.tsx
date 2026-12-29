@@ -41,7 +41,7 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
   return {
     apiKey,
     privacyUrl: appUrl ? `${appUrl}/privacy` : "/privacy",
-    locale: localeFromRequest(request),
+    locale: localeFromRequest(request, { useCookie: false }),
   };
 };
 

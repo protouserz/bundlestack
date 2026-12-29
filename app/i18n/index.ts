@@ -106,28 +106,71 @@ const ALIASES: Record<string, AppLocale> = {
   "zh-hant": "zh-TW",
 };
 
-export function localeFromRequest(request: Request): AppLocale {
+export const LOCALE_COOKIE = "bundlestack_locale";
+export const LOCALE_COOKIE_MAX_AGE = 60 * 60 * 24 * 365;
+
+export function localeCookie(locale: AppLocale): string {
+  return `${LOCALE_COOKIE}=${encodeURIComponent(locale)}; Path=/; Max-Age=${LOCALE_COOKIE_MAX_AGE}; SameSite=Lax`;
+}
+
+export function parseLocale(
+  raw: string | null | undefined,
+): AppLocale | null {
+  const value = String(raw || "")
+    .trim()
+    .replace(/_/g, "-")
+    .toLowerCase();
+  if (!value) return null;
+  if (ALIASES[value]) return ALIASES[value];
+  const prefix = value.split("-")[0] ?? "";
+  return ALIASES[prefix] ?? null;
+}
+
+export function localeFromCookie(
+  cookieHeader: string | null | undefined,
+): AppLocale | null {
+  if (!cookieHeader) return null;
+  for (const part of cookieHeader.split(";")) {
+    const separator = part.indexOf("=");
+    if (separator === -1) continue;
+    const name = part.slice(0, separator).trim();
+    if (name !== LOCALE_COOKIE) continue;
+    const raw = part.slice(separator + 1).trim();
+    let decoded = raw;
+    try {
+      decoded = decodeURIComponent(raw);
+    } catch {
+      decoded = raw;
+    }
+    return parseLocale(decoded);
+  }
+  return null;
+}
+
+export function localeFromRequest(
+  request: Request,
+  options: { useCookie?: boolean } = {},
+): AppLocale {
   const url = new URL(request.url);
   const fromQuery =
     url.searchParams.get("locale") || url.searchParams.get("lang");
   if (fromQuery) return negotiateLocale(fromQuery);
+  if (options.useCookie !== false) {
+    const fromCookie = localeFromCookie(request.headers.get("cookie"));
+    if (fromCookie) return fromCookie;
+  }
   const header = request.headers.get("accept-language");
   if (header) {
-    const first = header.split(",")[0]?.split(";")[0];
-    if (first) return negotiateLocale(first);
+    for (const entry of header.split(",")) {
+      const fromHeader = parseLocale(entry.split(";")[0]);
+      if (fromHeader) return fromHeader;
+    }
   }
   return "en";
 }
 
 export function negotiateLocale(raw: string | null | undefined): AppLocale {
-  const value = String(raw || "en")
-    .trim()
-    .replace(/_/g, "-")
-    .toLowerCase();
-  if (!value) return "en";
-  if (ALIASES[value]) return ALIASES[value];
-  const prefix = value.split("-")[0] ?? "en";
-  return ALIASES[prefix] ?? "en";
+  return parseLocale(raw) ?? "en";
 }
 
 export function toBcp47(locale: AppLocale): string {

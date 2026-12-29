@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import {
+  data,
   isRouteErrorResponse,
   Links,
   Meta,
@@ -9,7 +10,12 @@ import {
   useLoaderData,
   useRouteError,
 } from "react-router";
-import { isRtlLocale, localeFromRequest } from "./i18n";
+import {
+  isRtlLocale,
+  localeCookie,
+  localeFromRequest,
+  parseLocale,
+} from "./i18n";
 
 function needsShopifyAppBridge(request: Request) {
   const url = new URL(request.url);
@@ -22,13 +28,30 @@ function needsShopifyAppBridge(request: Request) {
 }
 
 export const loader = async ({ request }: { request: Request }) => {
+  const url = new URL(request.url);
   const locale = localeFromRequest(request);
-  return {
+  const payload = {
     locale,
     apiKey: needsShopifyAppBridge(request)
       ? process.env.SHOPIFY_API_KEY || ""
       : "",
   };
+
+  const publicPage =
+    !url.pathname.startsWith("/app") && !url.pathname.startsWith("/auth");
+  const explicitLocale =
+    publicPage
+      ? parseLocale(
+          url.searchParams.get("locale") || url.searchParams.get("lang"),
+        )
+      : null;
+
+  if (explicitLocale) {
+    return data(payload, {
+      headers: { "Set-Cookie": localeCookie(explicitLocale) },
+    });
+  }
+  return data(payload);
 };
 
 export function ErrorBoundary() {

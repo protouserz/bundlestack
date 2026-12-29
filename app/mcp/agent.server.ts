@@ -28,7 +28,11 @@ export type AgentExecuteTool = (
   name: string,
   args: Record<string, unknown>,
   confirm: boolean,
-) => Promise<{ ok: boolean; result: unknown }>;
+) => Promise<{
+  ok: boolean;
+  result: unknown;
+  arguments?: Record<string, unknown>;
+}>;
 
 export type RunAgentOptions = {
   tools: AgentToolDefinition[];
@@ -239,7 +243,7 @@ export async function runAgentRequest(
   }));
 
   const systemPrompt = [
-    `You are BundleStack's store assistant for Shopify shop ${shop}.`,
+    "You are BundleStack's store assistant for Shopify merchants.",
     "The merchant describes what they want done in plain language. Choose the right BundleStack tools and call them to carry it out.",
     "Rules:",
     "- Use tools for store data. Never invent offer IDs, product IDs, collection IDs, or discount values.",
@@ -249,6 +253,7 @@ export async function runAgentRequest(
     confirm
       ? "- The merchant has confirmed writes for this request, so approved write tools will apply."
       : "- The merchant has not confirmed writes yet. Write tools return a preview (needsConfirm) instead of applying. Show the preview and ask the merchant to approve it.",
+    "- If a write tool result has needsConfirm:true, never say it was created, updated, paused, or applied; say it is a preview awaiting confirmation.",
     "- If a tool returns ok:false, correct the call or tell the merchant what failed. Never claim success for a failed step.",
     "- Never claim a change was applied unless the tool result shows it was applied.",
     "- Keep the final reply short and clear about what you found or did.",
@@ -256,7 +261,7 @@ export async function runAgentRequest(
 
   const messages: ChatMessage[] = [
     { role: "system", content: systemPrompt },
-    { role: "user", content: instruction },
+    { role: "user", content: `Shop: ${shop}\nRequest: ${instruction}` },
   ];
   const steps: AgentStep[] = [];
   let pendingConfirmation = false;
@@ -269,14 +274,19 @@ export async function runAgentRequest(
   ) => {
     const parsed = parseToolArguments(rawArgs);
     let cleanArgs: Record<string, unknown> = {};
-    let outcome: { ok: boolean; result: unknown };
+    let executedArgs: Record<string, unknown> = {};
+    let outcome: { ok: boolean; result: unknown; arguments?: Record<string, unknown> };
     if ("error" in parsed) {
       outcome = { ok: false, result: { error: parsed.error } };
     } else {
       cleanArgs = { ...parsed.args };
       delete cleanArgs.confirm;
+      executedArgs = cleanArgs;
       try {
         outcome = await options.execute(toolName, cleanArgs, confirm);
+        if (outcome.arguments) {
+          executedArgs = outcome.arguments;
+        }
       } catch (error) {
         outcome = {
           ok: false,
@@ -295,7 +305,7 @@ export async function runAgentRequest(
     }
     steps.push({
       tool: toolName,
-      arguments: cleanArgs,
+      arguments: executedArgs,
       ok: outcome.ok,
       result: outcome.result,
     });

@@ -357,6 +357,108 @@ async function syncCoupon(
   return updateCouponDiscountId(shop, coupon.id, discountId);
 }
 
+function normalizeLookup(value: string): string {
+  return value.trim().toLowerCase();
+}
+
+function requestMentions(request: string, label: string): boolean {
+  const needle = normalizeLookup(label);
+  return needle.length > 0 && normalizeLookup(request).includes(needle);
+}
+
+async function resolveOfferTarget(
+  shop: string,
+  providedId: string,
+  request: string,
+): Promise<string> {
+  if (providedId && (await getOffer(shop, providedId))) {
+    return providedId;
+  }
+  const offers = await listOffers(shop);
+  if (providedId) {
+    const exact = offers.filter(
+      (offer) => normalizeLookup(offer.title) === normalizeLookup(providedId),
+    );
+    if (exact.length === 1) return exact[0].id;
+  }
+  const mentioned = offers.filter((offer) =>
+    requestMentions(request, offer.title),
+  );
+  return mentioned.length === 1 ? mentioned[0].id : providedId;
+}
+
+async function resolvePromotionTarget(
+  shop: string,
+  providedId: string,
+  request: string,
+): Promise<string> {
+  if (providedId && (await getPromotion(shop, providedId))) {
+    return providedId;
+  }
+  const promotions = await listPromotions(shop);
+  if (providedId) {
+    const exact = promotions.filter(
+      (promotion) =>
+        normalizeLookup(promotion.title) === normalizeLookup(providedId),
+    );
+    if (exact.length === 1) return exact[0].id;
+  }
+  const mentioned = promotions.filter((promotion) =>
+    requestMentions(request, promotion.title),
+  );
+  return mentioned.length === 1 ? mentioned[0].id : providedId;
+}
+
+async function resolveCouponTarget(
+  shop: string,
+  providedId: string,
+  request: string,
+): Promise<string> {
+  if (providedId && (await getCoupon(shop, providedId))) {
+    return providedId;
+  }
+  const coupons = await listCoupons(shop);
+  if (providedId) {
+    const exact = coupons.filter(
+      (coupon) =>
+        normalizeLookup(coupon.code) === normalizeLookup(providedId) ||
+        normalizeLookup(coupon.title) === normalizeLookup(providedId),
+    );
+    if (exact.length === 1) return exact[0].id;
+  }
+  const mentioned = coupons.filter(
+    (coupon) =>
+      requestMentions(request, coupon.code) ||
+      requestMentions(request, coupon.title),
+  );
+  return mentioned.length === 1 ? mentioned[0].id : providedId;
+}
+
+async function resolveAssistantToolArgs(
+  shop: string,
+  name: string,
+  args: Record<string, unknown>,
+  request: string,
+): Promise<Record<string, unknown>> {
+  const resolved = { ...args };
+  if (
+    name === "get_offer" ||
+    name === "update_offer" ||
+    name === "set_offer_status"
+  ) {
+    resolved.id = await resolveOfferTarget(shop, asString(args.id), request);
+  } else if (name === "get_promotion" || name === "set_promotion_status") {
+    resolved.id = await resolvePromotionTarget(
+      shop,
+      asString(args.id),
+      request,
+    );
+  } else if (name === "get_coupon" || name === "set_coupon_status") {
+    resolved.id = await resolveCouponTarget(shop, asString(args.id), request);
+  }
+  return resolved;
+}
+
 function publicOffer(offer: Awaited<ReturnType<typeof getOffer>>) {
   if (!offer) return null;
   return {
@@ -598,12 +700,20 @@ async function runTool(
               result: { error: "Recursive assistant calls are not allowed" },
             };
           }
-          const safeArgs = { ...toolArgs };
+          const safeArgs = await resolveAssistantToolArgs(
+            shop,
+            toolName,
+            toolArgs,
+            request,
+          );
           delete safeArgs.confirm;
           if (confirmed && WRITE_TOOLS.has(toolName)) {
             safeArgs.confirm = true;
           }
-          return callMcpTool(shop, toolName, safeArgs);
+          const result = await callMcpTool(shop, toolName, safeArgs);
+          const displayArgs = { ...safeArgs };
+          delete displayArgs.confirm;
+          return { ...result, arguments: displayArgs };
         },
       });
     }

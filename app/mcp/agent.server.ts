@@ -243,6 +243,7 @@ export async function runAgentRequest(
     "The merchant describes what they want done in plain language. Choose the right BundleStack tools and call them to carry it out.",
     "Rules:",
     "- Use tools for store data. Never invent offer IDs, product IDs, collection IDs, or discount values.",
+    "- Offer, promotion, and coupon IDs are internal IDs returned by list_* tools, never titles or codes. If the merchant names one, call the matching list tool first and use an exact id from its result.",
     "- Call exactly one tool at a time and wait for its result before choosing the next tool.",
     "- For reads, call the list or get tool first.",
     confirm

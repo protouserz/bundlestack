@@ -390,6 +390,11 @@ export async function callMcpTool(
   if (WRITE_TOOLS.has(name)) {
     const pending = requireConfirm(args);
     if (pending) {
+      const lookupError = await validateWriteTarget(shop, name, args);
+      if (lookupError) {
+        await audit(shop, name, false);
+        return { ok: false, result: { error: lookupError } };
+      }
       return {
         ok: true,
         result: {
@@ -414,6 +419,29 @@ export async function callMcpTool(
           : "Tool failed";
     return { ok: false, result: { error: message } };
   }
+}
+
+async function validateWriteTarget(
+  shop: string,
+  name: string,
+  args: Record<string, unknown>,
+): Promise<string | null> {
+  if (name === "update_offer" || name === "set_offer_status") {
+    const id = asString(args.id);
+    if (!id) return "id is required";
+    if (!(await getOffer(shop, id))) return "Offer not found";
+  }
+  if (name === "set_promotion_status") {
+    const id = asString(args.id);
+    if (!id) return "id is required";
+    if (!(await getPromotion(shop, id))) return "Promotion not found";
+  }
+  if (name === "set_coupon_status") {
+    const id = asString(args.id);
+    if (!id) return "id is required";
+    if (!(await getCoupon(shop, id))) return "Coupon not found";
+  }
+  return null;
 }
 
 async function audit(shop: string, tool: string, ok: boolean) {

@@ -66,4 +66,45 @@ describe("marketing localization", () => {
       "https://bundlestack.jitechnologysolutions.com/?locale=de",
     );
   });
+
+  it("has unique meta titles and descriptions per page across locales", () => {
+    const copyFor = (locale: (typeof SUPPORTED_LOCALES)[number]) =>
+      locale === "en"
+        ? en
+        : (localeFiles[`./locales/${locale}.json`]!.default as unknown as typeof en);
+    const pages = [
+      {
+        name: "home",
+        title: (copy: typeof en) => copy.meta.title,
+        description: (copy: typeof en) => copy.meta.description,
+      },
+      {
+        name: "privacy",
+        title: (copy: typeof en) => copy.privacy.metaTitle,
+        description: (copy: typeof en) => copy.privacy.metaDescription,
+      },
+      {
+        name: "support",
+        title: (copy: typeof en) => copy.support.metaTitle,
+        description: (copy: typeof en) => copy.support.metaDescription,
+      },
+    ];
+
+    for (const page of pages) {
+      const titles = new Map<string, string>();
+      const descriptions = new Map<string, string>();
+      for (const locale of SUPPORTED_LOCALES) {
+        const copy = copyFor(locale);
+        const title = page.title(copy);
+        const description = page.description(copy);
+        expect(titles.has(title), `${page.name} title duplicate: ${title} (${titles.get(title)}, ${locale})`).toBe(false);
+        expect(
+          descriptions.has(description),
+          `${page.name} description duplicate: ${description} (${descriptions.get(description)}, ${locale})`,
+        ).toBe(false);
+        titles.set(title, locale);
+        descriptions.set(description, locale);
+      }
+    }
+  });
 });

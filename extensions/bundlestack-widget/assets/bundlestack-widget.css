@@ -5,6 +5,10 @@
 }
 
 .bundlestack-widget--pending {
+  display: none !important;
+}
+
+.bundlestack-widget--pending.bundlestack-widget--loading {
   display: flex !important;
   align-items: center;
   justify-content: center;

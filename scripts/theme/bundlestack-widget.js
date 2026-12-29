@@ -669,7 +669,12 @@
   }
 
   function showWidget(root) {
-    root.classList.remove("bundlestack-widget--pending", "bundlestack-widget--hidden");
+    root.dataset.bsWidgetState = "shown";
+    root.classList.remove(
+      "bundlestack-widget--pending",
+      "bundlestack-widget--loading",
+      "bundlestack-widget--hidden",
+    );
     root.hidden = false;
     root.removeAttribute("hidden");
     root.style.removeProperty("display");
@@ -685,8 +690,12 @@
       showWidget(root);
       return;
     }
+    root.dataset.bsWidgetState = "hidden";
     root.classList.add("bundlestack-widget--hidden");
-    root.classList.remove("bundlestack-widget--pending");
+    root.classList.remove(
+      "bundlestack-widget--pending",
+      "bundlestack-widget--loading",
+    );
     root.hidden = true;
     root.setAttribute("hidden", "");
     root.style.setProperty("display", "none", "important");
@@ -806,7 +815,14 @@
     // section far down the page while the offer's placement moves the widget
     // into the buy box, so waiting for the placeholder would leave the widget
     // invisible on the product page until the shopper scrolled to the bottom.
-    whenIdle(() => loadOffers(root));
+    whenIdle(() => {
+      const ready = window.__bundlestackEnsureWidget
+        ? window.__bundlestackEnsureWidget(root)
+        : Promise.resolve(true);
+      Promise.resolve(ready).then((hasDiscounts) => {
+        if (hasDiscounts) loadOffers(root);
+      });
+    });
   }
 
   if (!window.__bundlestackWidgetInit) {

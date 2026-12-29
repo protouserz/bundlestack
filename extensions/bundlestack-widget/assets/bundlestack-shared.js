@@ -978,61 +978,6 @@
 
   var cache = Object.create(null);
 
-  function preplacePendingWidget(root) {
-    if (!root) return;
-    var form = findCartForm(root);
-    var add = findAddButton(root, form);
-    if (!form && !add) return;
-    var ctx = productScope(root, form, add);
-    var buyBox = findBuyBox(ctx, form, add);
-    if (!buyBox || buyBox === document.body || buyBox.contains(root)) return;
-    // App blocks placed in their own theme section (for example at the bottom
-    // of the product page) sit outside the buy box until the offer look moves
-    // them. Show the pending loader in the buy box instead of off-screen, then
-    // let __bundlestackApplyLook apply the saved placement once offers arrive.
-    placeWidget(root, "after_price");
-  }
-
-  function revealPendingWidgets() {
-    document.querySelectorAll(".bundlestack-widget--pending").forEach(function (root) {
-      // Match the loader outline/spinner to the live theme before offers arrive
-      // so the pending state never flashes the app's default accent.
-      applySampledTheme(root, null);
-      preplacePendingWidget(root);
-      if (!root.querySelector(".bundlestack-widget__loading")) {
-        var loading = document.createElement("div");
-        loading.className = "bundlestack-widget__loading";
-        loading.setAttribute("role", "status");
-        var label = global.__bsT
-          ? global.__bsT("loading")
-          : "Loading discounts...";
-        var loader = document.createElement("span");
-        loader.className = "bundlestack-widget__loader";
-        loader.setAttribute("aria-hidden", "true");
-        var loaderText = document.createElement("span");
-        loaderText.className = "bundlestack-widget__loader-text";
-        loaderText.textContent = label;
-        loader.appendChild(loaderText);
-        var sr = document.createElement("span");
-        sr.className = "bundlestack-widget__sr";
-        sr.textContent = label;
-        loading.appendChild(loader);
-        loading.appendChild(sr);
-        root.insertBefore(loading, root.firstChild);
-      }
-      root.classList.remove("bundlestack-widget--hidden");
-      root.hidden = false;
-      root.removeAttribute("hidden");
-      root.style.removeProperty("display");
-    });
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", revealPendingWidgets);
-  } else {
-    revealPendingWidgets();
-  }
-
   global.__bundlestackFetchJson = function (url, options) {
     if (cache[url]) return cache[url];
 
@@ -1049,4 +994,141 @@
     cache[url] = promise;
     return promise;
   };
+
+  function preplacePendingWidget(root) {
+    if (!root) return;
+    var form = findCartForm(root);
+    var add = findAddButton(root, form);
+    if (!form && !add) return;
+    var ctx = productScope(root, form, add);
+    var buyBox = findBuyBox(ctx, form, add);
+    if (!buyBox || buyBox === document.body || buyBox.contains(root)) return;
+    // App blocks placed in their own theme section (for example at the bottom
+    // of the product page) sit outside the buy box until the offer look moves
+    // them. Place the hidden loader in the buy box now so it only becomes
+    // visible once the probe confirms discounts exist.
+    placeWidget(root, "after_price");
+  }
+
+  function ensureLoaderMarkup(root) {
+    if (root.querySelector(".bundlestack-widget__loading")) return;
+    var loading = document.createElement("div");
+    loading.className = "bundlestack-widget__loading";
+    loading.setAttribute("role", "status");
+    var label = global.__bsT
+      ? global.__bsT("loading")
+      : "Loading discounts...";
+    var loader = document.createElement("span");
+    loader.className = "bundlestack-widget__loader";
+    loader.setAttribute("aria-hidden", "true");
+    var loaderText = document.createElement("span");
+    loaderText.className = "bundlestack-widget__loader-text";
+    loaderText.textContent = label;
+    loader.appendChild(loaderText);
+    var sr = document.createElement("span");
+    sr.className = "bundlestack-widget__sr";
+    sr.textContent = label;
+    loading.appendChild(loader);
+    loading.appendChild(sr);
+    root.insertBefore(loading, root.firstChild);
+  }
+
+  function preparePendingWidget(root) {
+    if (!root) return;
+    // Match the loader outline/spinner to the live theme before offers arrive
+    // so the pending state never flashes the app's default accent.
+    applySampledTheme(root, null);
+    preplacePendingWidget(root);
+    ensureLoaderMarkup(root);
+    if (!root.dataset.bsWidgetState) root.dataset.bsWidgetState = "pending";
+  }
+
+  function revealPendingLoader(root) {
+    if (!root) return false;
+    if (
+      root.dataset.bsWidgetState === "shown" ||
+      root.dataset.bsWidgetState === "hidden"
+    ) {
+      return false;
+    }
+    preparePendingWidget(root);
+    root.dataset.bsWidgetState = "loading";
+    root.classList.remove("bundlestack-widget--hidden");
+    root.classList.add("bundlestack-widget--pending", "bundlestack-widget--loading");
+    root.hidden = false;
+    root.removeAttribute("hidden");
+    root.style.removeProperty("display");
+    return true;
+  }
+
+  function hidePendingWidget(root) {
+    if (!root || root.dataset.bsWidgetState === "shown") return;
+    root.dataset.bsWidgetState = "hidden";
+    root.classList.remove(
+      "bundlestack-widget--pending",
+      "bundlestack-widget--loading",
+    );
+    root.classList.add("bundlestack-widget--hidden");
+    root.hidden = true;
+    root.setAttribute("hidden", "");
+    root.style.setProperty("display", "none", "important");
+  }
+
+  function probeWidget(root) {
+    if (!root) return Promise.resolve(false);
+    if (root.__bsProbePromise) return root.__bsProbePromise;
+    var productId = root.dataset.productId;
+    var proxyPath = root.dataset.proxyPath;
+    if (!productId || !proxyPath) {
+      root.__bsProbePromise = Promise.resolve(true);
+      return root.__bsProbePromise;
+    }
+    var url = proxyPath + "?probe=1&product_id=" + encodeURIComponent(productId);
+    if (root.hasAttribute("data-collection-ids")) {
+      url +=
+        "&collection_ids=" +
+        encodeURIComponent(root.dataset.collectionIds || "");
+    }
+    root.__bsProbePromise = global
+      .__bundlestackFetchJson(url)
+      .then(function (data) {
+        if (root.dataset.bsWidgetState === "shown") return true;
+        if (data && data.hasDiscounts === true) {
+          revealPendingLoader(root);
+          return true;
+        }
+        if (data && data.hasDiscounts === false) {
+          hidePendingWidget(root);
+          return false;
+        }
+        // Unexpected probe response: fall back to the normal request hidden.
+        return true;
+      })
+      .catch(function () {
+        // Probe failure: still let the normal request try, but keep the widget
+        // hidden until content is ready so a no-discount page never flashes.
+        return true;
+      });
+    return root.__bsProbePromise;
+  }
+
+  global.__bundlestackEnsureWidget = function (root) {
+    if (!root) return Promise.resolve(false);
+    return probeWidget(root);
+  };
+
+  function initPendingWidgets() {
+    document
+      .querySelectorAll(".bundlestack-widget--pending")
+      .forEach(function (root) {
+        preparePendingWidget(root);
+        probeWidget(root);
+      });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initPendingWidgets);
+  } else {
+    initPendingWidgets();
+  }
 })(typeof window !== "undefined" ? window : this);

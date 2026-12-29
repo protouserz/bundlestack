@@ -1,8 +1,8 @@
 {% comment %}
   BundleStack quantity break widget.
   Add to product page via Theme Editor → Apps → BundleStack widget.
-  Starts pending with a centered spinner in the widget slot. If the product
-  has no active offers, the widget hides after the offers request finishes.
+  Stays hidden until the eligibility probe confirms the product has active
+  offers or promotions; only then does it show the centered loading state.
   Scripts use defer, in order, so the shared fetch cache is ready before the
   widget runs. Schema javascript is async and raced that cache.
 {% endcomment %}
@@ -28,8 +28,10 @@
   id="bundlestack-widget-{{ block.id }}"
   class="bundlestack-widget bundlestack-widget--pending"
   aria-busy="true"
+  hidden
   {% if bs_product %}
     data-product-id="gid://shopify/Product/{{ bs_product.id }}"
+    data-collection-ids="{% for collection in bs_product.collections %}{{ collection.id }}{% unless forloop.last %},{% endunless %}{% endfor %}"
     data-price-cents="{{ bs_product.selected_or_first_available_variant.price }}"
     data-currency="{{ cart.currency.iso_code }}"
   {% endif %}

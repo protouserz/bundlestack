@@ -51,6 +51,46 @@ function cachedJson(body: string) {
   });
 }
 
+function uncachedJson(body: string, status = 200) {
+  return new Response(body, {
+    status,
+    headers: {
+      "Content-Type": "application/json",
+      "Cache-Control": "no-store",
+    },
+  });
+}
+
+const COLLECTION_GID = /^gid:\/\/shopify\/Collection\/\d+$/;
+
+function parseCollectionIdsHint(raw: string | null): string[] | null {
+  if (raw === null) return null;
+  const ids: string[] = [];
+  for (const part of raw.split(",")) {
+    const value = part.trim();
+    if (!value) continue;
+    const gid = value.startsWith("gid://")
+      ? value
+      : `gid://shopify/Collection/${value}`;
+    if (!COLLECTION_GID.test(gid) || ids.includes(gid)) continue;
+    ids.push(gid);
+    if (ids.length >= 100) break;
+  }
+  return ids;
+}
+
+function payloadHasDiscounts(data: {
+  offers?: unknown;
+  promotions?: unknown;
+}): boolean {
+  const offers = Array.isArray(data.offers) ? data.offers : [];
+  const promotions = Array.isArray(data.promotions) ? data.promotions : [];
+  const firstOffer = offers[0] as { tiers?: unknown } | undefined;
+  const hasTiers =
+    Array.isArray(firstOffer?.tiers) && firstOffer.tiers.length > 0;
+  return hasTiers || promotions.length > 0;
+}
+
 export const loader = async ({ request }: LoaderFunctionArgs) => {
   const url = new URL(request.url);
   let shop: string | null = null;
@@ -79,6 +119,69 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
       status: 401,
       headers: { "Content-Type": "application/json" },
     });
+  }
+
+  // Lightweight eligibility lookup so the storefront widget can keep its
+  // loading state hidden when a product has no active offers or promotions.
+  if (url.searchParams.get("probe") === "1") {
+    const productId = url.searchParams.get("product_id");
+    if (!productId) {
+      return uncachedJson(
+        JSON.stringify({ error: "product_id required" }),
+        400,
+      );
+    }
+
+    try {
+      const cached = readProxyCache(`${shop}:product:${productId}`);
+      if (cached) {
+        try {
+          return uncachedJson(
+            JSON.stringify({
+              hasDiscounts: payloadHasDiscounts(JSON.parse(cached)),
+            }),
+          );
+        } catch {
+          // Ignore a corrupt cache entry and recompute below.
+        }
+      }
+
+      let collectionIds = parseCollectionIdsHint(
+        url.searchParams.get("collection_ids"),
+      );
+      if (collectionIds === null) {
+        collectionIds = [];
+        const admin = await resolveAdmin(shop, proxyAdmin);
+        if (admin) {
+          try {
+            collectionIds = await fetchProductCollectionIds(
+              admin,
+              productId.startsWith("gid://")
+                ? productId
+                : `gid://shopify/Product/${productId}`,
+            );
+          } catch {
+            collectionIds = [];
+          }
+        }
+      }
+
+      const [offers, activePromotions, shopPlan] = await Promise.all([
+        getActiveOffersForProduct(shop, productId, collectionIds),
+        getActivePromotionsForProduct(shop, productId, collectionIds),
+        getShopBillingPlan(shop),
+      ]);
+      const promotions = activePromotions.filter((promotion) =>
+        planIncludesPromotionType(shopPlan, promotion.promotionType),
+      );
+      return uncachedJson(
+        JSON.stringify({
+          hasDiscounts: payloadHasDiscounts({ offers, promotions }),
+        }),
+      );
+    } catch {
+      return uncachedJson(JSON.stringify({ error: "probe_failed" }), 500);
+    }
   }
 
   try {

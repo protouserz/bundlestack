@@ -19,7 +19,9 @@
     id="bundlestack-widget-embed"
     class="bundlestack-widget bundlestack-widget--embed bundlestack-widget--pending"
     aria-busy="true"
+    hidden
     data-product-id="gid://shopify/Product/{{ product.id }}"
+    data-collection-ids="{% for collection in product.collections %}{{ collection.id }}{% unless forloop.last %},{% endunless %}{% endfor %}"
     data-price-cents="{{ product.selected_or_first_available_variant.price }}"
     data-currency="{{ cart.currency.iso_code }}"
     data-proxy-path="/apps/bundlestack/offers"

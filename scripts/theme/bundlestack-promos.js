@@ -951,7 +951,12 @@
 
   function show(root) {
     root.dataset.bsPromosReady = "1";
-    root.classList.remove("bundlestack-widget--pending", "bundlestack-widget--hidden");
+    root.dataset.bsWidgetState = "shown";
+    root.classList.remove(
+      "bundlestack-widget--pending",
+      "bundlestack-widget--loading",
+      "bundlestack-widget--hidden",
+    );
     root.hidden = false;
     root.removeAttribute("hidden");
     root.style.removeProperty("display");
@@ -986,7 +991,14 @@
   }
 
   function init() {
-    document.querySelectorAll(".bundlestack-widget").forEach(load);
+    document.querySelectorAll(".bundlestack-widget").forEach(function (root) {
+      const ready = window.__bundlestackEnsureWidget
+        ? window.__bundlestackEnsureWidget(root)
+        : Promise.resolve(true);
+      Promise.resolve(ready).then(function (hasDiscounts) {
+        if (hasDiscounts) load(root);
+      });
+    });
   }
 
   if (window.__bundlestackPromosInit) return;

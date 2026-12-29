@@ -4,7 +4,9 @@ import { authenticate } from "../shopify.server";
 import { authenticateSessionlessWebhook } from "./webhook-hmac.server";
 
 export const headers: HeadersFunction = (headersArgs) => {
-  return boundary.headers(headersArgs);
+  const merged = new Headers(boundary.headers(headersArgs));
+  merged.set("X-Robots-Tag", "noindex, nofollow");
+  return merged;
 };
 
 export function rejectNonPost() {

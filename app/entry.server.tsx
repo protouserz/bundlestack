@@ -8,6 +8,11 @@ import { addDocumentResponseHeaders } from "./shopify.server";
 
 export const streamTimeout = 5000;
 
+/** Keep embedded admin, auth, and Shopify callback routes out of search indexes. */
+function isPrivatePath(pathname: string) {
+  return /^\/(?:app|auth|webhooks|health)(?:\/|$)/.test(pathname);
+}
+
 export default async function handleRequest(
   request: Request,
   responseStatusCode: number,
@@ -15,6 +20,9 @@ export default async function handleRequest(
   reactRouterContext: EntryContext
 ) {
   addDocumentResponseHeaders(request, responseHeaders);
+  if (isPrivatePath(new URL(request.url).pathname)) {
+    responseHeaders.set("X-Robots-Tag", "noindex, nofollow");
+  }
   const userAgent = request.headers.get("user-agent");
   const callbackName = isbot(userAgent ?? '')
     ? "onAllReady"

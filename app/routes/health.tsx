@@ -15,6 +15,7 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
       {
         headers: {
           "Cache-Control": "no-store",
+          "X-Robots-Tag": "noindex, nofollow",
         },
       },
     );
@@ -25,6 +26,7 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
         status: 503,
         headers: {
           "Cache-Control": "no-store",
+          "X-Robots-Tag": "noindex, nofollow",
         },
       },
     );

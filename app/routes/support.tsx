@@ -9,6 +9,11 @@ import {
   loadMarketingCopy,
   localizedUrl,
 } from "../marketing";
+import {
+  breadcrumbSchema,
+  supportFaqSchema,
+  webPageSchema,
+} from "../marketing/structuredData";
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {
   const locale = localeFromRequest(request);
@@ -24,6 +29,18 @@ export const meta: MetaFunction<typeof loader> = ({ data }) => {
     { name: "description", content: copy.support.metaDescription },
     { tagName: "link", rel: "canonical", href: localizedUrl("/support", locale) },
     ...alternateLinks("/support", SUPPORTED_LOCALES),
+    {
+      "script:ld+json": [
+        webPageSchema(
+          locale,
+          "/support",
+          copy.support.metaTitle,
+          copy.support.metaDescription,
+        ),
+        breadcrumbSchema(locale, copy, "/support", copy.support.title),
+        supportFaqSchema(locale, copy),
+      ],
+    },
   ];
 };
 

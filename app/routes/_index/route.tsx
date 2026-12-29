@@ -13,6 +13,11 @@ import {
   localizedUrl,
   SITE_URL,
 } from "../../marketing";
+import {
+  organizationSchema,
+  softwareApplicationSchema,
+  websiteSchema,
+} from "../../marketing/structuredData";
 import styles from "./styles.module.css";
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {
@@ -46,6 +51,13 @@ export const meta: MetaFunction<typeof loader> = ({ data }) => {
     { name: "twitter:title", content: copy.meta.title },
     { name: "twitter:description", content: copy.meta.description },
     { name: "twitter:image", content: `${SITE_URL}/marketing/og.jpg` },
+    {
+      "script:ld+json": [
+        organizationSchema(locale),
+        websiteSchema(locale, copy),
+        softwareApplicationSchema(locale, copy),
+      ],
+    },
   ];
 };
 

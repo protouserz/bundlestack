@@ -28,7 +28,7 @@ export async function seedDefaultOfferIfNeeded(
       tiers: DEFAULT_QUANTITY_TIERS,
     });
     const discountIds = await applyOfferDiscountSync(admin, offer, []);
-    await updateOfferDiscountIds(offer.id, discountIds);
+    await updateOfferDiscountIds(shop, offer.id, discountIds);
     return { created: true as const, offer };
   } catch (error) {
     console.error(`Failed to seed default offer for ${shop}:`, error);

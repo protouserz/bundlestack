@@ -23,7 +23,10 @@ import {
   updatePromotion,
   updatePromotionDiscountIds,
 } from "../models/promotion.server";
-import { applyPromotionDiscountSync } from "../models/promotion-sync.server";
+import {
+  applyPromotionDiscountSync,
+  deletePromotionDiscounts,
+} from "../models/promotion-sync.server";
 import { assertPromotionPlanAccess } from "../models/promotion-access.server";
 import { promotionTypeFromSlug } from "../models/promotion-routes";
 import {
@@ -158,8 +161,8 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
 
   if (intent === "delete") {
     const promotion = await deletePromotion(session.shop, params.id!);
-    await applyPromotionDiscountSync(admin, promotion, promotion.discountIds);
-    await removePromotionRecord(params.id!);
+    await deletePromotionDiscounts(admin, promotion);
+    await removePromotionRecord(session.shop, params.id!);
     return redirect(listPath);
   }
 
@@ -176,7 +179,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
       updated,
       existing.discountIds,
     );
-    await updatePromotionDiscountIds(params.id!, discountIds);
+    await updatePromotionDiscountIds(session.shop, params.id!, discountIds);
     return redirect(listPath);
   } catch (error) {
     if (error instanceof Response) {

@@ -54,7 +54,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
   if (intent === "delete") {
     const offer = await deleteOffer(session.shop, params.id!);
     await deleteShopifyDiscounts(admin, offer.discountIds);
-    await removeOfferRecord(params.id!);
+    await removeOfferRecord(session.shop, params.id!);
     return redirect("/app/offers");
   }
 
@@ -71,7 +71,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
       updated,
       existing.discountIds,
     );
-    await updateOfferDiscountIds(params.id!, discountIds);
+    await updateOfferDiscountIds(session.shop, params.id!, discountIds);
     return redirect("/app/offers");
   } catch (error) {
     if (error instanceof Response) {

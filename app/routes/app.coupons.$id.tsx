@@ -63,7 +63,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
     if (coupon.discountId) {
       await deleteShopifyDiscountCodes(admin, [coupon.discountId]);
     }
-    await removeCouponRecord(params.id!);
+    await removeCouponRecord(session.shop, params.id!);
     return redirect("/app/coupons");
   }
 
@@ -80,7 +80,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
       updated,
       existing.discountId,
     );
-    await updateCouponDiscountId(params.id!, discountId);
+    await updateCouponDiscountId(session.shop, params.id!, discountId);
     return redirect("/app/coupons");
   } catch (error) {
     if (error instanceof Response) {

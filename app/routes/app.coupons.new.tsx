@@ -40,7 +40,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     const input = parseCouponForm(formData);
     const coupon = await createCoupon(session.shop, input);
     const discountId = await applyCouponDiscountSync(admin, coupon, null);
-    await updateCouponDiscountId(coupon.id, discountId);
+    await updateCouponDiscountId(session.shop, coupon.id, discountId);
     return redirect("/app/coupons");
   } catch (error) {
     if (error instanceof Response) {

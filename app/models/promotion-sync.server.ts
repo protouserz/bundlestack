@@ -334,6 +334,19 @@ export async function applyPromotionDiscountSync(
   return [discountId];
 }
 
+/**
+ * Remove the Shopify discounts owned by a promotion without recreating one.
+ * Used when a promotion is deleted, including active promotions.
+ */
+export async function deletePromotionDiscounts(
+  admin: AdminApiContext,
+  promotion: Pick<PromotionRecord, "discountIds">,
+): Promise<void> {
+  if (promotion.discountIds.length > 0) {
+    await deleteShopifyDiscounts(admin, promotion.discountIds);
+  }
+}
+
 export async function cleanupAllShopPromotionDiscounts(
   admin: AdminApiContext,
   shop: string,

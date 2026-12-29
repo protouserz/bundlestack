@@ -1,3 +1,4 @@
+/* global Shopify */
 (function () {
   if (window.__bundlestackGiftsInit) return;
   window.__bundlestackGiftsInit = true;

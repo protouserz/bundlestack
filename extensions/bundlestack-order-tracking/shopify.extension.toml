@@ -1,0 +1,23 @@
+api_version = "2026-07"
+
+[[extensions]]
+name = "Order tracking"
+handle = "bundlestack-order-tracking"
+type = "ui_extension"
+uid = "e78d369b-7e29-ca82-20e1-8bda32d9892c482697ffe828165338f68e"
+
+[[extensions.targeting]]
+module = "./src/TrackingBlock.jsx"
+target = "customer-account.order-status.block.render"
+default_placement = "ORDER_STATUS1"
+
+[[extensions.targeting]]
+module = "./src/TrackMenuAction.jsx"
+target = "customer-account.order.action.menu-item.render"
+
+[[extensions.targeting]]
+module = "./src/TrackMenuModal.jsx"
+target = "customer-account.order.action.render"
+
+[extensions.capabilities]
+api_access = true

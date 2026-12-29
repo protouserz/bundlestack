@@ -541,12 +541,6 @@
     );
   }
 
-  function progressiveGiftPromo(promotions) {
-    return (promotions || []).find(function (promo) {
-      return promo && promo.promotionType === "progressive_gifts";
-    });
-  }
-
   function progressiveMarkup(promo, currency) {
     const config = (promo && promo.config) || {};
     const milestones = (config.milestones || []).slice().sort(function (a, b) {

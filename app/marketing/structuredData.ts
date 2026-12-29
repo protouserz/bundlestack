@@ -9,6 +9,11 @@ import {
 const ORGANIZATION_ID = `${SITE_URL}/#organization`;
 const WEBSITE_ID = `${SITE_URL}/#website`;
 const SOFTWARE_ID = `${SITE_URL}/#software`;
+const VIDEO_ID = `${SITE_URL}/#demo-video`;
+
+// Keep these in sync with /public/bundlestack-listing.mp4.
+const DEMO_VIDEO_UPLOAD_DATE = "2026-12-26";
+const DEMO_VIDEO_DURATION = "PT1M59S";
 
 export type SchemaCopy = {
   readonly meta: {
@@ -117,19 +122,26 @@ export function softwareApplicationSchema(
       ...copy.features.items,
       ...copy.showcase.items,
     ].map((feature) => feature.title),
-    video: {
-      "@type": "VideoObject",
-      name: copy.meta.title,
-      description: copy.meta.description,
-      thumbnailUrl: [`${SITE_URL}/marketing/og.jpg`],
-      contentUrl: `${SITE_URL}/bundlestack-listing.mp4`,
-      uploadDate: "2026-12-26",
-      duration: "PT1M59S",
-      inLanguage: locale,
-    },
+    subjectOf: { "@id": VIDEO_ID },
     publisher: { "@id": ORGANIZATION_ID },
     provider: { "@id": ORGANIZATION_ID },
     sameAs: [APP_STORE_URL],
+  };
+}
+
+export function videoSchema(locale: AppLocale, copy: SchemaCopy) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": VIDEO_ID,
+    name: copy.meta.title,
+    description: copy.meta.description,
+    thumbnailUrl: [`${SITE_URL}/marketing/og.jpg`],
+    contentUrl: `${SITE_URL}/bundlestack-listing.mp4`,
+    uploadDate: DEMO_VIDEO_UPLOAD_DATE,
+    duration: DEMO_VIDEO_DURATION,
+    inLanguage: locale,
+    publisher: { "@id": ORGANIZATION_ID },
   };
 }
 

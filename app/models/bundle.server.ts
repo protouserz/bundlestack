@@ -131,13 +131,21 @@ export async function createOffer(shop: string, input: BundleOfferInput) {
   return serializeOffer(offer);
 }
 
-export async function updateOfferDiscountIds(id: string, discountIds: string[]) {
-  const offer = await prisma.bundleOffer.update({
-    where: { id },
+export async function updateOfferDiscountIds(
+  shop: string,
+  id: string,
+  discountIds: string[],
+) {
+  const result = await prisma.bundleOffer.updateMany({
+    where: { id, shop },
     data: { discountIds: JSON.stringify(discountIds) },
   });
+  if (result.count === 0) {
+    throw new Response("Not found", { status: 404 });
+  }
 
-  return serializeOffer(offer);
+  const offer = await prisma.bundleOffer.findFirst({ where: { shop, id } });
+  return offer ? serializeOffer(offer) : null;
 }
 
 export async function updateOffer(
@@ -193,8 +201,13 @@ export async function deleteAllOffers(shop: string) {
   return offers;
 }
 
-export async function removeOfferRecord(id: string) {
-  await prisma.bundleOffer.delete({ where: { id } });
+export async function removeOfferRecord(shop: string, id: string) {
+  const result = await prisma.bundleOffer.deleteMany({
+    where: { id, shop },
+  });
+  if (result.count === 0) {
+    throw new Response("Not found", { status: 404 });
+  }
 }
 
 type AdminGraphql = {

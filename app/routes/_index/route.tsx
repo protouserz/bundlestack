@@ -16,6 +16,7 @@ import {
 import {
   organizationSchema,
   softwareApplicationSchema,
+  videoSchema,
   webPageSchema,
   websiteSchema,
 } from "../../marketing/structuredData";
@@ -46,7 +47,7 @@ export const meta: MetaFunction<typeof loader> = ({ data }) => {
       tagName: "link",
       rel: "preload",
       as: "image",
-      href: "/marketing/storefront.webp",
+      href: "/marketing/storefront-700.webp",
       type: "image/webp",
       fetchPriority: "high",
       imageSrcSet: "/marketing/storefront-700.webp 700w, /marketing/storefront.webp 1400w",
@@ -72,6 +73,7 @@ export const meta: MetaFunction<typeof loader> = ({ data }) => {
         organizationSchema(),
         websiteSchema(locale, copy),
         softwareApplicationSchema(locale, copy),
+        videoSchema(locale, copy),
         webPageSchema(locale, "/", copy.meta.title, copy.meta.description),
       ],
     },
@@ -123,7 +125,7 @@ export default function App() {
         </div>
       </header>
 
-      <main id="main-content">
+      <main id="main-content" tabIndex={-1}>
         <section className={styles.hero} aria-labelledby="hero-heading">
           <div>
             <h1 id="hero-heading" className={styles.heading}>

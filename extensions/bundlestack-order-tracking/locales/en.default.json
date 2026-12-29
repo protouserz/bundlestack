@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Shipment tracking",
+    "carrier": "Carrier",
+    "trackingNumber": "Tracking number",
+    "trackPackage": "Track package",
+    "fulfilled": "Fulfilled",
+    "noTracking": "Tracking will appear here once your order ships.",
+    "menuAction": "Track shipment",
+    "shippedWith": "Shipped with {{company}}"
+  }
+}

@@ -107,14 +107,20 @@ export async function updateCoupon(
 }
 
 export async function updateCouponDiscountId(
+  shop: string,
   id: string,
   discountId: string | null,
 ) {
-  const coupon = await prisma.coupon.update({
-    where: { id },
+  const result = await prisma.coupon.updateMany({
+    where: { id, shop },
     data: { discountId },
   });
-  return serializeCoupon(coupon);
+  if (result.count === 0) {
+    throw new Response("Not found", { status: 404 });
+  }
+
+  const coupon = await prisma.coupon.findFirst({ where: { shop, id } });
+  return coupon ? serializeCoupon(coupon) : null;
 }
 
 export async function deleteCoupon(shop: string, id: string) {
@@ -125,8 +131,13 @@ export async function deleteCoupon(shop: string, id: string) {
   return serializeCoupon(coupon);
 }
 
-export async function removeCouponRecord(id: string) {
-  await prisma.coupon.delete({ where: { id } });
+export async function removeCouponRecord(shop: string, id: string) {
+  const result = await prisma.coupon.deleteMany({
+    where: { id, shop },
+  });
+  if (result.count === 0) {
+    throw new Response("Not found", { status: 404 });
+  }
 }
 
 export async function deleteAllCoupons(shop: string) {

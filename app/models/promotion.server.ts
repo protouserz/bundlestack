@@ -361,14 +361,20 @@ export async function updatePromotion(
 }
 
 export async function updatePromotionDiscountIds(
+  shop: string,
   id: string,
   discountIds: string[],
 ) {
-  const row = await prisma.promotion.update({
-    where: { id },
+  const result = await prisma.promotion.updateMany({
+    where: { id, shop },
     data: { discountIds: JSON.stringify(discountIds) },
   });
-  return serializePromotion(row);
+  if (result.count === 0) {
+    throw new Response("Not found", { status: 404 });
+  }
+
+  const row = await prisma.promotion.findFirst({ where: { shop, id } });
+  return row ? serializePromotion(row) : null;
 }
 
 export async function deletePromotion(shop: string, id: string) {
@@ -379,8 +385,13 @@ export async function deletePromotion(shop: string, id: string) {
   return serializePromotion(row);
 }
 
-export async function removePromotionRecord(id: string) {
-  await prisma.promotion.delete({ where: { id } });
+export async function removePromotionRecord(shop: string, id: string) {
+  const result = await prisma.promotion.deleteMany({
+    where: { id, shop },
+  });
+  if (result.count === 0) {
+    throw new Response("Not found", { status: 404 });
+  }
 }
 
 export async function deletePromotionsByType(shop: string, type: PromotionType) {
@@ -429,6 +440,135 @@ function assertCollectionGids(ids: string[]) {
   }
 }
 
+function assertDiscountBounds(
+  config: { discountType?: unknown; discountValue?: unknown },
+  label: string,
+) {
+  const discountType = config.discountType;
+  if (discountType !== "percentage" && discountType !== "fixed") {
+    throw new Response(`${label} discount type is invalid`, { status: 400 });
+  }
+  const discountValue = Number(config.discountValue);
+  if (!Number.isFinite(discountValue) || discountValue <= 0) {
+    throw new Response(`${label} discount must be greater than 0`, {
+      status: 400,
+    });
+  }
+  if (discountType === "percentage" && discountValue > 100) {
+    throw new Response(`${label} percentage discount cannot exceed 100%`, {
+      status: 400,
+    });
+  }
+  config.discountValue = discountValue;
+}
+
+function validatePromotionConfig(
+  expectedType: PromotionType,
+  config: PromotionConfigMap[PromotionType],
+) {
+  if (expectedType === "bogo") {
+    const bogo = config as PromotionConfigMap["bogo"];
+    const buyQuantity = Number(bogo.buyQuantity);
+    const getQuantity = Number(bogo.getQuantity);
+    if (!Number.isInteger(buyQuantity) || buyQuantity < 1 || buyQuantity > 10) {
+      throw new Response("Buy quantity must be a whole number from 1 to 10", {
+        status: 400,
+      });
+    }
+    if (!Number.isInteger(getQuantity) || getQuantity < 1 || getQuantity > 10) {
+      throw new Response("Get quantity must be a whole number from 1 to 10", {
+        status: 400,
+      });
+    }
+    bogo.buyQuantity = buyQuantity;
+    bogo.getQuantity = getQuantity;
+    const getDiscountType = bogo.getDiscountType;
+    if (
+      getDiscountType !== "free" &&
+      getDiscountType !== "percentage" &&
+      getDiscountType !== "fixed"
+    ) {
+      throw new Response("BOGO get discount type is invalid", { status: 400 });
+    }
+    if (getDiscountType !== "free") {
+      const getDiscountValue = Number(bogo.getDiscountValue);
+      if (!Number.isFinite(getDiscountValue) || getDiscountValue <= 0) {
+        throw new Response("BOGO discount must be greater than 0", {
+          status: 400,
+        });
+      }
+      if (getDiscountType === "percentage" && getDiscountValue > 100) {
+        throw new Response("BOGO percentage discount cannot exceed 100%", {
+          status: 400,
+        });
+      }
+      bogo.getDiscountValue = getDiscountValue;
+    }
+    return;
+  }
+
+  if (expectedType === "free_gift") {
+    const gift = config as PromotionConfigMap["free_gift"];
+    const giftQuantity = Number(gift.giftQuantity);
+    if (!Number.isInteger(giftQuantity) || giftQuantity < 1) {
+      throw new Response("Gift quantity must be a whole number of 1 or more", {
+        status: 400,
+      });
+    }
+    gift.giftQuantity = giftQuantity;
+    if (gift.minSubtotal !== null && gift.minSubtotal !== undefined) {
+      const minSubtotal = Number(gift.minSubtotal);
+      if (!Number.isFinite(minSubtotal) || minSubtotal < 0) {
+        throw new Response("Minimum spend must be 0 or greater", {
+          status: 400,
+        });
+      }
+      gift.minSubtotal = minSubtotal;
+    }
+    if (gift.minQuantity !== null && gift.minQuantity !== undefined) {
+      const minQuantity = Number(gift.minQuantity);
+      if (!Number.isInteger(minQuantity) || minQuantity < 1) {
+        throw new Response("Minimum quantity must be a whole number of 1 or more", {
+          status: 400,
+        });
+      }
+      gift.minQuantity = minQuantity;
+    }
+    return;
+  }
+
+  if (expectedType === "mix_match") {
+    const mix = config as PromotionConfigMap["mix_match"];
+    const minItems = Number(mix.minItems);
+    if (!Number.isInteger(minItems) || minItems < 1) {
+      throw new Response("Minimum items must be a whole number of 1 or more", {
+        status: 400,
+      });
+    }
+    mix.minItems = minItems;
+    assertDiscountBounds(mix, "Mix & match");
+    return;
+  }
+
+  if (expectedType === "bundle_builder") {
+    const builder = config as PromotionConfigMap["bundle_builder"];
+    const minStepsCompleted = Number(builder.minStepsCompleted);
+    if (!Number.isInteger(minStepsCompleted) || minStepsCompleted < 1) {
+      throw new Response("Minimum steps completed must be at least 1", {
+        status: 400,
+      });
+    }
+    builder.minStepsCompleted = minStepsCompleted;
+    assertDiscountBounds(builder, "Bundle builder");
+    return;
+  }
+
+  if (expectedType === "fbt") {
+    const fbt = config as PromotionConfigMap["fbt"];
+    assertDiscountBounds(fbt, "Frequently bought together");
+  }
+}
+
 export function parsePromotionForm(
   formData: FormData,
   expectedType: PromotionType,
@@ -448,10 +588,22 @@ export function parsePromotionForm(
     throw new Response("Title is required", { status: 400 });
   }
 
-  const config = safeJsonParse(
+  if (!["draft", "active", "paused"].includes(status)) {
+    throw new Response("Invalid promotion status", { status: 400 });
+  }
+
+  const parsedConfig = safeJsonParse(
     configRaw,
     defaultConfigForType(expectedType),
-  ) as PromotionConfigMap[PromotionType];
+  ) as unknown;
+  if (
+    !parsedConfig ||
+    typeof parsedConfig !== "object" ||
+    Array.isArray(parsedConfig)
+  ) {
+    throw new Response("Invalid promotion configuration", { status: 400 });
+  }
+  const config = parsedConfig as PromotionConfigMap[PromotionType];
 
   const productIds = parseIdList(productIdsRaw);
   assertProductGids(productIds, "product ID");
@@ -548,6 +700,8 @@ export function parsePromotionForm(
       collectionIds = [];
     }
   }
+
+  validatePromotionConfig(expectedType, config);
 
   return {
     title,

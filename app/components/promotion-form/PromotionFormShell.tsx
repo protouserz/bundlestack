@@ -651,7 +651,7 @@ function ConfigEditor({
         <div className={styles.cardDescription}>
           {t("promotions.progressiveMilestonesHelp")}
         </div>
-        {c.milestones.map((milestone, index) => (
+        {c.milestones.map((milestone) => (
           <div
             key={milestone.id}
             className={styles.fieldGrid}

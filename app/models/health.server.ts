@@ -210,7 +210,7 @@ export async function syncAllActiveOfferDiscounts(
         continue;
       }
 
-      await updateOfferDiscountIds(offer.id, discountIds);
+      await updateOfferDiscountIds(shop, offer.id, discountIds);
 
       const verifiedCount = await countExistingDiscountIds(admin, discountIds);
       if (verifiedCount < discountIds.length) {
@@ -221,7 +221,7 @@ export async function syncAllActiveOfferDiscounts(
           );
           continue;
         }
-        await updateOfferDiscountIds(offer.id, discountIds);
+        await updateOfferDiscountIds(shop, offer.id, discountIds);
 
         const recreatedCount = await countExistingDiscountIds(admin, discountIds);
         if (recreatedCount < discountIds.length) {

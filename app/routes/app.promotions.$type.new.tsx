@@ -73,7 +73,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
     const input = parsePromotionForm(formData, promotionType);
     const promotion = await createPromotion(session.shop, input);
     const discountIds = await applyPromotionDiscountSync(admin, promotion, []);
-    await updatePromotionDiscountIds(promotion.id, discountIds);
+    await updatePromotionDiscountIds(session.shop, promotion.id, discountIds);
     return redirect(PROMOTION_TYPE_META[promotionType].href);
   } catch (error) {
     if (error instanceof Response) {

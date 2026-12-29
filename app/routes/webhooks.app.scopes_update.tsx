@@ -17,7 +17,12 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     console.log(`Received ${topic} webhook for ${shop}`);
   }
 
-  const current = payload.current as string[];
+  if (!Array.isArray(payload.current)) {
+    return webhookOk();
+  }
+  const current = payload.current.filter(
+    (scope): scope is string => typeof scope === "string",
+  );
   if (session) {
     await db.session.update({
       where: {

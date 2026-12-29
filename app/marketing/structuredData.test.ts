@@ -6,6 +6,7 @@ import {
   organizationSchema,
   softwareApplicationSchema,
   supportFaqSchema,
+  videoSchema,
   webPageSchema,
   websiteSchema,
 } from "./structuredData";
@@ -30,8 +31,13 @@ describe("localized structured data", () => {
     );
     expect(schema.datePublished).toBe("2026-07-13");
     expect(schema.isAccessibleForFree).toBe(true);
-    expect(schema.video["@type"]).toBe("VideoObject");
-    expect(schema.video.contentUrl).toContain("/bundlestack-listing.mp4");
+    const video = videoSchema("de", en);
+    expect(video["@type"]).toBe("VideoObject");
+    expect(video.contentUrl).toContain("/bundlestack-listing.mp4");
+    expect(schema.subjectOf).toEqual({ "@id": video["@id"] });
+    expect(video["@id"]).toBe(
+      "https://bundlestack.jitechnologysolutions.com/#demo-video",
+    );
     expect(schema.offers.map((offer) => offer.price)).toEqual(["0", "2"]);
     expect(schema.offers.every((offer) => offer.priceCurrency === "USD")).toBe(
       true,
@@ -91,6 +97,7 @@ describe("localized structured data", () => {
     for (const locale of SUPPORTED_LOCALES) {
       const copy = await loadMarketingCopy(locale);
       const app = softwareApplicationSchema(locale, copy);
+      const video = videoSchema(locale, copy);
       const site = websiteSchema(locale, copy);
       const privacy = webPageSchema(
         locale,
@@ -115,6 +122,9 @@ describe("localized structured data", () => {
       expect(app.url, locale).toBe(localizedUrl("/", locale));
       expect(app.inLanguage, locale).toBe(locale);
       expect(app.description.trim().length, locale).toBeGreaterThan(0);
+      expect(app.subjectOf, locale).toEqual({ "@id": video["@id"] });
+      expect(video.inLanguage, locale).toBe(locale);
+      expect(video.name.trim().length, locale).toBeGreaterThan(0);
       expect(app.offers.map((o) => o.price), locale).toEqual(["0", "2"]);
       expect(app.featureList.every((f) => f.trim().length > 0), locale).toBe(
         true,
@@ -129,7 +139,7 @@ describe("localized structured data", () => {
       ).toBe(true);
       expect(crumbs.itemListElement[0].name.trim().length, locale).toBeGreaterThan(0);
 
-      for (const schema of [app, site, privacy, support, faq, crumbs]) {
+      for (const schema of [app, video, site, privacy, support, faq, crumbs]) {
         const json = JSON.stringify(schema);
         expect(json, locale).not.toContain("undefined");
         expect(jsonRoundTrip(schema), locale).toEqual(schema);

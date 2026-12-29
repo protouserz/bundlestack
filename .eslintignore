@@ -3,3 +3,7 @@ build
 public/build
 */*.yml
 .shopify
+test-results
+playwright-report
+blob-report
+briar-crown

@@ -64,7 +64,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     if (coupon.discountId) {
       await deleteShopifyDiscountCodes(admin, [coupon.discountId]);
     }
-    await removeCouponRecord(couponId);
+    await removeCouponRecord(session.shop, couponId);
     return redirect("/app/coupons");
   }
 

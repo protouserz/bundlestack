@@ -176,6 +176,42 @@ describe("parsePromotionForm", () => {
       config: { allowCollections: true },
     });
   });
+
+  it("rejects invalid promotion statuses", () => {
+    const formData = new FormData();
+    formData.set("title", "Bad status");
+    formData.set("status", "live");
+    formData.set("config", JSON.stringify(defaultConfigForType("bogo")));
+
+    expect(() => parsePromotionForm(formData, "bogo")).toThrow(Response);
+  });
+
+  it("rejects out-of-range promotion quantities and discounts", () => {
+    const formData = new FormData();
+    formData.set("title", "Bad BOGO");
+    formData.set("status", "active");
+    formData.set(
+      "config",
+      JSON.stringify({ ...defaultConfigForType("bogo"), buyQuantity: 0 }),
+    );
+
+    expect(() => parsePromotionForm(formData, "bogo")).toThrow(Response);
+
+    const percentForm = new FormData();
+    percentForm.set("title", "Bad mix");
+    percentForm.set("status", "active");
+    percentForm.set(
+      "config",
+      JSON.stringify({
+        ...defaultConfigForType("mix_match"),
+        discountValue: 150,
+      }),
+    );
+
+    expect(() => parsePromotionForm(percentForm, "mix_match")).toThrow(
+      Response,
+    );
+  });
 });
 
 describe("parseCartProductIds", () => {

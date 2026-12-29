@@ -31,7 +31,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     const input = parseOfferForm(formData);
     const offer = await createOffer(session.shop, input);
     const discountIds = await applyOfferDiscountSync(admin, offer, []);
-    await updateOfferDiscountIds(offer.id, discountIds);
+    await updateOfferDiscountIds(session.shop, offer.id, discountIds);
     return redirect("/app/offers");
   } catch (error) {
     if (error instanceof Response) {

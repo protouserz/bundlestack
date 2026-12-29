@@ -37,7 +37,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
 
     const offer = await deleteOffer(session.shop, offerId);
     await deleteShopifyDiscounts(admin, offer.discountIds);
-    await removeOfferRecord(offerId);
+    await removeOfferRecord(session.shop, offerId);
     return redirect("/app/offers");
   }
 

@@ -97,6 +97,12 @@ describe("marketing localization", () => {
         const copy = copyFor(locale);
         const title = page.title(copy);
         const description = page.description(copy);
+        if (page.name === "home") {
+          expect(
+            description.length,
+            `${locale} home meta description is too long (${description.length} chars)`,
+          ).toBeLessThanOrEqual(160);
+        }
         expect(titles.has(title), `${page.name} title duplicate: ${title} (${titles.get(title)}, ${locale})`).toBe(false);
         expect(
           descriptions.has(description),

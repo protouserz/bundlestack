@@ -88,6 +88,12 @@ To publish on the App Store, see **[docs/APP_STORE.md](docs/APP_STORE.md)** for 
 
 Compliance webhooks and a public privacy policy (`/privacy`) are implemented. Paid plans use Shopify Billing (see Billing page in the app).
 
+### Search indexing
+
+- `/sitemap.xml` lists every localized public URL (homepage, privacy, support) with `xhtml:link` hreflang alternates and `x-default`.
+- `/robots.txt` allows public pages, blocks `/app`, `/auth`, and `/webhooks`, and points at the sitemap.
+- Set `GOOGLE_SITE_VERIFICATION` and/or `BING_SITE_VERIFICATION` in production env to render the matching ownership meta tags, then submit `https://bundlestack.jitechnologysolutions.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+
 ## Project structure
 
 ```

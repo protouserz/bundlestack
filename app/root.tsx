@@ -16,6 +16,10 @@ import {
   localeFromRequest,
   parseLocale,
 } from "./i18n";
+import {
+  siteVerificationMeta,
+  siteVerificationTokens,
+} from "./marketing/siteVerification";
 
 function needsShopifyAppBridge(request: Request) {
   const url = new URL(request.url);
@@ -35,6 +39,7 @@ export const loader = async ({ request }: { request: Request }) => {
     apiKey: needsShopifyAppBridge(request)
       ? process.env.SHOPIFY_API_KEY || ""
       : "",
+    verification: siteVerificationTokens(),
   };
 
   const publicPage =
@@ -115,8 +120,9 @@ export function ErrorBoundary() {
 }
 
 export default function App() {
-  const { apiKey, locale } = useLoaderData<typeof loader>();
+  const { apiKey, locale, verification } = useLoaderData<typeof loader>();
   const rtl = isRtlLocale(locale);
+  const verificationMeta = siteVerificationMeta(verification);
 
   useEffect(() => {
     document.documentElement.lang = locale;
@@ -128,6 +134,9 @@ export default function App() {
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width,initial-scale=1" />
+        {verificationMeta.map((meta) => (
+          <meta key={meta.name} name={meta.name} content={meta.content} />
+        ))}
         <link rel="preconnect" href="https://cdn.shopify.com/" />
         <link
           rel="stylesheet"

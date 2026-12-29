@@ -113,7 +113,7 @@ live listing uses Screenshots 1–6 above; the offer builder remains in the libr
 
 Uploaded alt text:
 
-- Feature media: `Row, wrap and custom brand-color widget layouts on product pages`
+- Feature media: `Row layout, wrap layout and custom brand colors for BundleStack`
 - Screenshot 1: `Product page quantity breaks: Buy 2 save 10%, Buy 3 15%`
 - Screenshot 2: `Mix and match bundle picker with live savings and total`
 - Screenshot 3: `Promotions dashboard with all BundleStack offer types`

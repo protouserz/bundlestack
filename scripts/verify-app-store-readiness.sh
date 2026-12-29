@@ -18,19 +18,29 @@ check() {
   fi
 }
 
+# Fetch the body first so grep can exit early without SIGPIPE failing the
+# pipeline under `set -o pipefail`.
+url_contains() {
+  local url="$1"
+  local pattern="$2"
+  local body
+  body="$(curl -sf --max-time 15 "$url")" || return 1
+  grep -qi -- "$pattern" <<<"$body"
+}
+
 echo "BundleStack App Store readiness"
 echo "Production URL: $APP_URL"
 echo ""
 
-check "Homepage responds" "curl -sf -o /dev/null -w '%{http_code}' '$APP_URL' | grep -q 200"
-check "Privacy policy" "curl -sf '$APP_URL/privacy' | grep -qi 'Privacy Policy'"
-check "Support page" "curl -sf '$APP_URL/support' | grep -qi 'Support'"
+check "Homepage responds" "test \"\$(curl -sf -o /dev/null -w '%{http_code}' --max-time 15 '$APP_URL')\" = 200"
+check "Privacy policy" "url_contains '$APP_URL/privacy' 'Privacy Policy'"
+check "Support page" "url_contains '$APP_URL/support' 'Support'"
 check "No read_orders in shopify.app.toml" "! grep -q read_orders shopify.app.toml"
 check "Compliance webhook routes exist" "test -f app/routes/webhooks.compliance.tsx"
 check "Compliance topics in shopify.app.toml" "grep -q 'compliance_topics' shopify.app.toml"
 check "App icon present" "test -f docs/app-store/icon.png"
 check "Billing config in shopify.server" "grep -q shopifyBillingConfig app/shopify.server.ts"
-check "Health includes database check" "curl -sf '$APP_URL/health' | grep -q '\"database\":\"ok\"'"
+check "Health includes database check" "url_contains '$APP_URL/health' '\"database\":\"ok\"'"
 
 echo ""
 echo "Passed: $PASS  Failed: $FAIL"

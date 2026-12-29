@@ -1,3 +1,7 @@
+:global(body) {
+  margin: 0;
+}
+
 .index {
   min-height: 100vh;
   background: linear-gradient(160deg, #0f172a 0%, #14532d 45%, #059669 100%);
@@ -134,7 +138,7 @@
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  text-align: left;
+  text-align: start;
   font-size: 0.875rem;
   font-weight: 500;
   color: #e2e8f0;
@@ -558,7 +562,7 @@
 }
 
 .pricingPrice span {
-  margin-left: 0.25rem;
+  margin-inline-start: 0.25rem;
   font-size: 0.9375rem;
   font-weight: 500;
   color: #64748b;
@@ -584,14 +588,14 @@
 }
 
 .pricingFeatures li {
-  padding-left: 1.15rem;
+  padding-inline-start: 1.15rem;
   position: relative;
 }
 
 .pricingFeatures li::before {
   content: "✓";
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   color: #047857;
   font-weight: 700;
 }
@@ -643,7 +647,7 @@
 .compareTable th,
 .compareTable td {
   padding: 0.85rem 1rem;
-  text-align: left;
+  text-align: start;
   vertical-align: top;
   border-bottom: 1px solid #e2e8f0;
   line-height: 1.45;
@@ -759,7 +763,8 @@
 .prosCard ul,
 .consCard ul {
   margin: 0;
-  padding: 0 0 0 1.1rem;
+  padding: 0;
+  padding-inline-start: 1.1rem;
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
@@ -844,4 +849,14 @@
 
 .footerLink:hover {
   color: #e2e8f0;
+}
+
+:global(html[dir="rtl"]) .heading,
+:global(html[dir="rtl"]) .featuresHeading,
+:global(html[dir="rtl"]) .compareHeading,
+:global(html[dir="rtl"]) .stepsHeading,
+:global(html[dir="rtl"]) .pricingName,
+:global(html[dir="rtl"]) .compareTable thead th {
+  letter-spacing: 0;
+  text-transform: none;
 }

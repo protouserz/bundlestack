@@ -79,6 +79,8 @@ const ALIASES: Record<string, AppLocale> = {
   hr: "hr",
   hu: "hu",
   ro: "ro",
+  ru: "ru",
+  "ru-ru": "ru",
   bg: "bg",
   el: "el",
   tr: "tr",

@@ -1,3 +1,7 @@
+:global(body) {
+  margin: 0;
+}
+
 .page {
   min-height: 100vh;
   display: flex;
@@ -52,8 +56,22 @@
 
 .nav {
   display: flex;
-  gap: 1.25rem;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
   font-size: 0.9375rem;
+}
+
+@media (max-width: 640px) {
+  .headerInner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav {
+    width: 100%;
+    gap: 0.75rem 1rem;
+  }
 }
 
 .navLink {
@@ -67,6 +85,7 @@
 }
 
 .main {
+  box-sizing: border-box;
   flex: 1;
   max-width: 720px;
   width: 100%;
@@ -80,6 +99,10 @@
   letter-spacing: -0.03em;
   margin: 0 0 0.5rem;
   line-height: 1.2;
+}
+
+:global(html[dir="rtl"]) .title {
+  letter-spacing: 0;
 }
 
 .subtitle {
@@ -117,7 +140,7 @@
 
 .content ul {
   margin: 0 0 1rem;
-  padding-left: 1.25rem;
+  padding-inline-start: 1.25rem;
 }
 
 .content li {

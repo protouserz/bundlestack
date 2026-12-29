@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { interpolate, negotiateLocale, t } from "./index";
+import {
+  interpolate,
+  isRtlLocale,
+  negotiateLocale,
+  RTL_LOCALES,
+  SUPPORTED_LOCALES,
+  t,
+} from "./index";
 import {
   overlayCopy,
   tierBadgeCopy,
@@ -19,6 +26,16 @@ describe("locale negotiation", () => {
     expect(negotiateLocale("nb")).toBe("nb");
     expect(negotiateLocale("no")).toBe("nb");
     expect(negotiateLocale("en")).toBe("en");
+    expect(negotiateLocale("ru")).toBe("ru");
+    expect(negotiateLocale("ru-RU")).toBe("ru");
+  });
+
+  it("round-trips every supported locale and RTL direction", () => {
+    for (const locale of SUPPORTED_LOCALES) {
+      expect(negotiateLocale(locale), locale).toBe(locale);
+      expect(negotiateLocale(locale.toUpperCase()), locale).toBe(locale);
+      expect(isRtlLocale(locale), locale).toBe(RTL_LOCALES.has(locale));
+    }
   });
 });
 

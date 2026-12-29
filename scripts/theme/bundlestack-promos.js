@@ -552,7 +552,12 @@
 
   function placeGift(root, promotions) {
     root.querySelectorAll(".bundlestack-widget__gift").forEach(function (node) {
-      if (!node.closest(".bundlestack-widget__mix")) node.remove();
+      if (
+        !node.closest(".bundlestack-widget__mix") &&
+        !node.classList.contains("bundlestack-widget__gift--progressive")
+      ) {
+        node.remove();
+      }
     });
     if (!detailedMix(root)) return;
     const promo = giftPromo(promotions);
@@ -583,11 +588,20 @@
       Number(promo.config && promo.config.minItems) || 2,
     );
     const currency = root.dataset.currency || "USD";
+    const mixBadge =
+      promo && promo.config && typeof promo.config.badge === "string"
+        ? promo.config.badge.trim()
+        : "";
     const host = document.createElement("div");
     host.className = "bundlestack-widget__mix bundlestack-widget__mix--motion";
     host.hidden = true;
     host.innerHTML =
       '<div class="bundlestack-widget__mix-body">' +
+      (mixBadge
+        ? '<span class="bundlestack-widget__promo-badge">' +
+          escapeHtml(mixBadge) +
+          "</span>"
+        : "") +
       '<p class="bundlestack-widget__mix-title">' +
       escapeHtml(t("mixMatch") || "Mix & match") +
       "</p>" +

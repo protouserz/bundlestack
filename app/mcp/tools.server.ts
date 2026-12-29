@@ -26,6 +26,7 @@ import {
 import { applyCouponDiscountSync } from "../models/discount-code.server";
 import { getShopHealth } from "../models/health.server";
 import { planIncludesPromotionType } from "../models/promotion-access.server";
+import { planAllowsMcp, shopAllowsMcp } from "./access.server";
 import { PROMOTION_TYPES, type PromotionType } from "../models/promotion.types";
 import prisma from "../db.server";
 import {
@@ -123,7 +124,8 @@ export const MCP_TOOLS: McpToolDefinition[] = [
   },
   {
     name: "set_offer_status",
-    description: "Set an offer to draft, active, or paused. Requires confirm: true.",
+    description:
+      "Set an offer to draft, active, or paused. Requires confirm: true.",
     inputSchema: {
       type: "object",
       properties: {
@@ -176,7 +178,7 @@ export const MCP_TOOLS: McpToolDefinition[] = [
   {
     name: "create_promotion",
     description:
-      "Create a BOGO, free gift, FBT, mix & match, or bundle builder promotion. Bundle builders need Pro. Requires confirm: true.",
+      "Create a BOGO, free gift, FBT, mix & match, or bundle builder promotion. Requires the Pro plan and confirm: true.",
     inputSchema: {
       type: "object",
       properties: {
@@ -192,7 +194,8 @@ export const MCP_TOOLS: McpToolDefinition[] = [
   },
   {
     name: "set_promotion_status",
-    description: "Set a promotion to draft, active, or paused. Requires confirm: true.",
+    description:
+      "Set a promotion to draft, active, or paused. Requires confirm: true.",
     inputSchema: {
       type: "object",
       properties: {
@@ -235,7 +238,8 @@ export const MCP_TOOLS: McpToolDefinition[] = [
   },
   {
     name: "set_coupon_status",
-    description: "Set a coupon to draft, active, or paused. Requires confirm: true.",
+    description:
+      "Set a coupon to draft, active, or paused. Requires confirm: true.",
     inputSchema: {
       type: "object",
       properties: {
@@ -248,7 +252,8 @@ export const MCP_TOOLS: McpToolDefinition[] = [
   },
   {
     name: "get_plan",
-    description: "Return the shop billing plan and which MCP writes are allowed.",
+    description:
+      "Return the shop billing plan and MCP availability. MCP requires the Pro plan.",
     inputSchema: { type: "object", properties: {} },
   },
   {
@@ -280,7 +285,11 @@ async function adminForShop(shop: string) {
   return admin;
 }
 
-async function syncOffer(shop: string, offerId: string, previousDiscountIds: string[]) {
+async function syncOffer(
+  shop: string,
+  offerId: string,
+  previousDiscountIds: string[],
+) {
   const offer = await getOffer(shop, offerId);
   if (!offer) {
     throw new Error("Offer not found");
@@ -291,7 +300,7 @@ async function syncOffer(shop: string, offerId: string, previousDiscountIds: str
     offer,
     previousDiscountIds,
   );
-  return updateOfferDiscountIds(offer.id, discountIds);
+  return updateOfferDiscountIds(shop, offer.id, discountIds);
 }
 
 async function syncPromotion(
@@ -309,7 +318,7 @@ async function syncPromotion(
     promotion,
     previousDiscountIds,
   );
-  return updatePromotionDiscountIds(promotion.id, discountIds);
+  return updatePromotionDiscountIds(shop, promotion.id, discountIds);
 }
 
 async function syncCoupon(
@@ -327,16 +336,7 @@ async function syncCoupon(
     coupon,
     previousDiscountId,
   );
-  return updateCouponDiscountId(coupon.id, discountId);
-}
-
-async function assertPromotionAllowed(shop: string, type: PromotionType) {
-  const plan = await getShopBillingPlan(shop);
-  if (!planIncludesPromotionType(plan, type)) {
-    throw new Error(
-      "Bundle builders are included with the Pro plan ($2/month). Other MCP tools stay on Free.",
-    );
-  }
+  return updateCouponDiscountId(shop, coupon.id, discountId);
 }
 
 function publicOffer(offer: Awaited<ReturnType<typeof getOffer>>) {
@@ -360,6 +360,15 @@ export async function callMcpTool(
   rawArgs: unknown,
 ): Promise<{ ok: boolean; result: unknown }> {
   const args = asRecord(rawArgs);
+  if (!(await shopAllowsMcp(shop))) {
+    await audit(shop, name, false);
+    return {
+      ok: false,
+      result: {
+        error: "BundleStack Pro plan is required to use MCP tools.",
+      },
+    };
+  }
   if (WRITE_TOOLS.has(name)) {
     const pending = requireConfirm(args);
     if (pending) {
@@ -447,7 +456,6 @@ async function runTool(
       return promotion;
     }
     case "create_mix_match": {
-      await assertPromotionAllowed(shop, "mix_match");
       const promotion = await createPromotion(shop, parseMixMatchInput(args));
       return syncPromotion(shop, promotion.id, []);
     }
@@ -456,7 +464,6 @@ async function runTool(
       if (!(PROMOTION_TYPES as readonly string[]).includes(type)) {
         throw new Error("Unknown promotion type");
       }
-      await assertPromotionAllowed(shop, type);
       const promotion = await createPromotion(
         shop,
         parsePromotionCreateInput(args, type),
@@ -467,7 +474,6 @@ async function runTool(
       const id = asString(args.id);
       const existing = await getPromotion(shop, id);
       if (!existing) throw new Error("Promotion not found");
-      await assertPromotionAllowed(shop, existing.promotionType);
       await updatePromotion(shop, id, { status: asString(args.status) });
       return syncPromotion(shop, id, existing.discountIds);
     }
@@ -493,7 +499,8 @@ async function runTool(
       const plan = await getShopBillingPlan(shop);
       return {
         plan,
-        mcp: "included",
+        mcp: planAllowsMcp(plan) ? "included" : "pro_required",
+        mcpRequiresPro: true,
         bundleBuilders: planIncludesPromotionType(plan, "bundle_builder"),
       };
     }

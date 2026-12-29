@@ -318,7 +318,7 @@
     "metaTitle": "Dasar Privasi · BundleStack",
     "metaDescription": "Cara BundleStack menyimpan sesi kedai, konfigurasi tawaran dan ID diskaun serta data pelanggan yang tidak disimpan oleh apl.",
     "title": "Dasar Privasi",
-    "subtitle": "Terakhir dikemas kini: Julai 2026 · BundleStack Shopify Apl",
+    "subtitle": "Kemas kini terakhir: Disember 2026 · Aplikasi BundleStack Shopify",
     "overviewHeading": "Gambaran keseluruhan",
     "overviewBody": "BundleStack (“kami”, “apl”) membantu Shopify pedagang membuat diskaun kuantiti dan menggabungkan tawaran diskaun. Dasar ini menerangkan data yang diproses oleh apl dan cara kami mengendalikan permintaan privasi.",
     "storeHeading": "Data yang kami simpan",
@@ -326,7 +326,8 @@
       "Beli domain dan token sesi OAuth (diperlukan untuk mengendalikan apl)",
       "Konfigurasi tawaran (tajuk, ID produk, peringkat diskaun, status)",
       "Kiraan penebusan diskaun daripada diskaun automatik Shopify yang disegerakkan",
-      "Shopify ID diskaun yang dibuat oleh apl"
+      "Shopify ID diskaun yang dibuat oleh apl",
+      "Token sambungan MCP, dicincang, supaya pedagang boleh membenarkan pembantu AI mengurus tawaran untuk kedai tersebut"
     ],
     "noStoreHeading": "Data yang kami tidak simpan",
     "noStoreBullets": [

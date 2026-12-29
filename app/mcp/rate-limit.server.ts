@@ -4,7 +4,9 @@ const MAX_REQUESTS = 60;
 const hits = new Map<string, number[]>();
 
 export function allowMcpRequest(key: string, now = Date.now()): boolean {
-  const recent = (hits.get(key) ?? []).filter((stamp) => now - stamp < WINDOW_MS);
+  const recent = (hits.get(key) ?? []).filter(
+    (stamp) => now - stamp < WINDOW_MS,
+  );
   if (recent.length >= MAX_REQUESTS) {
     hits.set(key, recent);
     return false;

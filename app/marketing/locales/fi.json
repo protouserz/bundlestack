@@ -318,7 +318,7 @@
     "metaTitle": "Tietosuojakäytäntö · BundleStack",
     "metaDescription": "Miten BundleStack tallentaa kauppaistunnon, tarjousmääritykset ja alennustunnukset ja mitä asiakastietoja sovellus ei säilytä.",
     "title": "Tietosuojakäytäntö",
-    "subtitle": "Viimeksi päivitetty: heinäkuussa 2026 · BundleStack Shopify Sovellus",
+    "subtitle": "Viimeksi päivitetty: joulukuu 2026 · BundleStack Shopify -sovellus",
     "overviewHeading": "Yleiskatsaus",
     "overviewBody": "BundleStack (\"me\", \"sovellus\") auttaa Shopify kauppiaita luomaan määräalennukset ja yhdistämään alennustarjouksia. Tämä käytäntö kuvaa, mitä tietoja sovellus käsittelee ja kuinka käsittelemme tietosuojapyyntöjä.",
     "storeHeading": "Tallentamamme tiedot",
@@ -326,7 +326,8 @@
       "Osta verkkotunnusta ja OAuth-istuntotunnuksia (tarvitaan sovelluksen käyttämiseen)",
       "Tarjouksen määritykset (nimikkeet, tuotetunnukset, alennustasot, tila)",
       "Alennusten lunastusmäärät synkronoiduista Shopify automaattisista alennuksista",
-      "Shopify sovelluksen luomaa alennustunnusta"
+      "Shopify sovelluksen luomaa alennustunnusta",
+      "MCP-yhteystunnukset (tiivistettyinä), jotta kauppias voi antaa tekoälyavustajan hallita kyseisen kaupan tarjouksia"
     ],
     "noStoreHeading": "Tiedot, joita emme tallenna",
     "noStoreBullets": [

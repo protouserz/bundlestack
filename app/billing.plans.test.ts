@@ -47,6 +47,9 @@ describe("billing plans", () => {
     expect(PLAN_FEATURES.starter.some((feature) => /coupon/i.test(feature))).toBe(
       false,
     );
+    expect(PLAN_FEATURES.free.some((feature) => /MCP/i.test(feature))).toBe(false);
+    expect(PLAN_FEATURES.starter).toContain("MCP connect for AI assistants");
+    expect(PLAN_FEATURES.starter.some((feature) => /MCP/i.test(feature))).toBe(true);
     expect(PLAN_FEATURES.starter).not.toContain("Bundle builders");
     expect(PLAN_FEATURES.starter).toContain("Email customer support");
     expect(

@@ -12,12 +12,12 @@ import {
 describe("MCP crypto helpers", () => {
   it("accepts myshopify domains and normalizes shop handles", () => {
     expect(isValidShopDomain("bundlestack-dev.myshopify.com")).toBe(true);
-    expect(isValidShopDomain("bundlestack-dev.myshopify.com.evil.example")).toBe(
-      false,
-    );
-    expect(normalizeShopDomain("https://bundlestack-dev.myshopify.com/admin")).toBe(
-      "bundlestack-dev.myshopify.com",
-    );
+    expect(
+      isValidShopDomain("bundlestack-dev.myshopify.com.evil.example"),
+    ).toBe(false);
+    expect(
+      normalizeShopDomain("https://bundlestack-dev.myshopify.com/admin"),
+    ).toBe("bundlestack-dev.myshopify.com");
     expect(normalizeShopDomain("bundlestack-dev")).toBe(
       "bundlestack-dev.myshopify.com",
     );
@@ -41,7 +41,10 @@ describe("MCP crypto helpers", () => {
       .sort(([left], [right]) => left.localeCompare(right))
       .map(([key, value]) => `${key}=${value}`)
       .join("&");
-    params.set("hmac", createHmac("sha256", secret).update(message).digest("hex"));
+    params.set(
+      "hmac",
+      createHmac("sha256", secret).update(message).digest("hex"),
+    );
     expect(verifyShopifyOAuthHmac(params, secret)).toBe(true);
     params.set("hmac", "00");
     expect(verifyShopifyOAuthHmac(params, secret)).toBe(false);

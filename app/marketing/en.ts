@@ -316,7 +316,7 @@ export const en = {
     metaDescription:
       "How BundleStack stores shop session, offer configuration, and discount IDs, and what customer data the app does not keep.",
     title: "Privacy Policy",
-    subtitle: "Last updated: July 2026 · BundleStack Shopify App",
+    subtitle: "Last updated: December 2026 · BundleStack Shopify App",
     overviewHeading: "Overview",
     overviewBody:
       "BundleStack (“we”, “the app”) helps Shopify merchants create quantity-break and bundle discount offers. This policy describes what data the app processes and how we handle privacy requests.",
@@ -326,6 +326,7 @@ export const en = {
       "Offer configuration (titles, product IDs, discount tiers, status)",
       "Discount redemption counts from synced Shopify automatic discounts",
       "Shopify discount IDs created by the app",
+      "MCP connection tokens, hashed, so a merchant can let an AI assistant manage offers for that shop",
     ],
     noStoreHeading: "Data we do not store",
     noStoreBullets: [

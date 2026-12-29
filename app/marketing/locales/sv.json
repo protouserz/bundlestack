@@ -318,7 +318,7 @@
     "metaTitle": "Sekretesspolicy · BundleStack",
     "metaDescription": "Hur BundleStack lagrar butikssession, erbjudandekonfiguration och rabatt-ID:n och vilken kunddata som appen inte sparar.",
     "title": "Sekretesspolicy",
-    "subtitle": "Senast uppdaterad: juli 2026 · BundleStack Shopify App",
+    "subtitle": "Senast uppdaterad: december 2026 · BundleStack Shopify-app",
     "overviewHeading": "Översikt",
     "overviewBody": "BundleStack (\"vi\", \"appen\") hjälper Shopify säljare att skapa mängdrabatter och paketera rabatterbjudanden. Denna policy beskriver vilken data appen behandlar och hur vi hanterar integritetsförfrågningar.",
     "storeHeading": "Data vi lagrar",
@@ -326,7 +326,8 @@
       "Shopdomän och OAuth-sessionstoken (krävs för att använda appen)",
       "Erbjudandekonfiguration (titlar, produkt-ID, rabattnivåer, status)",
       "Rabattinlösen räknas från synkroniserade Shopify automatiska rabatter",
-      "Shopify rabatt-ID:n skapade av appen"
+      "Shopify rabatt-ID:n skapade av appen",
+      "MCP-anslutningstoken (hashade) så att en handlare kan låta en AI-assistent hantera erbjudanden för den butiken"
     ],
     "noStoreHeading": "Data vi inte lagrar",
     "noStoreBullets": [

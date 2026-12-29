@@ -318,7 +318,7 @@
     "metaTitle": "Datenschutzrichtlinie · BundleStack",
     "metaDescription": "Wie BundleStack Shop-Sitzung, Angebotskonfiguration und Rabatt-IDs speichert und welche Kundendaten die App nicht speichert.",
     "title": "Datenschutzrichtlinie",
-    "subtitle": "Letzte Aktualisierung: Juli 2026 · BundleStack Shopify App",
+    "subtitle": "Letzte Aktualisierung: Dezember 2026 · BundleStack Shopify App",
     "overviewHeading": "Überblick",
     "overviewBody": "BundleStack („wir“, „die App“) hilft Shopify Händlern, Mengenrabatte Rabattangebote zu erstellen und zu bündeln. Diese Richtlinie beschreibt, welche Daten die App verarbeitet und wie wir mit Datenschutzanfragen umgehen.",
     "storeHeading": "Daten, die wir speichern",
@@ -326,7 +326,8 @@
       "Shop-Domain und OAuth-Sitzungstoken (erforderlich für den Betrieb der App)",
       "Angebotskonfiguration (Titel, Produkt-IDs, Rabattstufen, Status)",
       "Die Rabatteinlösung zählt von synchronisierten Shopify automatischen Rabatten",
-      "Shopify Rabatt-IDs, die von der App erstellt wurden"
+      "Shopify Rabatt-IDs, die von der App erstellt wurden",
+      "MCP-Verbindungstoken (gehasht), damit Händler einen KI-Assistenten Angebote für diesen Shop verwalten lassen können"
     ],
     "noStoreHeading": "Daten speichern wir nicht",
     "noStoreBullets": [

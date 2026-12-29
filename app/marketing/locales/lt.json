@@ -318,7 +318,7 @@
     "metaTitle": "Privatumo politika · BundleStack",
     "metaDescription": "Kaip BundleStack saugo parduotuvės seansą, pasiūlymo konfigūraciją ir nuolaidų ID ir kokių klientų duomenų programa nesaugo.",
     "title": "Privatumo politika",
-    "subtitle": "Paskutinį kartą atnaujinta: 2026 m. liepos mėn. · BundleStack Shopify Program",
+    "subtitle": "Paskutinį kartą atnaujinta: 2026 m. gruodis · BundleStack Shopify programėlė",
     "overviewHeading": "Apžvalga",
     "overviewBody": "BundleStack („mes“, „programa“) padeda Shopify prekybininkams sukurti kiekio nuolaidos ir sugrupuoti nuolaidų pasiūlymus. Šioje politikoje aprašoma, kokius duomenis programėlė apdoroja ir kaip tvarkome privatumo užklausas.",
     "storeHeading": "Duomenys, kuriuos saugome",
@@ -326,7 +326,8 @@
       "Įsigykite domeno ir „OAuth“ seanso prieigos raktus (reikalingi programai valdyti)",
       "Pasiūlymo konfigūracija (pavadinimai, produktų ID, nuolaidų pakopos, būsena)",
       "Nuolaidų išpirkimo skaičiai iš sinchronizuotų Shopify automatinių nuolaidų",
-      "Shopify nuolaidos ID, kuriuos sukūrė programa"
+      "Shopify nuolaidos ID, kuriuos sukūrė programa",
+      "MCP ryšio prieigos raktai (sutraukti maiša), kad prekiautojas galėtų leisti DI asistentui valdyti tos parduotuvės pasiūlymus"
     ],
     "noStoreHeading": "Duomenys, kurių nesaugome",
     "noStoreBullets": [

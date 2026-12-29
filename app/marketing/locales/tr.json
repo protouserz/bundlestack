@@ -318,7 +318,7 @@
     "metaTitle": "Gizlilik Politikası · BundleStack",
     "metaDescription": "BundleStack'ın alışveriş oturumunu, teklif yapılandırmasını ve indirim kimliklerini nasıl sakladığı ve uygulamanın hangi müşteri verilerini saklamadığı.",
     "title": "Gizlilik Politikası",
-    "subtitle": "Son güncelleme: Temmuz 2026 · BundleStack Shopify Uygulama",
+    "subtitle": "Son güncelleme: Aralık 2026 · BundleStack Shopify Uygulaması",
     "overviewHeading": "Genel Bakış",
     "overviewBody": "BundleStack (\"biz\", \"uygulama\"), Shopify satıcılarının miktar indirimleri oluşturmasına ve indirim tekliflerini paketlemesine yardımcı olur. Bu politika, uygulamanın hangi verileri işlediğini ve gizlilik isteklerini nasıl ele aldığımızı açıklar.",
     "storeHeading": "Sakladığımız veriler",
@@ -326,7 +326,8 @@
       "Alan adı ve OAuth oturum belirteçlerini satın alın (uygulamayı çalıştırmak için gereklidir)",
       "Teklif yapılandırması (başlıklar, ürün kimlikleri, indirim katmanları, durum)",
       "Senkronize edilen Shopify otomatik indirimden elde edilen indirim kullanım sayıları",
-      "Uygulama tarafından oluşturulan Shopify indirim kimliği"
+      "Uygulama tarafından oluşturulan Shopify indirim kimliği",
+      "MCP bağlantı belirteçleri (karma değerli), böylece satıcı bir yapay zeka asistanının o mağazanın tekliflerini yönetmesine izin verebilir"
     ],
     "noStoreHeading": "Saklamadığımız veriler",
     "noStoreBullets": [

@@ -575,6 +575,7 @@ export const en = {
     "Email customer support",
   "billing.proF2": "Help with offer setup questions",
   "billing.proF3": "Email customer support",
+  "billing.proF4": "Connect AI assistants (MCP)",
 
   "support.title": "Support",
   "support.thanks":
@@ -611,7 +612,9 @@ export const en = {
 
   "connect.title": "Connect AI assistants",
   "connect.planNote":
-    "MCP is included on Free for quantity breaks, BOGO, free gifts, mix & match, FBT, and coupons. Bundle builders stay on Pro.",
+    "MCP is included with the Pro plan. Connect Claude, ChatGPT, Cursor, or any remote MCP client to manage offers, promotions, and coupons for this shop.",
+  "connect.proRequired":
+    "AI assistant connections are included with the Pro plan ($2/month). Upgrade to connect Claude, ChatGPT, Cursor, or another MCP client.",
   "connect.urlHeading": "MCP server URL",
   "connect.urlBody":
     "Add this remote MCP URL in Claude, ChatGPT, or Cursor. The connection is shop-scoped and uses Shopify login or a token from this page.",
@@ -639,7 +642,7 @@ export const en = {
     "Read: list and get offers, promotions, and coupons; plan; store health; sync status.",
   "connect.toolsWrite":
     "Write: create or update quantity offers, BOGO, mix & match, free gifts, FBT, and coupons; pause or activate them.",
-  "connect.toolsPro": "Bundle builder tools require the Pro plan.",
+  "connect.toolsPro": "All MCP tools require the Pro plan.",
   "connect.connectedHeading": "Active connections",
   "connect.connectedEmpty": "No AI assistants are connected yet.",
   "connect.revoke": "Revoke",

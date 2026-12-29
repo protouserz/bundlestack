@@ -318,7 +318,7 @@
     "metaTitle": "Kebijakan Privasi · BundleStack",
     "metaDescription": "Bagaimana BundleStack menyimpan sesi toko, konfigurasi penawaran, dan ID diskon, serta data pelanggan apa yang tidak disimpan aplikasi.",
     "title": "Kebijakan Privasi",
-    "subtitle": "Terakhir diperbarui: Juli 2026 · BundleStack Shopify Aplikasi",
+    "subtitle": "Terakhir diperbarui: Desember 2026 · Aplikasi BundleStack Shopify",
     "overviewHeading": "Ringkasan",
     "overviewBody": "BundleStack (“kami”, “aplikasi”) membantu Shopify penjual membuat diskon kuantitas dan menawarkan paket diskon. Kebijakan ini menjelaskan data apa yang diproses aplikasi dan cara kami menangani permintaan privasi.",
     "storeHeading": "Data yang kami simpan",
@@ -326,7 +326,8 @@
       "Beli domain dan token sesi OAuth (diperlukan untuk mengoperasikan aplikasi)",
       "Konfigurasi penawaran (judul, ID produk, tingkat diskon, status)",
       "Penukaran diskon dihitung dari Shopify diskon otomatis yang disinkronkan",
-      "Shopify ID diskon yang dibuat oleh aplikasi"
+      "Shopify ID diskon yang dibuat oleh aplikasi",
+      "Token koneksi MCP, di-hash, agar pedagang dapat mengizinkan asisten AI mengelola penawaran untuk toko tersebut"
     ],
     "noStoreHeading": "Data tidak kami simpan",
     "noStoreBullets": [

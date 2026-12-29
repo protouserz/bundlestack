@@ -318,7 +318,7 @@
     "metaTitle": "개인정보 보호정책 · BundleStack",
     "metaDescription": "BundleStack가 매장 세션, 제안 구성, 할인 ID를 저장하는 방법과 앱이 보관하지 않는 고객 데이터.",
     "title": "개인 정보 보호 정책",
-    "subtitle": "최종 업데이트: 2026년 7월 · BundleStack Shopify 앱",
+    "subtitle": "최종 업데이트: 2026년 12월 · BundleStack Shopify 앱",
     "overviewHeading": "개요",
     "overviewBody": "BundleStack('당사', '앱')은 Shopify 판매자가 수량 할인 및 번들 할인 혜택을 생성하도록 돕습니다. 이 정책은 앱이 처리하는 데이터와 개인 정보 보호 요청을 처리하는 방법을 설명합니다.",
     "storeHeading": "우리가 저장하는 데이터",
@@ -326,7 +326,8 @@
       "쇼핑 도메인 및 OAuth 세션 토큰(앱 작동에 필요)",
       "제안 구성(제목, 제품 ID, 할인 등급, 상태)",
       "동기화된 Shopify 자동 할인의 할인 사용 횟수",
-      "앱에서 생성된 Shopify 할인 ID"
+      "앱에서 생성된 Shopify 할인 ID",
+      "MCP 연결 토큰(해시됨) — 판매자가 AI 어시스턴트가 해당 스토어의 오퍼를 관리하도록 허용"
     ],
     "noStoreHeading": "우리가 저장하지 않는 데이터",
     "noStoreBullets": [

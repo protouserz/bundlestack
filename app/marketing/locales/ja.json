@@ -318,7 +318,7 @@
     "metaTitle": "プライバシー ポリシー ·BundleStack",
     "metaDescription": "BundleStackがショップ セッション、オファー構成、割引 ID を保存する方法と、アプリが保持しない顧客データの内容。",
     "title": "プライバシーポリシー",
-    "subtitle": "最終更新日: 2026 年 7 月 ·BundleStackShopifyアプリ",
+    "subtitle": "最終更新日：2026年12月 · BundleStack Shopify アプリ",
     "overviewHeading": "概要",
     "overviewBody": "BundleStack（「当社」、「アプリ」）は、Shopifyの販売者が数量割引とバンドル割引オファーを作成するのを支援します。このポリシーでは、アプリがどのようなデータを処理するか、およびプライバシー要求をどのように処理するかについて説明します。",
     "storeHeading": "当社が保管するデータ",
@@ -326,7 +326,8 @@
       "ドメインと OAuth セッション トークンを購入する (アプリの操作に必要)",
       "オファーの構成 (タイトル、製品 ID、割引レベル、ステータス)",
       "同期されたShopify個の自動割引からの割引引き換え数",
-      "アプリによって作成されたShopify個の割引 ID"
+      "アプリによって作成されたShopify個の割引 ID",
+      "MCP 接続トークン（ハッシュ化）— 販売者が AI アシスタントにそのストアのオファーを管理させるため"
     ],
     "noStoreHeading": "当社が保存しないデータ",
     "noStoreBullets": [

@@ -318,7 +318,7 @@
     "metaTitle": "Polityka prywatności · BundleStack",
     "metaDescription": "Jak BundleStack przechowuje sesję sklepu, konfigurację oferty i identyfikatory rabatów oraz jakich danych klientów nie przechowuje aplikacja.",
     "title": "Polityka prywatności",
-    "subtitle": "Ostatnia aktualizacja: lipiec 2026 r. · BundleStack Shopify Aplikacja",
+    "subtitle": "Ostatnia aktualizacja: grudzień 2026 · Aplikacja BundleStack Shopify",
     "overviewHeading": "Przegląd",
     "overviewBody": "BundleStack („my”, „aplikacja”) pomaga Shopify sprzedawcom tworzyć rabaty ilościowe i łączyć oferty rabatowe. Niniejsza polityka opisuje, jakie dane przetwarza aplikacja i w jaki sposób obsługujemy prośby o prywatność.",
     "storeHeading": "Dane, które przechowujemy",
@@ -326,7 +326,8 @@
       "Tokeny domeny sklepu i sesji OAuth (wymagane do obsługi aplikacji)",
       "Konfiguracja oferty (tytuły, identyfikatory produktów, poziomy rabatów, status)",
       "Wykorzystanie rabatu liczy się ze zsynchronizowanych Shopify rabatów automatycznych",
-      "Shopify identyfikatorów zniżek utworzonych przez aplikację"
+      "Shopify identyfikatorów zniżek utworzonych przez aplikację",
+      "Tokeny połączenia MCP (zahaszowane), aby sprzedawca mógł pozwolić asystentowi AI zarządzać ofertami tego sklepu"
     ],
     "noStoreHeading": "Dane, których nie przechowujemy",
     "noStoreBullets": [

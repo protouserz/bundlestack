@@ -318,7 +318,7 @@
     "metaTitle": "Adatvédelmi irányelvek · BundleStack",
     "metaDescription": "Hogyan tárolja a BundleStack a bolti munkamenetet, az ajánlatkonfigurációt és a kedvezményazonosítókat, és milyen ügyféladatokat nem tárol az alkalmazás.",
     "title": "Adatvédelmi szabályzat",
-    "subtitle": "Utolsó frissítés: 2026. július · BundleStack Shopify App",
+    "subtitle": "Utolsó frissítés: 2026. december · BundleStack Shopify alkalmazás",
     "overviewHeading": "Áttekintés",
     "overviewBody": "A BundleStack („mi”, „az alkalmazás”) segít a(z) Shopify kereskedőknek létrehozni mennyiségi kedvezmények és kedvezményes ajánlatokat kötni. Ez a szabályzat leírja, hogy az alkalmazás milyen adatokat dolgoz fel, és hogyan kezeljük az adatvédelmi kéréseket.",
     "storeHeading": "Az általunk tárolt adatok",
@@ -326,7 +326,8 @@
       "Domain- és OAuth-munkamenet-tokenek vásárlása (szükséges az alkalmazás működéséhez)",
       "Az ajánlat konfigurációja (címek, termékazonosítók, kedvezményes szintek, állapot)",
       "A kedvezményes beváltások száma a szinkronizált Shopify automatikus engedményekből",
-      "Shopify kedvezményazonosítót hozott létre az alkalmazás"
+      "Shopify kedvezményazonosítót hozott létre az alkalmazás",
+      "MCP-kapcsolati tokenek (hash-elve), hogy a kereskedő MI-asszisztenssel kezelhesse az adott bolt ajánlatait"
     ],
     "noStoreHeading": "Adatok, amelyeket nem tárolunk",
     "noStoreBullets": [

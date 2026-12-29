@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { MCP_TOOLS } from "./tools.server";
-import { planIncludesPromotionType } from "../models/promotion-access.server";
+import { planAllowsMcp } from "./access.server";
 
 describe("MCP tools", () => {
   it("exposes the sketched read and write tools", () => {
@@ -19,9 +19,8 @@ describe("MCP tools", () => {
     );
   });
 
-  it("keeps bundle builders on Pro and mix and match on Free", () => {
-    expect(planIncludesPromotionType("free", "mix_match")).toBe(true);
-    expect(planIncludesPromotionType("free", "bundle_builder")).toBe(false);
-    expect(planIncludesPromotionType("starter", "bundle_builder")).toBe(true);
+  it("requires the Pro plan for MCP", () => {
+    expect(planAllowsMcp("free")).toBe(false);
+    expect(planAllowsMcp("starter")).toBe(true);
   });
 });

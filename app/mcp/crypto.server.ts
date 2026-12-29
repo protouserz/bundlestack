@@ -1,7 +1,11 @@
-import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
+import {
+  createHash,
+  createHmac,
+  randomBytes,
+  timingSafeEqual,
+} from "node:crypto";
 
-export const SHOP_DOMAIN_RE =
-  /^[a-zA-Z0-9][a-zA-Z0-9-]*\.myshopify\.com$/;
+export const SHOP_DOMAIN_RE = /^[a-zA-Z0-9][a-zA-Z0-9-]*\.myshopify\.com$/;
 
 export function randomToken(bytes = 32): string {
   return randomBytes(bytes).toString("base64url");
@@ -36,7 +40,10 @@ export function isValidShopDomain(shop: string): boolean {
 }
 
 export function normalizeShopDomain(raw: string): string {
-  const trimmed = raw.trim().toLowerCase().replace(/^https?:\/\//, "");
+  const trimmed = raw
+    .trim()
+    .toLowerCase()
+    .replace(/^https?:\/\//, "");
   const host = trimmed.split("/")[0] ?? "";
   if (host.endsWith(".myshopify.com")) {
     return host;

@@ -4,6 +4,7 @@ import {
   MCP_REFRESH_TOKEN_TTL_SEC,
 } from "./config.server";
 import { randomToken, sha256Hex } from "./crypto.server";
+import { shopAllowsMcp } from "./access.server";
 
 export type McpAuthContext = {
   shop: string;
@@ -20,6 +21,11 @@ export async function shopHasOfflineSession(shop: string): Promise<boolean> {
 }
 
 export async function createPersonalMcpToken(shop: string, name: string) {
+  if (!(await shopAllowsMcp(shop))) {
+    throw new Error(
+      "BundleStack Pro plan is required to connect AI assistants.",
+    );
+  }
   const raw = `bsmcp_${randomToken(32)}`;
   const token = await prisma.mcpToken.create({
     data: {
@@ -33,6 +39,9 @@ export async function createPersonalMcpToken(shop: string, name: string) {
 }
 
 export async function issueOAuthTokens(shop: string, clientId: string) {
+  if (!(await shopAllowsMcp(shop))) {
+    return null;
+  }
   const access = `bsmcp_${randomToken(32)}`;
   const refresh = `bsmcr_${randomToken(32)}`;
   const now = Date.now();
@@ -79,6 +88,9 @@ export async function refreshOAuthTokens(
     return null;
   }
   if (!(await shopHasOfflineSession(existing.shop))) {
+    return null;
+  }
+  if (!(await shopAllowsMcp(existing.shop))) {
     return null;
   }
 

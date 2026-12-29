@@ -318,7 +318,7 @@
     "metaTitle": "Zásady ochrany osobných údajov · BundleStack",
     "metaDescription": "Ako BundleStack ukladá reláciu obchodu, konfiguráciu ponuky a ID zliav a aké údaje o zákazníkoch aplikácia neuchováva.",
     "title": "Zásady ochrany osobných údajov",
-    "subtitle": "Posledná aktualizácia: júl 2026 · Aplikácia BundleStack Shopify",
+    "subtitle": "Posledná aktualizácia: december 2026 · Aplikácia BundleStack Shopify",
     "overviewHeading": "Prehľad",
     "overviewBody": "BundleStack („my“, „aplikácia“) pomáha Shopify obchodníkom vytvárať množstevné zľavy a spájať zľavy. Tieto zásady popisujú, aké údaje aplikácia spracováva a ako spracovávame žiadosti o ochranu osobných údajov.",
     "storeHeading": "Údaje, ktoré uchovávame",
@@ -326,7 +326,8 @@
       "Nakupujte tokeny domény a relácie OAuth (vyžadované na prevádzku aplikácie)",
       "Konfigurácia ponuky (názvy, ID produktov, úrovne zliav, stav)",
       "Počty uplatnenia zľavy zo synchronizovaných Shopify automatických zliav",
-      "Shopify ID zliav vytvorených aplikáciou"
+      "Shopify ID zliav vytvorených aplikáciou",
+      "Tokeny pripojenia MCP (zahašované), aby obchodník mohol nechať AI asistenta spravovať ponuky tohto obchodu"
     ],
     "noStoreHeading": "Údaje, ktoré neuchovávame",
     "noStoreBullets": [

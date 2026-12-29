@@ -318,7 +318,7 @@
     "metaTitle": "隐私政策 ·BundleStack",
     "metaDescription": "BundleStack如何存储商店会话、优惠配置和折扣 ID，以及应用不保留哪些客户数据。",
     "title": "隐私政策",
-    "subtitle": "最后更新时间：2026 年 7 月 ·BundleStackShopify应用",
+    "subtitle": "最后更新时间：2026 年 12 月 · BundleStack Shopify 应用",
     "overviewHeading": "概述",
     "overviewBody": "BundleStack（“我们”、“应用程序”）帮助Shopify商家创建数量折扣和捆绑折扣优惠。本政策描述了应用程序处理哪些数据以及我们如何处理隐私请求。",
     "storeHeading": "我们存储的数据",
@@ -326,7 +326,8 @@
       "商店域和 OAuth 会话令牌（操作应用程序所需）",
       "优惠配置（标题、产品 ID、折扣等级、状态）",
       "折扣兑换计数来自同步的Shopify自动折扣",
-      "应用创建的Shopify个折扣 ID"
+      "应用创建的Shopify个折扣 ID",
+      "经过哈希处理的 MCP 连接令牌，以便商家允许 AI 助手管理该店铺的优惠"
     ],
     "noStoreHeading": "我们不存储的数据",
     "noStoreBullets": [

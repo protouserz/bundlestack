@@ -318,7 +318,7 @@
     "metaTitle": "Privatlivspolitik · BundleStack",
     "metaDescription": "Hvordan BundleStack gemmer butikssession, tilbudskonfiguration og rabat-id'er, og hvilke kundedata appen ikke gemmer.",
     "title": "Privatlivspolitik",
-    "subtitle": "Sidst opdateret: juli 2026 · BundleStack Shopify App",
+    "subtitle": "Sidst opdateret: december 2026 · BundleStack Shopify App",
     "overviewHeading": "Oversigt",
     "overviewBody": "BundleStack (\"vi\", \"appen\") hjælper Shopify sælgere med at oprette mængderabatter og samle rabattilbud. Denne politik beskriver, hvilke data appen behandler, og hvordan vi håndterer anmodninger om beskyttelse af personlige oplysninger.",
     "storeHeading": "Data vi gemmer",
@@ -326,7 +326,8 @@
       "Shopdomæne og OAuth-sessionstokens (påkrævet for at betjene appen)",
       "Tilbudskonfiguration (titler, produkt-id'er, rabatniveauer, status)",
       "Rabatindløsning tæller fra synkroniserede Shopify automatiske rabatter",
-      "Shopify rabat-id'er oprettet af appen"
+      "Shopify rabat-id'er oprettet af appen",
+      "MCP-forbindelsestokener (hash'et), så en forhandler kan lade en AI-assistent administrere tilbud for den butik"
     ],
     "noStoreHeading": "Data vi ikke gemmer",
     "noStoreBullets": [

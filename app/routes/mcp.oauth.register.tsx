@@ -18,10 +18,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     body = await request.json();
   } catch {
     return withMcpCors(
-      Response.json(
-        { error: "invalid_client_metadata" },
-        { status: 400 },
-      ),
+      Response.json({ error: "invalid_client_metadata" }, { status: 400 }),
     );
   }
   const result = await registerMcpClient(body);

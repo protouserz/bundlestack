@@ -216,6 +216,18 @@ describe("translate", () => {
     expect(t("es", "offers.dangerBody")).not.toMatch(/Permanently delete/);
   });
 
+  it("marks MCP connections as Pro-only in every locale", () => {
+    expect(t("en", "connect.planNote")).toMatch(/Pro plan/);
+    for (const locale of SUPPORTED_LOCALES) {
+      expect(t(locale, "connect.proRequired"), locale).not.toBe("");
+      if (locale !== "en") {
+        expect(t(locale, "connect.proRequired"), locale).not.toBe(
+          t("en", "connect.proRequired"),
+        );
+      }
+    }
+  });
+
   it("translates the full admin catalog in Simplified Chinese", () => {
     expect(t("zh-CN", "nav.offers")).toBe("优惠");
     expect(t("zh-CN", "nav.connect")).toBe("连接");

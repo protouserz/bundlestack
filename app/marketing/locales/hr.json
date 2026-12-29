@@ -318,7 +318,7 @@
     "metaTitle": "Pravila o privatnosti · BundleStack",
     "metaDescription": "Kako BundleStack pohranjuje sesiju kupnje, konfiguraciju ponude i ID-ove popusta te koje podatke o korisnicima aplikacija ne čuva.",
     "title": "Politika privatnosti",
-    "subtitle": "Zadnje ažuriranje: srpanj 2026. · BundleStack Shopify Aplikacija",
+    "subtitle": "Posljednje ažuriranje: prosinac 2026. · BundleStack Shopify aplikacija",
     "overviewHeading": "Pregled",
     "overviewBody": "BundleStack (\"mi\", \"aplikacija\") pomaže Shopify trgovcima u stvaranju količinski popusti i grupiranju ponuda popusta. Ova pravila opisuju koje podatke aplikacija obrađuje i kako obrađujemo zahtjeve za privatnošću.",
     "storeHeading": "Podaci koje pohranjujemo",
@@ -326,7 +326,8 @@
       "Kupnja domene i tokena sesije OAuth (potrebno za rad aplikacije)",
       "Konfiguracija ponude (naslovi, ID-ovi proizvoda, razine popusta, status)",
       "Iskorištavanje popusta računa se od sinkroniziranih Shopify automatskih popusta",
-      "Shopify ID-ova popusta koje je izradila aplikacija"
+      "Shopify ID-ova popusta koje je izradila aplikacija",
+      "Tokeni MCP veze, hashirani, kako bi trgovac mogao dopustiti AI asistentu upravljanje ponudama te trgovine"
     ],
     "noStoreHeading": "Podatke ne pohranjujemo",
     "noStoreBullets": [

@@ -23,6 +23,7 @@ import {
   shopHasOfflineSession,
 } from "./auth.server";
 import { safeJsonParse } from "../utils/json.server";
+import { shopAllowsMcp } from "./access.server";
 
 type ShopifyTokenResponse = {
   access_token?: string;
@@ -58,11 +59,17 @@ export function oauthProtectedResourceMetadata(request: Request) {
 }
 
 export async function registerMcpClient(body: unknown) {
-  const input = body && typeof body === "object" ? (body as Record<string, unknown>) : {};
+  const input =
+    body && typeof body === "object" ? (body as Record<string, unknown>) : {};
   const redirectUris = Array.isArray(input.redirect_uris)
-    ? input.redirect_uris.filter((uri): uri is string => typeof uri === "string")
+    ? input.redirect_uris.filter(
+        (uri): uri is string => typeof uri === "string",
+      )
     : [];
-  if (redirectUris.length === 0 || redirectUris.some((uri) => !isAllowedRedirectUri(uri))) {
+  if (
+    redirectUris.length === 0 ||
+    redirectUris.some((uri) => !isAllowedRedirectUri(uri))
+  ) {
     return {
       error: "invalid_client_metadata",
       error_description: "redirect_uris must be https or localhost http URLs",
@@ -139,9 +146,14 @@ export async function beginMcpAuthorization(url: URL) {
   return { request, clientName: client.clientName };
 }
 
-export function shopifyAuthorizeUrl(shop: string, shopifyState: string, request: Request) {
+export function shopifyAuthorizeUrl(
+  shop: string,
+  shopifyState: string,
+  request: Request,
+) {
   const clientId = process.env.SHOPIFY_API_KEY || "";
-  const scopes = process.env.SCOPES || "read_discounts,read_products,write_discounts";
+  const scopes =
+    process.env.SCOPES || "read_discounts,read_products,write_discounts";
   const redirectUri = `${appBaseUrl(request)}/mcp/oauth/shopify-callback`;
   const url = new URL(`https://${shop}/admin/oauth/authorize`);
   url.searchParams.set("client_id", clientId);
@@ -160,12 +172,19 @@ export async function startShopifyLogin(
   if (!isValidShopDomain(shop)) {
     return { error: "Enter a valid myshopify.com shop domain" };
   }
+  if (!(await shopAllowsMcp(shop))) {
+    return {
+      error: "BundleStack Pro plan is required to connect AI assistants.",
+    };
+  }
 
   const authRequest = await prisma.mcpAuthRequest.findUnique({
     where: { id: authRequestId },
   });
   if (!authRequest || authRequest.expiresAt.getTime() <= Date.now()) {
-    return { error: "This connection request expired. Start again from your AI app." };
+    return {
+      error: "This connection request expired. Start again from your AI app.",
+    };
   }
 
   await prisma.mcpAuthRequest.update({
@@ -173,7 +192,9 @@ export async function startShopifyLogin(
     data: { shop },
   });
 
-  return { redirectTo: shopifyAuthorizeUrl(shop, authRequest.shopifyState, request) };
+  return {
+    redirectTo: shopifyAuthorizeUrl(shop, authRequest.shopifyState, request),
+  };
 }
 
 async function persistOfflineSession(
@@ -233,25 +254,30 @@ export async function completeShopifyCallback(url: URL, request: Request) {
     where: { shopifyState: state },
   });
   if (!authRequest || authRequest.expiresAt.getTime() <= Date.now()) {
-    return { error: "This connection request expired. Start again from your AI app." };
+    return {
+      error: "This connection request expired. Start again from your AI app.",
+    };
   }
   if (authRequest.shop && authRequest.shop !== shop) {
     return { error: "Shop does not match the connection request" };
   }
 
-  const tokenResponse = await fetch(`https://${shop}/admin/oauth/access_token`, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/x-www-form-urlencoded",
-      Accept: "application/json",
+  const tokenResponse = await fetch(
+    `https://${shop}/admin/oauth/access_token`,
+    {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/x-www-form-urlencoded",
+        Accept: "application/json",
+      },
+      body: new URLSearchParams({
+        client_id: process.env.SHOPIFY_API_KEY || "",
+        client_secret: process.env.SHOPIFY_API_SECRET || "",
+        code,
+        expiring: "1",
+      }),
     },
-    body: new URLSearchParams({
-      client_id: process.env.SHOPIFY_API_KEY || "",
-      client_secret: process.env.SHOPIFY_API_SECRET || "",
-      code,
-      expiring: "1",
-    }),
-  });
+  );
   if (!tokenResponse.ok) {
     return { error: "Shopify token exchange failed" };
   }
@@ -268,6 +294,11 @@ export async function completeShopifyCallback(url: URL, request: Request) {
 
   if (!(await shopHasOfflineSession(shop))) {
     return { error: "BundleStack is not installed on this shop" };
+  }
+  if (!(await shopAllowsMcp(shop))) {
+    return {
+      error: "BundleStack Pro plan is required to connect AI assistants.",
+    };
   }
 
   const rawCode = randomToken(32);
@@ -301,7 +332,11 @@ export async function exchangeMcpToken(body: URLSearchParams) {
     if (!tokens) {
       return {
         status: 400,
-        body: { error: "invalid_grant", error_description: "Refresh token is invalid" },
+        body: {
+          error: "invalid_grant",
+          error_description:
+            "Refresh token is invalid or the shop no longer has the Pro plan",
+        },
       };
     }
     return { status: 200, body: tokens };
@@ -331,7 +366,10 @@ export async function exchangeMcpToken(body: URLSearchParams) {
   ) {
     return {
       status: 400,
-      body: { error: "invalid_grant", error_description: "Authorization code is invalid" },
+      body: {
+        error: "invalid_grant",
+        error_description: "Authorization code is invalid",
+      },
     };
   }
 
@@ -349,12 +387,32 @@ export async function exchangeMcpToken(body: URLSearchParams) {
       },
     };
   }
+  if (!(await shopAllowsMcp(authCode.shop))) {
+    return {
+      status: 400,
+      body: {
+        error: "invalid_grant",
+        error_description: "BundleStack Pro plan is required to use MCP",
+      },
+    };
+  }
 
   const tokens = await issueOAuthTokens(authCode.shop, clientId);
+  if (!tokens) {
+    return {
+      status: 400,
+      body: {
+        error: "invalid_grant",
+        error_description: "BundleStack Pro plan is required to use MCP",
+      },
+    };
+  }
   return { status: 200, body: tokens };
 }
 
-export async function readTokenRequest(request: Request): Promise<URLSearchParams> {
+export async function readTokenRequest(
+  request: Request,
+): Promise<URLSearchParams> {
   const contentType = request.headers.get("content-type") || "";
   if (contentType.includes("application/json")) {
     const json = (await request.json()) as Record<string, unknown>;

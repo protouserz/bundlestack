@@ -318,7 +318,7 @@
     "metaTitle": "Politica de confidențialitate · BundleStack",
     "metaDescription": "Cum stochează BundleStack sesiunile de magazin, configurația ofertelor și codurile de reducere și ce date despre clienți nu le păstrează aplicația.",
     "title": "Politica de confidențialitate",
-    "subtitle": "Ultima actualizare: iulie 2026 · BundleStack Shopify Aplicația",
+    "subtitle": "Ultima actualizare: decembrie 2026 · Aplicația BundleStack Shopify",
     "overviewHeading": "Prezentare generală",
     "overviewBody": "BundleStack („noi”, „aplicația”) îi ajută pe Shopify comercianți să creeze reduceri de cantitate și să grupeze oferte de reduceri. Această politică descrie ce date procesează aplicația și cum gestionăm solicitările de confidențialitate.",
     "storeHeading": "Datele pe care le stocăm",
@@ -326,7 +326,8 @@
       "Domeniul magazinului și jetoanele de sesiune OAuth (necesare pentru a opera aplicația)",
       "Configurarea ofertei (titluri, ID-uri de produs, niveluri de reduceri, stare)",
       "Valorificarea reducerilor contează din reducerile automate sincronizate Shopify",
-      "Shopify ID-uri de reducere create de aplicație"
+      "Shopify ID-uri de reducere create de aplicație",
+      "Tokenuri de conexiune MCP, hash-uite, astfel încât un comerciant să poată permite unui asistent IA să gestioneze ofertele pentru acel magazin"
     ],
     "noStoreHeading": "Date pe care nu le stocăm",
     "noStoreBullets": [

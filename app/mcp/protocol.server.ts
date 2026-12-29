@@ -5,6 +5,7 @@ import {
 } from "./config.server";
 import { authenticateMcpBearer } from "./auth.server";
 import { allowMcpRequest } from "./rate-limit.server";
+import { shopAllowsMcp } from "./access.server";
 import { MCP_TOOLS, callMcpTool } from "./tools.server";
 
 type JsonRpcRequest = {
@@ -18,11 +19,7 @@ function rpcResult(id: JsonRpcRequest["id"], result: unknown) {
   return { jsonrpc: "2.0", id: id ?? null, result };
 }
 
-function rpcError(
-  id: JsonRpcRequest["id"],
-  code: number,
-  message: string,
-) {
+function rpcError(id: JsonRpcRequest["id"], code: number, message: string) {
   return { jsonrpc: "2.0", id: id ?? null, error: { code, message } };
 }
 
@@ -37,7 +34,10 @@ async function handleRpc(
   shop: string,
   message: JsonRpcRequest,
 ): Promise<Record<string, unknown> | null> {
-  if (message.method === "notifications/initialized" || message.id === undefined) {
+  if (
+    message.method === "notifications/initialized" ||
+    message.id === undefined
+  ) {
     if (!message.method || message.method.startsWith("notifications/")) {
       return null;
     }
@@ -64,11 +64,19 @@ async function handleRpc(
       if (!params.name) {
         return rpcError(message.id, -32602, "Tool name is required");
       }
-      const called = await callMcpTool(shop, params.name, params.arguments ?? {});
+      const called = await callMcpTool(
+        shop,
+        params.name,
+        params.arguments ?? {},
+      );
       return rpcResult(message.id, toolText(called.result, !called.ok));
     }
     default:
-      return rpcError(message.id, -32601, `Method not found: ${message.method}`);
+      return rpcError(
+        message.id,
+        -32601,
+        `Method not found: ${message.method}`,
+      );
   }
 }
 
@@ -88,7 +96,9 @@ export async function handleMcpHttp(request: Request): Promise<Response> {
     return withMcpCors(new Response("Method Not Allowed", { status: 405 }));
   }
 
-  const auth = await authenticateMcpBearer(request.headers.get("authorization"));
+  const auth = await authenticateMcpBearer(
+    request.headers.get("authorization"),
+  );
   if (!auth) {
     return mcpUnauthorized(request);
   }
@@ -97,6 +107,17 @@ export async function handleMcpHttp(request: Request): Promise<Response> {
       Response.json(
         { error: "rate_limited", error_description: "Too many MCP requests" },
         { status: 429, headers: { "Cache-Control": "no-store" } },
+      ),
+    );
+  }
+  if (!(await shopAllowsMcp(auth.shop))) {
+    return withMcpCors(
+      Response.json(
+        {
+          error: "pro_plan_required",
+          error_description: "BundleStack Pro plan is required to use MCP.",
+        },
+        { status: 403, headers: { "Cache-Control": "no-store" } },
       ),
     );
   }

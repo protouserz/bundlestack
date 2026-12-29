@@ -318,7 +318,7 @@
     "metaTitle": "Personvernregler · BundleStack",
     "metaDescription": "Hvordan BundleStack lagrer butikkøkter, tilbudskonfigurasjon og rabatt-ID-er, og hvilke kundedata appen ikke beholder.",
     "title": "Personvernerklæring",
-    "subtitle": "Sist oppdatert: juli 2026 · BundleStack Shopify App",
+    "subtitle": "Sist oppdatert: desember 2026 · BundleStack Shopify-app",
     "overviewHeading": "Oversikt",
     "overviewBody": "BundleStack (“we”, “the app”) helps Shopify merchants create kvantumsrabatter and bundle discount offers. Denne policyen beskriver hvilke data appen behandler og hvordan vi håndterer personvernforespørsler.",
     "storeHeading": "Data vi lagrer",
@@ -326,7 +326,8 @@
       "Shopdomene og OAuth-økttokens (påkrevd for å betjene appen)",
       "Tilbudskonfigurasjon (titler, produkt-ID-er, rabattnivåer, status)",
       "Rabattinnløsningsteller fra synkroniserte automatiske Shopify-rabatter",
-      "Shopify rabatt-ID-er opprettet av appen"
+      "Shopify rabatt-ID-er opprettet av appen",
+      "MCP-tilkoblingstokener (hashet) slik at en forhandler kan la en AI-assistent administrere tilbud for den butikken"
     ],
     "noStoreHeading": "Data vi ikke lagrer",
     "noStoreBullets": [

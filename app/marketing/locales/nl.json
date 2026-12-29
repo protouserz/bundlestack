@@ -318,7 +318,7 @@
     "metaTitle": "Privacybeleid · BundleStack",
     "metaDescription": "Hoe BundleStack winkelsessies, aanbiedingsconfiguraties en kortings-ID's opslaat, en welke klantgegevens de app niet bewaart.",
     "title": "Privacybeleid",
-    "subtitle": "Laatst bijgewerkt: juli 2026 · BundleStack Shopify App",
+    "subtitle": "Laatst bijgewerkt: december 2026 · BundleStack Shopify-app",
     "overviewHeading": "Overzicht",
     "overviewBody": "BundleStack (\"wij\", \"de app\") helpt Shopify verkopers bij het maken van staffelkortingen en bundelkortingsaanbiedingen. Dit beleid beschrijft welke gegevens de app verwerkt en hoe wij omgaan met privacyverzoeken.",
     "storeHeading": "Gegevens die wij opslaan",
@@ -326,7 +326,8 @@
       "Winkeldomein en OAuth-sessietokens (vereist om de app te bedienen)",
       "Aanbiedingsconfiguratie (titels, product-ID's, kortingsniveaus, status)",
       "Het aantal ingewisselde kortingen van gesynchroniseerde Shopify automatische kortingen",
-      "Shopify kortings-ID's gemaakt door de app"
+      "Shopify kortings-ID's gemaakt door de app",
+      "MCP-verbindingstokens (gehasht), zodat een handelaar een AI-assistent de aanbiedingen van die winkel kan laten beheren"
     ],
     "noStoreHeading": "Gegevens die wij niet opslaan",
     "noStoreBullets": [

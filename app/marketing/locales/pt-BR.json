@@ -318,7 +318,7 @@
     "metaTitle": "Política de Privacidade · BundleStack",
     "metaDescription": "Como BundleStack armazena sessão de compra, configuração de oferta e IDs de desconto e quais dados do cliente o aplicativo não mantém.",
     "title": "política de Privacidade",
-    "subtitle": "Última atualização: julho de 2026 · BundleStack Shopify Aplicativo",
+    "subtitle": "Última atualização: dezembro de 2026 · Aplicativo BundleStack Shopify",
     "overviewHeading": "Visão geral",
     "overviewBody": "BundleStack (“nós”, “o aplicativo”) ajuda Shopify comerciantes a criar descontos por quantidade e agrupar ofertas de desconto. Esta política descreve quais dados o aplicativo processa e como lidamos com solicitações de privacidade.",
     "storeHeading": "Dados que armazenamos",
@@ -326,7 +326,8 @@
       "Comprar domínio e tokens de sessão OAuth (necessários para operar o aplicativo)",
       "Configuração da oferta (títulos, IDs de produtos, níveis de desconto, status)",
       "Contagens de resgate de descontos de Shopify descontos automáticos sincronizados",
-      "Shopify IDs de desconto criados pelo aplicativo"
+      "Shopify IDs de desconto criados pelo aplicativo",
+      "Tokens de conexão MCP, com hash, para que o comerciante possa permitir que um assistente de IA gerencie ofertas dessa loja"
     ],
     "noStoreHeading": "Dados que não armazenamos",
     "noStoreBullets": [

@@ -140,7 +140,9 @@ export function parseQuantityOfferInput(
   };
 }
 
-export function parseBogoOfferInput(args: Record<string, unknown>): BundleOfferInput {
+export function parseBogoOfferInput(
+  args: Record<string, unknown>,
+): BundleOfferInput {
   const title = asString(args.title) || "Buy 1 get 1 free";
   const productIds = parseIdList(args.productIds, "Product");
   const collectionIds = parseIdList(args.collectionIds, "Collection");
@@ -188,7 +190,9 @@ export function parseOfferUpdateInput(
   }
   if (args.productIds !== undefined || args.allProducts !== undefined) {
     const allProducts = asBoolean(args.allProducts);
-    input.productIds = allProducts ? [] : parseIdList(args.productIds, "Product");
+    input.productIds = allProducts
+      ? []
+      : parseIdList(args.productIds, "Product");
   }
   if (args.collectionIds !== undefined) {
     input.collectionIds = parseIdList(args.collectionIds, "Collection");
@@ -199,7 +203,9 @@ export function parseOfferUpdateInput(
   return input;
 }
 
-export function parseMixMatchInput(args: Record<string, unknown>): PromotionInput {
+export function parseMixMatchInput(
+  args: Record<string, unknown>,
+): PromotionInput {
   const title = asString(args.title);
   if (!title) {
     throw new Error("Title is required");
@@ -265,7 +271,8 @@ export function parsePromotionCreateInput(
       buyQuantity: Number(args.buyQuantity ?? 1),
       getQuantity: Number(args.getQuantity ?? 1),
       getDiscountType:
-        args.getDiscountType === "percentage" || args.getDiscountType === "fixed"
+        args.getDiscountType === "percentage" ||
+        args.getDiscountType === "fixed"
           ? args.getDiscountType
           : "free",
       getDiscountValue: Number(args.getDiscountValue ?? 100),

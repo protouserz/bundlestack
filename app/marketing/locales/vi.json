@@ -318,7 +318,7 @@
     "metaTitle": "Chính sách quyền riêng tư · BundleStack",
     "metaDescription": "Cách BundleStack lưu trữ phiên mua sắm, cấu hình ưu đãi và ID giảm giá cũng như dữ liệu khách hàng nào mà ứng dụng không lưu giữ.",
     "title": "Chính sách bảo mật",
-    "subtitle": "Cập nhật lần cuối: Tháng 7 năm 2026 · Ứng dụng BundleStack Shopify",
+    "subtitle": "Cập nhật lần cuối: tháng 12 năm 2026 · Ứng dụng BundleStack Shopify",
     "overviewHeading": "Tổng quan",
     "overviewBody": "BundleStack (“chúng tôi”, “ứng dụng”) giúp người bán Shopify tạo giảm giá theo số lượng và cung cấp các ưu đãi giảm giá theo gói. Chính sách này mô tả dữ liệu nào ứng dụng xử lý và cách chúng tôi xử lý các yêu cầu về quyền riêng tư.",
     "storeHeading": "Dữ liệu chúng tôi lưu trữ",
@@ -326,7 +326,8 @@
       "Mua miền và mã thông báo phiên OAuth (bắt buộc để vận hành ứng dụng)",
       "Cấu hình ưu đãi (tiêu đề, ID sản phẩm, bậc giảm giá, trạng thái)",
       "Số lần đổi quà giảm giá từ khoản giảm giá tự động Shopify đã được đồng bộ hóa",
-      "Shopify ID giảm giá do ứng dụng tạo"
+      "Shopify ID giảm giá do ứng dụng tạo",
+      "Mã thông báo kết nối MCP đã băm, để người bán có thể cho phép trợ lý AI quản lý ưu đãi cho cửa hàng đó"
     ],
     "noStoreHeading": "Dữ liệu chúng tôi không lưu trữ",
     "noStoreBullets": [

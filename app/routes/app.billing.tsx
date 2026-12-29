@@ -291,7 +291,13 @@ function PlanCard({
           "billing.freeF4",
           "billing.freeF5",
         ] as const)
-      : (["billing.proF0", "billing.proF1", "billing.proF2"] as const);
+      : ([
+          "billing.proF0",
+          "billing.proF1",
+          "billing.proF2",
+          "billing.proF3",
+          "billing.proF4",
+        ] as const);
   const features = featureKeys.map((key) => t(key));
   const planLabel = plan === "free" ? t("common.free") : t("common.pro");
   const isCurrent =

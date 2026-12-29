@@ -141,13 +141,29 @@ export async function createBillingConfirmationUrl(
     },
   });
 
-  const json = await response.json();
-  const payload = json.data?.appSubscriptionCreate as
-    | {
+  const json = (await response.json()) as {
+    data?: {
+      appSubscriptionCreate?: {
         confirmationUrl?: string | null;
         userErrors?: Array<{ field?: string[] | null; message: string }>;
-      }
-    | undefined;
+      };
+    };
+    errors?: Array<{ message?: string }>;
+  };
+  const graphqlErrors = Array.isArray(json.errors) ? json.errors : [];
+
+  if (graphqlErrors.length > 0) {
+    const message = graphqlErrors
+      .map((entry) => entry.message)
+      .filter(Boolean)
+      .join(" ");
+    throw new BillingError({
+      message: message || "Shopify billing request failed.",
+      errorData: graphqlErrors,
+    });
+  }
+
+  const payload = json.data?.appSubscriptionCreate;
   const userErrors = payload?.userErrors ?? [];
 
   if (userErrors.length > 0) {
@@ -217,12 +233,47 @@ export function extractBillingRedirectFromError(error: unknown): {
   return null;
 }
 
+function collectErrorMessages(error: unknown): string[] {
+  if (!error) return [];
+  if (typeof error === "string") return [error];
+
+  if (typeof error === "object") {
+    const record = error as {
+      message?: unknown;
+      errorData?: unknown;
+      errors?: unknown;
+    };
+    const messages: string[] = [];
+    const pushIfString = (value: unknown) => {
+      if (typeof value === "string" && value) messages.push(value);
+    };
+
+    pushIfString(record.message);
+
+    const pushList = (list: unknown) => {
+      if (!Array.isArray(list)) return;
+      for (const entry of list) {
+        if (typeof entry === "string") {
+          pushIfString(entry);
+        } else if (entry && typeof entry === "object") {
+          pushIfString((entry as { message?: unknown }).message);
+        }
+      }
+    };
+
+    pushList(record.errorData);
+    pushList(record.errors);
+    return messages;
+  }
+
+  return [];
+}
+
 export function isManagedPricingBillingError(error: unknown): boolean {
-  const message =
-    error instanceof Error
-      ? error.message
-      : typeof error === "string"
-        ? error
-        : "";
-  return /managed pricing/i.test(message);
+  // Shopify returns "Cannot use the Billing API to create charges when on
+  // Shopify App Pricing." once the Partner Dashboard pricing is set to
+  // Shopify App Pricing (managed pricing).
+  return collectErrorMessages(error).some((message) =>
+    /managed pricing|shopify app pricing/i.test(message),
+  );
 }

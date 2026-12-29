@@ -1,8 +1,10 @@
 import { describe, expect, it } from "vitest";
+import { BillingError } from "@shopify/shopify-api";
 import {
   buildExitIframePath,
   extractBillingRedirectFromError,
   getShopifyAppPricingUrl,
+  isManagedPricingBillingError,
   usesShopifyAppPricingSubscriptions,
 } from "./billing-session.server";
 import { SHOPIFY_BILLING_PLANS } from "./billing.shopify";
@@ -20,6 +22,45 @@ describe("usesShopifyAppPricingSubscriptions", () => {
     expect(usesShopifyAppPricingSubscriptions(["Starter"])).toBe(true);
     expect(
       usesShopifyAppPricingSubscriptions([SHOPIFY_BILLING_PLANS.SCALE]),
+    ).toBe(false);
+  });
+});
+
+describe("isManagedPricingBillingError", () => {
+  it("detects Shopify App Pricing errors from the Billing API", () => {
+    expect(
+      isManagedPricingBillingError(
+        new Error(
+          "Cannot use the Billing API to create charges when on Shopify App Pricing.",
+        ),
+      ),
+    ).toBe(true);
+  });
+
+  it("detects the error in BillingError errorData", () => {
+    const error = new BillingError({
+      message: "Billing failed",
+      errorData: [
+        {
+          field: ["lineItems"],
+          message:
+            "Cannot use the Billing API to create charges when on Shopify App Pricing.",
+        },
+      ],
+    });
+
+    expect(isManagedPricingBillingError(error)).toBe(true);
+  });
+
+  it("still matches the legacy managed pricing wording", () => {
+    expect(isManagedPricingBillingError("managed pricing is enabled")).toBe(
+      true,
+    );
+  });
+
+  it("ignores unrelated billing errors", () => {
+    expect(
+      isManagedPricingBillingError(new Error("Invalid billing plan selected.")),
     ).toBe(false);
   });
 });

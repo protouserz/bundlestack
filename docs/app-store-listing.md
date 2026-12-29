@@ -91,39 +91,35 @@ Store health monitor with one-click fixes
 Listing media (1600×900 PNG, Shopify App Store order) in `docs/app-store/screenshots/listing-v3/`:
 
 - Feature media — `00-feature-media-1600x900.png`  
-  Caption: `Turn single orders into bigger carts with quantity breaks`
+  Caption: `Any layout. Any palette. Row, wrap and custom brand colors.`
 - Screenshot 1 — `01-quantity-breaks-1600x900.png`  
   Caption: `Quantity breaks & volume discounts on every product page`
 - Screenshot 2 — `02-mix-and-match-1600x900.png`  
   Caption: `Mix & match bundles shoppers build piece by piece`
 - Screenshot 3 — `03-all-offers-1600x900.png`  
   Caption: `Quantity breaks, BOGO, free gifts, mix & match & more`
-- Screenshot 4 — `07-layouts-and-colors-1600x900.png`  
-  Caption: `Any layout. Any palette. Row, wrap and custom brand colors.`
-- Screenshot 5 — `08-badges-subscribe-gifts-1600x900.png`  
+- Screenshot 4 — `04-badges-subscribe-gifts-1600x900.png`  
   Caption: `Ribbon badges, Subscribe & Save, and progressive free gifts`
+- Screenshot 5 — `05-cart-upsells-1600x900.png`  
+  Caption: `Turn every cart into a bigger order with cart upsells`
 - Screenshot 6 — `06-free-to-start-1600x900.png`  
   Caption: `Start free. Pro is just $2/month. Clean uninstall.`
-- Additional library asset — `05-cart-upsells-1600x900.png`  
-  Caption: `Turn every cart into a bigger order with cart upsells`
 - Additional library asset — `04-offer-builder-1600x900.png`  
   Caption: `Launch a no-code offer in minutes with tiered discounts`  
   Use on the website or social when highlighting the no-code offer builder.
 
 The Shopify Partner submission form allows up to 6 desktop screenshots, so the
-live listing uses Screenshots 1–6 above; cart upsells and the offer builder
-remain in the library.
+live listing uses Screenshots 1–6 above; the offer builder remains in the library.
 
 Uploaded alt text:
 
-- Feature media: `Quantity breaks widget on a Shopify product page`
+- Feature media: `Row, wrap and custom brand-color widget layouts on product pages`
 - Screenshot 1: `Product page quantity breaks: Buy 2 save 10%, Buy 3 15%`
 - Screenshot 2: `Mix and match bundle picker with live savings and total`
 - Screenshot 3: `Promotions dashboard with all BundleStack offer types`
-- Screenshot 4: `Row, wrap and custom brand-color widget layouts on product pages`
-- Screenshot 5: `Ribbon badges, Subscribe & Save and progressive gifts widget`
+- Screenshot 4: `Ribbon badges, Subscribe & Save and progressive gifts widget`
+- Screenshot 5: `Cart drawer upsell with frequently bought together offer`
 - Screenshot 6: `Free plan and $2 Pro billing with clean uninstall`
-- Additional library asset: `Cart drawer upsell with frequently bought together offer`
 - Additional library asset: `No-code offer builder with catalog targeting and tiers`
 
 Fresh full-width demo-store captures for the three new styling sections live in `docs/demo-store-showcase/` (`section-08-row-layout.png`, `section-09-wrap-layout.png`, `section-10-custom-colors.png`, 3840px wide).

@@ -371,7 +371,7 @@
     const options = intervals
       .map((interval) => {
         const label = escapeHtml(intervalLabel(interval));
-        return `<option value="${label}">${label}</option>`;
+        return `<option value="${escapeHtml(interval)}">${label}</option>`;
       })
       .join("");
     box.innerHTML =

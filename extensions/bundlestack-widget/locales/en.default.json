@@ -22,6 +22,10 @@
     "you_save": "You save {amount}",
     "bundle_total": "Bundle total",
     "free_gift": "Free gift",
+    "progressive_gifts": "Unlock free gifts",
+    "subscribe_save": "Subscribe & save {value}%",
+    "subscribe_hint": "Delivered automatically. Cancel anytime.",
+    "subscribe_interval": "Delivery frequency",
     "cart_title": "Frequently bought together",
     "cart_add": "Add",
     "widget": {

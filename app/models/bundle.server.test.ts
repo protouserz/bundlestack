@@ -221,6 +221,12 @@ describe("parseOfferForm", () => {
       layout: "stack",
       placement: "theme",
       mixStyle: "classic",
+      subscription: {
+        enabled: false,
+        discountValue: 10,
+        intervals: ["Every week", "Every 2 weeks", "Every month"],
+        badge: "",
+      },
     });
   });
 

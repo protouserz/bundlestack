@@ -3,10 +3,12 @@ import {
   DEFAULT_BOGO_TIERS,
   DEFAULT_BOGO_TITLE,
   DEFAULT_OFFER_TITLE,
+  DEFAULT_SUBSCRIPTION,
   DEFAULT_WIDGET_LOOK,
   bogoLabel,
   isBogoOffer,
   type DiscountTier,
+  type SubscriptionConfig,
   type WidgetLook,
 } from "../../models/offer";
 import { useLeaveWithSaveBar } from "../AdminLink";
@@ -85,6 +87,9 @@ export function OfferForm({
   const [widgetLook, setWidgetLook] = useState<WidgetLook>(
     defaultWidgetLook ?? DEFAULT_WIDGET_LOOK,
   );
+  const [subscription, setSubscription] = useState<SubscriptionConfig>(
+    defaultWidgetLook?.subscription ?? DEFAULT_SUBSCRIPTION,
+  );
   const tiersInputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -109,6 +114,9 @@ export function OfferForm({
             next.label = `Save ${numeric}%`;
           }
           return next;
+        }
+        if (field === "badge") {
+          return { ...tier, badge: value.trim().slice(0, 40) };
         }
         return { ...tier, [field]: value };
       }),
@@ -259,6 +267,11 @@ export function OfferForm({
         type="hidden"
         name="tiers"
         defaultValue={JSON.stringify(tiers)}
+      />
+      <input
+        type="hidden"
+        name="subscription"
+        value={JSON.stringify(subscription)}
       />
       <input type="hidden" name="offerType" value={offerType} />
       <input type="hidden" name="targeting" value={targeting} />
@@ -411,6 +424,7 @@ export function OfferForm({
                 <tr>
                   <th>{t("offers.minQty")}</th>
                   <th>{t("offers.discount")}</th>
+                  <th>{t("offers.tierBadge")}</th>
                   <th aria-label={t("common.actions")} />
                 </tr>
               </thead>
@@ -451,6 +465,18 @@ export function OfferForm({
                       </select>
                     </td>
                     <td>
+                      <input
+                        className={styles.tierInput}
+                        list="bs-tier-badge-presets"
+                        maxLength={40}
+                        value={tier.badge ?? ""}
+                        placeholder={t("offers.tierBadgePh")}
+                        onChange={(event) =>
+                          updateTier(index, "badge", event.target.value)
+                        }
+                      />
+                    </td>
+                    <td>
                       {tiers.length > 1 && (
                         <SButton
                           type="button"
@@ -467,6 +493,13 @@ export function OfferForm({
                 ))}
               </tbody>
             </table>
+            <datalist id="bs-tier-badge-presets">
+              <option value="Most popular 🔥" />
+              <option value="Best Seller" />
+              <option value="Trending ✨" />
+              <option value="Best value" />
+            </datalist>
+            <p className={styles.cardDescription}>{t("offers.tierBadgeHelp")}</p>
             <div className={styles.addTierButton}>
               <SButton type="button" variant="secondary" onClick={addTier}>
                 {t("offers.addTier")}
@@ -476,11 +509,96 @@ export function OfferForm({
             )}
           </section>
 
+          {!isBogoOffer(offerType) ? (
+            <section className={styles.card}>
+              <h2 className={styles.cardTitle}>{t("offers.subscribe")}</h2>
+              <p className={styles.cardDescription}>
+                {t("offers.subscribeHelp")}
+              </p>
+              <label className={styles.checkboxRow}>
+                <input
+                  type="checkbox"
+                  checked={subscription.enabled}
+                  onChange={(event) =>
+                    setSubscription((current) => ({
+                      ...current,
+                      enabled: event.target.checked,
+                    }))
+                  }
+                />
+                <span>{t("offers.subscribeEnable")}</span>
+              </label>
+              {subscription.enabled ? (
+                <div className={styles.fieldGrid}>
+                  <label className={styles.field}>
+                    <span className={styles.fieldLabel}>
+                      {t("offers.subscribeDiscount")}
+                    </span>
+                    <input
+                      className={styles.input}
+                      type="number"
+                      min={1}
+                      max={50}
+                      value={subscription.discountValue}
+                      onChange={(event) => {
+                        const next = Number(event.target.value);
+                        setSubscription((current) => ({
+                          ...current,
+                          discountValue: Number.isFinite(next)
+                            ? Math.min(50, Math.max(1, Math.round(next)))
+                            : current.discountValue,
+                        }));
+                      }}
+                    />
+                  </label>
+                  <label className={styles.field}>
+                    <span className={styles.fieldLabel}>
+                      {t("offers.subscribeBadge")}
+                    </span>
+                    <input
+                      className={styles.input}
+                      maxLength={40}
+                      value={subscription.badge}
+                      placeholder={t("offers.subscribeBadgePh")}
+                      onChange={(event) =>
+                        setSubscription((current) => ({
+                          ...current,
+                          badge: event.target.value.slice(0, 40),
+                        }))
+                      }
+                    />
+                  </label>
+                  <label className={styles.field}>
+                    <span className={styles.fieldLabel}>
+                      {t("offers.subscribeIntervals")}
+                    </span>
+                    <textarea
+                      className={styles.textarea}
+                      rows={3}
+                      value={subscription.intervals.join("\n")}
+                      onChange={(event) =>
+                        setSubscription((current) => ({
+                          ...current,
+                          intervals: event.target.value
+                            .split("\n")
+                            .map((value) => value.trim())
+                            .filter(Boolean)
+                            .slice(0, 8),
+                        }))
+                      }
+                    />
+                  </label>
+                </div>
+              ) : null}
+            </section>
+          ) : null}
+
           <WidgetLookCard
             look={widgetLook}
             onChange={setWidgetLook}
             offerType={offerType}
             tiers={tiers}
+            subscription={subscription}
           />
         </div>
 

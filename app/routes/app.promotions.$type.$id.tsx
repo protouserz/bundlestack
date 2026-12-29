@@ -31,6 +31,7 @@ import {
   type BogoConfig,
   type FreeGiftConfig,
   type FbtConfig,
+  type ProgressiveGiftsConfig,
   type PromotionType,
 } from "../models/promotion.types";
 import {
@@ -43,6 +44,7 @@ import type { MessageKey } from "../i18n";
 const TYPE_LABEL: Record<PromotionType, MessageKey> = {
   bogo: "promotions.bogo",
   free_gift: "promotions.gifts",
+  progressive_gifts: "promotions.progressiveGifts",
   mix_match: "promotions.mix",
   bundle_builder: "promotions.builder",
   fbt: "promotions.fbt",
@@ -78,7 +80,16 @@ export const loader = async ({ request, params }: LoaderFunctionArgs) => {
   const giftProductIds =
     promotionType === "free_gift"
       ? (config as FreeGiftConfig).giftProductIds ?? []
-      : [];
+      : promotionType === "progressive_gifts"
+        ? [
+            ...new Set([
+              ...((config as ProgressiveGiftsConfig).giftProductIds ?? []),
+              ...((config as ProgressiveGiftsConfig).milestones ?? [])
+                .map((milestone) => milestone.giftProductId)
+                .filter((id): id is string => Boolean(id)),
+            ]),
+          ]
+        : [];
   const recommendedProductIds =
     promotionType === "fbt"
       ? (config as FbtConfig).recommendedProductIds ?? []

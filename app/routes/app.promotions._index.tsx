@@ -36,6 +36,11 @@ const TYPE_COPY: Record<
     desc: "promotions.giftsDesc",
     example: "promotions.giftsExample",
   },
+  progressive_gifts: {
+    label: "promotions.progressiveGifts",
+    desc: "promotions.progressiveGiftsDesc",
+    example: "promotions.progressiveGiftsExample",
+  },
   mix_match: {
     label: "promotions.mix",
     desc: "promotions.mixDesc",

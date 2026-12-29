@@ -5,6 +5,7 @@ import type {
   FbtConfig,
   FreeGiftConfig,
   MixMatchConfig,
+  ProgressiveGiftsConfig,
   PromotionRecord,
   PromotionType,
 } from "./promotion.types";
@@ -55,6 +56,30 @@ export function metafieldValueForPromotion(promotion: PromotionRecord): string {
         minQuantity: config.minQuantity,
         giftProductIds: config.giftProductIds ?? [],
         giftQuantity: config.giftQuantity,
+        productIds: promotion.productIds,
+      });
+    }
+    case "progressive_gifts": {
+      const config = promotion.config as ProgressiveGiftsConfig;
+      return JSON.stringify({
+        type: "progressive_gifts",
+        autoAdd: config.autoAdd !== false,
+        milestones: (config.milestones ?? []).map((milestone, index) => ({
+          threshold: Math.max(0, Number(milestone.threshold) || 0),
+          giftProductId:
+            milestone.giftProductId ??
+            config.giftProductIds?.[milestone.giftIndex ?? index] ??
+            "",
+          giftQuantity: Math.max(
+            1,
+            Math.floor(Number(milestone.giftQuantity) || 1),
+          ),
+        })),
+        giftProductIds:
+          config.giftProductIds ??
+          (config.milestones ?? [])
+            .map((milestone) => milestone.giftProductId)
+            .filter(Boolean),
         productIds: promotion.productIds,
       });
     }
@@ -125,6 +150,31 @@ function validateActivePromotion(promotion: PromotionRecord) {
       }
       break;
     }
+    case "progressive_gifts": {
+      const config = promotion.config as ProgressiveGiftsConfig;
+      const milestones = config.milestones ?? [];
+      if (milestones.length === 0) {
+        throw new Error(
+          "Add at least one gift milestone for an active progressive gifts offer",
+        );
+      }
+      for (const [index, milestone] of milestones.entries()) {
+        const giftId =
+          milestone.giftProductId ??
+          config.giftProductIds?.[milestone.giftIndex ?? index];
+        if (!giftId) {
+          throw new Error(
+            `Milestone ${index + 1}: choose a gift product`,
+          );
+        }
+        if (!(Number(milestone.threshold) > 0)) {
+          throw new Error(
+            `Milestone ${index + 1}: spend threshold must be greater than 0`,
+          );
+        }
+      }
+      break;
+    }
     case "mix_match": {
       const config = promotion.config as MixMatchConfig;
       if (
@@ -172,6 +222,7 @@ function titleFor(promotion: PromotionRecord): string {
   const labels: Record<PromotionType, string> = {
     bogo: "BOGO",
     free_gift: "Gift",
+    progressive_gifts: "Gifts+",
     mix_match: "Mix",
     bundle_builder: "Builder",
     fbt: "FBT",
@@ -210,7 +261,9 @@ async function createAppDiscount(
           discountClasses: ["PRODUCT"],
           combinesWith: {
             orderDiscounts: true,
-            productDiscounts: promotion.promotionType !== "free_gift",
+            productDiscounts:
+              promotion.promotionType !== "free_gift" &&
+              promotion.promotionType !== "progressive_gifts",
             shippingDiscounts: true,
           },
           metafields: [

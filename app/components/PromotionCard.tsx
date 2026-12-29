@@ -14,6 +14,7 @@ import styles from "./promotions/promotions.module.css";
 const TYPE_SHORT: Record<PromotionType, MessageKey> = {
   bogo: "promotions.bogoShort",
   free_gift: "promotions.giftsShort",
+  progressive_gifts: "promotions.progressiveGiftsShort",
   mix_match: "promotions.mixShort",
   bundle_builder: "promotions.builderShort",
   fbt: "promotions.fbtShort",

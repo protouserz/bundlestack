@@ -271,12 +271,84 @@
     );
   }
 
+  function syncSubscriptionInputs(widgetRoot) {
+    const form = findProductForm(widgetRoot);
+    if (!form) return;
+    form
+      .querySelectorAll("[data-bundlestack-subscription-prop]")
+      .forEach((input) => input.remove());
+    const active = widgetRoot.querySelector(
+      ".bundlestack-widget__subscribe--active"
+    );
+    if (!active) return;
+    const select = active.querySelector(".bundlestack-widget__subscribe-interval");
+    const interval = select?.value || select?.options?.[0]?.value || "";
+    const props = [["_bundlestack_subscription", "1"]];
+    if (interval) props.push(["_bundlestack_interval", interval]);
+    props.forEach(([key, value]) => {
+      const input = document.createElement("input");
+      input.type = "hidden";
+      input.name = `properties[${key}]`;
+      input.value = value;
+      input.setAttribute("data-bundlestack-subscription-prop", "true");
+      form.appendChild(input);
+    });
+  }
+
+  function renderSubscription(widgetRoot, offer, tiersEl) {
+    widgetRoot
+      .querySelectorAll(".bundlestack-widget__subscribe")
+      .forEach((node) => node.remove());
+    const sub = offer?.widgetLook?.subscription;
+    if (!sub || sub.enabled !== true) {
+      widgetRoot.classList.remove("bundlestack-widget--subscribed");
+      syncSubscriptionInputs(widgetRoot);
+      return;
+    }
+    const discount = Math.max(0, Math.round(Number(sub.discountValue) || 0));
+    const intervals =
+      Array.isArray(sub.intervals) && sub.intervals.length > 0
+        ? sub.intervals
+        : ["Every month"];
+    const box = document.createElement("div");
+    box.className = "bundlestack-widget__subscribe";
+    const badgeText = sub.badge
+      ? `<span class="bundlestack-widget__subscribe-badge">${escapeHtml(sub.badge)}</span>`
+      : "";
+    const title = t("subscribeSave", { value: discount }) || `Subscribe & save ${discount}%`;
+    const options = intervals
+      .map(
+        (interval) =>
+          `<option value="${escapeHtml(interval)}">${escapeHtml(interval)}</option>`
+      )
+      .join("");
+    box.innerHTML =
+      `<label class="bundlestack-widget__subscribe-toggle">` +
+      `<input type="checkbox" class="bundlestack-widget__subscribe-check" aria-label="${escapeHtml(title)}">` +
+      `<span class="bundlestack-widget__subscribe-copy">` +
+      `<span class="bundlestack-widget__subscribe-title">${escapeHtml(title)} ${badgeText}</span>` +
+      `<span class="bundlestack-widget__subscribe-hint">${escapeHtml(t("subscribeHint") || "Delivered automatically. Cancel anytime.")}</span>` +
+      `</span></label>` +
+      `<select class="bundlestack-widget__subscribe-interval" aria-label="${escapeHtml(t("subscribeInterval") || "Delivery frequency")}">${options}</select>`;
+    const checkbox = box.querySelector(".bundlestack-widget__subscribe-check");
+    const select = box.querySelector(".bundlestack-widget__subscribe-interval");
+    checkbox?.addEventListener("change", () => {
+      box.classList.toggle("bundlestack-widget__subscribe--active", checkbox.checked);
+      widgetRoot.classList.toggle("bundlestack-widget--subscribed", checkbox.checked);
+      syncSubscriptionInputs(widgetRoot);
+    });
+    select?.addEventListener("change", () => syncSubscriptionInputs(widgetRoot));
+    tiersEl.insertAdjacentElement("afterend", box);
+    syncSubscriptionInputs(widgetRoot);
+  }
+
   async function postCartAdd(widgetRoot, quantity, { clearCart = false } = {}) {
     const variantId = getVariantId(widgetRoot);
     if (!variantId) return null;
 
     const qty = parseInt(quantity, 10);
     if (!qty || qty < 1) return null;
+    syncSubscriptionInputs(widgetRoot);
 
     try {
       if (clearCart) {
@@ -416,7 +488,10 @@
       "click",
       async (event) => {
         const selectedQty = getSelectedQty(widgetRoot);
-        if (!selectedQty) return;
+        if (!selectedQty) {
+          syncSubscriptionInputs(widgetRoot);
+          return;
+        }
 
         const minTierQty = parseInt(selectedQty, 10);
         if (!minTierQty || minTierQty < 2) return;
@@ -462,10 +537,14 @@
         "submit",
         () => {
           const selectedQty = getSelectedQty(widgetRoot);
-          if (!selectedQty) return;
+          if (!selectedQty) {
+            syncSubscriptionInputs(widgetRoot);
+            return;
+          }
           // ProductForm themes often preventDefault and immediately read
           // FormData, so update associated quantity inputs during capture.
           syncQuantityFromSelection(widgetRoot);
+          syncSubscriptionInputs(widgetRoot);
         },
         true
       );
@@ -626,8 +705,11 @@
               : t("buy", { qty: minQty });
             const badge = isBogo ? t("free") : formatBadge(display);
             const price = renderPrice(priceCents, display, currency);
+            const ribbon = tier.badge?.trim()
+              ? `<span class="bundlestack-widget__tier-ribbon">${escapeHtml(tier.badge.trim())}</span>`
+              : "";
 
-            return `<button type="button" class="bundlestack-widget__tier" data-min-qty="${cartQty}"><span class="bundlestack-widget__tier-radio" aria-hidden="true"></span><span class="bundlestack-widget__tier-label">${escapeHtml(label)}</span><span class="bundlestack-widget__tier-meta"><span class="bundlestack-widget__tier-badge">${escapeHtml(badge)}</span>${price}</span></button>`;
+            return `<button type="button" class="bundlestack-widget__tier" data-min-qty="${cartQty}">${ribbon}<span class="bundlestack-widget__tier-radio" aria-hidden="true"></span><span class="bundlestack-widget__tier-label">${escapeHtml(label)}</span><span class="bundlestack-widget__tier-meta"><span class="bundlestack-widget__tier-badge">${escapeHtml(badge)}</span>${price}</span></button>`;
           })
           .join("");
 
@@ -637,6 +719,7 @@
           });
         });
 
+        renderSubscription(root, offer, tiersEl);
         ensureClearButton(root, tiersEl);
         updateClearButton(root);
         installCheckoutGuards(root);

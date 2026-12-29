@@ -18,6 +18,7 @@ type ProductPickerFieldProps = {
   browseLabel?: string;
   resourceType?: "product" | "collection";
   onProductsChange?: (count: number) => void;
+  onSelectionChange?: (products: SelectedProduct[]) => void;
 };
 
 export function ProductPickerField({
@@ -27,6 +28,7 @@ export function ProductPickerField({
   browseLabel,
   resourceType = "product",
   onProductsChange,
+  onSelectionChange,
 }: ProductPickerFieldProps) {
   const { t } = useI18n();
   const shopify = useAppBridge();
@@ -38,6 +40,7 @@ export function ProductPickerField({
   const [products, setProducts] = useState<SelectedProduct[]>(initialProducts);
   const onProductsChangeRef = useRef(onProductsChange);
   const hiddenInputRef = useRef<HTMLInputElement>(null);
+  const onSelectionChangeRef = useRef(onSelectionChange);
 
   useEffect(() => {
     onProductsChangeRef.current = onProductsChange;
@@ -46,6 +49,14 @@ export function ProductPickerField({
   useEffect(() => {
     onProductsChangeRef.current?.(products.length);
   }, [products.length]);
+
+  useEffect(() => {
+    onSelectionChangeRef.current = onSelectionChange;
+  }, [onSelectionChange]);
+
+  useEffect(() => {
+    onSelectionChangeRef.current?.(products);
+  }, [products]);
 
   const hiddenValue = products.map((product) => product.id).join("\n");
 

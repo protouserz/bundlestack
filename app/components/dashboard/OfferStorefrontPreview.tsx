@@ -148,6 +148,11 @@ export function OfferStorefrontPreview({
                   : row.label}
               </span>
               <span className={styles.storefrontPreviewTierMeta}>
+                {row.ribbon ? (
+                  <span className={styles.storefrontPreviewTierRibbon}>
+                    {row.ribbon}
+                  </span>
+                ) : null}
                 <span className={styles.storefrontPreviewTierBadge}>
                   {tier
                     ? tierBadgeCopy(tier, source.offerType, t)
@@ -161,6 +166,33 @@ export function OfferStorefrontPreview({
           );
         })}
       </div>
+      {look.subscription?.enabled && source.offerType !== "bogo" ? (
+        <div className={styles.storefrontPreviewSubscribe}>
+          <div className={styles.storefrontPreviewSubscribeHead}>
+            <span className={styles.storefrontPreviewSubscribeTitle}>
+              {t("offers.subscribeSave", {
+                value: look.subscription.discountValue,
+              })}
+            </span>
+            {look.subscription.badge.trim() ? (
+              <span className={styles.storefrontPreviewSubscribeBadge}>
+                {look.subscription.badge.trim()}
+              </span>
+            ) : null}
+          </div>
+          <span className={styles.storefrontPreviewSubscribeOption}>
+            <span>{t("offers.subscribe")}</span>
+            <strong>−{look.subscription.discountValue}%</strong>
+          </span>
+          <span className={styles.storefrontPreviewSubscribeOption}>
+            <span>{t("offers.deliverEvery")}</span>
+            <span>{look.subscription.intervals[0]}</span>
+          </span>
+          <span className={styles.storefrontPreviewSubscribeOption}>
+            <span>{t("offers.oneTimePurchase")}</span>
+          </span>
+        </div>
+      ) : null}
       {detailed && selectedTier ? (
         <div
           className="bundlestack-widget bundlestack-widget--mix-detailed"

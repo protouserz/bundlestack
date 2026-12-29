@@ -8,6 +8,9 @@ query CartInput($collectionIds: [ID!] = []) {
     lines {
       id
       quantity
+      attribute(key: "_bundlestack_subscription") {
+        value
+      }
       cost {
         amountPerQuantity {
           amount

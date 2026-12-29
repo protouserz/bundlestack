@@ -8,6 +8,7 @@ import styles from "../offer-form/offer-form.module.css";
 import type {
   PromotionType,
   PromotionConfigMap,
+  ProgressiveGiftsConfig,
 } from "../../models/promotion.types";
 import { defaultConfigForType } from "../../models/promotion.types";
 import { useI18n } from "../../i18n/I18nProvider";
@@ -16,6 +17,7 @@ import type { MessageKey } from "../../i18n";
 const TYPE_LABEL: Record<PromotionType, MessageKey> = {
   bogo: "promotions.bogo",
   free_gift: "promotions.gifts",
+  progressive_gifts: "promotions.progressiveGifts",
   mix_match: "promotions.mix",
   bundle_builder: "promotions.builder",
   fbt: "promotions.fbt",
@@ -24,6 +26,7 @@ const TYPE_LABEL: Record<PromotionType, MessageKey> = {
 const TYPE_SHORT: Record<PromotionType, MessageKey> = {
   bogo: "promotions.bogoShort",
   free_gift: "promotions.giftsShort",
+  progressive_gifts: "promotions.progressiveGiftsShort",
   mix_match: "promotions.mixShort",
   bundle_builder: "promotions.builderShort",
   fbt: "promotions.fbtShort",
@@ -32,6 +35,7 @@ const TYPE_SHORT: Record<PromotionType, MessageKey> = {
 const TYPE_DESC: Record<PromotionType, MessageKey> = {
   bogo: "promotions.bogoDesc",
   free_gift: "promotions.giftsDesc",
+  progressive_gifts: "promotions.progressiveGiftsDesc",
   mix_match: "promotions.mixDesc",
   bundle_builder: "promotions.builderDesc",
   fbt: "promotions.fbtDesc",
@@ -102,6 +106,8 @@ export function PromotionFormShell({
   const [config, setConfig] = useState<PromotionConfigMap[PromotionType]>(
     defaultConfig ?? defaultConfigForType(promotionType),
   );
+  const [giftProducts, setGiftProducts] =
+    useState<SelectedProduct[]>(defaultGiftProducts);
   const mixConfig =
     promotionType === "mix_match"
       ? ((defaultConfig ?? defaultConfigForType("mix_match")) as PromotionConfigMap["mix_match"])
@@ -296,7 +302,8 @@ export function PromotionFormShell({
             ) : (
               <>
                 <p className={styles.cardDescription}>
-                  {promotionType === "free_gift"
+                  {promotionType === "free_gift" ||
+                  promotionType === "progressive_gifts"
                     ? t("promotions.productsHelpGift")
                     : promotionType === "fbt"
                       ? t("promotions.productsHelpFbt")
@@ -330,7 +337,8 @@ export function PromotionFormShell({
             </section>
           ) : null}
 
-          {promotionType === "free_gift" ? (
+          {promotionType === "free_gift" ||
+          promotionType === "progressive_gifts" ? (
             <section className={styles.card}>
               <h2 className={styles.cardTitle}>{t("promotions.giftProducts")}</h2>
               <p className={styles.cardDescription}>
@@ -341,6 +349,7 @@ export function PromotionFormShell({
                 initialProducts={defaultGiftProducts}
                 required={false}
                 browseLabel={t("promotions.browseGift")}
+                onSelectionChange={setGiftProducts}
               />
             </section>
           ) : null}
@@ -367,6 +376,7 @@ export function PromotionFormShell({
               <ConfigEditor
                 promotionType={promotionType}
                 config={config}
+                giftProducts={giftProducts}
                 onChange={setConfig}
               />
             )}
@@ -411,10 +421,12 @@ export function PromotionFormShell({
 function ConfigEditor({
   promotionType,
   config,
+  giftProducts,
   onChange,
 }: {
   promotionType: PromotionType;
   config: PromotionConfigMap[PromotionType];
+  giftProducts: SelectedProduct[];
   onChange: (next: PromotionConfigMap[PromotionType]) => void;
 }) {
   const { t } = useI18n();
@@ -502,6 +514,10 @@ function ConfigEditor({
             <option value="false">{t("promotions.sameNo")}</option>
           </select>
         </label>
+        <PromoBadgeField
+          value={c.badge ?? ""}
+          onChange={(badge) => onChange({ ...c, badge })}
+        />
       </div>
     );
   }
@@ -574,6 +590,172 @@ function ConfigEditor({
             <option value="true">{t("promotions.autoYes")}</option>
           </select>
         </label>
+        <PromoBadgeField
+          value={c.badge ?? ""}
+          onChange={(badge) => onChange({ ...c, badge })}
+        />
+      </div>
+    );
+  }
+
+  if (promotionType === "progressive_gifts") {
+    const c = config as ProgressiveGiftsConfig;
+    const updateMilestone = (
+      id: string,
+      patch: Partial<ProgressiveGiftsConfig["milestones"][number]>,
+    ) =>
+      onChange({
+        ...c,
+        milestones: c.milestones.map((milestone) =>
+          milestone.id === id ? { ...milestone, ...patch } : milestone,
+        ),
+      });
+    const addMilestone = () => {
+      const highest = c.milestones.reduce(
+        (max, milestone) => Math.max(max, Number(milestone.threshold) || 0),
+        0,
+      );
+      onChange({
+        ...c,
+        milestones: [
+          ...c.milestones,
+          {
+            id: `milestone-${Date.now()}`,
+            threshold: highest > 0 ? highest + 50 : 50,
+            label: "Free gift unlocked",
+            giftIndex: c.milestones.length,
+            giftQuantity: 1,
+          },
+        ],
+      });
+    };
+    return (
+      <div className={styles.fieldGrid}>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>{t("promotions.autoAdd")}</span>
+          <select
+            className={styles.select}
+            value={c.autoAdd !== false ? "true" : "false"}
+            onChange={(event) =>
+              onChange({ ...c, autoAdd: event.target.value === "true" })
+            }
+          >
+            <option value="false">{t("promotions.autoNo")}</option>
+            <option value="true">{t("promotions.autoYes")}</option>
+          </select>
+        </label>
+        <PromoBadgeField
+          value={c.badge ?? ""}
+          onChange={(badge) => onChange({ ...c, badge })}
+        />
+        <div className={styles.cardDescription}>
+          {t("promotions.progressiveMilestonesHelp")}
+        </div>
+        {c.milestones.map((milestone, index) => (
+          <div
+            key={milestone.id}
+            className={styles.fieldGrid}
+            style={{ gridColumn: "1 / -1" }}
+          >
+            <label className={styles.field}>
+              <span className={styles.fieldLabel}>
+                {t("promotions.milestoneThreshold")}
+              </span>
+              <input
+                className={styles.input}
+                type="number"
+                min={1}
+                value={milestone.threshold}
+                onChange={(event) =>
+                  updateMilestone(milestone.id, {
+                    threshold: Number(event.target.value) || 0,
+                  })
+                }
+              />
+            </label>
+            <label className={styles.field}>
+              <span className={styles.fieldLabel}>
+                {t("promotions.milestoneLabel")}
+              </span>
+              <input
+                className={styles.input}
+                value={milestone.label ?? ""}
+                onChange={(event) =>
+                  updateMilestone(milestone.id, {
+                    label: event.target.value,
+                  })
+                }
+              />
+            </label>
+            <label className={styles.field}>
+              <span className={styles.fieldLabel}>
+                {t("promotions.milestoneGiftProduct")}
+              </span>
+              <select
+                className={styles.select}
+                value={
+                  milestone.giftIndex != null &&
+                  milestone.giftIndex < giftProducts.length
+                    ? String(milestone.giftIndex)
+                    : ""
+                }
+                onChange={(event) => {
+                  const nextIndex = Number(event.target.value);
+                  const valid = event.target.value !== "" && Number.isInteger(nextIndex);
+                  updateMilestone(milestone.id, {
+                    giftIndex: valid ? nextIndex : 0,
+                    giftProductId: valid
+                      ? giftProducts[nextIndex]?.id
+                      : undefined,
+                  });
+                }}
+              >
+                <option value="">{t("promotions.selectGift")}</option>
+                {giftProducts.map((product, productIndex) => (
+                  <option key={product.id} value={productIndex}>
+                    {product.title}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className={styles.field}>
+              <span className={styles.fieldLabel}>{t("promotions.giftQty")}</span>
+              <input
+                className={styles.input}
+                type="number"
+                min={1}
+                value={milestone.giftQuantity}
+                onChange={(event) =>
+                  updateMilestone(milestone.id, {
+                    giftQuantity: Number(event.target.value) || 1,
+                  })
+                }
+              />
+            </label>
+            <div className={styles.field}>
+              <SButton
+                type="button"
+                variant="tertiary"
+                tone="critical"
+                onClick={() =>
+                  onChange({
+                    ...c,
+                    milestones: c.milestones.filter(
+                      (item) => item.id !== milestone.id,
+                    ),
+                  })
+                }
+              >
+                {t("common.remove")}
+              </SButton>
+            </div>
+          </div>
+        ))}
+        <div className={styles.field}>
+          <SButton type="button" variant="secondary" onClick={addMilestone}>
+            {t("promotions.addMilestone")}
+          </SButton>
+        </div>
       </div>
     );
   }
@@ -628,6 +810,10 @@ function ConfigEditor({
             }
           />
         </label>
+        <PromoBadgeField
+          value={c.badge ?? ""}
+          onChange={(badge) => onChange({ ...c, badge })}
+        />
       </div>
     );
   }
@@ -680,6 +866,10 @@ function ConfigEditor({
         <p className={styles.cardDescription}>
           {t("promotions.defaultSteps")}
         </p>
+        <PromoBadgeField
+          value={c.badge ?? ""}
+          onChange={(badge) => onChange({ ...c, badge })}
+        />
       </div>
     );
   }
@@ -741,6 +931,38 @@ function ConfigEditor({
           <option value="false">{t("common.no")}</option>
         </select>
       </label>
+      <PromoBadgeField
+        value={c.badge ?? ""}
+        onChange={(badge) => onChange({ ...c, badge })}
+      />
     </div>
+  );
+}
+
+function PromoBadgeField({
+  value,
+  onChange,
+}: {
+  value: string;
+  onChange: (value: string) => void;
+}) {
+  const { t } = useI18n();
+  return (
+    <label className={styles.field}>
+      <span className={styles.fieldLabel}>{t("promotions.badge")}</span>
+      <input
+        className={styles.input}
+        value={value}
+        maxLength={40}
+        list="promotion-badge-presets"
+        placeholder={t("promotions.badgePlaceholder")}
+        onChange={(event) => onChange(event.target.value)}
+      />
+      <datalist id="promotion-badge-presets">
+        <option value="Best Seller" />
+        <option value="Trending ✨" />
+        <option value="Most Popular 🔥" />
+      </datalist>
+    </label>
   );
 }

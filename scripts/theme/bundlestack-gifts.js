@@ -53,6 +53,61 @@
     return n;
   }
 
+  function progressiveSubtotal(promo, cart) {
+    var c = promo.config || {};
+    var giftIds = {};
+    (promo.giftProductIds || c.giftProductIds || []).forEach(function (id) {
+      giftIds[id] = 1;
+      giftIds[num(id)] = 1;
+    });
+    (c.milestones || []).forEach(function (milestone) {
+      if (milestone && milestone.giftProductId) {
+        giftIds[milestone.giftProductId] = 1;
+        giftIds[num(milestone.giftProductId)] = 1;
+      }
+    });
+    var ids = promo.productIds || [];
+    var subtotal = 0;
+    (cart.items || []).forEach(function (item) {
+      var pid = "gid://shopify/Product/" + item.product_id;
+      if (marked(item) || giftIds[pid] || giftIds[item.product_id]) return;
+      if (
+        ids.length &&
+        ids.indexOf(pid) < 0 &&
+        ids.indexOf(String(item.product_id)) < 0
+      ) {
+        return;
+      }
+      subtotal += (item.final_line_price || item.line_price || 0) / 100;
+    });
+    return subtotal;
+  }
+
+  function paintProgress(progressByPromo) {
+    document
+      .querySelectorAll(".bundlestack-widget__gift--progressive")
+      .forEach(function (box) {
+        var promoId = box.getAttribute("data-promo-id") || "";
+        if (!(promoId in progressByPromo)) return;
+        var subtotal = progressByPromo[promoId];
+        box.classList.toggle("bundlestack-widget__gift--unlocked", subtotal > 0);
+        box.querySelectorAll(".bundlestack-widget__gift-milestone").forEach(
+          function (row) {
+            var threshold = Number(row.getAttribute("data-threshold")) || 0;
+            var unlocked = threshold > 0 && subtotal >= threshold;
+            row.classList.toggle(
+              "bundlestack-widget__gift-milestone--unlocked",
+              unlocked,
+            );
+            row.setAttribute("aria-current", unlocked ? "true" : "false");
+            if (unlocked && threshold > 0) {
+              box.classList.add("bundlestack-widget__gift--unlocked");
+            }
+          },
+        );
+      });
+  }
+
   function ping() {
     try {
       document.dispatchEvent(new CustomEvent("cart:updated"));
@@ -107,12 +162,62 @@
         var cart = results[results.length - 1] || {};
         var keep = {};
         var seenPromos = {};
+        var progressByPromo = {};
         results.slice(0, results.length - 1).forEach(function (data) {
           ((data && data.promotions) || []).forEach(function (p) {
-            if (!p || p.promotionType !== "free_gift") return;
+            if (!p) return;
             var promoKey = p.id || p.title || "";
             if (promoKey && seenPromos[promoKey]) return;
             if (promoKey) seenPromos[promoKey] = 1;
+
+            if (p.promotionType === "progressive_gifts") {
+              var config = p.config || {};
+              var milestones = (config.milestones || []).slice().sort(function (a, b) {
+                return (Number(a.threshold) || 0) - (Number(b.threshold) || 0);
+              });
+              var subtotal = progressiveSubtotal(p, cart);
+              if (p.id) progressByPromo[p.id] = subtotal;
+              var variantByProduct = {};
+              (p.giftVariants || []).forEach(function (v) {
+                if (v && v.productId) variantByProduct[v.productId] = v;
+              });
+              var eligible = {};
+              var giftProducts = {};
+              (p.giftProductIds || config.giftProductIds || []).forEach(function (id) {
+                giftProducts[id] = 1;
+              });
+              milestones.forEach(function (milestone, index) {
+                var giftId = milestone && milestone.giftProductId;
+                if (!giftId) return;
+                giftProducts[giftId] = 1;
+                var threshold = Number(milestone.threshold) || 0;
+                if (threshold <= 0 || subtotal < threshold) return;
+                var qty = Math.max(
+                  1,
+                  Math.floor(Number(milestone.giftQuantity) || 1),
+                );
+                var variant =
+                  variantByProduct[giftId] ||
+                  (p.giftVariants || [])[
+                    milestone.giftIndex != null ? milestone.giftIndex : index
+                  ];
+                if (!variant || variant.available === false) return;
+                eligible[variant.id] = (eligible[variant.id] || 0) + qty;
+              });
+              Object.keys(eligible).forEach(function (variantId) {
+                keep[variantId] = 1;
+                var miss = eligible[variantId] - have(cart, variantId);
+                if (miss > 0) {
+                  var giftRow = { id: Number(variantId), quantity: miss };
+                  giftRow.properties = {};
+                  giftRow.properties[MARK] = "1";
+                  adds.push(giftRow);
+                }
+              });
+              return;
+            }
+
+            if (p.promotionType !== "free_gift") return;
             var ok = qualifies(p, cart);
             var need = Math.max(1, Number(p.config && p.config.giftQuantity) || 1);
             (p.giftVariants || []).forEach(function (v) {
@@ -130,6 +235,13 @@
             });
           });
         });
+        window.__bundlestackGiftProgress = progressByPromo;
+        paintProgress(progressByPromo);
+        try {
+          document.dispatchEvent(new CustomEvent("bundlestack:gift-progress"));
+        } catch (e) {
+          /* noop */
+        }
         (cart.items || []).forEach(function (item) {
           if (marked(item) && !keep[item.variant_id]) updates[item.key] = 0;
         });
@@ -176,6 +288,12 @@
       });
     };
   }
+
+  document.addEventListener("bundlestack:gift-progress", function () {
+    if (window.__bundlestackGiftProgress) {
+      paintProgress(window.__bundlestackGiftProgress);
+    }
+  });
 
   wrap();
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run);

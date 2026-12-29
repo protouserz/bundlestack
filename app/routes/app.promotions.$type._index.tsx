@@ -27,6 +27,7 @@ import styles from "../components/promotions/promotions.module.css";
 const TYPE_LABEL: Record<PromotionType, MessageKey> = {
   bogo: "promotions.bogo",
   free_gift: "promotions.gifts",
+  progressive_gifts: "promotions.progressiveGifts",
   mix_match: "promotions.mix",
   bundle_builder: "promotions.builder",
   fbt: "promotions.fbt",
@@ -35,6 +36,7 @@ const TYPE_LABEL: Record<PromotionType, MessageKey> = {
 const TYPE_SHORT: Record<PromotionType, MessageKey> = {
   bogo: "promotions.bogoShort",
   free_gift: "promotions.giftsShort",
+  progressive_gifts: "promotions.progressiveGiftsShort",
   mix_match: "promotions.mixShort",
   bundle_builder: "promotions.builderShort",
   fbt: "promotions.fbtShort",
@@ -43,6 +45,7 @@ const TYPE_SHORT: Record<PromotionType, MessageKey> = {
 const TYPE_DESC: Record<PromotionType, MessageKey> = {
   bogo: "promotions.bogoDesc",
   free_gift: "promotions.giftsDesc",
+  progressive_gifts: "promotions.progressiveGiftsDesc",
   mix_match: "promotions.mixDesc",
   bundle_builder: "promotions.builderDesc",
   fbt: "promotions.fbtDesc",

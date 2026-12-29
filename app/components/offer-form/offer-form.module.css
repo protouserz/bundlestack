@@ -138,19 +138,27 @@
 }
 
 .input,
-.select {
+.select,
+.textarea {
   width: 100%;
   padding: 0.625rem 0.75rem;
   border: 1px solid var(--offer-border);
   border-radius: 10px;
   background: #fff;
+  font-family: inherit;
   font-size: 0.9375rem;
   color: var(--offer-text);
   box-sizing: border-box;
 }
 
+.textarea {
+  min-height: 84px;
+  resize: vertical;
+}
+
 .input:focus,
-.select:focus {
+.select:focus,
+.textarea:focus {
   outline: none;
   border-color: var(--offer-accent);
   box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.15);

@@ -1,5 +1,5 @@
 import type { AdminApiContext } from "@shopify/shopify-app-react-router/server";
-import { isBogoOffer, type DiscountTier } from "./offer";
+import { isBogoOffer, type DiscountTier, type WidgetLook } from "./offer";
 import {
   listAllAutomaticDiscountNodes,
   normalizeDiscountNodeId,
@@ -26,6 +26,7 @@ type SerializedOffer = {
   productIds: string[];
   collectionIds?: string[];
   tiers: DiscountTier[];
+  widgetLook?: WidgetLook | null;
   discountIds?: string[];
   startsAt?: Date | string | null;
   endsAt?: Date | string | null;
@@ -130,10 +131,17 @@ export function functionConfigurationValue(offer: SerializedOffer) {
     discountValue: Math.min(50, Math.max(0, tier.discountValue)),
   }));
 
+  const subscription = offer.widgetLook?.subscription;
+  const subscriptionDiscount =
+    subscription?.enabled === true
+      ? Math.min(50, Math.max(0, Math.round(Number(subscription.discountValue) || 0)))
+      : 0;
+
   return JSON.stringify({
     productIds: offer.productIds,
     collectionIds: offer.collectionIds ?? [],
     tiers,
+    ...(subscriptionDiscount > 0 ? { subscriptionDiscount } : {}),
   });
 }
 

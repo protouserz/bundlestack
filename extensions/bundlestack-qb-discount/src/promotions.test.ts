@@ -129,6 +129,72 @@ describe("promotion discounts", () => {
     });
   });
 
+  it("unlocks each progressive gift milestone the cart reaches", () => {
+    const payload = input(
+      {
+        type: "progressive_gifts",
+        milestones: [
+          {
+            threshold: 20,
+            giftProductId: "gid://shopify/Product/2",
+            giftQuantity: 1,
+          },
+          {
+            threshold: 100,
+            giftProductId: "gid://shopify/Product/3",
+            giftQuantity: 1,
+          },
+        ],
+        productIds: [],
+      },
+      3,
+    );
+    payload.cart.lines.push({
+      id: "gid://shopify/CartLine/2",
+      quantity: 1,
+      cost: { amountPerQuantity: { amount: "4.0" } },
+      merchandise: {
+        __typename: "ProductVariant" as const,
+        id: "gid://shopify/ProductVariant/3",
+        product: {
+          id: "gid://shopify/Product/3",
+          inAnyCollection: false,
+        },
+      },
+    } as never);
+
+    const result = cartLinesDiscountsGenerateRun(payload as never);
+    const candidates = result.operations[0]?.productDiscountsAdd?.candidates ?? [];
+    expect(candidates).toHaveLength(1);
+    expect(candidates[0]?.targets).toEqual([
+      { cartLine: { id: "gid://shopify/CartLine/1", quantity: 1 } },
+    ]);
+    expect(candidates[0]?.message).toBe("Free gift unlocked");
+  });
+
+  it("stacks an extra subscription discount on the selected tier", () => {
+    const payload = input(
+      {
+        productIds: ["gid://shopify/Product/1"],
+        tiers: [{ minQty: 2, discountValue: 10 }],
+        subscriptionDiscount: 5,
+      },
+      3,
+    );
+    (payload.cart.lines[0] as unknown as { attribute: { value: string } }).attribute = {
+      value: "1",
+    };
+
+    const result = cartLinesDiscountsGenerateRun(payload as never);
+    const candidates = result.operations[0]?.productDiscountsAdd?.candidates ?? [];
+    expect(candidates).toHaveLength(1);
+    expect(candidates[0]?.targets).toEqual([
+      { cartLine: { id: "gid://shopify/CartLine/0" } },
+    ]);
+    expect(candidates[0]?.message).toBe("Subscribe & save 15%");
+    expect(candidates[0]?.value).toMatchObject({ percentage: { value: 15 } });
+  });
+
   it("localizes checkout messages for the cart language", () => {
     const result = cartLinesDiscountsGenerateRun({
       ...input(

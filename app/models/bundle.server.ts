@@ -931,6 +931,7 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
     layout: formData.get("widgetLayout"),
     placement: formData.get("widgetPlacement"),
     mixStyle: formData.get("widgetMixStyle"),
+    subscription: formData.get("subscription"),
   });
 
   if (offerType === OFFER_TYPE_BOGO) {
@@ -984,6 +985,10 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
     const discountType = String(record.discountType ?? "");
     const label =
       typeof record.label === "string" ? record.label.trim() : undefined;
+    const badge =
+      typeof record.badge === "string"
+        ? record.badge.trim().slice(0, 40)
+        : undefined;
 
     if (!Number.isInteger(minQty) || minQty < 2) {
       throw new Response(
@@ -1025,6 +1030,7 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
       discountType,
       discountValue,
       ...(label ? { label } : {}),
+      ...(badge ? { badge } : {}),
     };
   });
 

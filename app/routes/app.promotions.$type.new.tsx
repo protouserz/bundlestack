@@ -26,6 +26,7 @@ import styles from "../components/offer-form/offer-form.module.css";
 const TYPE_LABEL: Record<PromotionType, MessageKey> = {
   bogo: "promotions.bogo",
   free_gift: "promotions.gifts",
+  progressive_gifts: "promotions.progressiveGifts",
   mix_match: "promotions.mix",
   bundle_builder: "promotions.builder",
   fbt: "promotions.fbt",

@@ -15,6 +15,7 @@ type BillingCheck = {
 export const FREE_PROMOTION_TYPES: readonly PromotionType[] = [
   "bogo",
   "free_gift",
+  "progressive_gifts",
   "fbt",
   "mix_match",
   "bundle_builder",

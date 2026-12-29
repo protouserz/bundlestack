@@ -8,6 +8,7 @@ import {
   widgetLayoutClass,
   widgetMixClass,
   type DiscountTier,
+  type SubscriptionConfig,
   type WidgetLook,
 } from "../../models/offer";
 import { useI18n } from "../../i18n/I18nProvider";
@@ -24,6 +25,7 @@ type WidgetLookCardProps = {
   onChange: (look: WidgetLook) => void;
   offerType: string;
   tiers: DiscountTier[];
+  subscription?: SubscriptionConfig;
 };
 
 function presetSelected(
@@ -45,6 +47,7 @@ export function WidgetLookCard({
   onChange,
   offerType,
   tiers,
+  subscription,
 }: WidgetLookCardProps) {
   const { t } = useI18n();
   const rows = tiers;
@@ -96,6 +99,9 @@ export function WidgetLookCard({
                   layout,
                   placement,
                   mixStyle,
+                  ...(look.subscription
+                    ? { subscription: look.subscription }
+                    : {}),
                 })
               }
             >
@@ -241,6 +247,7 @@ export function WidgetLookCard({
             rows={rows}
             selectedIndex={selectedIndex}
             mixStyle={mixStyle}
+            subscription={subscription}
           />
         ) : null}
         <label className={styles.lookPreviewQty}>
@@ -255,6 +262,7 @@ export function WidgetLookCard({
             rows={rows}
             selectedIndex={selectedIndex}
             mixStyle={mixStyle}
+            subscription={subscription}
           />
         ) : null}
         <button type="button" className={styles.lookPreviewAtc} tabIndex={-1}>
@@ -272,6 +280,7 @@ function WidgetPreview({
   rows,
   selectedIndex,
   mixStyle,
+  subscription,
 }: {
   look: WidgetLook;
   layoutClass: string;
@@ -279,6 +288,7 @@ function WidgetPreview({
   rows: DiscountTier[];
   selectedIndex: number;
   mixStyle: WidgetLook["mixStyle"];
+  subscription?: SubscriptionConfig;
 }) {
   const { t } = useI18n();
   const detailed = mixStyle === "detailed";
@@ -336,6 +346,11 @@ function WidgetPreview({
                   {tierLabelCopy(tier, offerType, t)}
                 </span>
                 <span className="bundlestack-widget__tier-meta">
+                  {tier.badge?.trim() ? (
+                    <span className="bundlestack-widget__tier-ribbon">
+                      {tier.badge.trim().slice(0, 40)}
+                    </span>
+                  ) : null}
                   <span className="bundlestack-widget__tier-badge">
                     {tierBadgeCopy(tier, offerType, t)}
                   </span>
@@ -414,6 +429,41 @@ function WidgetPreview({
           );
         })}
       </div>
+      {subscription?.enabled && offerType !== "bogo" ? (
+        <div className="bundlestack-widget__subscribe">
+          <div className="bundlestack-widget__subscribe-head">
+            <p className="bundlestack-widget__subscribe-title">
+              {t("offers.subscribeSave", {
+                value: subscription.discountValue,
+              })}
+            </p>
+            {subscription.badge.trim() ? (
+              <span className="bundlestack-widget__subscribe-badge">
+                {subscription.badge.trim()}
+              </span>
+            ) : null}
+          </div>
+          <span className="bundlestack-widget__subscribe-option">
+            <input type="radio" checked readOnly tabIndex={-1} />
+            <span>{t("offers.subscribe")}</span>
+            <span className="bundlestack-widget__subscribe-save">
+              −{subscription.discountValue}%
+            </span>
+          </span>
+          <span className="bundlestack-widget__subscribe-option bundlestack-widget__subscribe-freq">
+            <span>{t("offers.deliverEvery")}</span>
+            <select disabled tabIndex={-1}>
+              {subscription.intervals.map((interval) => (
+                <option key={interval}>{interval}</option>
+              ))}
+            </select>
+          </span>
+          <span className="bundlestack-widget__subscribe-option">
+            <input type="radio" readOnly tabIndex={-1} />
+            <span>{t("offers.oneTimePurchase")}</span>
+          </span>
+        </div>
+      ) : null}
     </div>
   );
 }

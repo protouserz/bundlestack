@@ -1,6 +1,7 @@
 export const PROMOTION_TYPES = [
   "bogo",
   "free_gift",
+  "progressive_gifts",
   "mix_match",
   "bundle_builder",
   "fbt",
@@ -19,6 +20,7 @@ export type BogoConfig = {
   getDiscountValue: number;
   sameProduct: boolean;
   getProductIds: string[];
+  badge?: string;
 };
 
 export type FreeGiftConfig = {
@@ -27,6 +29,24 @@ export type FreeGiftConfig = {
   giftProductIds: string[];
   giftQuantity: number;
   autoAdd: boolean;
+  badge?: string;
+};
+
+export type ProgressiveGiftMilestone = {
+  id: string;
+  threshold: number;
+  label?: string;
+  giftProductId?: string;
+  /** Index into ProgressiveGiftsConfig.giftProductIds (admin pairing). */
+  giftIndex?: number;
+  giftQuantity: number;
+};
+
+export type ProgressiveGiftsConfig = {
+  milestones: ProgressiveGiftMilestone[];
+  giftProductIds: string[];
+  autoAdd: boolean;
+  badge?: string;
 };
 
 export type MixMatchConfig = {
@@ -34,6 +54,7 @@ export type MixMatchConfig = {
   discountType: Exclude<DiscountValueType, "free">;
   discountValue: number;
   allowCollections: boolean;
+  badge?: string;
 };
 
 export type BundleBuilderStep = {
@@ -49,6 +70,7 @@ export type BundleBuilderConfig = {
   discountType: Exclude<DiscountValueType, "free">;
   discountValue: number;
   minStepsCompleted: number;
+  badge?: string;
 };
 
 export type FbtConfig = {
@@ -58,11 +80,13 @@ export type FbtConfig = {
   discountValue: number;
   requireAll: boolean;
   headline: string;
+  badge?: string;
 };
 
 export type PromotionConfigMap = {
   bogo: BogoConfig;
   free_gift: FreeGiftConfig;
+  progressive_gifts: ProgressiveGiftsConfig;
   mix_match: MixMatchConfig;
   bundle_builder: BundleBuilderConfig;
   fbt: FbtConfig;
@@ -99,6 +123,13 @@ export const PROMOTION_TYPE_META: Record<
     shortLabel: "Gifts",
     description: "Reward carts that hit a spend or quantity threshold with a free product.",
     href: "/app/promotions/free-gifts",
+  },
+  progressive_gifts: {
+    label: "Progressive gifts",
+    shortLabel: "Gifts+",
+    description:
+      "Unlock free gifts as cart value climbs through multiple spend milestones.",
+    href: "/app/promotions/progressive-gifts",
   },
   mix_match: {
     label: "Mix & match",
@@ -138,6 +169,27 @@ export function defaultConfigForType(type: PromotionType): PromotionConfigMap[Pr
         giftProductIds: [],
         giftQuantity: 1,
         autoAdd: false,
+      };
+    case "progressive_gifts":
+      return {
+        milestones: [
+          {
+            id: "milestone-1",
+            threshold: 50,
+            label: "Free gift unlocked",
+            giftIndex: 0,
+            giftQuantity: 1,
+          },
+          {
+            id: "milestone-2",
+            threshold: 100,
+            label: "Free gift unlocked",
+            giftIndex: 1,
+            giftQuantity: 1,
+          },
+        ],
+        giftProductIds: [],
+        autoAdd: true,
       };
     case "mix_match":
       return {
@@ -204,6 +256,18 @@ export function summarizePromotionConfig(
       if (c.minSubtotal != null) return `Free gift over $${c.minSubtotal}`;
       if (c.minQuantity != null) return `Free gift at ${c.minQuantity}+ items`;
       return "Free gift offer";
+    }
+    case "progressive_gifts": {
+      const c = config as ProgressiveGiftsConfig;
+      const thresholds = (c.milestones ?? [])
+        .map((milestone) => Number(milestone.threshold) || 0)
+        .filter((value) => value > 0);
+      const count = c.milestones?.length ?? 0;
+      if (count === 0) return "Progressive gifts";
+      const top = thresholds.length > 0 ? Math.max(...thresholds) : 0;
+      return top > 0
+        ? `${count} gift milestone${count === 1 ? "" : "s"} · up to $${top}`
+        : `${count} gift milestone${count === 1 ? "" : "s"}`;
     }
     case "mix_match": {
       const c = config as MixMatchConfig;

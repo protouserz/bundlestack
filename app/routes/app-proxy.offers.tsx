@@ -200,7 +200,9 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
         (promotion) => promotion.promotionType === "mix_match",
       );
       const needsGifts = allowed.some(
-        (promotion) => promotion.promotionType === "free_gift",
+        (promotion) =>
+          promotion.promotionType === "free_gift" ||
+          promotion.promotionType === "progressive_gifts",
       );
       if (!needsPieces && !needsGifts) return allowed;
       const admin = await resolveAdmin(shop, proxyAdmin);

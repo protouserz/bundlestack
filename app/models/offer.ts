@@ -11,8 +11,24 @@ export type DiscountTier = {
   discountType: "percentage" | "fixed";
   discountValue: number;
   label?: string;
+  /** Optional ribbon shown on the tier button (e.g. "Most popular 🔥"). */
+  badge?: string;
   /** BOGO only: number of units that are free (or 100% off). */
   getQty?: number;
+};
+
+export type SubscriptionConfig = {
+  enabled: boolean;
+  discountValue: number;
+  intervals: string[];
+  badge: string;
+};
+
+export const DEFAULT_SUBSCRIPTION: SubscriptionConfig = {
+  enabled: false,
+  discountValue: 10,
+  intervals: ["Every week", "Every 2 weeks", "Every month"],
+  badge: "Best Seller",
 };
 
 export type WidgetLayout = "stack" | "row" | "wrap";
@@ -29,6 +45,7 @@ export type WidgetLook = {
   layout: WidgetLayout;
   placement: WidgetPlacement;
   mixStyle: MixStyle;
+  subscription?: SubscriptionConfig;
 };
 
 export type BundleOfferInput = {
@@ -228,6 +245,47 @@ export function isThemeLook(look: WidgetLook | null | undefined) {
   return Boolean(look?.matchTheme);
 }
 
+export function parseSubscription(raw: unknown): SubscriptionConfig {
+  let data: Record<string, unknown> = {};
+  if (typeof raw === "string") {
+    try {
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+        data = parsed as Record<string, unknown>;
+      }
+    } catch {
+      data = {};
+    }
+  } else if (raw && typeof raw === "object" && !Array.isArray(raw)) {
+    data = raw as Record<string, unknown>;
+  }
+  const enabled =
+    data.enabled === true ||
+    data.enabled === "true" ||
+    data.enabled === "on" ||
+    data.enabled === "1";
+  const rawDiscount = Number(data.discountValue);
+  const discountValue = Number.isFinite(rawDiscount)
+    ? Math.min(50, Math.max(1, Math.round(rawDiscount)))
+    : DEFAULT_SUBSCRIPTION.discountValue;
+  const rawIntervals = Array.isArray(data.intervals)
+    ? data.intervals
+    : typeof data.intervals === "string"
+      ? data.intervals.split(/[\n,]/)
+      : DEFAULT_SUBSCRIPTION.intervals;
+  const intervals = rawIntervals
+    .map((value) => (typeof value === "string" ? value.trim().slice(0, 40) : ""))
+    .filter(Boolean)
+    .slice(0, 8);
+  const badge = typeof data.badge === "string" ? data.badge.trim().slice(0, 40) : "";
+  return {
+    enabled,
+    discountValue,
+    intervals: intervals.length > 0 ? intervals : DEFAULT_SUBSCRIPTION.intervals,
+    badge,
+  };
+}
+
 export function parseWidgetLook(raw: unknown): WidgetLook {
   const data =
     raw && typeof raw === "object" && !Array.isArray(raw)
@@ -241,9 +299,17 @@ export function parseWidgetLook(raw: unknown): WidgetLook {
   const layout = parseLayout(data.layout);
   const placement = parsePlacement(data.placement);
   const mixStyle = parseMixStyle(data.mixStyle);
+  const subscription = parseSubscription(data.subscription);
 
   if (matchTheme) {
-    return { ...DEFAULT_WIDGET_LOOK, heading, layout, placement, mixStyle };
+    return {
+      ...DEFAULT_WIDGET_LOOK,
+      heading,
+      layout,
+      placement,
+      mixStyle,
+      subscription,
+    };
   }
 
   return {
@@ -259,6 +325,7 @@ export function parseWidgetLook(raw: unknown): WidgetLook {
     layout,
     placement,
     mixStyle,
+    subscription,
   };
 }
 
@@ -359,6 +426,7 @@ export type StorefrontPreviewRow = {
   key: string;
   label: string;
   badge: string;
+  ribbon?: string;
   unitPrice: string;
   unitPriceLabel: string;
   defaultSelected: boolean;
@@ -438,6 +506,7 @@ export function storefrontPreviewModel(
         : tier.discountType === "percentage"
           ? `Save ${tier.discountValue}%`
           : `Save $${tier.discountValue}`,
+      ...(tier.badge?.trim() ? { ribbon: tier.badge.trim().slice(0, 40) } : {}),
       unitPrice,
       unitPriceLabel: `${unitPrice} each`,
       defaultSelected: isBogo && index === 0,

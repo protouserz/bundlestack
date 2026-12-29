@@ -10,6 +10,8 @@ export type CheckoutMessages = {
   bundlePct: string;
   fbtAmount: string;
   fbtPct: string;
+  subscribeSavePct?: string;
+  progressiveGift?: string;
 };
 
 const EN: CheckoutMessages = {
@@ -24,6 +26,8 @@ const EN: CheckoutMessages = {
   bundlePct: "Bundle {value}% off",
   fbtAmount: "Frequently bought ${value} off",
   fbtPct: "Frequently bought {value}% off",
+  subscribeSavePct: "Subscribe & save {value}%",
+  progressiveGift: "Free gift unlocked",
 };
 
 const BY_LANG: Record<string, CheckoutMessages> = {

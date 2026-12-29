@@ -7,6 +7,8 @@ import {
   type BundleBuilderConfig,
   type FbtConfig,
   type FreeGiftConfig,
+  type ProgressiveGiftMilestone,
+  type ProgressiveGiftsConfig,
   type PromotionConfigMap,
   type PromotionRecord,
   type PromotionType,
@@ -164,6 +166,14 @@ function promotionAppliesToProduct(
         promotion.productIds.includes(productId) || gifts.includes(productId)
       );
     }
+    case "progressive_gifts": {
+      const prog = promotion.config as ProgressiveGiftsConfig;
+      const gifts = progressiveGiftProductIds(prog);
+      if (promotion.productIds.length === 0) return true;
+      return (
+        promotion.productIds.includes(productId) || gifts.includes(productId)
+      );
+    }
     case "bundle_builder": {
       const builder = promotion.config as BundleBuilderConfig;
       const stepIds = (builder.steps ?? []).flatMap((step) => step.productIds);
@@ -281,6 +291,11 @@ export async function getActivePromotionsForProduct(
       if (promotion.promotionType === "free_gift") {
         base.giftProductIds =
           (promotion.config as FreeGiftConfig).giftProductIds ?? [];
+      }
+      if (promotion.promotionType === "progressive_gifts") {
+        base.giftProductIds = progressiveGiftProductIds(
+          promotion.config as ProgressiveGiftsConfig,
+        );
       }
       if (promotion.promotionType === "fbt") {
         const fbt = promotion.config as FbtConfig;
@@ -454,6 +469,55 @@ export function parsePromotionForm(
     assertProductGids(giftProductIds, "gift product ID");
     gift.giftProductIds = giftProductIds;
   }
+
+  if (expectedType === "progressive_gifts") {
+    const prog = config as PromotionConfigMap["progressive_gifts"];
+    const giftProductIds = parseIdList(giftProductIdsRaw);
+    assertProductGids(giftProductIds, "gift product ID");
+    prog.giftProductIds = giftProductIds;
+    prog.autoAdd = prog.autoAdd !== false;
+    const rawMilestones = Array.isArray(prog.milestones) ? prog.milestones : [];
+    prog.milestones = rawMilestones
+      .filter(
+        (milestone): milestone is ProgressiveGiftMilestone =>
+          Boolean(milestone && typeof milestone === "object"),
+      )
+      .map((milestone, index) => {
+        const rawIndex = Number(milestone.giftIndex);
+        const giftIndex =
+          Number.isInteger(rawIndex) && rawIndex >= 0 ? rawIndex : index;
+        const picked =
+          milestone.giftProductId &&
+          giftProductIds.includes(milestone.giftProductId)
+            ? milestone.giftProductId
+            : giftProductIds[giftIndex] ?? giftProductIds[index] ?? "";
+        const threshold = Number(milestone.threshold);
+        const qty = Number(milestone.giftQuantity);
+        return {
+          id:
+            typeof milestone.id === "string" && milestone.id
+              ? milestone.id
+              : `milestone-${index + 1}`,
+          threshold: Number.isFinite(threshold) ? Math.max(0, threshold) : 0,
+          ...(typeof milestone.label === "string" && milestone.label.trim()
+            ? { label: milestone.label.trim().slice(0, 80) }
+            : {}),
+          giftIndex,
+          ...(picked ? { giftProductId: picked } : {}),
+          giftQuantity: Number.isFinite(qty)
+            ? Math.max(1, Math.floor(qty))
+            : 1,
+        };
+      });
+  }
+
+  const badgeRecord = config as { badge?: unknown };
+  const badge =
+    typeof badgeRecord.badge === "string"
+      ? badgeRecord.badge.trim().slice(0, 40)
+      : "";
+  if (badge) badgeRecord.badge = badge;
+  else delete badgeRecord.badge;
 
   if (expectedType === "fbt") {
     const fbt = config as PromotionConfigMap["fbt"];
@@ -759,6 +823,33 @@ export async function attachMixMatchPieces(
   }
 }
 
+function progressiveGiftProductIds(config: ProgressiveGiftsConfig): string[] {
+  const ids = [
+    ...(config.giftProductIds ?? []),
+    ...(config.milestones ?? [])
+      .map((milestone) => milestone.giftProductId)
+      .filter((id): id is string => Boolean(id)),
+  ];
+  return [...new Set(ids.filter(Boolean))];
+}
+
+/** Gift product IDs for free gift and progressive gift promotions. */
+function giftPromoProductIds(promotion: StorefrontPromotion): string[] {
+  if (promotion.promotionType === "free_gift") {
+    const config = promotion.config as FreeGiftConfig;
+    return [...new Set([...(config.giftProductIds ?? []), ...(promotion.giftProductIds ?? [])])];
+  }
+  if (promotion.promotionType === "progressive_gifts") {
+    return [
+      ...new Set([
+        ...progressiveGiftProductIds(promotion.config as ProgressiveGiftsConfig),
+        ...(promotion.giftProductIds ?? []),
+      ]),
+    ];
+  }
+  return [];
+}
+
 /** Attach first available gift variants so the storefront can show and auto-add gifts. */
 export async function attachFreeGiftVariants(
   admin: AdminGraphql,
@@ -766,9 +857,13 @@ export async function attachFreeGiftVariants(
 ): Promise<StorefrontPromotion[]> {
   const productIds: string[] = [];
   for (const promotion of promotions) {
-    if (promotion.promotionType !== "free_gift") continue;
-    const config = promotion.config as FreeGiftConfig;
-    for (const id of config.giftProductIds ?? promotion.giftProductIds ?? []) {
+    if (
+      promotion.promotionType !== "free_gift" &&
+      promotion.promotionType !== "progressive_gifts"
+    ) {
+      continue;
+    }
+    for (const id of giftPromoProductIds(promotion)) {
       if (id && !productIds.includes(id) && productIds.length < 12) {
         productIds.push(id);
       }
@@ -845,9 +940,13 @@ export async function attachFreeGiftVariants(
     }
 
     return promotions.map((promotion) => {
-      if (promotion.promotionType !== "free_gift") return promotion;
-      const config = promotion.config as FreeGiftConfig;
-      const giftVariants = (config.giftProductIds ?? promotion.giftProductIds ?? [])
+      if (
+        promotion.promotionType !== "free_gift" &&
+        promotion.promotionType !== "progressive_gifts"
+      ) {
+        return promotion;
+      }
+      const giftVariants = giftPromoProductIds(promotion)
         .map((id) => byProduct.get(id))
         .filter(
           (

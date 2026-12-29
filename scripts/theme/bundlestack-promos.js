@@ -30,8 +30,14 @@
   }
 
   function renderTextPromo(promo) {
+    const badge = promo.config && promo.config.badge;
     return (
       '<div class="bundlestack-widget__promo">' +
+      (badge
+        ? '<span class="bundlestack-widget__promo-badge">' +
+          escapeHtml(badge) +
+          "</span>"
+        : "") +
       '<p class="bundlestack-widget__promo-title">' +
       escapeHtml(promo.title || "Offer") +
       "</p>" +
@@ -489,6 +495,61 @@
     );
   }
 
+  function progressiveGiftPromo(promotions) {
+    return (promotions || []).find(function (promo) {
+      return promo && promo.promotionType === "progressive_gifts";
+    });
+  }
+
+  function progressiveMarkup(promo, currency) {
+    const config = (promo && promo.config) || {};
+    const milestones = (config.milestones || []).slice().sort(function (a, b) {
+      return (Number(a.threshold) || 0) - (Number(b.threshold) || 0);
+    });
+    const variants = (promo && promo.giftVariants) || [];
+    const rows = milestones
+      .map(function (milestone, index) {
+        const variant =
+          variants.find(function (item) {
+            return item.productId === milestone.giftProductId;
+          }) || variants[milestone.giftIndex != null ? milestone.giftIndex : index];
+        return (
+          '<li class="bundlestack-widget__gift-milestone" data-threshold="' +
+          (Number(milestone.threshold) || 0) +
+          '">' +
+          '<span class="bundlestack-widget__gift-milestone-dot" aria-hidden="true"></span>' +
+          '<span class="bundlestack-widget__gift-milestone-threshold">' +
+          escapeHtml(money(Number(milestone.threshold) || 0, currency)) +
+          "</span>" +
+          '<span class="bundlestack-widget__gift-milestone-title">' +
+          escapeHtml(milestone.label || t("freeGift") || "Free gift") +
+          "</span>" +
+          (variant && variant.title
+            ? '<span class="bundlestack-widget__gift-milestone-gift">' +
+              escapeHtml(variant.title) +
+              "</span>"
+            : "") +
+          "</li>"
+        );
+      })
+      .join("");
+    const badge = config.badge || t("progressiveGifts") || "Unlock free gifts";
+    return (
+      '<div class="bundlestack-widget__gift bundlestack-widget__gift--progressive" data-promo-id="' +
+      escapeHtml(promo.id || "") +
+      '">' +
+      '<span class="bundlestack-widget__gift-badge">' +
+      escapeHtml(badge) +
+      "</span>" +
+      '<p class="bundlestack-widget__gift-title">' +
+      escapeHtml(promo.title || t("freeGift") || "Free gift") +
+      "</p>" +
+      '<ul class="bundlestack-widget__gift-milestones">' +
+      rows +
+      "</ul></div>"
+    );
+  }
+
   function placeGift(root, promotions) {
     root.querySelectorAll(".bundlestack-widget__gift").forEach(function (node) {
       if (!node.closest(".bundlestack-widget__mix")) node.remove();
@@ -794,10 +855,24 @@
         renderedMix = true;
         return;
       }
+      if (promo.promotionType === "progressive_gifts") {
+        host.insertAdjacentHTML(
+          "beforeend",
+          progressiveMarkup(promo, root.dataset.currency || "USD"),
+        );
+        return;
+      }
       if (promo.promotionType === "free_gift" && detailedMix(root)) return;
       host.insertAdjacentHTML("beforeend", renderTextPromo(promo));
     });
     placeGift(root, promotions);
+    try {
+      document.dispatchEvent(
+        new CustomEvent("bundlestack:gift-progress"),
+      );
+    } catch {
+      /* noop */
+    }
     if (root.dataset.bsGiftWatch !== "1") {
       root.dataset.bsGiftWatch = "1";
       root.addEventListener("click", function (event) {

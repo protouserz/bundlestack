@@ -759,3 +759,61 @@
   font-weight: 600;
   color: var(--preview-accent);
 }
+
+.storefrontPreviewTierRibbon {
+  padding: 0.12rem 0.45rem;
+  border-radius: 999px;
+  background: var(--preview-text);
+  color: var(--preview-surface);
+  font-size: 0.625rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.storefrontPreviewSubscribe {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  margin-top: 0.75rem;
+  padding: 0.75rem 0.875rem;
+  border: 1px dashed var(--preview-accent);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--preview-text);
+  font-size: 0.8125rem;
+}
+
+.storefrontPreviewSubscribeHead {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+}
+
+.storefrontPreviewSubscribeTitle {
+  font-weight: 700;
+}
+
+.storefrontPreviewSubscribeBadge {
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: var(--preview-accent);
+  color: #fff;
+  font-size: 0.625rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.storefrontPreviewSubscribeOption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.storefrontPreviewSubscribeOption strong {
+  color: var(--preview-accent);
+}

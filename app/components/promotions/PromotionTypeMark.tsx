@@ -4,6 +4,7 @@ import styles from "./promotions.module.css";
 const TONE: Record<PromotionType, string> = {
   bogo: styles.toneBogo,
   free_gift: styles.toneGift,
+  progressive_gifts: styles.toneGift,
   mix_match: styles.toneMix,
   bundle_builder: styles.toneBuilder,
   fbt: styles.toneFbt,
@@ -19,7 +20,7 @@ export function PromotionTypeMark({ type }: { type: PromotionType }) {
             <rect x="13" y="5" width="8" height="14" rx="2" stroke="currentColor" strokeWidth="1.75" />
           </>
         ) : null}
-        {type === "free_gift" ? (
+        {type === "free_gift" || type === "progressive_gifts" ? (
           <>
             <path
               d="M4 10h16v10H4V10Z"

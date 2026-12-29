@@ -39,6 +39,14 @@ type FunctionConfig = {
   anchorProductIds?: string[];
   recommendedProductIds?: string[];
   requireAll?: boolean;
+  subscriptionDiscount?: number;
+  milestones?: Array<{
+    threshold?: number;
+    minSubtotal?: number;
+    giftProductId?: string;
+    giftQuantity?: number;
+  }>;
+  autoAdd?: boolean;
 };
 
 type MatchingLine = {
@@ -46,6 +54,7 @@ type MatchingLine = {
   quantity: number;
   productId: string;
   unitPrice: number;
+  subscribed: boolean;
 };
 
 function parseConfig(value: unknown): FunctionConfig | null {
@@ -109,11 +118,15 @@ function matchingLines(
       continue;
     }
     if (restrictToProducts && !allowedProducts.has(productId)) continue;
+    const attribute = (
+      line as unknown as { attribute?: { value?: string | null } | null }
+    ).attribute;
     lines.push({
       id: line.id,
       quantity: line.quantity,
       productId,
       unitPrice: Number(line.cost.amountPerQuantity.amount),
+      subscribed: Boolean(attribute?.value && attribute.value.trim()),
     });
   }
   return lines;
@@ -409,6 +422,77 @@ function runFreeGift(
   };
 }
 
+function runProgressiveGifts(
+  config: FunctionConfig,
+  lines: MatchingLine[],
+  m: CheckoutMessages,
+): CartLinesDiscountsGenerateRunResult {
+  const milestones = (config.milestones ?? []).filter(
+    (milestone) => Boolean(milestone?.giftProductId),
+  );
+  if (milestones.length === 0) return { operations: [] };
+
+  const giftIds = new Set(
+    milestones
+      .map((milestone) => milestone.giftProductId)
+      .filter((id): id is string => Boolean(id)),
+  );
+  const allowed = config.productIds ?? [];
+  const restricted = allowed.length > 0 ? new Set(allowed) : null;
+  const basis = lines.filter(
+    (line) =>
+      !giftIds.has(line.productId) &&
+      (!restricted || restricted.has(line.productId)),
+  );
+  const subtotal = lineSubtotal(basis);
+
+  const freeQtyByProduct = new Map<string, number>();
+  for (const milestone of milestones) {
+    const productId = milestone.giftProductId;
+    if (!productId) continue;
+    const threshold = Number(milestone.threshold ?? milestone.minSubtotal ?? 0);
+    if (!Number.isFinite(threshold) || threshold <= 0) continue;
+    if (subtotal < threshold) continue;
+    const qty = Math.max(1, Math.floor(Number(milestone.giftQuantity) || 1));
+    freeQtyByProduct.set(
+      productId,
+      (freeQtyByProduct.get(productId) ?? 0) + qty,
+    );
+  }
+  if (freeQtyByProduct.size === 0) return { operations: [] };
+
+  const discountedQtyByLine = new Map<string, number>();
+  for (const [productId, qty] of freeQtyByProduct) {
+    const giftLines = lines.filter((line) => line.productId === productId);
+    takeCheapest(discountedQtyByLine, expandUnits(giftLines), qty);
+  }
+  if (discountedQtyByLine.size === 0) return { operations: [] };
+
+  const linesById = new Map(lines.map((line) => [line.id, line]));
+  const message = m.progressiveGift || m.freeGift;
+  return {
+    operations: [
+      {
+        productDiscountsAdd: {
+          candidates: [...discountedQtyByLine.entries()].map(
+            ([id, quantity]) => ({
+              message,
+              targets: [{ cartLine: { id, quantity } }],
+              value: {
+                fixedAmount: {
+                  amount: Number(linesById.get(id)?.unitPrice ?? 0).toFixed(2),
+                  appliesToEachItem: true,
+                },
+              },
+            }),
+          ),
+          selectionStrategy: ProductDiscountSelectionStrategy.All,
+        },
+      },
+    ],
+  };
+}
+
 function runMixMatch(
   config: FunctionConfig,
   input: CartInput,
@@ -539,6 +623,9 @@ export function cartLinesDiscountsGenerateRun(
   if (type === "free_gift") {
     return runFreeGift(config ?? {}, catalogLines, m);
   }
+  if (type === "progressive_gifts") {
+    return runProgressiveGifts(config ?? {}, catalogLines, m);
+  }
   if (type === "mix_match") {
     return runMixMatch(config ?? {}, input, m);
   }
@@ -567,37 +654,67 @@ export function cartLinesDiscountsGenerateRun(
   }
 
   const tiers = config?.tiers ?? [];
-  if (tiers.length === 0) {
-    return { operations: [] };
-  }
+  const subscriptionDiscount = Math.min(
+    50,
+    Math.max(0, Math.floor(Number(config?.subscriptionDiscount) || 0)),
+  );
 
   const totalQty = lines.reduce((sum, line) => sum + line.quantity, 0);
-  const tier = bestTier(tiers, totalQty);
-  if (!tier) {
+  const tier = tiers.length > 0 ? bestTier(tiers, totalQty) : null;
+  const tierPct = tier ? tier.discountValue : 0;
+
+  type DiscountGroup = {
+    pct: number;
+    subscribed: boolean;
+    lineIds: string[];
+  };
+  const groups = new Map<string, DiscountGroup>();
+  const addToGroup = (line: MatchingLine, pct: number, subscribed: boolean) => {
+    if (pct <= 0) return;
+    const value = Math.min(50, Math.round(pct * 100) / 100);
+    const key = `${value}:${subscribed ? 1 : 0}`;
+    const group = groups.get(key) ?? { pct: value, subscribed, lineIds: [] };
+    group.lineIds.push(line.id);
+    groups.set(key, group);
+  };
+
+  for (const line of lines) {
+    if (line.subscribed && subscriptionDiscount > 0) {
+      addToGroup(line, tierPct + subscriptionDiscount, true);
+    } else if (tierPct > 0) {
+      addToGroup(line, tierPct, false);
+    }
+  }
+  if (groups.size === 0) {
     return { operations: [] };
   }
 
+  const subscribeMessage = m.subscribeSavePct || "Subscribe & save {value}%";
+  const candidateGroups = [...groups.values()];
   return {
     operations: [
       {
         productDiscountsAdd: {
-          candidates: [
-            {
-              message: interpolate(m.buySavePct, {
-                qty: tier.minQty,
-                value: tier.discountValue,
-              }),
-              targets: lines.map((line) => ({
-                cartLine: { id: line.id },
-              })),
-              value: {
-                percentage: {
-                  value: tier.discountValue,
-                },
+          candidates: candidateGroups.map((group) => ({
+            message: group.subscribed
+              ? interpolate(subscribeMessage, { value: group.pct })
+              : interpolate(m.buySavePct, {
+                  qty: tier?.minQty ?? 1,
+                  value: group.pct,
+                }),
+            targets: group.lineIds.map((id) => ({
+              cartLine: { id },
+            })),
+            value: {
+              percentage: {
+                value: group.pct,
               },
             },
-          ],
-          selectionStrategy: ProductDiscountSelectionStrategy.First,
+          })),
+          selectionStrategy:
+            candidateGroups.length > 1
+              ? ProductDiscountSelectionStrategy.All
+              : ProductDiscountSelectionStrategy.First,
         },
       },
     ],

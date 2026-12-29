@@ -93,6 +93,7 @@ Compliance webhooks and a public privacy policy (`/privacy`) are implemented. Pa
 - `/sitemap.xml` lists every localized public URL (homepage, privacy, support) with `xhtml:link` hreflang alternates and `x-default`.
 - `/robots.txt` allows public pages, blocks `/app`, `/auth`, and `/webhooks`, and points at the sitemap.
 - Set `GOOGLE_SITE_VERIFICATION` and/or `BING_SITE_VERIFICATION` in production env to render the matching ownership meta tags, then submit `https://bundlestack.jitechnologysolutions.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+- IndexNow key file lives at `public/4a327788551d386a0b21c9d23d372840.txt` (served at the site root on deploy). After deploying, run `node scripts/indexnow.mjs` to push every sitemap URL to IndexNow (Bing, Yandex, and other participating engines). Use `--dry-run` to preview the payload.
 
 ## Project structure
 

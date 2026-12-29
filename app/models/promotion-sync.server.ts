@@ -261,9 +261,7 @@ async function createAppDiscount(
           discountClasses: ["PRODUCT"],
           combinesWith: {
             orderDiscounts: true,
-            productDiscounts:
-              promotion.promotionType !== "free_gift" &&
-              promotion.promotionType !== "progressive_gifts",
+            productDiscounts: promotion.promotionType !== "free_gift",
             shippingDiscounts: true,
           },
           metafields: [

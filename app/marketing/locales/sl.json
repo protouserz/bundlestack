@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Postavitve gradnikov po vrsti, prelivanju in barvi blagovne znamke po meri na straneh izdelkov Shopify"
   },
+  "showcase": {
+    "heading": "Novo: oznake, naročnine in postopna darila",
+    "subheading": "Spremenite strani izdelkov v motor konverzije s trakastimi oznakami, Naročite se in prihranite ter mejniki brezplačnih daril — vse nastavite v BundleStack in popust se samodejno uporabi pri plačilu.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Oznake Najbolj priljubljeno, Bestseller in V trendu",
+        "text": "Dodajte trakaste oznake katerikoli količinski stopnji ali kartici promocije, da kupci takoj vidijo najboljšo ponudbo."
+      },
+      {
+        "icon": "🔁",
+        "title": "Naročite se in prihranite",
+        "text": "Kupci izberejo ponavljajoče se dostave z izbirnikom pogostosti in dodatnim popustom naročnine na količinske popuste."
+      },
+      {
+        "icon": "🎁",
+        "title": "Postopna darila",
+        "text": "Odklenite brezplačno darilo ob vsakem pragu porabe. Darila se samodejno dodajo v košarico in so pri plačilu $0."
+      }
+    ],
+    "figureAlt": "Stran izdelka s trakasto oznako Najbolj priljubljeno, možnostjo Naročite se in prihranite ter mejniki postopnih daril"
+  },
   "pricing": {
     "heading": "Cene",
     "subheading": "Začnite z načrtom Brezplačno. Nadgradite na Pro le, če želite podpora po e-pošti.",

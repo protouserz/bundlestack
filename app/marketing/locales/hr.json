@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Redovi, prelomi i prilagođeni rasporedi widgeta u boji marke na stranicama proizvoda Shopify"
   },
+  "showcase": {
+    "heading": "Novo: oznake, pretplate i postupni darovi",
+    "subheading": "Pretvorite stranice proizvoda u motor konverzije s traka oznakama, Pretplatite se i uštedite i prekretnicama besplatnih darova — sve se postavlja u BundleStacku i automatski se popušta na blagajni.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Oznake Najpopularnije, Bestseller i U trendu",
+        "text": "Dodajte traka oznake bilo kojoj razini količine ili kartici promocije kako bi kupci odmah vidjeli najbolju ponudu."
+      },
+      {
+        "icon": "🔁",
+        "title": "Pretplatite se i uštedite",
+        "text": "Kupci odabiru ponavljajuće dostave s odabirom učestalosti i dodatnim popustom pretplate na popuste količine."
+      },
+      {
+        "icon": "🎁",
+        "title": "Postupni darovi",
+        "text": "Otključajte besplatan dar na svakom pragu potrošnje. Darovi se automatski dodaju u košaricu i postaju $0 na blagajni."
+      }
+    ],
+    "figureAlt": "Stranica proizvoda s traka oznakom Najpopularnije, opcijom Pretplatite se i uštedite i prekretnicama postupnih darova"
+  },
   "pricing": {
     "heading": "Cijene",
     "subheading": "Počnite s planom Besplatno. Nadogradite na Pro samo ako želite podrška e-poštom.",

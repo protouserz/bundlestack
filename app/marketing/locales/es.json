@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Diseños de widgets de filas, envolturas y colores de marca personalizados en Shopify páginas de productos"
   },
+  "showcase": {
+    "heading": "Nuevo: etiquetas, suscripciones y regalos progresivos",
+    "subheading": "Convierte tus páginas de producto en un motor de conversión con etiquetas de cinta, Suscríbete y ahorra e hitos de regalos gratis: todo se configura en BundleStack y se descuenta automáticamente al pagar.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Etiquetas Más popular, Más vendido y En tendencia",
+        "text": "Añade etiquetas de cinta a cualquier nivel de cantidad o tarjeta de promoción para que los compradores vean tu oferta estrella de un vistazo."
+      },
+      {
+        "icon": "🔁",
+        "title": "Suscríbete y ahorra",
+        "text": "Permite a los compradores optar por entregas recurrentes con selector de frecuencia y un descuento extra acumulado a los niveles de cantidad."
+      },
+      {
+        "icon": "🎁",
+        "title": "Regalos progresivos",
+        "text": "Desbloquea un regalo gratis en cada umbral de gasto. Los regalos se añaden solos al carrito y se descuentan a 0 $ al pagar."
+      }
+    ],
+    "figureAlt": "Página de producto con etiqueta de cinta Más popular, opción Suscríbete y ahorra e hitos de regalos progresivos"
+  },
   "pricing": {
     "heading": "Precios",
     "subheading": "Comience con el plan Gratis. Actualice a Pro solo si desea atención por email.",

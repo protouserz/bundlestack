@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Dispositions de widgets en ligne, en ligne et aux couleurs de la marque personnalisées sur Shopify pages de produits"
   },
+  "showcase": {
+    "heading": "Nouveau : badges, abonnements et cadeaux progressifs",
+    "subheading": "Transformez vos pages produit en moteur de conversion avec des badges rubans, Abonnez-vous et économisez et des paliers de cadeaux gratuits — tout se configure dans BundleStack et s’applique automatiquement au paiement.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Badges Le plus populaire, Best-seller et Tendance",
+        "text": "Ajoutez des badges rubans à chaque palier de quantité ou carte de promotion pour mettre votre meilleure offre en avant."
+      },
+      {
+        "icon": "🔁",
+        "title": "Abonnez-vous et économisez",
+        "text": "Laissez les acheteurs choisir des livraisons récurrentes avec un sélecteur de fréquence et une remise d’abonnement cumulée aux paliers de quantité."
+      },
+      {
+        "icon": "🎁",
+        "title": "Cadeaux progressifs",
+        "text": "Débloquez un cadeau gratuit à chaque palier de dépense. Les cadeaux s’ajoutent au panier et passent à 0 $ au paiement."
+      }
+    ],
+    "figureAlt": "Page produit avec badge ruban Le plus populaire, option Abonnez-vous et économisez et paliers de cadeaux progressifs"
+  },
   "pricing": {
     "heading": "Tarifs",
     "subheading": "Commencez avec le forfait Gratuit. Passez à Pro uniquement si vous souhaitez assistance par e-mail.",

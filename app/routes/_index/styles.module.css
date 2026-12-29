@@ -492,6 +492,79 @@
   box-shadow: 0 18px 44px rgba(15, 23, 42, 0.12);
 }
 
+.showcase {
+  background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 65%);
+  color: #0f172a;
+  padding: 4rem 1.5rem;
+  border-top: 1px solid #d1fae5;
+}
+
+.showcaseInner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.showcaseGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+}
+
+@media (max-width: 820px) {
+  .showcaseGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.showcaseCard {
+  background: #fff;
+  border: 1px solid #d1fae5;
+  border-radius: 12px;
+  padding: 1.5rem 1.35rem;
+  box-shadow: 0 10px 28px rgba(5, 150, 105, 0.08);
+}
+
+.showcaseIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ecfdf5, #a7f3d0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.375rem;
+  margin-bottom: 0.85rem;
+}
+
+.showcaseTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.4rem;
+}
+
+.showcaseText {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: #64748b;
+  margin: 0;
+}
+
+.showcaseFigure {
+  margin: 0;
+}
+
+.showcaseFigure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid #d1fae5;
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.12);
+}
+
 .pricing {
   background: #fff;
   color: #0f172a;

@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Eilučių, apvyniojimo ir tinkintų prekės ženklo spalvų valdiklių išdėstymai Shopify produktų puslapiuose"
   },
+  "showcase": {
+    "heading": "Naujiena: ženkleliai, prenumeratos ir laipsniškos dovanos",
+    "subheading": "Paverskite produkto puslapius konversijos varikliu su kaspinų ženkleliais, Prenumeruokite ir taupykite bei nemokamų dovanų etapais — viskas sukonfigūruota BundleStack ir nuolaida taikoma automatiškai atsiskaitant.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Ženkleliai Populiariausia, Geriausiai parduodama ir Populiaru",
+        "text": "Pridėkite kaspinų ženklelius prie bet kurio kiekio lygio ar akcijos kortelės, kad pirkėjai iškart matytų geriausią pasiūlymą."
+      },
+      {
+        "icon": "🔁",
+        "title": "Prenumeruokite ir taupykite",
+        "text": "Pirkėjai renkasi pasikartojančius pristatymus su dažnio parinkikliu ir papildoma prenumeratos nuolaida virš kiekio nuolaidų."
+      },
+      {
+        "icon": "🎁",
+        "title": "Laipsniškos dovanos",
+        "text": "Atrakinkite nemokamą dovaną prie kiekvienos išlaidų ribos. Dovanos automatiškai pridedamos į krepšelį ir atsiskaitant tampa $0."
+      }
+    ],
+    "figureAlt": "Produkto puslapis su kaspino ženkleliu Populiariausia, parinktimi Prenumeruokite ir taupykite bei laipsniškų dovanų etapais"
+  },
   "pricing": {
     "heading": "Kainodara",
     "subheading": "Pradėkite nuo Nemokama plano. Naujovinkite į Pro, tik jei norite pagalba el. paštu.",

@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Rad-, radbrytnings- och anpassade widgetlayouter för varumärkesfärger på Shopify produktsidor"
   },
+  "showcase": {
+    "heading": "Nytt: etiketter, prenumerationer och progressiva gåvor",
+    "subheading": "Gör produktsidor till en konverteringsmotor med bandetiketter, Prenumerera & spara och milstolpar för gratis gåvor — allt konfigurerat i BundleStack och rabatteras automatiskt i kassan.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Etiketterna Mest populär, Bästsäljare & Trendar",
+        "text": "Lägg till bandetiketter på valfritt antalssteg eller kampanjkort så att kunder direkt ser ditt bästa erbjudande."
+      },
+      {
+        "icon": "🔁",
+        "title": "Prenumerera & spara",
+        "text": "Låt kunder välja återkommande leveranser med frekvensväljare och extra prenumerationsrabatt ovanpå antalsrabatter."
+      },
+      {
+        "icon": "🎁",
+        "title": "Progressiva gåvor",
+        "text": "Lås upp en gratis gåva vid varje spendersteg. Gåvor läggs automatiskt i kundvagnen och sätts till $0 i kassan."
+      }
+    ],
+    "figureAlt": "Produktsida med bandetiketten Mest populär, Prenumerera & spara och milstolpar för progressiva gåvor"
+  },
   "pricing": {
     "heading": "Prissättning",
     "subheading": "Börja med Gratis-planen. Uppgradera till Pro endast om du vill ha e-postsupport.",

@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Wiersz, zawijaj i niestandardowe układy widżetów w kolorze marki na stronach produktów Shopify"
   },
+  "showcase": {
+    "heading": "Nowość: plakietki, subskrypcje i stopniowe prezenty",
+    "subheading": "Zamień strony produktów w silnik konwersji dzięki wstążkowym plakietkom, Subskrybuj i oszczędzaj oraz progrom darmowych prezentów — wszystko skonfigurowane w BundleStack i automatycznie rabatowane przy kasie.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Plakietki Najpopularniejsze, Bestseller i Na czasie",
+        "text": "Dodaj wstążkowe plakietki do dowolnego progu ilościowego lub karty promocji, aby klienci od razu widzieli najlepszą ofertę."
+      },
+      {
+        "icon": "🔁",
+        "title": "Subskrybuj i oszczędzaj",
+        "text": "Pozwól klientom wybrać cykliczne dostawy z wyborem częstotliwości i dodatkowym rabatem subskrypcji naliczanym na rabaty ilościowe."
+      },
+      {
+        "icon": "🎁",
+        "title": "Stopniowe prezenty",
+        "text": "Odblokuj darmowy prezent na każdym progu wydatków. Prezenty trafiają automatycznie do koszyka i są zerowane przy kasie."
+      }
+    ],
+    "figureAlt": "Strona produktu z wstążkową plakietką Najpopularniejsze, opcją Subskrybuj i oszczędzaj oraz progami stopniowych prezentów"
+  },
   "pricing": {
     "heading": "Wycena",
     "subheading": "Zacznij od planu Bezpłatny. Uaktualnij do wersji Pro tylko wtedy, gdy chcesz wsparcie e-mail.",

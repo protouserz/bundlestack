@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Řádková, zalamovací a vlastní rozvržení widgetů v barvách značky na Shopify produktových stránkách"
   },
+  "showcase": {
+    "heading": "Novinka: štítky, předplatné a postupné dárky",
+    "subheading": "Proměňte produktové stránky v motor konverzí díky stuhovým štítkům, Předplaťte a ušetřete a milníkům dárků zdarma — vše nastavíte v BundleStack a slevy se aplikují automaticky při pokladně.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Štítky Nejoblíbenější, Bestseller a Trendy",
+        "text": "Přidejte stuhové štítky k libovolnému množstevnímu stupni nebo kartě akce, aby zákazníci na první pohled viděli nejlepší nabídku."
+      },
+      {
+        "icon": "🔁",
+        "title": "Předplaťte a ušetřete",
+        "text": "Zákazníci zvolí opakované dodávky s výběrem frekvence a s dodatečnou slevou předplatného nad množstevními slevami."
+      },
+      {
+        "icon": "🎁",
+        "title": "Postupné dárky",
+        "text": "Odemkněte dárky zdarma u každého prahu útraty. Dárky se samy přidají do košíku a při pokladně se sníží na $0."
+      }
+    ],
+    "figureAlt": "Produktová stránka se stuhovým štítkem Nejoblíbenější, možností Předplaťte a ušetřete a milníky postupných dárků"
+  },
   "pricing": {
     "heading": "Ceny",
     "subheading": "Začněte s plánem Zdarma. Upgradujte na Pro, pouze pokud chcete e-mailová podpora.",

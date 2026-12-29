@@ -92,6 +92,30 @@ export const en = {
     figureAlt:
       "Row, wrap, and custom brand-color widget layouts on Shopify product pages",
   },
+  showcase: {
+    heading: "New: ribbon badges, Subscribe & Save, and progressive gifts",
+    subheading:
+      "Turn product pages into a conversion engine with Most Popular, Best Seller, and Trending badges, recurring Subscribe & Save deliveries, and tiered free-gift milestones — all configured in BundleStack and discounted automatically at checkout.",
+    items: [
+      {
+        icon: "🔥",
+        title: "Most Popular, Best Seller & Trending badges",
+        text: "Add ribbon badges to any quantity tier or promotion card so shoppers spot your hero offer at a glance.",
+      },
+      {
+        icon: "🔁",
+        title: "Subscribe & Save",
+        text: "Let shoppers opt into recurring deliveries with a frequency selector and an extra subscription discount stacked on quantity tiers.",
+      },
+      {
+        icon: "🎁",
+        title: "Progressive gifts",
+        text: "Unlock a free gift at each spend milestone. Gifts add themselves to the cart and are discounted to free at checkout.",
+      },
+    ],
+    figureAlt:
+      "Product page with Most Popular ribbon badge, Subscribe & Save option, and progressive gift milestones",
+  },
   pricing: {
     heading: "Pricing",
     subheading:

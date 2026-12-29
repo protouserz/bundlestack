@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Række-, ombrydnings- og tilpassede widget-layouts for mærkefarve på Shopify produktsider"
   },
+  "showcase": {
+    "heading": "Nyt: mærkater, abonnementer og progressive gaver",
+    "subheading": "Gør produktsider til en konverteringsmotor med båndmærkater, Abonnér & spar og milepæle for gratis gaver — alt konfigureret i BundleStack og automatisk rabatteret ved kassen.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Mærkaterne Mest populær, Bestseller & Populær",
+        "text": "Tilføj båndmærkater til ethvert antalstrin eller kampagnekort, så kunderne straks ser dit bedste tilbud."
+      },
+      {
+        "icon": "🔁",
+        "title": "Abonnér & spar",
+        "text": "Lad kunder vælge tilbagevendende leveringer med frekvensvælger og ekstra abonnementsrabat oven på antalsrabatter."
+      },
+      {
+        "icon": "🎁",
+        "title": "Progressive gaver",
+        "text": "Lås en gratis gave op ved hver forbrugstærskel. Gaver lægges automatisk i kurven og sættes til $0 ved kassen."
+      }
+    ],
+    "figureAlt": "Produktside med båndmærket Mest populær, Abonnér & spar og milepæle for progressive gaver"
+  },
   "pricing": {
     "heading": "Prissætning",
     "subheading": "Start med Gratis planen. Opgrader kun til Pro, hvis du vil have e-mailsupport.",

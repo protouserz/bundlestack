@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Susun atur widget baris, balut dan warna jenama tersuai pada Shopify halaman produk"
   },
+  "showcase": {
+    "heading": "Baharu: lencana, langganan dan hadiah berperingkat",
+    "subheading": "Jadikan halaman produk enjin penukaran dengan lencana reben, Langgan & jimat dan pencapaian hadiah percuma — semuanya dikonfigurasi dalam BundleStack dan diskaun digunakan secara automatik di checkout.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Lencana Paling popular, Terlaris & Sedang trending",
+        "text": "Tambah lencana reben pada mana-mana peringkat kuantiti atau kad promosi supaya pembeli nampak tawaran terbaik anda serta-merta."
+      },
+      {
+        "icon": "🔁",
+        "title": "Langgan & jimat",
+        "text": "Pembeli memilih penghantaran berulang dengan pemilih kekerapan dan diskaun langganan tambahan di atas diskaun kuantiti."
+      },
+      {
+        "icon": "🎁",
+        "title": "Hadiah berperingkat",
+        "text": "Buka hadiah percuma pada setiap ambang perbelanjaan. Hadiah ditambah ke troli secara automatik dan menjadi $0 di checkout."
+      }
+    ],
+    "figureAlt": "Halaman produk dengan lencana reben Paling popular, pilihan Langgan & jimat dan pencapaian hadiah berperingkat"
+  },
   "pricing": {
     "heading": "penentuan harga",
     "subheading": "Mulakan pada rancangan Percuma. Naik taraf kepada Pro hanya jika anda mahu sokongan e-mel.",

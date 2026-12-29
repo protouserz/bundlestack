@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Tata letak widget baris, bungkus, dan warna merek khusus di Shopify halaman produk"
   },
+  "showcase": {
+    "heading": "Baru: lencana, langganan, dan hadiah bertahap",
+    "subheading": "Ubah halaman produk menjadi mesin konversi dengan lencana pita, Berlangganan & hemat, dan tonggak hadiah gratis — semuanya diatur di BundleStack dan otomatis didiskon saat checkout.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Lencana Paling populer, Terlaris & Sedang tren",
+        "text": "Tambahkan lencana pita ke tingkat jumlah atau kartu promo mana pun agar pembeli langsung melihat penawaran terbaik Anda."
+      },
+      {
+        "icon": "🔁",
+        "title": "Berlangganan & hemat",
+        "text": "Pembeli memilih pengiriman berulang dengan pemilih frekuensi dan diskon langganan tambahan di atas diskon jumlah."
+      },
+      {
+        "icon": "🎁",
+        "title": "Hadiah bertahap",
+        "text": "Buka hadiah gratis di setiap ambang belanja. Hadiah ditambahkan otomatis ke keranjang dan menjadi $0 saat checkout."
+      }
+    ],
+    "figureAlt": "Halaman produk dengan lencana pita Paling populer, opsi Berlangganan & hemat, dan tonggak hadiah bertahap"
+  },
   "pricing": {
     "heading": "Harga",
     "subheading": "Mulai dengan rencana Gratis. Tingkatkan ke Pro hanya jika Anda ingin dukungan email.",

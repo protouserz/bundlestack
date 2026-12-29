@@ -234,6 +234,41 @@ export default function App() {
         </div>
       </section>
 
+      <section
+        className={styles.showcase}
+        id="new-features"
+        aria-labelledby="showcase-heading"
+      >
+        <div className={styles.showcaseInner}>
+          <h2 id="showcase-heading" className={styles.featuresHeading}>
+            {copy.showcase.heading}
+          </h2>
+          <p className={styles.featuresSubheading}>
+            {copy.showcase.subheading}
+          </p>
+          <ul className={styles.showcaseGrid}>
+            {copy.showcase.items.map((item) => (
+              <li key={item.title} className={styles.showcaseCard}>
+                <div className={styles.showcaseIcon} aria-hidden="true">
+                  {item.icon}
+                </div>
+                <h3 className={styles.showcaseTitle}>{item.title}</h3>
+                <p className={styles.showcaseText}>{item.text}</p>
+              </li>
+            ))}
+          </ul>
+          <figure className={styles.showcaseFigure}>
+            <img
+              src="/marketing/storefront-features.jpg"
+              alt={copy.showcase.figureAlt}
+              width={1400}
+              height={788}
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
       <section className={styles.pricing} aria-labelledby="pricing-heading">
         <div className={styles.pricingInner}>
           <h2 id="pricing-heading" className={styles.featuresHeading}>

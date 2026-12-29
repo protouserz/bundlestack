@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Shopify ürün sayfasında satır, sarma ve özel marka rengi widget düzenleri"
   },
+  "showcase": {
+    "heading": "Yeni: rozetler, abonelikler ve kademeli hediyeler",
+    "subheading": "Ürün sayfalarını şerit rozetler, Abone ol ve kazan ve ücretsiz hediye kilometre taşlarıyla dönüşüm motoruna dönüştürün — hepsi BundleStack içinde yapılandırılır ve ödeme sayfasında otomatik indirim uygulanır.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "En popüler, En Çok Satan ve Trend rozetleri",
+        "text": "Müşterilerin en iyi teklifinizi bir bakışta görmesi için her adet kademesine veya kampanya kartına şerit rozet ekleyin."
+      },
+      {
+        "icon": "🔁",
+        "title": "Abone ol ve kazan",
+        "text": "Müşteriler sıklık seçiciyle tekrarlayan teslimatları seçsin ve adet indirimlerine ek abonelik indirimi kazansın."
+      },
+      {
+        "icon": "🎁",
+        "title": "Kademeli hediyeler",
+        "text": "Her harcama eşiğinde ücretsiz bir hediye açın. Hediyeler sepete otomatik eklenir ve ödeme sayfasında 0 $ olur."
+      }
+    ],
+    "figureAlt": "En popüler şerit rozeti, Abone ol ve kazan seçeneği ve kademeli hediye kilometre taşlarıyla ürün sayfası"
+  },
   "pricing": {
     "heading": "Fiyatlandırma",
     "subheading": "Ücretsiz planıyla başlayın. Yalnızca e-posta desteği istiyorsanız Pro sürümüne yükseltin.",

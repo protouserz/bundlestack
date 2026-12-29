@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Rivi-, rivitys- ja mukautetut merkkiväriset widget-asettelut Shopify tuotesivulla"
   },
+  "showcase": {
+    "heading": "Uutta: merkit, tilaukset ja progressiiviset lahjat",
+    "subheading": "Muuta tuotesivut konversiomoottoriksi nauhamerkeillä, Tilaa & säästä -toiminnolla ja ilmaislahjojen välitavoitteilla — kaikki määritetään BundleStackissa ja alennetaan automaattisesti kassalla.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Merkit Suosituin, Myydyin & Trendaava",
+        "text": "Lisää nauhamerkit mihin tahansa määräporrastukseen tai kampanjakorttiin, jotta asiakkaat näkevät parhaan tarjouksesi heti."
+      },
+      {
+        "icon": "🔁",
+        "title": "Tilaa & säästä",
+        "text": "Asiakkaat valitsevat toistuvat toimitukset tiheysvalitsimella ja saavat lisätilausalennuksen määräalennusten päälle."
+      },
+      {
+        "icon": "🎁",
+        "title": "Progressiiviset lahjat",
+        "text": "Avaa ilmainen lahja kullakin kulutusrajalla. Lahjat lisätään automaattisesti ostoskoriin ja nollataan kassalla."
+      }
+    ],
+    "figureAlt": "Tuotesivu, jossa nauhamerkki Suosituin, Tilaa & säästä -valinta ja progressiivisten lahjojen välitavoitteet"
+  },
   "pricing": {
     "heading": "Hinnoittelu",
     "subheading": "Aloita suunnitelmalla Ilmainen. Päivitä versioon Pro vain, jos haluat sähköpostituki.",

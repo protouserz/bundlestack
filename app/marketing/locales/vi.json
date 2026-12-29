@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Bố cục tiện ích hàng, gói và màu thương hiệu tùy chỉnh trên Shopify trang sản phẩm"
   },
+  "showcase": {
+    "heading": "Mới: nhãn, đăng ký định kỳ và quà tặng lũy tiến",
+    "subheading": "Biến trang sản phẩm thành cỗ máy chuyển đổi với nhãn ruy băng, Đăng ký và tiết kiệm và các mốc quà tặng miễn phí — tất cả cấu hình trong BundleStack và tự động giảm giá khi thanh toán.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Nhãn Phổ biến nhất, Bán chạy và Xu hướng",
+        "text": "Thêm nhãn ruy băng vào bất kỳ bậc số lượng hoặc thẻ khuyến mãi nào để khách thấy ngay ưu đãi tốt nhất của bạn."
+      },
+      {
+        "icon": "🔁",
+        "title": "Đăng ký và tiết kiệm",
+        "text": "Khách chọn giao hàng định kỳ với bộ chọn tần suất và ưu đãi đăng ký thêm cộng dồn trên ưu đãi số lượng."
+      },
+      {
+        "icon": "🎁",
+        "title": "Quà tặng lũy tiến",
+        "text": "Mở khóa quà tặng miễn phí tại mỗi mốc chi tiêu. Quà được tự động thêm vào giỏ và giảm về $0 khi thanh toán."
+      }
+    ],
+    "figureAlt": "Trang sản phẩm với nhãn ruy băng Phổ biến nhất, tùy chọn Đăng ký và tiết kiệm và các mốc quà tặng lũy tiến"
+  },
   "pricing": {
     "heading": "Định giá",
     "subheading": "Bắt đầu với kế hoạch Miễn phí. Chỉ nâng cấp lên Pro nếu bạn muốn hỗ trợ email.",

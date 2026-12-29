@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Aspecte de widget-uri, înfășurare și personalizate cu culoarea mărcii pe paginile de produse Shopify"
   },
+  "showcase": {
+    "heading": "Nou: etichete, abonamente și cadouri progresive",
+    "subheading": "Transformați paginile de produs într-un motor de conversie cu etichete panglică, Abonează-te și economisește și praguri de cadouri gratuite — totul configurat în BundleStack și redus automat la finalizarea comenzii.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Etichetele Cel mai popular, Bestseller și În tendințe",
+        "text": "Adăugați etichete panglică la orice nivel de cantitate sau card promoțional pentru ca cumpărătorii să vadă imediat cea mai bună ofertă."
+      },
+      {
+        "icon": "🔁",
+        "title": "Abonează-te și economisește",
+        "text": "Cumpărătorii aleg livrări recurente cu selector de frecvență și o reducere suplimentară de abonament suprapusă reducerilor de cantitate."
+      },
+      {
+        "icon": "🎁",
+        "title": "Cadouri progresive",
+        "text": "Deblocați un cadou gratuit la fiecare prag de cheltuială. Cadourile se adaugă automat în coș și devin $0 la finalizarea comenzii."
+      }
+    ],
+    "figureAlt": "Pagină de produs cu eticheta panglică Cel mai popular, opțiunea Abonează-te și economisește și praguri de cadouri progresive"
+  },
   "pricing": {
     "heading": "Prețuri",
     "subheading": "Începeți cu planul Gratuit. Faceți upgrade la Pro numai dacă doriți asistență pe e-mail.",

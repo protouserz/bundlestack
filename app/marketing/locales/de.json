@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Zeilen-, Umbruch- und benutzerdefinierte Widget-Layouts in Markenfarben auf Shopify Produktseiten"
   },
+  "showcase": {
+    "heading": "Neu: Badges, Abonnements und gestufte Geschenke",
+    "subheading": "Verwandeln Sie Produktseiten in einen Conversion-Motor – mit Band-Badges, Abonnieren & sparen und gestuften Gratisgeschenk-Meilensteinen. Alles in BundleStack konfiguriert und automatisch an der Kasse rabattiert.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Badges: Am beliebtesten, Bestseller & Im Trend",
+        "text": "Fügen Sie beliebigen Mengenstufen oder Aktionskarten Band-Badges hinzu, damit Käufer Ihr Top-Angebot sofort sehen."
+      },
+      {
+        "icon": "🔁",
+        "title": "Abonnieren & sparen",
+        "text": "Käufer können wiederkehrende Lieferungen mit Frequenzauswahl wählen und erhalten einen zusätzlichen Abonnementrabatt auf Mengenstufen."
+      },
+      {
+        "icon": "🎁",
+        "title": "Gestufte Geschenke",
+        "text": "Schalten Sie an jeder Ausgabenschwelle ein Gratisgeschenk frei. Geschenke werden automatisch in den Warenkorb gelegt und an der Kasse auf 0 $ reduziert."
+      }
+    ],
+    "figureAlt": "Produktseite mit Band-Badge „Am beliebtesten“, Abonnieren-&-sparen-Option und gestuften Geschenk-Meilensteinen"
+  },
   "pricing": {
     "heading": "Preise",
     "subheading": "Beginnen Sie mit dem Kostenlos-Plan. Upgraden Sie nur auf Pro, wenn Sie E-Mail-Support möchten.",

@@ -5,6 +5,52 @@
     return window.__bsT ? window.__bsT(key, vars) : "";
   }
 
+  function localizeBadge(text) {
+    const raw = String(text ?? "").trim();
+    if (!raw) return "";
+    const keyMap = {
+      "most popular": "badgeMostPopular",
+      "best seller": "badgeBestSeller",
+      "bestseller": "badgeBestSeller",
+      "trending": "badgeTrending",
+      "best value": "badgeBestValue",
+      "subscribe & save": "badgeSubscribeSave",
+      "subscribe and save": "badgeSubscribeSave",
+      "bundle deal": "badgeBundleDeal",
+      "free gift": "badgeFreeGift",
+      "progressive gifts": "badgeProgressiveGifts",
+    };
+    const emojiMatch = raw.match(
+      /([\u2600-\u27BF]|[\uD83C-\uDBFF][\uDC00-\uDFFF])+$/
+    );
+    const emoji = emojiMatch ? emojiMatch[0] : "";
+    const core = raw
+      .slice(0, raw.length - emoji.length)
+      .trim()
+      .toLowerCase();
+    const key = keyMap[core];
+    const translated = key ? t(key) : "";
+    if (!translated) return raw;
+    return emoji ? `${translated} ${emoji}` : translated;
+  }
+
+  function localizeMilestoneLabel(label) {
+    const raw = String(label ?? "").trim();
+    if (!raw) return "";
+    if (/^free gift unlocked$/i.test(raw)) {
+      return t("freeGiftUnlocked") || raw;
+    }
+    const match = /^spend\s+(.+?)\s+[—–-]\s+unlock\s+(.+)$/i.exec(raw);
+    if (match) {
+      const translated = t("spendUnlock", {
+        amount: match[1],
+        gift: match[2],
+      });
+      if (translated) return translated;
+    }
+    return raw;
+  }
+
   function escapeHtml(value) {
     const el = document.createElement("div");
     el.textContent = value == null ? "" : String(value);
@@ -35,7 +81,7 @@
       '<div class="bundlestack-widget__promo">' +
       (badge
         ? '<span class="bundlestack-widget__promo-badge">' +
-          escapeHtml(badge) +
+          escapeHtml(localizeBadge(badge)) +
           "</span>"
         : "") +
       '<p class="bundlestack-widget__promo-title">' +
@@ -522,7 +568,11 @@
           escapeHtml(money(Number(milestone.threshold) || 0, currency)) +
           "</span>" +
           '<span class="bundlestack-widget__gift-milestone-title">' +
-          escapeHtml(milestone.label || t("freeGift") || "Free gift") +
+          escapeHtml(
+            localizeMilestoneLabel(milestone.label) ||
+              t("freeGift") ||
+              "Free gift"
+          ) +
           "</span>" +
           (variant && variant.title
             ? '<span class="bundlestack-widget__gift-milestone-gift">' +
@@ -533,7 +583,9 @@
         );
       })
       .join("");
-    const badge = config.badge || t("progressiveGifts") || "Unlock free gifts";
+    const badge = config.badge
+      ? localizeBadge(config.badge)
+      : t("progressiveGifts") || "Unlock free gifts";
     return (
       '<div class="bundlestack-widget__gift bundlestack-widget__gift--progressive" data-promo-id="' +
       escapeHtml(promo.id || "") +
@@ -599,7 +651,7 @@
       '<div class="bundlestack-widget__mix-body">' +
       (mixBadge
         ? '<span class="bundlestack-widget__promo-badge">' +
-          escapeHtml(mixBadge) +
+          escapeHtml(localizeBadge(mixBadge)) +
           "</span>"
         : "") +
       '<p class="bundlestack-widget__mix-title">' +

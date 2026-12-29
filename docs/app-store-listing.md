@@ -27,17 +27,17 @@ Quantity breaks, volume discounts & bundles that boost AOV
 
 ## App introduction (max 100 characters)
 
-Quantity breaks, volume discounts & bundle deals. Buy 2 save 10%, Buy 3 save 15%, BOGO & free gifts.
+Quantity breaks, BOGO & free gifts with ribbon badges, Subscribe & Save & progressive gifts.
 
 ## App details (max 500 characters) — paragraphs only, NO bullet lists
 
-Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on the product page, then the discount applies at checkout.
+Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on product pages, plus Most Popular, Best Seller, or Trending ribbon badges. Enable Subscribe & Save for recurring deliveries with extra discount.
 
-Create an offer for products or collections. From Buy 2, shoppers can mix items from those collections. BOGO, free gifts, mix and match, bundle builders, product bundles, tiered pricing, buy more save more, bulk discounts, upsells, and discount codes are included. Discounts sync automatically. Unlimited offers. Free to install.
+Create offers for products or collections. From Buy 2, shoppers can mix items. BOGO, free gifts, progressive gifts with milestones, mix and match, bundle builders, upsells, and coupons are included. Discounts sync automatically. Free to install.
 
 ## Search keywords
 
-quantity breaks, volume discount, bundle discounts, tiered pricing, buy more save more, bulk discounts, product bundles, bundle builder, bogo, free gifts
+quantity breaks, volume discount, bundle discounts, tiered pricing, buy more save more, bulk discounts, product bundles, bundle builder, bogo, free gifts, progressive gifts, subscribe and save
 
 ## Support
 
@@ -63,7 +63,7 @@ Upsells on product pages and cart
 Checkout discount codes (coupons)
 Product-page theme widget
 Automatic Shopify discount sync
-Store health monitor
+Ribbon badges & Subscribe & Save
 ```
 
 ### Pro — $2 / month
@@ -80,10 +80,10 @@ Email customer support
 
 ```
 Quantity breaks, volume discounts, and tiered pricing
-BOGO, free gifts, mix and match, and bundle builder
-Cart upsells and checkout discount codes
+Ribbon badges, BOGO, free gifts, and progressive gifts
+Subscribe & Save recurring deliveries with extra discounts
+Mix and match, bundle builder, upsells, and coupons
 Store health monitor with one-click fixes
-Clean uninstall removes discounts and data
 ```
 
 ## Screenshot captions
@@ -100,13 +100,19 @@ Listing media (1600×900 PNG, Shopify App Store order) in `docs/app-store/screen
   Caption: `Quantity breaks, BOGO, free gifts, mix & match & more`
 - Screenshot 4 — `07-layouts-and-colors-1600x900.png`  
   Caption: `Any layout. Any palette. Row, wrap and custom brand colors.`
-- Screenshot 5 — `05-cart-upsells-1600x900.png`  
-  Caption: `Turn every cart into a bigger order with cart upsells`
+- Screenshot 5 — `08-badges-subscribe-gifts-1600x900.png`  
+  Caption: `Ribbon badges, Subscribe & Save, and progressive free gifts`
 - Screenshot 6 — `06-free-to-start-1600x900.png`  
   Caption: `Start free. Pro is just $2/month. Clean uninstall.`
+- Additional library asset — `05-cart-upsells-1600x900.png`  
+  Caption: `Turn every cart into a bigger order with cart upsells`
 - Additional library asset — `04-offer-builder-1600x900.png`  
   Caption: `Launch a no-code offer in minutes with tiered discounts`  
   Use on the website or social when highlighting the no-code offer builder.
+
+The Shopify Partner submission form allows up to 6 desktop screenshots, so the
+live listing uses Screenshots 1–6 above; cart upsells and the offer builder
+remain in the library.
 
 Uploaded alt text:
 
@@ -115,8 +121,9 @@ Uploaded alt text:
 - Screenshot 2: `Mix and match bundle picker with live savings and total`
 - Screenshot 3: `Promotions dashboard with all BundleStack offer types`
 - Screenshot 4: `Row, wrap and custom brand-color widget layouts on product pages`
-- Screenshot 5: `Cart drawer upsell with frequently bought together offer`
+- Screenshot 5: `Ribbon badges, Subscribe & Save and progressive gifts widget`
 - Screenshot 6: `Free plan and $2 Pro billing with clean uninstall`
+- Additional library asset: `Cart drawer upsell with frequently bought together offer`
 - Additional library asset: `No-code offer builder with catalog targeting and tiers`
 
 Fresh full-width demo-store captures for the three new styling sections live in `docs/demo-store-showcase/` (`section-08-row-layout.png`, `section-09-wrap-layout.png`, `section-10-custom-colors.png`, 3840px wide).

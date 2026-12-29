@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Rozloženia miniaplikácií riadkov, zalamovania a vlastných farieb značky na Shopify stránkach produktov"
   },
+  "showcase": {
+    "heading": "Novinka: nálepky, predplatné a postupné darčeky",
+    "subheading": "Premeňte produktové stránky na motor konverzií so stuhovými nálepkami, Predplaťte a ušetrite a míľnikmi darčekov zadarmo — všetko nastavíte v BundleStack a zľavy sa uplatnia automaticky pri pokladni.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Nálepky Najobľúbenejšie, Bestseller a Trendy",
+        "text": "Pridajte stuhové nálepky k ľubovoľnému množstevnému stupňu alebo karte akcie, aby zákazníci hneď videli najlepšiu ponuku."
+      },
+      {
+        "icon": "🔁",
+        "title": "Predplaťte a ušetrite",
+        "text": "Zákazníci si vyberú opakované dodávky s výberom frekvencie a dodatočnou zľavou predplatného nad množstevnými zľavami."
+      },
+      {
+        "icon": "🎁",
+        "title": "Postupné darčeky",
+        "text": "Odomknite darček zadarmo pri každom prahu útraty. Darčeky sa pridajú do košíka automaticky a pri pokladni sa znížia na $0."
+      }
+    ],
+    "figureAlt": "Produktová stránka so stuhovou nálepkou Najobľúbenejšie, možnosťou Predplaťte a ušetrite a míľnikmi postupných darčekov"
+  },
   "pricing": {
     "heading": "Stanovenie cien",
     "subheading": "Začnite s plánom Zadarmo. Inovujte na Pro, iba ak chcete e-mailová podpora.",

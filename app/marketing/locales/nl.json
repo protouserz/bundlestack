@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Rij-, omloop- en aangepaste widgetlay-outs met merkkleuren op Shopify productpagina's"
   },
+  "showcase": {
+    "heading": "Nieuw: lintlabels, abonnementen en progressieve cadeaus",
+    "subheading": "Maak van productpagina’s een conversiemotor met lintlabels, Abonneer & bespaar en mijlpalen voor gratis cadeaus — allemaal ingesteld in BundleStack en automatisch korting bij het afrekenen.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Lintlabels Meest populair, Bestseller & Trending",
+        "text": "Voeg lintlabels toe aan elke kwantiteitsklasse of promotiekaart zodat shoppers je beste aanbieding direct zien."
+      },
+      {
+        "icon": "🔁",
+        "title": "Abonneer & bespaar",
+        "text": "Laat shoppers kiezen voor terugkerende leveringen met een frequentiekeuze en extra abonnementskorting bovenop kwantiteitskortingen."
+      },
+      {
+        "icon": "🎁",
+        "title": "Progressieve cadeaus",
+        "text": "Ontgrendel bij elke bestedingsdrempel een gratis cadeau. Cadeaus worden automatisch toegevoegd en bij het afrekenen op $0 gezet."
+      }
+    ],
+    "figureAlt": "Productpagina met lintlabel Meest populair, optie Abonneer & bespaar en mijlpalen voor progressieve cadeaus"
+  },
   "pricing": {
     "heading": "Prijzen",
     "subheading": "Begin met het Gratis-abonnement. Upgrade alleen naar Pro als u e-mailondersteuning wilt.",

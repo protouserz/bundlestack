@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Sorok, tördelések és egyéni márkaszín-modul-elrendezések Shopify termékoldalon"
   },
+  "showcase": {
+    "heading": "Új: címkék, előfizetések és fokozatos ajándékok",
+    "subheading": "Alakítsa a termékoldalakat konverziós motorrá szalagcímkékkel, Iratkozzon fel és spóroljon funkcióval és ingyenes ajándék mérföldkövekkel — mindent a BundleStackben állít be, a kedvezmények pedig automatikusan érvényesülnek a pénztárnál.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Legnépszerűbb, Bestseller és Felkapott címkék",
+        "text": "Adjon szalagcímkéket bármelyik mennyiségi lépcsőhöz vagy akciókártyához, hogy a vásárlók első pillantásra lássák a legjobb ajánlatát."
+      },
+      {
+        "icon": "🔁",
+        "title": "Iratkozzon fel és spóroljon",
+        "text": "A vásárlók gyakoriságválasztóval ismétlődő szállítást választhatnak, és extra előfizetési kedvezményt kapnak a mennyiségi kedvezményekre."
+      },
+      {
+        "icon": "🎁",
+        "title": "Fokozatos ajándékok",
+        "text": "Oldjon fel ingyenes ajándékot minden költési küszöbnél. Az ajándékok automatikusan a kosárba kerülnek, és a pénztárnál $0-ra csökkennek."
+      }
+    ],
+    "figureAlt": "Termékoldal Legnépszerűbb szalagcímkével, Iratkozzon fel és spóroljon opcióval és fokozatos ajándék mérföldkövekkel"
+  },
   "pricing": {
     "heading": "Árképzés",
     "subheading": "Kezdje a Ingyenes csomagot. Csak akkor frissítsen a(z) Pro verzióra, ha e-mailes támogatás szeretné.",

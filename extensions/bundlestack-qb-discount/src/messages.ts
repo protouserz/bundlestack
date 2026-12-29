@@ -44,6 +44,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "حزمة خصم {value}%",
     fbtAmount: "يُشترى معه غالبًا خصم ${value}",
     fbtPct: "يُشترى معه غالبًا خصم {value}%",
+    subscribeSavePct: "اشترك ووفّر {value}%",
+    progressiveGift: "تم فتح هدية مجانية",
   },
   BG: {
     buyGetFree: "Купете {buy}, вземете {get} безплатно",
@@ -57,6 +59,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Пакет {value}% отстъпка",
     fbtAmount: "Често купувани ${value} отстъпка",
     fbtPct: "Често купувани {value}% отстъпка",
+    subscribeSavePct: "Абонирайте се и спестете {value}%",
+    progressiveGift: "Отключен безплатен подарък",
   },
   CS: {
     buyGetFree: "Kupte {buy} a získejte {get} zdarma",
@@ -70,6 +74,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Balíček sleva {value} %",
     fbtAmount: "Často kupované sleva ${value}",
     fbtPct: "Často kupované sleva {value} %",
+    subscribeSavePct: "Předplaťte a ušetřete {value} %",
+    progressiveGift: "Dárek zdarma odemčen",
   },
   DA: {
     buyGetFree: "Køb {buy} og få {get} gratis",
@@ -83,6 +89,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Bundle {value}% rabat",
     fbtAmount: "Ofte købt ${value} rabat",
     fbtPct: "Ofte købt {value}% rabat",
+    subscribeSavePct: "Abonnér & spar {value} %",
+    progressiveGift: "Gratis gave låst op",
   },
   DE: {
     buyGetFree: "Kaufe {buy}, erhalte {get} gratis",
@@ -96,6 +104,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Bundle {value}% Rabatt",
     fbtAmount: "Wird oft zusammen gekauft ${value} Rabatt",
     fbtPct: "Wird oft zusammen gekauft {value}% Rabatt",
+    subscribeSavePct: "Abonnieren & sparen Sie {value} %",
+    progressiveGift: "Gratisgeschenk freigeschaltet",
   },
   EL: {
     buyGetFree: "Αγοράστε {buy}, πάρτε {get} δωρεάν",
@@ -109,6 +119,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Πακέτο έκπτωση {value}%",
     fbtAmount: "Αγοράζονται συχνά έκπτωση ${value}",
     fbtPct: "Αγοράζονται συχνά έκπτωση {value}%",
+    subscribeSavePct: "Εγγραφή & έκπτωση {value}%",
+    progressiveGift: "Ξεκλειδώθηκε δωρεάν δώρο",
   },
   ES: {
     buyGetFree: "Compra {buy} y llévate {get} gratis",
@@ -122,6 +134,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Paquete {value}% de descuento",
     fbtAmount: "Comprados juntos ${value} de descuento",
     fbtPct: "Comprados juntos {value}% de descuento",
+    subscribeSavePct: "Suscríbete y ahorra {value} %",
+    progressiveGift: "Regalo gratis desbloqueado",
   },
   FI: {
     buyGetFree: "Osta {buy}, saat {get} ilmaiseksi",
@@ -135,6 +149,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Paketti {value} % alennus",
     fbtAmount: "Ostetaan usein yhdessä ${value} alennus",
     fbtPct: "Ostetaan usein yhdessä {value} % alennus",
+    subscribeSavePct: "Tilaa & säästä {value} %",
+    progressiveGift: "Ilmainen lahja avattu",
   },
   FR: {
     buyGetFree: "Achetez {buy}, recevez {get} gratuit",
@@ -148,6 +164,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Lot {value} % de réduction",
     fbtAmount: "Souvent achetés ensemble ${value} de réduction",
     fbtPct: "Souvent achetés ensemble {value} % de réduction",
+    subscribeSavePct: "Abonnez-vous et économisez {value} %",
+    progressiveGift: "Cadeau gratuit débloqué",
   },
   HE: {
     buyGetFree: "קנו {buy} וקבלו {get} במתנה",
@@ -161,6 +179,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "חבילה הנחה {value}%",
     fbtAmount: "נקנים יחד לעיתים קרובות הנחה ${value}",
     fbtPct: "נקנים יחד לעיתים קרובות הנחה {value}%",
+    subscribeSavePct: "הירשמו וחסכו {value}%",
+    progressiveGift: "מתנה חינם נפתחה",
   },
   HI: {
     buyGetFree: "{buy} खरीदें, {get} मुफ़्त पाएँ",
@@ -174,6 +194,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "बंडल {value}% छूट",
     fbtAmount: "अक्सर साथ खरीदे जाने पर ${value} छूट",
     fbtPct: "अक्सर साथ खरीदे जाने पर {value}% छूट",
+    subscribeSavePct: "सब्सक्राइब करें और {value}% बचाएँ",
+    progressiveGift: "मुफ़्त उपहार अनलॉक",
   },
   HR: {
     buyGetFree: "Kupite {buy}, dobijte {get} besplatno",
@@ -187,6 +209,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Paket popust {value} %",
     fbtAmount: "Često kupljeno popust ${value}",
     fbtPct: "Često kupljeno popust {value} %",
+    subscribeSavePct: "Pretplatite se i uštedite {value}%",
+    progressiveGift: "Otključan besplatan dar",
   },
   HU: {
     buyGetFree: "Vásároljon {buy} darabot, kapjon {get} ingyen",
@@ -200,6 +224,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Csomag {value}% kedvezmény",
     fbtAmount: "Gyakran együtt vásárolt ${value} kedvezmény",
     fbtPct: "Gyakran együtt vásárolt {value}% kedvezmény",
+    subscribeSavePct: "Iratkozzon fel és spóroljon {value}%",
+    progressiveGift: "Ingyenes ajándék feloldva",
   },
   ID: {
     buyGetFree: "Beli {buy}, gratis {get}",
@@ -213,6 +239,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Paket diskon {value}%",
     fbtAmount: "Sering dibeli bersama diskon ${value}",
     fbtPct: "Sering dibeli bersama diskon {value}%",
+    subscribeSavePct: "Berlangganan & hemat {value}%",
+    progressiveGift: "Hadiah gratis terbuka",
   },
   IT: {
     buyGetFree: "Compra {buy}, ricevi {get} omaggio",
@@ -226,6 +254,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Bundle sconto {value}%",
     fbtAmount: "Spesso acquistati insieme sconto ${value}",
     fbtPct: "Spesso acquistati insieme sconto {value}%",
+    subscribeSavePct: "Abbonati e risparmia {value}%",
+    progressiveGift: "Regalo gratuito sbloccato",
   },
   JA: {
     buyGetFree: "{buy}点買うと{get}点無料",
@@ -239,6 +269,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "バンドル {value}%オフ",
     fbtAmount: "よく一緒に購入 ${value}引き",
     fbtPct: "よく一緒に購入 {value}%オフ",
+    subscribeSavePct: "定期購入で {value}% お得",
+    progressiveGift: "無料ギフトを解放しました",
   },
   KO: {
     buyGetFree: "{buy}개 구매 시 {get}개 무료",
@@ -252,6 +284,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "번들 {value}% 할인",
     fbtAmount: "함께 자주 구매 ${value} 할인",
     fbtPct: "함께 자주 구매 {value}% 할인",
+    subscribeSavePct: "구독하고 {value}% 절약",
+    progressiveGift: "무료 선물 잠금 해제됨",
   },
   LT: {
     buyGetFree: "Pirkite {buy}, gaukite {get} nemokamai",
@@ -265,6 +299,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Rinkinys {value} % nuolaida",
     fbtAmount: "Dažnai perkama kartu ${value} nuolaida",
     fbtPct: "Dažnai perkama kartu {value} % nuolaida",
+    subscribeSavePct: "Prenumeruokite ir taupykite {value} %",
+    progressiveGift: "Nemokama dovana atrakinta",
   },
   MS: {
     buyGetFree: "Beli {buy}, percuma {get}",
@@ -278,6 +314,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Pakej diskaun {value}%",
     fbtAmount: "Kerap dibeli bersama diskaun ${value}",
     fbtPct: "Kerap dibeli bersama diskaun {value}%",
+    subscribeSavePct: "Langgan & jimat {value}%",
+    progressiveGift: "Hadiah percuma dibuka",
   },
   NB: {
     buyGetFree: "Kjøp {buy}, få {get} gratis",
@@ -291,6 +329,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Bundle {value} % avslag",
     fbtAmount: "Kjøpes ofte sammen ${value} avslag",
     fbtPct: "Kjøpes ofte sammen {value} % avslag",
+    subscribeSavePct: "Abonner & spar {value} %",
+    progressiveGift: "Gratis gave låst opp",
   },
   NL: {
     buyGetFree: "Koop {buy}, krijg {get} gratis",
@@ -304,6 +344,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Bundle {value}% korting",
     fbtAmount: "Vaak samen gekocht ${value} korting",
     fbtPct: "Vaak samen gekocht {value}% korting",
+    subscribeSavePct: "Abonneer & bespaar {value}%",
+    progressiveGift: "Gratis cadeau ontgrendeld",
   },
   PL: {
     buyGetFree: "Kup {buy}, weź {get} gratis",
@@ -317,6 +359,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Zestaw rabat {value}%",
     fbtAmount: "Często kupowane razem rabat ${value}",
     fbtPct: "Często kupowane razem rabat {value}%",
+    subscribeSavePct: "Subskrybuj i oszczędzaj {value}%",
+    progressiveGift: "Odblokowano darmowy prezent",
   },
   PT_BR: {
     buyGetFree: "Compre {buy} e ganhe {get} grátis",
@@ -330,6 +374,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Kit {value}% off",
     fbtAmount: "Comprados juntos ${value} off",
     fbtPct: "Comprados juntos {value}% off",
+    subscribeSavePct: "Assine e economize {value}%",
+    progressiveGift: "Brinde grátis desbloqueado",
   },
   PT_PT: {
     buyGetFree: "Compre {buy} e receba {get} grátis",
@@ -343,6 +389,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Pack {value}% de desconto",
     fbtAmount: "Comprados em conjunto ${value} de desconto",
     fbtPct: "Comprados em conjunto {value}% de desconto",
+    subscribeSavePct: "Subscreva e poupe {value}%",
+    progressiveGift: "Brinde grátis desbloqueado",
   },
   RO: {
     buyGetFree: "Cumpără {buy}, primești {get} gratuit",
@@ -356,6 +404,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Pachet reducere {value}%",
     fbtAmount: "Cumpărate des împreună reducere ${value}",
     fbtPct: "Cumpărate des împreună reducere {value}%",
+    subscribeSavePct: "Abonează-te și economisește {value}%",
+    progressiveGift: "Cadou gratuit deblocat",
   },
   RU: {
     buyGetFree: "Купите {buy}, получите {get} бесплатно",
@@ -369,6 +419,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Набор скидка {value}%",
     fbtAmount: "Часто покупают вместе скидка ${value}",
     fbtPct: "Часто покупают вместе скидка {value}%",
+    subscribeSavePct: "Подпишитесь и экономьте {value}%",
+    progressiveGift: "Бесплатный подарок открыт",
   },
   SK: {
     buyGetFree: "Kúpte {buy} a získajte {get} zadarmo",
@@ -382,6 +434,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Balík zľava {value} %",
     fbtAmount: "Často kupované zľava ${value}",
     fbtPct: "Často kupované zľava {value} %",
+    subscribeSavePct: "Predplaťte a ušetrite {value} %",
+    progressiveGift: "Darček zadarmo odomknutý",
   },
   SL: {
     buyGetFree: "Kupite {buy}, prejmite {get} zastonj",
@@ -395,6 +449,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Paket popust {value} %",
     fbtAmount: "Pogosto kupljeno skupaj popust ${value}",
     fbtPct: "Pogosto kupljeno skupaj popust {value} %",
+    subscribeSavePct: "Naročite se in prihranite {value}%",
+    progressiveGift: "Odklenjeno brezplačno darilo",
   },
   SV: {
     buyGetFree: "Köp {buy}, få {get} gratis",
@@ -408,6 +464,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Paket {value} % rabatt",
     fbtAmount: "Köps ofta tillsammans ${value} rabatt",
     fbtPct: "Köps ofta tillsammans {value} % rabatt",
+    subscribeSavePct: "Prenumerera & spara {value} %",
+    progressiveGift: "Gratis gåva upplåst",
   },
   TH: {
     buyGetFree: "ซื้อ {buy} แถม {get} ฟรี",
@@ -421,6 +479,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "ชุด ลด {value}%",
     fbtAmount: "มักซื้อคู่กัน ลด ${value}",
     fbtPct: "มักซื้อคู่กัน ลด {value}%",
+    subscribeSavePct: "สมัครและประหยัด {value}%",
+    progressiveGift: "ปลดล็อกของขวัญฟรีแล้ว",
   },
   TR: {
     buyGetFree: "{buy} alın, {get} bedava",
@@ -434,6 +494,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Paket %{value} indirim",
     fbtAmount: "Sıklıkla birlikte alınan ${value} indirim",
     fbtPct: "Sıklıkla birlikte alınan %{value} indirim",
+    subscribeSavePct: "Abone ol ve %{value} kazan",
+    progressiveGift: "Ücretsiz hediye açıldı",
   },
   UR: {
     buyGetFree: "{buy} خریدیں، {get} مفت پائیں",
@@ -447,6 +509,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "بنڈل {value}% رعایت",
     fbtAmount: "اکثر ساتھ خریدے جانے پر ${value} رعایت",
     fbtPct: "اکثر ساتھ خریدے جانے پر {value}% رعایت",
+    subscribeSavePct: "سبسکرائب کریں اور {value}% بچائیں",
+    progressiveGift: "مفت تحفہ کھل گیا",
   },
   VI: {
     buyGetFree: "Mua {buy}, tặng {get}",
@@ -460,6 +524,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "Gói giảm {value}%",
     fbtAmount: "Thường mua cùng giảm ${value}",
     fbtPct: "Thường mua cùng giảm {value}%",
+    subscribeSavePct: "Đăng ký và tiết kiệm {value}%",
+    progressiveGift: "Đã mở khóa quà tặng miễn phí",
   },
   ZH_CN: {
     buyGetFree: "买 {buy} 送 {get}",
@@ -473,6 +539,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "套装 {value}% 优惠",
     fbtAmount: "经常一起购买减 ${value}",
     fbtPct: "经常一起购买 {value}% 优惠",
+    subscribeSavePct: "订阅并省 {value}%",
+    progressiveGift: "已解锁免费赠品",
   },
   ZH_TW: {
     buyGetFree: "買 {buy} 送 {get}",
@@ -486,6 +554,8 @@ const BY_LANG: Record<string, CheckoutMessages> = {
     bundlePct: "組合 {value}% 優惠",
     fbtAmount: "經常一起購買折 ${value}",
     fbtPct: "經常一起購買 {value}% 優惠",
+    subscribeSavePct: "訂閱並省 {value}%",
+    progressiveGift: "已解鎖免費贈品",
   },
 };
 

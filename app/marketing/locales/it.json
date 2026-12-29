@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Layout di righe, a capo e personalizzati con colori del marchio sulle pagine dei prodotti Shopify"
   },
+  "showcase": {
+    "heading": "Novità: badge, abbonamenti e regali progressivi",
+    "subheading": "Trasforma le pagine prodotto in un motore di conversione con badge a nastro, Abbonati e risparmia e traguardi di regali gratuiti: tutto configurato in BundleStack e scontato automaticamente al checkout.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Badge Più popolare, Bestseller e Di tendenza",
+        "text": "Aggiungi badge a nastro a ogni scaglione di quantità o scheda promozionale per mostrare subito l’offerta migliore."
+      },
+      {
+        "icon": "🔁",
+        "title": "Abbonati e risparmia",
+        "text": "Consenti agli acquirenti di scegliere consegne ricorrenti con selettore di frequenza e sconto extra cumulato sugli scaglioni di quantità."
+      },
+      {
+        "icon": "🎁",
+        "title": "Regali progressivi",
+        "text": "Sblocca un regalo gratuito a ogni soglia di spesa. I regali si aggiungono al carrello e vengono scontati a 0 $ al checkout."
+      }
+    ],
+    "figureAlt": "Pagina prodotto con badge a nastro Più popolare, opzione Abbonati e risparmia e traguardi di regali progressivi"
+  },
   "pricing": {
     "heading": "Prezzi",
     "subheading": "Inizia con il piano Gratis. Esegui l'upgrade a Pro solo se vuoi assistenza email.",

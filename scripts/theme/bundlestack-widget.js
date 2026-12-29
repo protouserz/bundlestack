@@ -16,6 +16,58 @@
     return window.__bsT?.(key, vars) || "";
   }
 
+  // Translate the seeded/standard badge presets while leaving custom merchant
+  // copy untouched. Keeps trailing emoji such as 🔥 or ✨.
+  function localizeBadge(text) {
+    const raw = String(text ?? "").trim();
+    if (!raw) return "";
+    const keyMap = {
+      "most popular": "badgeMostPopular",
+      "best seller": "badgeBestSeller",
+      "bestseller": "badgeBestSeller",
+      "trending": "badgeTrending",
+      "best value": "badgeBestValue",
+      "subscribe & save": "badgeSubscribeSave",
+      "subscribe and save": "badgeSubscribeSave",
+      "bundle deal": "badgeBundleDeal",
+      "free gift": "badgeFreeGift",
+      "progressive gifts": "badgeProgressiveGifts",
+    };
+    const emojiMatch = raw.match(
+      /([\u2600-\u27BF]|[\uD83C-\uDBFF][\uDC00-\uDFFF])+$/
+    );
+    const emoji = emojiMatch ? emojiMatch[0] : "";
+    const core = raw
+      .slice(0, raw.length - emoji.length)
+      .trim()
+      .toLowerCase();
+    const key = keyMap[core];
+    const translated = key ? t(key) : "";
+    if (!translated) return raw;
+    return emoji ? `${translated} ${emoji}` : translated;
+  }
+
+  function intervalLabel(interval) {
+    const raw = String(interval ?? "").trim();
+    if (!raw) return raw;
+    const keyMap = {
+      "every week": "intervalWeek",
+      weekly: "intervalWeek",
+      "every 2 weeks": "intervalTwoWeeks",
+      "every two weeks": "intervalTwoWeeks",
+      biweekly: "intervalTwoWeeks",
+      "every month": "intervalMonth",
+      monthly: "intervalMonth",
+      "every 2 months": "intervalTwoMonths",
+      "every two months": "intervalTwoMonths",
+      "every 3 months": "intervalThreeMonths",
+      quarterly: "intervalThreeMonths",
+      "every day": "intervalDay",
+      daily: "intervalDay",
+    };
+    return t(keyMap[raw.toLowerCase()]) || raw;
+  }
+
   function formatBadge(tier) {
     return tier.discountType === "percentage"
       ? t("savePercent", { value: tier.discountValue })
@@ -313,14 +365,14 @@
     const box = document.createElement("div");
     box.className = "bundlestack-widget__subscribe";
     const badgeText = sub.badge
-      ? `<span class="bundlestack-widget__subscribe-badge">${escapeHtml(sub.badge)}</span>`
+      ? `<span class="bundlestack-widget__subscribe-badge">${escapeHtml(localizeBadge(sub.badge))}</span>`
       : "";
     const title = t("subscribeSave", { value: discount }) || `Subscribe & save ${discount}%`;
     const options = intervals
-      .map(
-        (interval) =>
-          `<option value="${escapeHtml(interval)}">${escapeHtml(interval)}</option>`
-      )
+      .map((interval) => {
+        const label = escapeHtml(intervalLabel(interval));
+        return `<option value="${label}">${label}</option>`;
+      })
       .join("");
     box.innerHTML =
       `<label class="bundlestack-widget__subscribe-toggle">` +
@@ -706,7 +758,7 @@
             const badge = isBogo ? t("free") : formatBadge(display);
             const price = renderPrice(priceCents, display, currency);
             const ribbon = tier.badge?.trim()
-              ? `<span class="bundlestack-widget__tier-ribbon">${escapeHtml(tier.badge.trim())}</span>`
+              ? `<span class="bundlestack-widget__tier-ribbon">${escapeHtml(localizeBadge(tier.badge.trim()))}</span>`
               : "";
 
             return `<button type="button" class="bundlestack-widget__tier" data-min-qty="${cartQty}">${ribbon}<span class="bundlestack-widget__tier-radio" aria-hidden="true"></span><span class="bundlestack-widget__tier-label">${escapeHtml(label)}</span><span class="bundlestack-widget__tier-meta"><span class="bundlestack-widget__tier-badge">${escapeHtml(badge)}</span>${price}</span></button>`;

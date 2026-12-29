@@ -99,6 +99,28 @@
     ],
     "figureAlt": "Layouts de widgets de linha, quebra e cores de marca personalizados em Shopify páginas de produtos"
   },
+  "showcase": {
+    "heading": "Novidade: selos, subscrições e brindes progressivos",
+    "subheading": "Transforme páginas de produto num motor de conversão com selos em fita, Subscreva e poupe e marcos de brindes grátis — tudo configurado no BundleStack e com desconto automático no checkout.",
+    "items": [
+      {
+        "icon": "🔥",
+        "title": "Selos Mais popular, Mais vendido e Em destaque",
+        "text": "Adicione selos em fita a qualquer escalão de quantidade ou cartão de promoção para destacar a melhor oferta."
+      },
+      {
+        "icon": "🔁",
+        "title": "Subscreva e poupe",
+        "text": "Os clientes escolhem entregas recorrentes com seletor de frequência e desconto extra acumulado aos escalões de quantidade."
+      },
+      {
+        "icon": "🎁",
+        "title": "Brindes progressivos",
+        "text": "Desbloqueie um brinde grátis em cada patamar de gasto. Os brindes são adicionados ao carrinho e ficam a $0 no checkout."
+      }
+    ],
+    "figureAlt": "Página de produto com selo em fita Mais popular, opção Subscreva e poupe e marcos de brindes progressivos"
+  },
   "pricing": {
     "heading": "Preços",
     "subheading": "Comece no plano Grátis. Atualize para Pro apenas se desejar apoio por e-mail.",

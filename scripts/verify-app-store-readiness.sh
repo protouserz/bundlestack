@@ -2,7 +2,18 @@
 # Quick checks before App Store submission
 set -euo pipefail
 
-APP_URL="${SHOPIFY_APP_URL:-https://bundlestack.jitechnologysolutions.com}"
+PRODUCTION_URL="https://bundlestack.jitechnologysolutions.com"
+APP_URL="${SHOPIFY_APP_URL:-$PRODUCTION_URL}"
+
+# A tunnel URL left over from `shopify app dev` is not the deployed app.
+case "$APP_URL" in
+  *trycloudflare.com*|*ngrok*|*loca.lt*|*localhost*|*127.0.0.1*)
+    echo "Warning: SHOPIFY_APP_URL points at a local tunnel ($APP_URL)."
+    echo "Checking $PRODUCTION_URL instead. Unset SHOPIFY_APP_URL or set it to your deployed app URL to override."
+    APP_URL="$PRODUCTION_URL"
+    ;;
+esac
+
 PASS=0
 FAIL=0
 

@@ -1,0 +1,20 @@
+services:
+  ai-gateway:
+    build: .
+    container_name: ai-gateway
+    restart: unless-stopped
+    network_mode: coolify
+    env_file:
+      - .env
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: "coolify"
+      traefik.http.routers.ai-gateway-http.entrypoints: "http"
+      traefik.http.routers.ai-gateway-http.rule: "Host(`ai.168.119.108.161.sslip.io`)"
+      traefik.http.routers.ai-gateway-http.middlewares: "ai-gateway-https"
+      traefik.http.middlewares.ai-gateway-https.redirectscheme.scheme: "https"
+      traefik.http.routers.ai-gateway-https.entrypoints: "https"
+      traefik.http.routers.ai-gateway-https.rule: "Host(`ai.168.119.108.161.sslip.io`)"
+      traefik.http.routers.ai-gateway-https.tls: "true"
+      traefik.http.routers.ai-gateway-https.tls.certresolver: "letsencrypt"
+      traefik.http.services.ai-gateway.loadbalancer.server.port: "8080"

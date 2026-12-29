@@ -50,7 +50,7 @@ async function handleRpc(
         capabilities: { tools: { listChanged: false } },
         serverInfo: { name: "BundleStack", version: "1.0.0" },
         instructions:
-          "BundleStack tools manage quantity breaks, promotions, and coupons for the connected shop. Writes need confirm: true after the merchant agrees.",
+          "BundleStack tools manage quantity breaks, promotions, and coupons for the connected shop. For plain-language requests, call the assistant tool with the merchant's request. Writes need confirm: true after the merchant agrees.",
       });
     case "ping":
       return rpcResult(message.id, {});

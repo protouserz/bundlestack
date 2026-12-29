@@ -15,6 +15,7 @@ describe("MCP tools", () => {
         "store_health",
         "sync_status",
         "create_promotion",
+        "assistant",
       ]),
     );
   });

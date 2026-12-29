@@ -27,9 +27,11 @@ import { applyCouponDiscountSync } from "../models/discount-code.server";
 import { getShopHealth } from "../models/health.server";
 import { planIncludesPromotionType } from "../models/promotion-access.server";
 import { planAllowsMcp, shopAllowsMcp } from "./access.server";
+import { runAgentRequest } from "./agent.server";
 import { PROMOTION_TYPES, type PromotionType } from "../models/promotion.types";
 import prisma from "../db.server";
 import {
+  asBoolean,
   asRecord,
   asString,
   parseBogoOfferInput,
@@ -265,6 +267,22 @@ export const MCP_TOOLS: McpToolDefinition[] = [
     name: "sync_status",
     description: "Summarize offer, promotion, and coupon discount sync state.",
     inputSchema: { type: "object", properties: {} },
+  },
+  {
+    name: "assistant",
+    description:
+      "Carry out a plain-language request with BundleStack's AI agent. It chooses and runs the right BundleStack tools for this shop (for example: 'pause my summer offer' or 'create a buy 2 get 10% off offer for all products'). Writes preview first and apply only when confirm is true.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        request: {
+          type: "string",
+          description: "What the merchant wants done, in plain language.",
+        },
+        ...confirmProp,
+      },
+      required: ["request"],
+    },
   },
 ];
 
@@ -535,6 +553,31 @@ async function runTool(
           synced: Boolean(coupon.discountId),
         })),
       };
+    }
+    case "assistant": {
+      const request = asString(args.request);
+      if (!request) {
+        throw new Error("request is required");
+      }
+      const confirm = asBoolean(args.confirm);
+      return runAgentRequest(shop, request, {
+        confirm,
+        tools: MCP_TOOLS.filter((tool) => tool.name !== "assistant"),
+        execute: async (toolName, toolArgs, confirmed) => {
+          if (toolName === "assistant") {
+            return {
+              ok: false,
+              result: { error: "Recursive assistant calls are not allowed" },
+            };
+          }
+          const safeArgs = { ...toolArgs };
+          delete safeArgs.confirm;
+          if (confirmed && WRITE_TOOLS.has(toolName)) {
+            safeArgs.confirm = true;
+          }
+          return callMcpTool(shop, toolName, safeArgs);
+        },
+      });
     }
     default:
       throw new Error(`Unknown tool: ${name}`);

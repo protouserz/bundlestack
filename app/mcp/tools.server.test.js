@@ -1,0 +1,27 @@
+import { describe, expect, it } from "vitest";
+import { MCP_TOOLS } from "./tools.server";
+import { planAllowsMcp } from "./access.server";
+
+describe("MCP tools", () => {
+  it("exposes the sketched read and write tools", () => {
+    const names = MCP_TOOLS.map((tool) => tool.name);
+
+    expect(names).toEqual(
+      expect.arrayContaining([
+        "list_offers",
+        "get_offer",
+        "create_quantity_offer",
+        "create_mix_match",
+        "create_coupon",
+        "store_health",
+        "sync_status",
+        "create_promotion",
+        "assistant",
+      ]),
+    );
+  });
+  it("requires the Pro plan for MCP", () => {
+    expect(planAllowsMcp("free")).toBe(false);
+    expect(planAllowsMcp("starter")).toBe(true);
+  });
+});

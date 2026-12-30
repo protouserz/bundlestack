@@ -195,6 +195,47 @@ describe("MCP agent", () => {
     expect(result.reply).toBe("Offer created.");
   });
 
+  it("blocks repeated identical tool calls after a successful write", async () => {
+    const createCall = () =>
+      structuredResponse({
+        tool: "create_quantity_offer",
+        arguments: {
+          title: "AI Test",
+          productIds: ["gid://shopify/Product/1"],
+          tiers: [{ minQty: 2, discountType: "percentage", discountValue: 10 }],
+        },
+      });
+    const fetchImpl = vi
+      .fn<typeof fetch>()
+      .mockResolvedValueOnce(createCall())
+      .mockResolvedValueOnce(createCall())
+      .mockResolvedValueOnce(
+        structuredResponse({ tool: "none", reply: "Created AI Test." }),
+      );
+    const execute = vi.fn().mockResolvedValue({
+      ok: true,
+      result: { id: "offer-1", title: "AI Test" },
+    });
+
+    const result = await runAgentRequest(
+      "demo.myshopify.com",
+      "create AI Test",
+      { tools, execute, confirm: true, config, fetchImpl },
+    );
+
+    expect(execute).toHaveBeenCalledTimes(1);
+    expect(result.steps).toHaveLength(1);
+    expect(result.reply).toBe("Created AI Test.");
+    const thirdBody = JSON.parse(
+      String(fetchImpl.mock.calls[2]?.[1]?.body),
+    ) as { messages: Array<{ role: string; content: string }> };
+    expect(
+      thirdBody.messages.some((message) =>
+        message.content.includes("already attempted"),
+      ),
+    ).toBe(true);
+  });
+
   it("retries empty model responses", async () => {
     const fetchImpl = vi
       .fn<typeof fetch>()

@@ -210,6 +210,27 @@ function buildDecisionSchema(tools: AgentToolDefinition[]) {
   };
 }
 
+function stableStringify(value: unknown): string {
+  if (Array.isArray(value)) {
+    return `[${value.map(stableStringify).join(",")}]`;
+  }
+  if (isRecord(value)) {
+    const keys = Object.keys(value).sort();
+    return `{${keys
+      .map((key) => `${JSON.stringify(key)}:${stableStringify(value[key])}`)
+      .join(",")}}`;
+  }
+  return JSON.stringify(value);
+}
+
+function stepErrorMessage(step: AgentStep): string {
+  if (isRecord(step.result)) {
+    const error = step.result.error;
+    if (typeof error === "string" && error.trim()) return error.trim();
+  }
+  return "The tool call failed";
+}
+
 function parseDecision(content: string): AgentDecision | null {
   try {
     const parsed: unknown = JSON.parse(content);
@@ -292,6 +313,7 @@ export async function runAgentRequest(
     "- Use tools for store data. Never invent offer IDs, product IDs, collection IDs, or discount values.",
     "- Offer, promotion, and coupon IDs are internal IDs returned by list_* tools, never titles or codes. If the merchant names one, call the matching list tool first and use an exact id from its result.",
     "- Call exactly one tool at a time and wait for its result before choosing the next tool.",
+    "- Never repeat a tool call that already ran. After a successful write that completes the request, set tool to \"none\" and reply.",
     "- For reads, call the list or get tool first.",
     '- Quantity tiers are objects like {"minQty":2,"discountType":"percentage","discountValue":10}.',
     "- Target with productIds or collectionIds, or allProducts: true, never both.",
@@ -315,15 +337,14 @@ export async function runAgentRequest(
     },
   ];
   const steps: AgentStep[] = [];
+  const attempted = new Set<string>();
   let pendingConfirmation = false;
   let reply = "";
 
   const executeTool = async (
     toolName: string,
-    modelArgs: Record<string, unknown>,
+    cleanArgs: Record<string, unknown>,
   ) => {
-    const cleanArgs = normalizeModelToolArgs(modelArgs);
-    delete cleanArgs.confirm;
     let outcome: {
       ok: boolean;
       result: unknown;
@@ -388,21 +409,38 @@ export async function runAgentRequest(
     }
 
     messages.push({ role: "assistant", content });
-    const outcome = await executeTool(decision.tool, decision.arguments);
+    const cleanArgs = normalizeModelToolArgs(decision.arguments);
+    delete cleanArgs.confirm;
+    const signature = `${decision.tool}:${stableStringify(cleanArgs)}`;
+    if (attempted.has(signature)) {
+      messages.push({
+        role: "user",
+        content:
+          "This exact tool call was already attempted. Do not repeat it. If the request is complete, set tool to \"none\" and write the final reply; otherwise choose a different tool or corrected arguments.",
+      });
+      continue;
+    }
+    attempted.add(signature);
+    const outcome = await executeTool(decision.tool, cleanArgs);
     messages.push({
       role: "user",
-      content: `Tool ${decision.tool} result: ${JSON.stringify(outcome)}`,
+      content: outcome.ok
+        ? `Tool ${decision.tool} result (ok=true): ${JSON.stringify(outcome.result)}\nIf the merchant's request is now complete, output {"tool":"none","reply":"<short summary>"} and call no more tools.`
+        : `Tool ${decision.tool} failed (ok=false): ${JSON.stringify(outcome.result)}\nCorrect the call or tell the merchant what failed. Do not repeat the same call.`,
     });
   }
 
   if (!reply) {
+    const okSteps = steps.filter((step) => step.ok);
     if (pendingConfirmation) {
       reply =
         "This change needs confirmation. Re-run the request with confirm: true to apply it.";
-    } else if (steps.length > 0) {
-      reply = `Completed ${steps.length} step${steps.length === 1 ? "" : "s"}: ${steps
+    } else if (okSteps.length > 0) {
+      reply = `Completed ${okSteps.length} step${okSteps.length === 1 ? "" : "s"}: ${okSteps
         .map((step) => step.tool)
         .join(", ")}.`;
+    } else if (steps.length > 0) {
+      reply = stepErrorMessage(steps[steps.length - 1]);
     } else {
       reply = "I could not complete that request.";
     }

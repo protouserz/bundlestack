@@ -132,7 +132,7 @@ Promotional listing video (1600×900, ~2:14): `docs/app-store/bundlestack-listin
 
 Hosted copy: https://bundlestack.jitechnologysolutions.com/bundlestack-listing.mp4
 
-The video is narration-only with a natural female voice, timed to the product walkthrough: quantity breaks and mix-and-match on the product page, ribbon badges, Subscribe & Save and progressive gifts, layouts and brand colors, the full offer suite and no-code builder, cart upsells, built-in reporting and A/B testing, checkout discounts and demo coupon codes, and the free plan with $2 Pro email support. Shopify’s listing Video field requires a YouTube URL. Upload the file as unlisted, then paste that URL with thumbnail `docs/app-store/screenshots/listing-video-thumb-1600x900.png`.
+The video is narration-only with a natural Microsoft neural female voice (Ava), timed to the product walkthrough: quantity breaks and mix-and-match on the product page, ribbon badges, Subscribe & Save and progressive gifts, layouts and brand colors, the full offer suite and no-code builder, cart upsells, built-in reporting and A/B testing, checkout discounts and demo coupon codes, and the free plan with $2 Pro email support. Shopify’s listing Video field requires a YouTube URL. Upload the file as unlisted, then paste that URL with thumbnail `docs/app-store/screenshots/listing-video-thumb-1600x900.png`.
 
 ## Demo screencast script (~3 min)
 

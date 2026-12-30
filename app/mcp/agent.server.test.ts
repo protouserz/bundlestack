@@ -260,6 +260,104 @@ describe("MCP agent", () => {
     expect(assistantTurn?.tool_calls).toHaveLength(1);
   });
 
+  it("normalizes tier aliases and conflicting targeting from small models", async () => {
+    const fetchImpl = vi
+      .fn<typeof fetch>()
+      .mockResolvedValueOnce(
+        jsonResponse({
+          choices: [
+            {
+              message: {
+                role: "assistant",
+                content: "",
+                tool_calls: [
+                  {
+                    id: "call_1",
+                    type: "function",
+                    function: {
+                      name: "create_quantity_offer",
+                      arguments: JSON.stringify({
+                        title: "AI Test",
+                        allProducts: true,
+                        productIds: ["gid://shopify/Product/1"],
+                        status: "active",
+                        tiers: [
+                          {
+                            buyQuantity: 2,
+                            getDiscount: 0.1,
+                            getQuantity: 1,
+                          },
+                          {
+                            minQuantity: "3",
+                            type: "percentage",
+                            percent: "15%",
+                          },
+                        ],
+                      }),
+                    },
+                  },
+                ],
+              },
+            },
+          ],
+        }),
+      )
+      .mockResolvedValueOnce(
+        jsonResponse({
+          choices: [
+            { message: { role: "assistant", content: "Offer created." } },
+          ],
+        }),
+      );
+    const execute = vi.fn().mockResolvedValue({
+      ok: true,
+      result: { id: "offer-1", title: "AI Test", status: "active" },
+    });
+
+    const result = await runAgentRequest(
+      "demo.myshopify.com",
+      "create the offer",
+      {
+        tools: [
+          ...tools,
+          {
+            name: "create_quantity_offer",
+            description: "Create offer",
+            inputSchema: { type: "object", properties: {} },
+          },
+        ],
+        execute,
+        confirm: true,
+        config,
+        fetchImpl,
+      },
+    );
+
+    expect(execute).toHaveBeenCalledWith(
+      "create_quantity_offer",
+      {
+        title: "AI Test",
+        productIds: ["gid://shopify/Product/1"],
+        status: "active",
+        tiers: [
+          {
+            minQty: 2,
+            discountType: "percentage",
+            discountValue: 10,
+            getQty: 1,
+          },
+          {
+            minQty: 3,
+            discountType: "percentage",
+            discountValue: 15,
+          },
+        ],
+      },
+      true,
+    );
+    expect(result.reply).toBe("Offer created.");
+  });
+
   it("surfaces model HTTP failures", async () => {
     const fetchImpl = vi
       .fn<typeof fetch>()

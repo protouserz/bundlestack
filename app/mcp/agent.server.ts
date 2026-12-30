@@ -154,6 +154,96 @@ function parseEmbeddedToolCall(
   return null;
 }
 
+function firstDefined(
+  row: Record<string, unknown>,
+  keys: string[],
+): unknown {
+  for (const key of keys) {
+    const value = row[key];
+    if (value !== undefined && value !== null && value !== "") {
+      return value;
+    }
+  }
+  return undefined;
+}
+
+function toNumber(value: unknown): unknown {
+  if (typeof value === "string") {
+    const parsed = Number(value.replace("%", "").trim());
+    return Number.isFinite(parsed) ? parsed : value;
+  }
+  return value;
+}
+
+function normalizeTier(value: unknown): unknown {
+  if (!isRecord(value)) return value;
+  const minQty = toNumber(
+    firstDefined(value, [
+      "minQty",
+      "minQuantity",
+      "quantity",
+      "buyQuantity",
+      "buyQty",
+      "qty",
+    ]),
+  );
+  let discountValue = toNumber(
+    firstDefined(value, [
+      "discountValue",
+      "value",
+      "percent",
+      "percentage",
+      "discount",
+      "getDiscount",
+      "discountPercent",
+    ]),
+  );
+  const rawType = firstDefined(value, ["discountType", "type"]);
+  let discountType =
+    typeof rawType === "string" ? rawType.trim().toLowerCase() : "percentage";
+  if (discountType === "amount" || discountType === "fixed_amount") {
+    discountType = "fixed";
+  }
+  if (discountType !== "percentage" && discountType !== "fixed") {
+    discountType = "percentage";
+  }
+  if (
+    discountType === "percentage" &&
+    typeof discountValue === "number" &&
+    discountValue > 0 &&
+    discountValue < 1
+  ) {
+    discountValue = Math.round(discountValue * 100 * 100) / 100;
+  }
+  const getQty = toNumber(firstDefined(value, ["getQty", "getQuantity"]));
+  const label = firstDefined(value, ["label"]);
+  return {
+    minQty,
+    discountType,
+    discountValue,
+    ...(getQty !== undefined ? { getQty } : {}),
+    ...(typeof label === "string" ? { label } : {}),
+  };
+}
+
+// Small models often rename tier keys or set allProducts alongside explicit
+// productIds. Normalize those shapes for the agent path only.
+function normalizeModelToolArgs(
+  args: Record<string, unknown>,
+): Record<string, unknown> {
+  const out = { ...args };
+  const hasTargets =
+    (Array.isArray(out.productIds) && out.productIds.length > 0) ||
+    (Array.isArray(out.collectionIds) && out.collectionIds.length > 0);
+  if (hasTargets && out.allProducts === true) {
+    delete out.allProducts;
+  }
+  if (Array.isArray(out.tiers)) {
+    out.tiers = out.tiers.map(normalizeTier);
+  }
+  return out;
+}
+
 function parseToolArguments(
   raw: string,
 ): { args: Record<string, unknown> } | { error: string } {
@@ -250,6 +340,8 @@ export async function runAgentRequest(
     "- Offer, promotion, and coupon IDs are internal IDs returned by list_* tools, never titles or codes. If the merchant names one, call the matching list tool first and use an exact id from its result.",
     "- Call exactly one tool at a time and wait for its result before choosing the next tool.",
     "- For reads, call the list or get tool first.",
+    "- Quantity tiers are objects like {\"minQty\":2,\"discountType\":\"percentage\",\"discountValue\":10}.",
+    "- Target with productIds or collectionIds, or allProducts: true, never both.",
     "- Write tools return a preview (needsConfirm) until the merchant confirms. When a write tool result has needsConfirm:true, never say it was created, updated, paused, or applied; show the preview and ask for approval. When writes are confirmed for the request, approved write tools apply.",
     "- If a tool returns ok:false, correct the call or tell the merchant what failed. Never claim success for a failed step.",
     "- Never claim a change was applied unless the tool result shows it was applied.",
@@ -282,7 +374,7 @@ export async function runAgentRequest(
     if ("error" in parsed) {
       outcome = { ok: false, result: { error: parsed.error } };
     } else {
-      cleanArgs = { ...parsed.args };
+      cleanArgs = normalizeModelToolArgs(parsed.args);
       delete cleanArgs.confirm;
       executedArgs = cleanArgs;
       try {

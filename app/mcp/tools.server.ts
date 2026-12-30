@@ -57,6 +57,46 @@ const confirmProp = {
   },
 };
 
+const tierSchema = {
+  type: "object",
+  description: "One quantity-break tier, for example {\"minQty\":2,\"discountType\":\"percentage\",\"discountValue\":10}.",
+  properties: {
+    minQty: {
+      type: "number",
+      description: "Minimum whole quantity that unlocks this tier.",
+    },
+    discountType: {
+      type: "string",
+      enum: ["percentage", "fixed"],
+      description: "percentage for a percent off; fixed for an amount off.",
+    },
+    discountValue: {
+      type: "number",
+      description: "Percentage value (10 means 10% off) or fixed amount off.",
+    },
+    label: { type: "string" },
+  },
+  required: ["minQty", "discountType", "discountValue"],
+};
+
+const targetingProps = {
+  productIds: {
+    type: "array",
+    items: { type: "string" },
+    description: "Shopify product GIDs or numeric product IDs.",
+  },
+  collectionIds: {
+    type: "array",
+    items: { type: "string" },
+    description: "Shopify collection GIDs or numeric collection IDs.",
+  },
+  allProducts: {
+    type: "boolean",
+    description:
+      "Set true only to apply to every product. Leave unset when productIds or collectionIds are provided.",
+  },
+};
+
 export const MCP_TOOLS: McpToolDefinition[] = [
   {
     name: "list_offers",
@@ -81,10 +121,13 @@ export const MCP_TOOLS: McpToolDefinition[] = [
       properties: {
         title: { type: "string" },
         status: { type: "string", enum: ["draft", "active", "paused"] },
-        productIds: { type: "array", items: { type: "string" } },
-        collectionIds: { type: "array", items: { type: "string" } },
-        allProducts: { type: "boolean" },
-        tiers: { type: "array" },
+        ...targetingProps,
+        tiers: {
+          type: "array",
+          items: tierSchema,
+          description:
+            "Quantity tiers such as [{minQty:2,discountType:'percentage',discountValue:10}]. Defaults to 10% off at 2+. ",
+        },
         ...confirmProp,
       },
       required: ["title"],
@@ -99,9 +142,7 @@ export const MCP_TOOLS: McpToolDefinition[] = [
         title: { type: "string" },
         buyQuantity: { type: "number" },
         getQuantity: { type: "number" },
-        productIds: { type: "array", items: { type: "string" } },
-        collectionIds: { type: "array", items: { type: "string" } },
-        allProducts: { type: "boolean" },
+        ...targetingProps,
         status: { type: "string" },
         ...confirmProp,
       },
@@ -116,9 +157,13 @@ export const MCP_TOOLS: McpToolDefinition[] = [
         id: { type: "string" },
         title: { type: "string" },
         status: { type: "string" },
-        productIds: { type: "array", items: { type: "string" } },
-        collectionIds: { type: "array", items: { type: "string" } },
-        tiers: { type: "array" },
+        ...targetingProps,
+        tiers: {
+          type: "array",
+          items: tierSchema,
+          description:
+            "Quantity tiers such as [{minQty:2,discountType:'percentage',discountValue:10}].",
+        },
         ...confirmProp,
       },
       required: ["id"],

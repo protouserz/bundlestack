@@ -97,7 +97,9 @@ jobs:
           git add .
           git checkout -b temp_javascript_updates
           git commit -m "Convert template to Javascript"
+          JAVASCRIPT_EXISTED=false
           if git ls-remote --exit-code --heads origin javascript >/dev/null 2>&1; then
+            JAVASCRIPT_EXISTED=true
             echo "javascript_existed=true" >> "$GITHUB_OUTPUT"
             git fetch origin javascript
             git checkout -b javascript origin/javascript
@@ -107,13 +109,18 @@ jobs:
           fi
           git checkout temp_javascript_updates
           git rebase -m -X theirs javascript
-          if [ "${{ steps.stage.outputs.javascript_existed }}" = "false" ]; then
+          if [ "$JAVASCRIPT_EXISTED" = "false" ]; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
             git push -f origin javascript:javascript
+          elif [ "$(git rev-parse temp_javascript_updates)" = "$(git rev-parse javascript)" ]; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
           fi
           git push -f origin temp_javascript_updates:javascript_updates
 
       - name: Create Javascript PR
-        if: steps.stage.outputs.javascript_existed == 'true'
+        if: steps.stage.outputs.javascript_existed == 'true' && steps.stage.outputs.has_changes == 'true'
         run: |
           gh pr view --json mergedAt -q ".mergedAt" javascript_updates | grep -E "^$" || \
           gh pr create -B javascript -H javascript_updates --title 'Convert template to Javascript' --body 'This is an automated PR that converts the latest changes from Typescript to Javascript'

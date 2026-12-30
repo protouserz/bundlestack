@@ -7,6 +7,10 @@ on:
 
   workflow_dispatch:
 
+permissions:
+  contents: write
+  pull-requests: write
+
 jobs:
   convert-ts-files:
     runs-on: ubuntu-latest
@@ -88,17 +92,28 @@ jobs:
           git restore package.json
 
       - name: Stage changes to files
+        id: stage
         run: |
           git add .
           git checkout -b temp_javascript_updates
           git commit -m "Convert template to Javascript"
-          git checkout javascript || git checkout -b javascript
-          git pull origin javascript || echo "No remote javascript branch yet"
-          git checkout -
+          if git ls-remote --exit-code --heads origin javascript >/dev/null 2>&1; then
+            echo "javascript_existed=true" >> "$GITHUB_OUTPUT"
+            git fetch origin javascript
+            git checkout -b javascript origin/javascript
+          else
+            echo "javascript_existed=false" >> "$GITHUB_OUTPUT"
+            git checkout -b javascript
+          fi
+          git checkout temp_javascript_updates
           git rebase -m -X theirs javascript
+          if [ "${{ steps.stage.outputs.javascript_existed }}" = "false" ]; then
+            git push -f origin javascript:javascript
+          fi
           git push -f origin temp_javascript_updates:javascript_updates
 
       - name: Create Javascript PR
+        if: steps.stage.outputs.javascript_existed == 'true'
         run: |
           gh pr view --json mergedAt -q ".mergedAt" javascript_updates | grep -E "^$" || \
           gh pr create -B javascript -H javascript_updates --title 'Convert template to Javascript' --body 'This is an automated PR that converts the latest changes from Typescript to Javascript'

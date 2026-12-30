@@ -54,31 +54,28 @@ Each plan has a short description plus a **Features** list (one feature per line
 
 **Short description:** Full product included
 
-**Features (max 40 characters each):**
+**Features (max 8, 40 characters each):**
 ```
 Quantity breaks, volume discounts & BOGO
 Mix and match with piece picker
-Bundle builders
-Upsells on product pages and cart
-Checkout discount codes (coupons)
-Product-page theme widget & photo tags
-Automatic Shopify discount sync
-Ribbon badges, Subscribe & Save & gifts
-Row, wrap & stacked layouts, brand color
-Offer reporting and A/B testing
-Store health monitor
+Bundle builders & cart upsells
+Ribbon badges, Subscribe & Save
+Progressive free gifts & milestones
+Custom layouts, colors & photo tags
+Offer reporting & A/B testing
+Checkout coupons, sync & store health
 ```
 
 ### Pro — $2 / month
 
 **Short description:** Email customer support and AI assistants (MCP)
 
-**Features (max 40 characters each):**
+**Features (max 8, 40 characters each):**
 ```
 Everything in Free
 Connect AI assistants (MCP)
 Email customer support
-Offer setup help
+Help with offer setup questions
 ```
 
 ## Feature list (max 5, 80 characters each)

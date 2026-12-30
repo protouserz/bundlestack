@@ -3,18 +3,34 @@ on:
   schedule:
     - cron: "30 1 * * *"
   workflow_dispatch:
+permissions:
+  issues: write
 jobs:
   check-need-info:
     runs-on: ubuntu-latest
     steps:
       - name: close-issues
-        uses: actions-cool/issues-helper@200c78641dbf33838311e5a1e0c31bbdb92d7cf0 # v3.8.0
-        with:
-          actions: "close-issues"
-          token: ${{ secrets.GITHUB_TOKEN }}
-          labels: "Waiting for Response"
-          inactive-day: 14
-          body: |
-            We are closing this issue because we did not hear back regarding additional details we needed to resolve this issue. If the issue persists and you are able to provide the missing clarification we need, you can respond here or create a new issue.
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
 
-            We appreciate your understanding as we try to manage our number of open issues.
+          BODY="We are closing this issue because we did not hear back regarding additional details we needed to resolve this issue. If the issue persists and you are able to provide the missing clarification we need, you can respond here or create a new issue.
+
+          We appreciate your understanding as we try to manage our number of open issues."
+
+          CUTOFF="$(date -u -d '14 days ago' +%Y-%m-%dT%H:%M:%SZ)"
+
+          gh issue list \
+            --repo "$GITHUB_REPOSITORY" \
+            --state open \
+            --label "Waiting for Response" \
+            --limit 100 \
+            --json number,updatedAt \
+            --jq '.[] | select(.updatedAt < "'"$CUTOFF"'") | .number' |
+          while read -r NUMBER; do
+            [ -z "$NUMBER" ] && continue
+            echo "Closing issue #$NUMBER (inactive since before $CUTOFF)"
+            gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body "$BODY"
+            gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY"
+          done

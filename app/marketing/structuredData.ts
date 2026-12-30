@@ -12,8 +12,8 @@ const SOFTWARE_ID = `${SITE_URL}/#software`;
 const VIDEO_ID = `${SITE_URL}/#demo-video`;
 
 // Keep these in sync with /public/bundlestack-listing.mp4.
-const DEMO_VIDEO_UPLOAD_DATE = "2026-12-26";
-const DEMO_VIDEO_DURATION = "PT1M59S";
+const DEMO_VIDEO_UPLOAD_DATE = "2026-12-29";
+const DEMO_VIDEO_DURATION = "PT2M14S";
 
 export type SchemaCopy = {
   readonly meta: {

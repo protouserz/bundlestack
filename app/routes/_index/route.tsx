@@ -239,16 +239,16 @@ export default function App() {
               controls
               playsInline
               preload="metadata"
-              poster="/marketing/og.jpg"
+              poster="/marketing/video-poster.jpg"
               width={1600}
               height={900}
               title={copy.demo.heading}
               aria-label={copy.demo.heading}
             >
-              <source src="/bundlestack-listing.mp4" type="video/mp4" />
+              <source src="/bundlestack-listing.mp4?v=20261229" type="video/mp4" />
               <track
                 kind="captions"
-                src="/bundlestack-listing.vtt"
+                src="/bundlestack-listing.vtt?v=20261229"
                 srcLang="en"
                 label="English"
                 default

@@ -247,6 +247,43 @@ export const en = {
   "offers.quantityBreak": "Quantity break",
   "offers.upToPct": "Up to {value}% off",
   "offers.upToAmt": "Up to ${value} off",
+  "offers.abTitle": "A/B test",
+  "offers.abHelp":
+    "Split shoppers between your current tiers (Variant A) and a second set of tiers (Variant B). Each visitor keeps the same variant, and checkout applies the matching Shopify Function discount.",
+  "offers.abEnable": "Run an A/B test on this offer",
+  "offers.abSplit": "Traffic to Variant B (%)",
+  "offers.abSplitHelp":
+    "Percentage of visitors who see Variant B. The rest see Variant A.",
+  "offers.abVariantBLabel": "Variant B name",
+  "offers.abVariantBLabelPh": "e.g. 3 for 20%",
+  "offers.abVariantBTiers": "Variant B tiers",
+  "offers.abVariantATiers": "Variant A tiers",
+  "offers.abAddTier": "Add Variant B tier",
+  "offers.abTierBadge": "Badge",
+
+  "report.title": "Offer performance",
+  "report.subtitle": "Last {days} days from your storefront widget.",
+  "report.views": "Views",
+  "report.clicks": "Tier clicks",
+  "report.clickRate": "Click rate",
+  "report.addToCarts": "Add to cart",
+  "report.atcRate": "Add-to-cart rate",
+  "report.redemptions": "Redemptions",
+  "report.redemptionsHint": "Synced from Shopify automatic discounts.",
+  "report.abTitle": "A/B test results",
+  "report.abSubtitle":
+    "Visitors are split {split}% to Variant B. A winner appears after 20 views per variant and a clear lift.",
+  "report.variant": "Variant",
+  "report.traffic": "Traffic split",
+  "report.winner": "Winner",
+  "report.winnerMetricAtc": "by add-to-cart rate",
+  "report.winnerMetricClicks": "by click rate",
+  "report.noExperiment": "No A/B test is running on this offer.",
+  "report.enableAb": "Enable A/B test below",
+  "report.empty": "No storefront events yet. Views and clicks appear here once shoppers see the product-page widget.",
+  "report.dailyTitle": "Daily views (last 30 days)",
+  "report.variantA": "Variant A",
+  "report.viewsLower": "views",
 
   "widget.look": "Widget look",
   "widget.lookHelp":
@@ -531,7 +568,7 @@ export const en = {
   "billing.hosted":
     "Plan changes use Shopify's hosted plan page. Open Support below to approve the $2/month charge in Shopify admin.",
   "billing.intro":
-    "The app is free. Add customer support for $2/month, billed through Shopify on a 30-day cycle. Cancel anytime.",
+    "The app is free with every offer type, reporting, and A/B testing. Pro adds email support and AI assistant access (MCP) for $2/month, billed through Shopify on a 30-day cycle. Cancel anytime.",
   "billing.current": "Current plan",
   "billing.plan": "Plan",
   "billing.monthly": "Monthly price",
@@ -540,12 +577,12 @@ export const en = {
   "billing.active": "Active: {name}",
   "billing.plans": "Pricing plans",
   "billing.plansIntro":
-    "Free includes quantity breaks, BOGO, free gifts, mix & match, bundle builders, product-page upsells, and coupons. The Pro plan adds email help — approve the $2/month charge in Shopify. You can return to Free anytime without reinstalling.",
+    "Free includes quantity breaks, BOGO, free gifts, mix & match, bundle builders, upsells, coupons, ribbon badges, Subscribe & Save, progressive gifts, custom layouts, offer reporting, and A/B testing. The Pro plan adds email support and AI assistant access (MCP) — approve the $2/month charge in Shopify. You can return to Free anytime without reinstalling.",
   "billing.how": "How billing works",
   "billing.howFree":
-    "Free includes unlimited quantity-break, BOGO, free gift, and bundle builder offers, mix & match, product-page upsells, coupons, the theme widget and photo tags, and automatic Shopify discounts",
+    "Free includes unlimited quantity-break, BOGO, free gift, and bundle builder offers, mix & match, product-page and cart upsells, coupons, ribbon badges, Subscribe & Save, progressive gifts, row/wrap/stacked layouts with brand colors, photo tags, offer reporting, A/B testing, automatic Shopify discounts, scheduling, and the store health monitor",
   "billing.howPro":
-    "Pro is $2/month and adds email customer support — approve the charge in Shopify (not billed automatically)",
+    "Pro is $2/month and adds email customer support and MCP access for AI assistants — approve the charge in Shopify (not billed automatically)",
   "billing.howReturn": "Return to Free anytime from this page",
   "billing.howRedemptions":
     "Discount redemptions are counted from your synced Shopify automatic discounts",
@@ -561,21 +598,21 @@ export const en = {
   "billing.downgrade": "Return to Free",
   "billing.currentBadge": "Current plan",
   "billing.freeCap":
-    "Quantity breaks, BOGO, free gifts, mix & match, bundle builders, product-page upsells, and coupons",
+    "Core offers, reporting & A/B testing, badges, subscriptions, gifts & layouts",
   "billing.proCap":
-    "Email support",
-  "billing.freeF0": "Unlimited quantity-break, BOGO, free gift, and bundle builder offers",
-  "billing.freeF1": "Mix & match with a product-page piece picker",
-  "billing.freeF2": "Checkout discount codes (coupons)",
-  "billing.freeF3": "Product-page theme widget and photo tags",
-  "billing.freeF4": "Automatic Shopify discount sync",
-  "billing.freeF5": "Store health monitor",
+    "Email support & AI assistants (MCP)",
+  "billing.freeF0": "Unlimited quantity breaks, BOGO, mix & match, bundle builders & free gifts",
+  "billing.freeF1": "Ribbon badges, Subscribe & Save & progressive free gifts",
+  "billing.freeF2": "Row, wrap & stacked layouts with custom brand colors + photo tags",
+  "billing.freeF3": "Product-page & cart upsells (frequently bought together)",
+  "billing.freeF4": "Performance reports, A/B testing & coupon codes at checkout",
+  "billing.freeF5": "Automatic Shopify discount sync, scheduling & store health monitor",
   "billing.proF0": "Everything in Free",
   "billing.proF1":
     "Email customer support",
-  "billing.proF2": "Help with offer setup questions",
-  "billing.proF3": "Email customer support",
-  "billing.proF4": "Connect AI assistants (MCP)",
+  "billing.proF2": "Connect AI assistants (MCP)",
+  "billing.proF3": "Help with offer setup questions",
+  "billing.proF4": "Cancel or return to Free anytime",
 
   "support.title": "Support",
   "support.thanks":

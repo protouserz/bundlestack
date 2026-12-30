@@ -45,6 +45,40 @@ function input(jsonValue: Record<string, unknown>, quantity = 3) {
 }
 
 describe("promotion discounts", () => {
+  it("uses Variant B tiers only when the cart is tagged for that experiment", () => {
+    const config = {
+      productIds: ["gid://shopify/Product/1"],
+      tiers: [{ minQty: 2, discountValue: 10 }],
+      experiment: {
+        id: "offer123",
+        variantBTiers: [{ minQty: 2, discountValue: 25 }],
+      },
+    };
+    const variantA = input(config, 2);
+    const resultA = cartLinesDiscountsGenerateRun(variantA as never);
+    expect(resultA.operations[0]?.productDiscountsAdd?.candidates[0]?.value).toEqual({
+      percentage: { value: 10 },
+    });
+
+    const variantB = input(config, 2) as ReturnType<typeof input> & {
+      cart: { attribute?: { value?: string | null } | null };
+    };
+    variantB.cart.attribute = { value: "offer123:B" };
+    const resultB = cartLinesDiscountsGenerateRun(variantB as never);
+    expect(resultB.operations[0]?.productDiscountsAdd?.candidates[0]?.value).toEqual({
+      percentage: { value: 25 },
+    });
+
+    const otherOffer = input(config, 2) as ReturnType<typeof input> & {
+      cart: { attribute?: { value?: string | null } | null };
+    };
+    otherOffer.cart.attribute = { value: "differentOffer:B" };
+    const resultOther = cartLinesDiscountsGenerateRun(otherOffer as never);
+    expect(resultOther.operations[0]?.productDiscountsAdd?.candidates[0]?.value).toEqual({
+      percentage: { value: 10 },
+    });
+  });
+
   it("applies mix & match when the cart hits min items", () => {
     const result = cartLinesDiscountsGenerateRun(
       input({

@@ -47,6 +47,11 @@ type FunctionConfig = {
     giftQuantity?: number;
   }>;
   autoAdd?: boolean;
+  experiment?: {
+    id?: string;
+    label?: string;
+    variantBTiers?: QuantityTier[];
+  };
 };
 
 type MatchingLine = {
@@ -56,6 +61,33 @@ type MatchingLine = {
   unitPrice: number;
   subscribed: boolean;
 };
+
+function cartAttribute(input: CartInput, key: string): string {
+  const attribute = (
+    input.cart as unknown as {
+      attribute?: { value?: string | null } | null;
+    }
+  ).attribute;
+  return String(attribute?.value ?? "").trim();
+}
+
+function selectedTiersForCart(
+  config: FunctionConfig | null,
+  input: CartInput,
+): QuantityTier[] {
+  const tiers = config?.tiers ?? [];
+  const experiment = config?.experiment;
+  const variantBTiers = experiment?.variantBTiers ?? [];
+  if (!experiment?.id || variantBTiers.length === 0) return tiers;
+  const marker = `${experiment.id}:B`;
+  const cartMarker = cartAttribute(input, "_bundlestack_variant");
+  return cartMarker
+    .split(",")
+    .map((part) => part.trim())
+    .includes(marker)
+    ? variantBTiers
+    : tiers;
+}
 
 function parseConfig(value: unknown): FunctionConfig | null {
   let parsed: unknown = value;
@@ -653,7 +685,7 @@ export function cartLinesDiscountsGenerateRun(
     return runBogo(config, lines, m);
   }
 
-  const tiers = config?.tiers ?? [];
+  const tiers = selectedTiersForCart(config, input);
   const subscriptionDiscount = Math.min(
     50,
     Math.max(0, Math.floor(Number(config?.subscriptionDiscount) || 0)),

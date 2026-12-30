@@ -85,6 +85,46 @@ describe("functionConfigurationValue", () => {
     });
   });
 
+  it("includes Variant B tiers only when the A/B test is enabled", () => {
+    const enabled = JSON.parse(
+      functionConfigurationValue({
+        ...offer,
+        experimentEnabled: true,
+        variantBLabel: "3 for 20%",
+        variantBTiers: [
+          { minQty: 2, discountType: "percentage", discountValue: 20 },
+        ],
+      }),
+    ) as {
+      tiers: Array<{ minQty: number; discountValue: number }>;
+      experiment?: {
+        id: string;
+        label: string;
+        variantBTiers: Array<{ minQty: number; discountValue: number }>;
+      };
+    };
+    expect(enabled.tiers).toEqual([
+      { minQty: 2, discountValue: 10 },
+      { minQty: 3, discountValue: 15 },
+    ]);
+    expect(enabled.experiment).toEqual({
+      id: "offer123",
+      label: "3 for 20%",
+      variantBTiers: [{ minQty: 2, discountValue: 20 }],
+    });
+
+    const disabled = JSON.parse(
+      functionConfigurationValue({
+        ...offer,
+        experimentEnabled: false,
+        variantBTiers: [
+          { minQty: 2, discountType: "percentage", discountValue: 20 },
+        ],
+      }),
+    ) as { experiment?: unknown };
+    expect(disabled.experiment).toBeUndefined();
+  });
+
   it("includes collection IDs for collection-targeted quantity breaks", () => {
     expect(
       JSON.parse(

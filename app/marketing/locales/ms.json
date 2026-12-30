@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "penentuan harga",
-    "subheading": "Mulakan pada rancangan Percuma. Naik taraf kepada Pro hanya jika anda mahu sokongan e-mel.",
+    "subheading": "Mulakan pada Free. Tingkatkan kepada Pro untuk sokongan e-mel dan pembantu AI (MCP).",
     "forever": "selama-lamanya",
     "month": "bulan",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Tawaran teras tanpa yuran bulanan dan tiada had hasil.",
         "features": [
-          "Tawaran tanpa had untuk diskaun kuantiti, BOGO dan hadiah percuma",
-          "Jualan naik pada halaman produk dan dalam troli",
+          "Pemecahan kuantiti tanpa had, BOGO, hadiah percuma dan tawaran pembina himpunan",
+          "Lencana reben, Subscribe & Save dan hadiah percuma progresif",
           "Campur & padan dengan pemilih keping pada halaman produk",
-          "Pembina himpunan",
-          "Kod diskaun daftar keluar (kupon)",
+          "Jualan naik pada halaman produk dan dalam troli",
+          "Susun atur baris, balut dan susun dengan warna jenama tersuai",
           "Widget tema halaman produk dan tag foto",
-          "Penyegerakan diskaun Shopify automatik",
+          "Laporan prestasi dan A/B ujian",
+          "Kod diskaun daftar keluar (kupon)",
+          "Penyegerakan dan penjadualan diskaun automatik Shopify.",
           "Pemilih produk — tiada ID manual",
           "Pemantau kesihatan kedai"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Simpan setiap Percuma ciri dan tambah sokongan e-mel.",
+        "blurb": "Simpan setiap Free ciri dan tambah sokongan e-mel dan pembantu AI (MCP).",
         "features": [
           "Semua dalam Percuma",
-          "Sokongan pelanggan e-mel"
+          "Sambungkan pembantu AI (MCP)",
+          "Sokongan pelanggan e-mel",
+          "Bantuan dengan soalan persediaan tawaran"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Bagaimana kita membandingkan dengan apl lain",
-    "subheading": "Kebanyakan apl diskaun kuantiti mengenakan bayaran $7–30/bulan atau hadkan pelan percuma mengikut hasil. Apl semua-dalam-satu AOV lebih mahal dan mengambil masa yang lebih lama untuk disediakan. BundleStack memastikan diskaun kuantiti, BOGO, hadiah percuma, campur & padan dan pembina himpunan percuma.",
+    "subheading": "Bundler, Pumper dan Kaching ialah apl diskaun kuantiti utama, manakala Bold dan Rebuy meliputi dagangan yang lebih luas. Sesetengah rancangan percuma mengehadkan hasil atau mengenakan bayaran lebih setiap bulan. BundleStack mengekalkan jenis tawaran terasnya — ditambah pelaporan asas dan A/B ujian — percuma, dengan pelan Pro pada harga $2/bulan sahaja untuk sokongan e-mel.",
     "columns": {
       "whatYouGet": "Apa yang anda dapat",
       "bundleStack": "BundleStack",
       "specialists": "Apl diskaun kuantiti",
-      "suites": "Semua-dalam-satu AOV apl"
+      "suites": "AOV dan suite himpunan"
     },
     "rows": [
       {
         "label": "Harga biasa",
-        "us": "Percuma rancangan; Pro $2/bln",
-        "specialists": "Selalunya $7–30/bln, atau pelan percuma dihadkan hasil",
-        "suites": "Selalunya $20–100+/bln"
+        "us": "Pelan percuma; Pelan pro $2/bulan",
+        "specialists": "Bundler: Pelan percuma (Premium $9.99/bulan, Executive $19.99/bulan); Pumper: Pelan percuma sehingga $300 hasil tambahan, dibayar $9.99–$49.99/bulan; Kaching: $14.99–$59.99/bulan",
+        "suites": "Bold Bundles: harga tersuai, selalunya $29–$129/bulan; AOV suite penuh lebih mahal"
       },
       {
-        "label": "Diskaun kuantiti",
-        "us": "Tidak terhad pada pelan Percuma, tiada had hasil",
-        "specialists": "Ya — ini adalah produk teras",
-        "suites": "Ya, ditambah dengan banyak jenis tawaran lain"
+        "label": "Pelan percuma dan had hasil",
+        "us": "Tawaran teras secara Percuma tanpa had hasil",
+        "specialists": "Pelan percuma Bundler tidak mempunyai had hasil; Pelan percuma Pumper dihadkan pada $300; Kaching tidak mempunyai rancangan percuma untuk kedai langsung",
+        "suites": "Biasanya percubaan atau berbayar sahaja"
       },
       {
-        "label": "BOGO",
-        "us": "Termasuk dalam rancangan Percuma, termasuk produk berbeza BOGO",
-        "specialists": "Biasanya pada pelan berbayar",
-        "suites": "Biasanya disertakan"
+        "label": "Pecah kuantiti & BOGO",
+        "us": "Pemecahan kuantiti tanpa had dan BOGO secara Percuma, termasuk produk berbeza BOGO",
+        "specialists": "Ya - produk teras; BOGO disertakan dalam pelan percuma Bundler, tetapi berbeza-beza atau dibayar pada Pumper dan Kaching",
+        "suites": "Ya, di samping jenis promosi lain"
       },
       {
         "label": "Halaman produk dan troli meningkat",
-        "us": "Termasuk dalam rancangan Percuma.",
-        "specialists": "Kadang-kadang",
+        "us": "Termasuk pada Percuma",
+        "specialists": "Pelan percuma Bundler mempunyai peningkatan jualan halaman produk; Pumper dan Kaching selalunya mengehadkan peningkatan jualan kepada pelan berbayar",
         "suites": "Biasanya ciri utama"
       },
       {
-        "label": "Campur & padan",
-        "us": "Termasuk dalam pelan Percuma, dengan pemilih bahagian halaman produk",
-        "specialists": "Biasanya pada pelan berbayar",
+        "label": "Campur & padan dan pembina himpunan",
+        "us": "Disertakan pada Percuma, dengan pemilih bahagian halaman produk",
+        "specialists": "Bundler Premium ($9.99/bulan); berbeza-beza atau dibayar pada Pumper dan Kaching",
         "suites": "Biasanya disertakan"
       },
       {
-        "label": "kupon",
-        "us": "Termasuk dalam rancangan Percuma.",
-        "specialists": "Berbeza mengikut apl",
+        "label": "Hadiah dan kupon percuma",
+        "us": "Disertakan pada Percuma, dengan hadiah autotambah pilihan",
+        "specialists": "Berbeza mengikut apl dan pelan",
         "suites": "Biasanya disertakan"
       },
       {
-        "label": "Hadiah percuma",
-        "us": "Termasuk dalam pelan Percuma, dengan autotambah pilihan",
-        "specialists": "Berbeza mengikut apl",
-        "suites": "Biasanya disertakan"
-      },
-      {
-        "label": "Pembina himpunan",
-        "us": "Termasuk dalam rancangan Percuma.",
-        "specialists": "Berbeza mengikut apl",
-        "suites": "Biasanya disertakan"
+        "label": "Pelaporan & A/B ujian",
+        "us": "Disertakan pada Percuma: tawaran paparan, klik, tambah pada troli, penebusan dan ujian A/B peringkat",
+        "specialists": "Kaching termasuk A/B ujian; Bundler analitis pada Executive ($19.99/bln); yang lain berbeza-beza",
+        "suites": "Biasanya analitis, dengan A/B ujian pada rancangan yang lebih tinggi"
       },
       {
         "label": "Diskaun pembayaran",
-        "us": "Shopify Function — automatik",
-        "specialists": "Berfungsi pada beberapa pelan; yang lain masih menggunakan kod",
+        "us": "Shopify Function — automatik, tiada kod diperlukan",
+        "specialists": "Shopify Berfungsi pada beberapa pelan; yang lain masih bergantung pada kod diskaun",
         "suites": "Biasanya automatik"
       },
       {
-        "label": "Widget halaman produk",
-        "us": "Blok tema, benaman apl dan tanda nama foto",
-        "specialists": "Biasanya",
+        "label": "Widget & lencana halaman produk",
+        "us": "Blok tema, benaman apl, lencana reben dan tanda nama foto",
+        "specialists": "Biasanya; lebih sedikit pilihan susun atur dan lencana",
         "suites": "Biasanya, selalunya lebih banyak templat"
       },
       {
+        "label": "Shopify POS",
+        "us": "belum lagi",
+        "specialists": "Bundler dan Pumper menyokong Shopify POS; Kaching berbeza-beza",
+        "suites": "Selalunya disertakan pada rancangan yang lebih tinggi"
+      },
+      {
         "label": "Sokongan e-mel",
-        "us": "Pro",
-        "specialists": "Biasanya dibayar",
-        "suites": "Biasanya pada peringkat yang lebih tinggi"
+        "us": "Pelan pro ($2/bulan)",
+        "specialists": "Biasanya dibayar; Bundler sokongan adalah berasaskan e-mel",
+        "suites": "Biasanya peringkat yang lebih tinggi"
       },
       {
         "label": "Semakan dan pemasangan",
-        "us": "Penyenaraian baharu — ulasan secara langsung di App Store",
-        "specialists": "Selalunya beribu-ribu ulasan",
+        "us": "Penyenaraian baharu — ulasan awam masih berkembang",
+        "specialists": "Bundler 4.9★ (2,800+), Pumper 4.9★ (3,700+), Kaching 5.0★ (7,200+)",
         "suites": "Selalunya beribu-ribu ulasan"
       }
     ],
-    "note": "Apl pakar termasuk penyenaraian seperti Bundler dan Kaching. AOV apl termasuk alatan yang lebih luas seperti Bold, Pumper dan Rebuy. Harga dan ciri pesaing berubah — semak setiap penyenaraian App Store. BundleStack ulasan ada pada {link}.",
+    "note": "Apl pakar termasuk Bundler, Kaching dan Pumper. Set Bundle dan AOV termasuk Bold Bundles dan Rebuy. Harga pesaing, ciri dan kiraan ulasan berubah — semak setiap penyenaraian App Store sebelum membuat keputusan. BundleStack ulasan ada pada {link}.",
     "noteLink": "Shopify Penyenaraian App Store",
     "winsTitle": "Di mana BundleStack menang",
     "wins": [
-      "Tiada had hasil pada rancangan Percuma untuk diskaun kuantiti, BOGO, hadiah percuma, campur & padan, pembina himpunan, jual beli troli dan kupon.",
-      "Pro ialah $2/bulan untuk sokongan e-mel.",
-      "Diskaun dikenakan semasa pembayaran melalui Shopify Function, bukan kod yang perlu dimasukkan oleh pembeli.",
-      "Nyahpasang mengalih keluar diskaun BundleStack yang dibuat.",
-      "Pentadbir kekal kecil: pilih produk, tetapkan peringkat, buat siaran langsung."
+      "Pelan percuma tanpa had hasil untuk pecahan kuantiti, BOGO, hadiah percuma, adunan & padanan, pembina himpunan, jual beli troli dan kupon.",
+      "Pro ialah $2/bulan untuk sokongan e-mel — lebih rendah daripada Bundler Premium ($9.99), Pumper ($9.99–$49.99) dan Kaching ($14.99–$59.99).",
+      "Pelaporan peringkat tawaran dan ujian A/B asas disertakan pada Percuma, tidak terkunci di belakang peringkat yang lebih tinggi.",
+      "Diskaun dikenakan secara automatik semasa pembayaran melalui Shopify Function, bukan kod yang perlu dimasukkan oleh pembeli.",
+      "Pentadbir kekal kecil: pilih produk, tetapkan peringkat, buat siaran langsung — dan nyahpasang mengalih keluar diskaun BundleStack yang dibuat."
     ],
     "consTitle": "Di mana orang lain lebih kuat",
     "cons": [
-      "Penyenaraian itu baharu, jadi kiraan ulasan dan pemasangan awam masih mengejar Bundler, Kaching, Bold dan Rebuy.",
-      "BundleStack ialah apl tawaran, bukan suite dagangan dengan aliran e-mel atau ujian A/B."
+      "Penyenaraian itu baharu, jadi kiraan ulasan dan pemasangan awam masih mengejar Bundler, Pumper, Kaching, Bold dan Rebuy.",
+      "BundleStack memfokuskan pada pecahan kuantiti, himpunan dan promosi. Ia belum lagi menawarkan Shopify POS, analitis lanjutan atau ciri aliran e-mel / suite dagangan."
     ]
   },
   "steps": {

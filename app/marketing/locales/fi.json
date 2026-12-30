@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Hinnoittelu",
-    "subheading": "Aloita suunnitelmalla Ilmainen. Päivitä versioon Pro vain, jos haluat sähköpostituki.",
+    "subheading": "Aloita Free. Päivitä versioon Pro sähköpostitukea ja tekoälyavustajia varten (MCP).",
     "forever": "ikuisesti",
     "month": "kuukausi",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Ydintarjoukset ilman kuukausimaksua ja tulokattoa.",
         "features": [
-          "Rajoittamattomat tarjoukset: Määräalennukset, BOGO ja ilmaiset lahjat",
-          "Lisämyynti tuotesivuilla ja ostoskorissa",
+          "Rajoittamaton määrä taukoa, BOGO, ilmaisia ​​lahjoja ja pakettien rakentajatarjouksia",
+          "Nauhamerkit, Subscribe & Save ja progressiiviset ilmaislahjat",
           "Yhdistele ja sovita tuotesivun osavalitsimella",
-          "Paketin rakentaja",
-          "Kassan alennuskoodit (kupongit)",
+          "Lisämyynti tuotesivuilla ja ostoskorissa",
+          "Rivi-, rivitys- ja pinottu asettelut mukautetuilla merkkiväreillä",
           "Tuotesivun teemawidget ja kuvatunnisteet",
-          "Automaattinen Shopify-alennusten synkronointi",
+          "Tehokkuusraportit ja A/B-testaus",
+          "Kassan alennuskoodit (kupongit)",
+          "Automaattinen Shopify alennussynkronointi ja -aikataulu",
           "Tuotevalitsin – ei manuaalisia tunnuksia",
           "Kaupan kunnon seuranta"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Säilytä jokainen Ilmainen ominaisuus ja lisää sähköpostituki.",
+        "blurb": "Säilytä kaikki Free ominaisuudet ja lisää sähköpostituki ja tekoälyavustajat (MCP).",
         "features": [
           "Kaikki ilmaisesta",
-          "Sähköpostiasiakastuki"
+          "Yhdistä AI-avustajat (MCP)",
+          "Sähköpostiasiakastuki",
+          "Apua tarjouksen määrityskysymyksissä"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Miten vertaamme muihin sovelluksiin",
-    "subheading": "Useimmat määräalennussovellukset veloittavat 7–30 dollaria kuukaudessa tai rajoittavat ilmaisen suunnitelman tulojen mukaan. All-in-one-sovellukset AOV maksavat enemmän ja niiden määrittäminen kestää kauemmin. BundleStack pitää määräalennukset, BOGO, ilmaiset lahjat, yhdistele ja sovita ja paketin rakentaja vapaina.",
+    "subheading": "Bundler, Pumper ja Kaching ovat tärkeimmät määräalennussovellukset, kun taas Bold ja Rebuy kattavat laajemman myynnin. Jotkut rajaavat ilmaisia ​​suunnitelmia tulojen mukaan tai veloittavat enemmän joka kuukausi. BundleStack pitää ydintarjoustyyppinsä – sekä perusraportoinnin ja A/B-testauksen – ilmaiseksi, Pro-paketilla 2 $/kk vain sähköpostitukea varten.",
     "columns": {
       "whatYouGet": "Mitä saat",
       "bundleStack": "BundleStack",
       "specialists": "Määräalennussovellukset",
-      "suites": "All-in-one AOV sovellusta"
+      "suites": "AOV ja niputa sviittejä"
     },
     "rows": [
       {
         "label": "Tyypillinen hinta",
-        "us": "Ilmainen suunnitelma; Pro 2 $/kk",
-        "specialists": "Usein 7–30 dollaria kuukaudessa tai tulorajoitettu ilmainen paketti",
-        "suites": "Usein $20-100+/kk"
+        "us": "Ilmainen suunnitelma; Pro-suunnitelma 2 dollaria/kk",
+        "specialists": "Bundler: Ilmainen sopimus (Premium 9,99 $/kk, Executive 19,99 $/kk); Pumper: Ilmainen suunnitelma jopa 300 $ lisätuloon asti, maksetaan 9,99 $–49,99 $/kk; Kaching: 14,99–59,99 $/kk",
+        "suites": "Bold Bundles: mukautettu hinnoittelu, usein 29–129 $/kk; täysi AOV sviitti maksaa enemmän"
       },
       {
-        "label": "Määräalennukset",
-        "us": "Rajoittamaton Ilmainen-suunnitelmassa, ei tulorajaa",
-        "specialists": "Kyllä – tämä on ydintuote",
-        "suites": "Kyllä, sekä monia muita tarjoustyyppejä"
+        "label": "Ilmainen suunnitelma ja tulorajat",
+        "us": "Ilmaiset ydintarjoukset ilman tulorajaa",
+        "specialists": "Käyttäjän Bundler ilmaisessa paketissa ei ole tulorajaa; Käyttäjän Pumper ilmainen paketti on rajoitettu 300 dollariin; Kaching:lla ei ole ilmaista sopimusta live-myymälöille",
+        "suites": "Yleensä vain kokeiluversio tai maksullinen"
       },
       {
-        "label": "BOGO",
-        "us": "Sisältyy sopimukseen Ilmainen, joka sisältää eri tuotteen BOGO",
-        "specialists": "Yleensä maksullisella suunnitelmalla",
-        "suites": "Yleensä mukana"
+        "label": "Määräkatkoja ja BOGO",
+        "us": "Rajoittamaton määrä taukoja ja BOGO ilmaiseksi, mukaan lukien eri tuotteet BOGO",
+        "specialists": "Kyllä – ydintuote; BOGO sisältyy käyttäjän Bundler ilmaiseen sopimukseen, mutta vaihtelee tai se maksetaan Pumper ja Kaching",
+        "suites": "Kyllä, muiden promootiotyyppien ohella"
       },
       {
         "label": "Tuotesivujen ja kärryjen lisämyynti",
-        "us": "Sisältyy Ilmainen-suunnitelmaan",
-        "specialists": "Joskus",
+        "us": "Mukana ilmaiseksi",
+        "specialists": "Bundler:n ilmaisessa paketissa on tuotesivun lisämyyntiä; Pumper ja Kaching rajoittavat usein lisämyynnin maksullisiin suunnitelmiin",
         "suites": "Yleensä lippulaivaominaisuus"
       },
       {
-        "label": "Yhdistele ja sovita",
-        "us": "Sisältyy Ilmainen-suunnitelmaan tuotesivun kappalevalitsimella",
-        "specialists": "Yleensä maksullisella suunnitelmalla",
+        "label": "Yhdistele ja yhdistä rakentajia",
+        "us": "Mukana ilmaiseksi, tuotesivun kappalepoimijalla",
+        "specialists": "Bundler Premium (9,99 $/kk); vaihtelee tai maksetaan Pumper ja Kaching",
         "suites": "Yleensä mukana"
       },
       {
-        "label": "Kupongit",
-        "us": "Sisältyy Ilmainen-suunnitelmaan",
-        "specialists": "Vaihtelee sovelluksen mukaan",
+        "label": "Ilmaiset lahjat ja kupongit",
+        "us": "Mukana ilmaiseksi, valinnaisilla automaattisesti lisättävillä lahjoilla",
+        "specialists": "Vaihtelee sovelluksen ja suunnitelman mukaan",
         "suites": "Yleensä mukana"
       },
       {
-        "label": "Ilmaiset lahjat",
-        "us": "Sisältyy Ilmainen-pakettiin, valinnaisella automaattisella lisäyksellä",
-        "specialists": "Vaihtelee sovelluksen mukaan",
-        "suites": "Yleensä mukana"
-      },
-      {
-        "label": "Paketin rakentaja",
-        "us": "Sisältyy Ilmainen-suunnitelmaan",
-        "specialists": "Vaihtelee sovelluksen mukaan",
-        "suites": "Yleensä mukana"
+        "label": "Raportointi ja A/B-testaus",
+        "us": "Sisältyy ilmaiseksi: tarjouksen katselukerrat, klikkaukset, ostoskoriin lisääminen, lunastukset ja tason A/B testit",
+        "specialists": "Kaching sisältää A/B-testauksen; Bundler analytics on Executive (19,99 $/kk); muut vaihtelevat",
+        "suites": "Yleensä analytiikkaa, ja A/B testataan korkeammissa suunnitelmissa"
       },
       {
         "label": "Kassalla alennukset",
-        "us": "Shopify Function – automaattinen",
-        "specialists": "Toiminnot joissakin suunnitelmissa; toiset käyttävät edelleen koodeja",
+        "us": "Shopify Function – automaattinen, koodia ei tarvita",
+        "specialists": "Shopify Toiminnot joissakin suunnitelmissa; toiset luottavat edelleen alennuskoodeihin",
         "suites": "Yleensä automaattinen"
       },
       {
-        "label": "Tuotesivu-widget",
-        "us": "Teemalohko, sovelluksen upotus ja valokuvatunnisteet",
-        "specialists": "Yleensä",
+        "label": "Tuotesivun widget ja merkit",
+        "us": "Teemalohko, sovelluksen upotus, nauhamerkit ja valokuvatunnisteet",
+        "specialists": "Yleensä; vähemmän asettelu- ja merkkivaihtoehtoja",
         "suites": "Yleensä usein enemmän malleja"
       },
       {
+        "label": "Shopify POS",
+        "us": "Ei vielä",
+        "specialists": "Bundler ja Pumper tukevat Shopify POS; Kaching vaihtelee",
+        "suites": "Sisältyy usein korkeampiin suunnitelmiin"
+      },
+      {
         "label": "Sähköpostituki",
-        "us": "Pro",
-        "specialists": "Yleensä maksettu",
-        "suites": "Yleensä korkeammalla tasolla"
+        "us": "Pro-paketti (2 dollaria/kk)",
+        "specialists": "Yleensä maksetaan; Bundler tuki perustuu sähköpostiin",
+        "suites": "Yleensä korkeammat tasot"
       },
       {
         "label": "Arvostelut ja asennukset",
-        "us": "Uusi listaus – arvostelut ovat saatavilla App Storessa",
-        "specialists": "Usein tuhansia arvosteluja",
+        "us": "Uusi listaus – julkiset arvostelut kasvavat edelleen",
+        "specialists": "Bundler 4,9★ (2 800+), Pumper 4,9 ★ (3 700+), Kaching 5,0 ★ (7 200+)",
         "suites": "Usein tuhansia arvosteluja"
       }
     ],
-    "note": "Erikoissovellukset sisältävät listauksia, kuten Bundler ja Kaching. AOV-sovellukset sisältävät laajempia työkaluja, kuten Bold, Pumper ja Rebuy. Kilpailijahinnat ja ominaisuudet muuttuvat – tarkista jokainen App Store -listaus. BundleStack arvostelua on osoitteessa {link}.",
+    "note": "Erikoissovelluksia ovat Bundler, Kaching ja Pumper. Paketti- ja AOV-sarjat sisältävät Bold Bundles ja Rebuy. Kilpailijahinnat, ominaisuudet ja arvostelujen määrä muuttuvat – tarkista jokainen App Store -listaus ennen päätöksen tekemistä. BundleStack arvostelua on {link}.",
     "noteLink": "Shopify App Store -listaus",
     "winsTitle": "Missä BundleStack voittaa",
     "wins": [
-      "Ei tulorajaa Ilmainen-suunnitelmassa: Määräalennukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja, ostoskorin lisämyynti ja kupongit.",
-      "Pro on 2 $/kk hintaan sähköpostituki.",
-      "Alennukset koskevat kassalla Shopify Function:n kautta, ei koodia, jota ostajan tarvitse syöttää.",
-      "Uninstall poistaa luodut alennukset BundleStack.",
-      "Järjestelmänvalvoja pysyy pienenä: valitse tuotteet, aseta tasot ja aloita lähetys."
+      "Ilmainen paketti ilman tulorajaa määräkatkoille, BOGO, ilmaislahjoille, mix & matchille, nippujen rakentajille, kärryjen lisämyynnille ja kupongeille.",
+      "Pro on 2 dollaria kuukaudessa sähköpostituesta – pienempi kuin Bundler Premium ($9,99), Pumper ($9,99 - $49,99) ja Kaching ($14,99 - $59,99).",
+      "Tarjoustason raportointi ja A/B-perustestaus sisältyvät maksuttomaan, ei ylemmän tason taakse.",
+      "Alennukset tulevat voimaan automaattisesti kassalla Shopify Function:n kautta, ei koodia, jota ostajan tarvitse syöttää.",
+      "Järjestelmänvalvoja pysyy pienenä: valitse tuotteet, aseta tasot, julkaise – ja asennuksen poistaminen poistaa luodut alennukset BundleStack."
     ],
     "consTitle": "Siellä missä muut ovat vahvempia",
     "cons": [
-      "Tiedot ovat uusia, joten julkiset arvostelut ja asennusten määrät ovat edelleen perässä Bundler, Kaching, Bold ja Rebuy.",
-      "BundleStack on tarjoussovellus, ei tuotepaketti sähköpostivirralla tai A/B-testeillä."
+      "Tiedot ovat uusia, joten julkiset arvostelut ja asennusmäärät ovat edelleen Bundler, Pumper, Kaching, Bold ja Rebuy perässä.",
+      "BundleStack keskittyy määrään, nippuihin ja tarjouksiin. Se ei vielä tarjoa Shopify POS-, edistyksellistä analytiikkaa tai sähköpostinkulun / merchandising-sarjan ominaisuuksia."
     ]
   },
   "steps": {

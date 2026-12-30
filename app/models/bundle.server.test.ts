@@ -677,3 +677,97 @@ describe("offer schedule", () => {
     ).toBe(false);
   });
 });
+
+describe("parseOfferForm A/B testing", () => {
+  it("parses an enabled A/B test with Variant B tiers", () => {
+    const result = parseOfferForm(
+      form({
+        title: "Test offer",
+        status: "active",
+        productIds: validProductId,
+        tiers: validTiers,
+        experimentEnabled: "on",
+        experimentSplit: "35",
+        variantBLabel: "3 for 20%",
+        variantBTiers: JSON.stringify([
+          { minQty: 2, discountType: "percentage", discountValue: 20 },
+          { minQty: 3, discountType: "percentage", discountValue: 25 },
+        ]),
+      }),
+    );
+
+    expect(result.experimentEnabled).toBe(true);
+    expect(result.experimentSplit).toBe(35);
+    expect(result.variantBLabel).toBe("3 for 20%");
+    expect(result.variantBTiers).toHaveLength(2);
+    expect(result.variantBTiers?.[0]).toMatchObject({
+      minQty: 2,
+      discountValue: 20,
+    });
+  });
+
+  it("clamps the split to 5-95", () => {
+    const result = parseOfferForm(
+      form({
+        title: "Test offer",
+        status: "active",
+        productIds: validProductId,
+        tiers: validTiers,
+        experimentEnabled: "on",
+        experimentSplit: "99",
+        variantBTiers: validTiers,
+      }),
+    );
+    expect(result.experimentSplit).toBe(95);
+  });
+
+  it("rejects an enabled A/B test without Variant B tiers", () => {
+    expect(() =>
+      parseOfferForm(
+        form({
+          title: "Test offer",
+          status: "active",
+          productIds: validProductId,
+          tiers: validTiers,
+          experimentEnabled: "on",
+          variantBTiers: "[]",
+        }),
+      ),
+    ).toThrow(Response);
+  });
+
+  it("rejects Variant B percentage discounts over 50%", () => {
+    expect(() =>
+      parseOfferForm(
+        form({
+          title: "Test offer",
+          status: "active",
+          productIds: validProductId,
+          tiers: validTiers,
+          experimentEnabled: "on",
+          variantBTiers: JSON.stringify([
+            { minQty: 2, discountType: "percentage", discountValue: 60 },
+          ]),
+        }),
+      ),
+    ).toThrow(Response);
+  });
+
+  it("strips A/B configuration from BOGO offers", () => {
+    const result = parseOfferForm(
+      form({
+        title: "BOGO",
+        status: "active",
+        offerType: "bogo",
+        allProducts: "true",
+        tiers: JSON.stringify([
+          { minQty: 1, getQty: 1, discountType: "percentage", discountValue: 100 },
+        ]),
+        experimentEnabled: "on",
+        variantBTiers: validTiers,
+      }),
+    );
+    expect(result.experimentEnabled).toBe(false);
+    expect(result.variantBTiers).toEqual([]);
+  });
+});

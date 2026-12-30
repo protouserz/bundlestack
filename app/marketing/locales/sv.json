@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Prissättning",
-    "subheading": "Börja med Gratis-planen. Uppgradera till Pro endast om du vill ha e-postsupport.",
+    "subheading": "Börja på Free. Uppgradera till Pro för e-postsupport och AI-assistenter (MCP).",
     "forever": "evigt",
     "month": "månad",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Kärnerbjudanden utan månadsavgift och inget intäktstak.",
         "features": [
-          "Obegränsade erbjudanden för mängdrabatter, BOGO och gratisgåvor",
-          "Merförsäljning på produktsidor och i varukorgen",
+          "Obegränsat antal erbjudanden, BOGO, gratis gåvor och paketbyggare",
+          "Bandmärken, Subscribe & Save och progressiva gratispresenter",
           "Mix & match med delväljare på produktsidan",
-          "Paketbyggare",
-          "Rabattkoder i kassan (kuponger)",
+          "Merförsäljning på produktsidor och i varukorgen",
+          "Layouter för rad, radbrytning och stapling med anpassade varumärkesfärger",
           "Temawidget på produktsidan och fototaggar",
-          "Automatisk synk av Shopify-rabatter",
+          "Resultatrapporter och A/B tester",
+          "Rabattkoder i kassan (kuponger)",
+          "Automatisk Shopify rabattsynkronisering och schemaläggning",
           "Produktväljare — inga manuella ID:n",
           "Övervakning av butiksstatus"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Behåll varje Gratis-funktion och lägg till e-postsupport.",
+        "blurb": "Behåll alla Free-funktioner och lägg till e-postsupport och AI-assistenter (MCP).",
         "features": [
           "Allt i Gratis",
-          "E-postkundsupport"
+          "Anslut AI-assistenter (MCP)",
+          "E-postkundsupport",
+          "Hjälp med frågor om erbjudanden"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Hur vi jämför oss med andra appar",
-    "subheading": "De flesta kvantitetsrabattappar tar ut 7–30 USD/månad eller begränsar gratisplanen efter intäkter. Allt-i-ett-appar AOV kostar mer och tar längre tid att konfigurera. BundleStack håller mängdrabatter, BOGO, gratisgåvor, mix & match och paketbyggare fria.",
+    "subheading": "Bundler, Pumper och Kaching är de viktigaste kvantitetsrabattapparna, medan Bold och Rebuy täcker bredare marknadsföring. Vissa täcker gratisplaner efter intäkter eller tar ut mer varje månad. BundleStack behåller sina kärnerbjudanden – plus grundläggande rapportering och A/B-testning – gratis, med Pro-planen för $2/månad endast för e-postsupport.",
     "columns": {
       "whatYouGet": "Vad du får",
       "bundleStack": "BundleStack",
-      "specialists": "Appar för mängdrabatt",
-      "suites": "Allt-i-ett AOV appar"
+      "specialists": "Kvantitetsrabattappar",
+      "suites": "AOV och paketsviter"
     },
     "rows": [
       {
         "label": "Typiskt pris",
-        "us": "Gratis plan; Pro 2 USD/månad",
-        "specialists": "Ofta 7–30 USD/månad, eller en avgiftsbegränsad plan",
-        "suites": "Ofta $20–100+/månad"
+        "us": "Gratis plan; Pro plan $2/månad",
+        "specialists": "Bundler: Gratis plan (Premium 9,99 USD/månad, Executive 19,99 USD/månad); Pumper: Gratis plan upp till 300 USD extra intäkter, betalade 9,99 USD–49,99 USD/månad; Kaching: 14,99 USD–59,99 USD/månad",
+        "suites": "Bold Bundles: anpassad prissättning, ofta 29–129 USD/månad; hela AOV sviter kostar mer"
       },
       {
-        "label": "Mängdrabatter",
-        "us": "Obegränsat på Gratis-planen, inget intäktstak",
-        "specialists": "Ja – detta är kärnprodukten",
-        "suites": "Ja, plus många andra erbjudanden"
+        "label": "Gratis plan och intäktstak",
+        "us": "Kärnerbjudanden på gratis utan intäktstak",
+        "specialists": "Bundlers kostnadsfria plan har inget intäktstak; Pumpers kostnadsfria plan är begränsad till $300; Kaching har ingen gratis plan för livebutiker",
+        "suites": "Vanligtvis prov eller endast betald"
       },
       {
-        "label": "BOGO",
-        "us": "Ingår i Gratis-planen, inklusive annan produkt BOGO",
-        "specialists": "Vanligtvis på en betald plan",
-        "suites": "Vanligtvis ingår"
+        "label": "Kvantitetspauser och BOGO",
+        "us": "Obegränsat antal raster och BOGO gratis, inklusive olika produkter BOGO",
+        "specialists": "Ja — kärnprodukt; BOGO ingår i Bundlers kostnadsfria plan, men varierar eller betalas den Pumper och Kaching",
+        "suites": "Ja, tillsammans med andra kampanjtyper"
       },
       {
         "label": "Merförsäljning av produktsida och kundvagn",
-        "us": "Ingår i planen Gratis",
-        "specialists": "Ibland",
+        "us": "Ingår på Gratis",
+        "specialists": "Bundlers kostnadsfria plan har merförsäljning på produktsidor; Pumper och Kaching begränsar ofta merförsäljning till betalplaner",
         "suites": "Vanligtvis en flaggskeppsfunktion"
       },
       {
-        "label": "Mix & match",
-        "us": "Ingår i Gratis-planen, med en produktväljare",
-        "specialists": "Vanligtvis på en betald plan",
+        "label": "Mixa & matcha och buntbyggare",
+        "us": "Ingår på gratis, med en produkt-sida styckeväljare",
+        "specialists": "Bundler Premium (9,99 USD/månad); varierar eller betalas den Pumper och Kaching",
         "suites": "Vanligtvis ingår"
       },
       {
-        "label": "Kuponger",
-        "us": "Ingår i planen Gratis",
-        "specialists": "Varierar med app",
+        "label": "Gratis presenter och kuponger",
+        "us": "Inkluderat på Gratis, med valfria gåvor som automatiskt lägger till",
+        "specialists": "Varierar beroende på app och plan",
         "suites": "Vanligtvis ingår"
       },
       {
-        "label": "Gratisgåvor",
-        "us": "Ingår i Gratis-planen, med valfri automatisk tillägg",
-        "specialists": "Varierar med app",
-        "suites": "Vanligtvis ingår"
-      },
-      {
-        "label": "Paketbyggare",
-        "us": "Ingår i planen Gratis",
-        "specialists": "Varierar med app",
-        "suites": "Vanligtvis ingår"
+        "label": "Rapportering och A/B testning",
+        "us": "Inkluderat på Gratis: erbjudandevisningar, klick, tillägg i kundvagnar, inlösen och test på nivå A/B",
+        "specialists": "Kaching inkluderar A/B-testning; Bundler analytics är på Executive (19,99 USD/månad); andra varierar",
+        "suites": "Vanligtvis analyser, med A/B testning på högre planer"
       },
       {
         "label": "Kassarabatter",
-        "us": "Shopify Function — automatisk",
-        "specialists": "Funktioner på vissa planer; andra använder fortfarande koder",
+        "us": "Shopify Function – automatisk, ingen kod behövs",
+        "specialists": "Shopify Funktioner på vissa planer; andra förlitar sig fortfarande på rabattkoder",
         "suites": "Vanligtvis automatisk"
       },
       {
-        "label": "Produktsida-widget",
-        "us": "Temablock, appinbäddning och fototaggar",
-        "specialists": "Vanligtvis",
+        "label": "Produktsida-widget och märken",
+        "us": "Temablock, appinbäddning, bandmärken och fototaggar",
+        "specialists": "Vanligtvis; färre layout- och märkesalternativ",
         "suites": "Vanligtvis ofta fler mallar"
       },
       {
+        "label": "Shopify POS",
+        "us": "Inte än",
+        "specialists": "Bundler och Pumper stöder Shopify POS; Kaching varierar",
+        "suites": "Inkluderas ofta på högre planer"
+      },
+      {
         "label": "E-postsupport",
-        "us": "Pro",
-        "specialists": "Vanligtvis betald",
-        "suites": "Vanligtvis på högre nivåer"
+        "us": "Pro-plan ($2/månad)",
+        "specialists": "Vanligtvis betalas; Bundler-supporten är e-postbaserad",
+        "suites": "Vanligtvis högre nivåer"
       },
       {
         "label": "Recensioner och installationer",
-        "us": "Ny annons — recensioner live på App Store",
-        "specialists": "Ofta tusentals recensioner",
+        "us": "Ny notering – offentliga recensioner växer fortfarande",
+        "specialists": "Bundler 4,9★ (2 800+), Pumper 4,9★ (3 700+), Kaching 5,0★ (7 200+)",
         "suites": "Ofta tusentals recensioner"
       }
     ],
-    "note": "Specialappar inkluderar listor som Bundler och Kaching. AOV appar inkluderar bredare verktyg som Bold, Pumper och Rebuy. Konkurrentpriser och funktioner ändras – kontrollera varje App Store-lista. BundleStack recensioner finns på {link}.",
+    "note": "Specialappar inkluderar Bundler, Kaching och Pumper. Paket och AOV sviter inkluderar Bold Bundles och Rebuy. Konkurrentpriser, funktioner och antal recensioner ändras – kontrollera varje App Store-lista innan du bestämmer dig. BundleStack recensioner finns på {link}.",
     "noteLink": "Shopify App Store-uppgifter",
     "winsTitle": "Där BundleStack vinner",
     "wins": [
-      "Inget intäktstak på planen Gratis för mängdrabatter, BOGO, gratisgåvor, mix & match, paketbyggare, merförsäljning i kundvagn och kuponger.",
-      "Pro är $2/månad för e-postsupport.",
-      "Rabatter gäller i kassan via en Shopify Function, inte en kod som shoppare måste ange.",
-      "Avinstallation tar bort rabatterna BundleStack som skapats.",
-      "Admin förblir liten: välj produkter, sätt nivåer, sänd live."
+      "Gratis plan utan intäktstak för kvantitetsavbrott, BOGO, gratis presenter, mix & match, paketbyggare, merförsäljning i kundvagn och kuponger.",
+      "Pro är $2/månad för e-postsupport — lägre än Bundler Premium ($9,99), Pumper ($9,99–$49,99) och Kaching ($14,99–$59,99).",
+      "Rapportering på erbjudandenivå och grundläggande A/B-testning ingår på Gratis, inte låst bakom en högre nivå.",
+      "Rabatter gäller automatiskt i kassan via en Shopify Function, ingen kod som shoppare måste ange.",
+      "Administratören förblir liten: välj produkter, ställ in nivåer, sänd live – och avinstallera tar bort rabatter som BundleStack skapats."
     ],
     "consTitle": "Där andra är starkare",
     "cons": [
-      "Listan är ny, så offentliga recensioner och antal installationer kommer fortfarande ikapp Bundler, Kaching, Bold och Rebuy.",
-      "BundleStack är en erbjudandeapp, inte en produktsvit med e-postflöden eller A/B-tester."
+      "Listan är ny, så offentliga recensioner och antal installationer kommer fortfarande ikapp Bundler, Pumper, Kaching, Bold och Rebuy.",
+      "BundleStack fokuserar på kvantitetsavbrott, paket och kampanjer. Den erbjuder ännu inte funktioner för Shopify POS, avancerad analys eller e-postflöde/merchandising-suite."
     ]
   },
   "steps": {

@@ -5,6 +5,9 @@ query CartInput($collectionIds: [ID!] = []) {
     }
   }
   cart {
+    attribute(key: "_bundlestack_variant") {
+      value
+    }
     lines {
       id
       quantity

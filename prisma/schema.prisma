@@ -33,25 +33,53 @@ model Session {
 }
 
 model BundleOffer {
-  id               String   @id @default(cuid())
-  shop             String
-  title            String
-  offerType        String   @default("quantity_break")
-  status           String   @default("draft")
-  productIds       String
-  collectionIds    String   @default("[]")
-  tiers            String
-  discountIds      String   @default("[]")
-  discountUses     Int      @default(0)
-  revenueGenerated Float    @default(0)
+  id                String      @id @default(cuid())
+  shop              String
+  title             String
+  offerType         String      @default("quantity_break")
+  status            String      @default("draft")
+  productIds        String
+  collectionIds     String      @default("[]")
+  tiers             String
+  discountIds       String      @default("[]")
+  discountUses      Int         @default(0)
+  revenueGenerated  Float       @default(0)
   /// JSON: heading, accent, background, textColor, selectedBackground
-  widgetLook       String   @default("{}")
-  startsAt         DateTime?
-  endsAt           DateTime?
-  createdAt        DateTime @default(now())
-  updatedAt        DateTime @updatedAt
+  widgetLook        String      @default("{}")
+  /// A/B test: percentage of visitors assigned to Variant B (5-95).
+  experimentEnabled Boolean     @default(false)
+  experimentSplit   Int         @default(50)
+  variantBLabel     String      @default("Variant B")
+  /// JSON: DiscountTier[] shown to shoppers assigned to Variant B.
+  variantBTiers     String      @default("[]")
+  stats             OfferStat[]
+  startsAt          DateTime?
+  endsAt            DateTime?
+  createdAt         DateTime    @default(now())
+  updatedAt         DateTime    @updatedAt
 
   @@index([shop, status])
+}
+
+/// Daily storefront analytics for an offer, split by A/B variant.
+model OfferStat {
+  id         String      @id @default(cuid())
+  shop       String
+  offerId    String
+  offer      BundleOffer @relation(fields: [offerId], references: [id], onDelete: Cascade)
+  /// "A" or "B"
+  variant    String      @default("A")
+  /// UTC day key, YYYY-MM-DD
+  date       String
+  views      Int         @default(0)
+  clicks     Int         @default(0)
+  addToCarts Int         @default(0)
+  createdAt  DateTime    @default(now())
+  updatedAt  DateTime    @updatedAt
+
+  @@unique([offerId, variant, date])
+  @@index([shop, offerId, date])
+  @@index([shop, date])
 }
 
 model ShopSettings {

@@ -26,10 +26,10 @@ export const PLAN_LABELS: Record<BillingPlan, string> = {
 };
 
 export const PLAN_REVENUE_CAPS: Record<BillingPlan, string> = {
-  free: "Quantity breaks, BOGO, free gifts, mix & match, bundle builders, upsells, and coupons",
-  starter: "Email support",
-  scale: "Email support",
-  pro: "Email support",
+  free: "Core offers, performance reports, A/B testing, badges, subscriptions, gifts, and layouts",
+  starter: "Email support and AI assistants (MCP)",
+  scale: "Email support and AI assistants (MCP)",
+  pro: "Email support and AI assistants (MCP)",
 };
 
 export const PLAN_FEATURES: Record<BillingPlan, string[]> = {
@@ -38,26 +38,32 @@ export const PLAN_FEATURES: Record<BillingPlan, string[]> = {
     "Upsells on product pages and in the cart",
     "Mix & match with a product-page piece picker",
     "Bundle builders",
+    "Ribbon badges, Subscribe & Save, and progressive free gifts",
+    "Row, wrap, and stacked layouts with custom brand colors",
+    "Performance reports and A/B testing",
     "Checkout discount codes (coupons)",
     "Product-page theme widget and photo tags",
-    "Automatic Shopify discount sync",
+    "Automatic Shopify discount sync and scheduling",
     "Product picker — no manual IDs",
     "Store health monitor",
   ],
   starter: [
     "Everything in Free",
-    "MCP connect for AI assistants",
+    "Connect AI assistants (MCP)",
     "Email customer support",
+    "Help with offer setup questions",
   ],
   scale: [
     "Everything in Free",
-    "MCP connect for AI assistants",
+    "Connect AI assistants (MCP)",
     "Email customer support",
+    "Help with offer setup questions",
   ],
   pro: [
     "Everything in Free",
-    "MCP connect for AI assistants",
+    "Connect AI assistants (MCP)",
     "Email customer support",
+    "Help with offer setup questions",
   ],
 };
 

@@ -26,6 +26,8 @@ import {
 } from "../models/bundle.server";
 import { applyOfferDiscountSync, deleteShopifyDiscounts } from "../models/discount.server";
 import { OfferForm } from "../components/offer-form/OfferForm";
+import { OfferReportPanel } from "../components/offer-form/OfferReportPanel";
+import { getOfferReport } from "../models/offer-reporting.server";
 import { SButton, SPage } from "../components/polaris";
 import { useI18n } from "../i18n/I18nProvider";
 import styles from "../components/offer-form/offer-form.module.css";
@@ -38,12 +40,13 @@ export const loader = async ({ request, params }: LoaderFunctionArgs) => {
     throw new Response("Not found", { status: 404 });
   }
 
-  const [products, collections] = await Promise.all([
+  const [products, collections, report] = await Promise.all([
     fetchProductTitles(admin, offer.productIds),
     fetchCollectionTitles(admin, offer.collectionIds ?? []),
+    getOfferReport(session.shop, params.id!),
   ]);
 
-  return { offer, products, collections };
+  return { offer, products, collections, report };
 };
 
 export const action = async ({ request, params }: ActionFunctionArgs) => {
@@ -85,7 +88,7 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
 };
 
 export default function EditOffer() {
-  const { offer, products, collections } = useLoaderData<typeof loader>();
+  const { offer, products, collections, report } = useLoaderData<typeof loader>();
   const actionData = useActionData<typeof action>();
   const deleteFetcher = useFetcher<typeof action>();
   const navigation = useNavigation();
@@ -97,6 +100,8 @@ export default function EditOffer() {
 
   return (
     <SPage heading={t("offers.editTitle")}>
+      <OfferReportPanel report={report} />
+
       <Form
         id={formId}
         key={formKey}
@@ -125,6 +130,10 @@ export default function EditOffer() {
           error={actionData?.error}
           discountUses={offer.discountUses}
           discountCount={offer.discountIds.length}
+          defaultExperimentEnabled={offer.experimentEnabled}
+          defaultExperimentSplit={offer.experimentSplit}
+          defaultVariantBLabel={offer.variantBLabel}
+          defaultVariantBTiers={offer.variantBTiers}
           isSaving={isSaving}
           deleteButton={
             <SButton

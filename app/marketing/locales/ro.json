@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Prețuri",
-    "subheading": "Începeți cu planul Gratuit. Faceți upgrade la Pro numai dacă doriți asistență pe e-mail.",
+    "subheading": "Începe pe Free. Faceți upgrade la Pro pentru asistență prin e-mail și asistenți AI (MCP).",
     "forever": "pentru totdeauna",
     "month": "lună",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Oferte de bază fără taxă lunară și fără plafon de venit.",
         "features": [
-          "Oferte nelimitate pentru reduceri de cantitate, BOGO și cadouri",
-          "Upsells pe paginile produselor și în coș",
+          "Pauză nelimitată, BOGO, cadouri gratuite și oferte de generare de pachete",
+          "Insigne cu panglică, Subscribe & Save și cadouri gratuite progresive",
           "Mix and match cu selector de piese pe pagina de produs",
-          "Constructor de pachete",
-          "Coduri de reducere la finalizarea comenzii (cupoane)",
+          "Upsells pe paginile produselor și în coș",
+          "Aspecte în rânduri, înfășurate și stivuite cu culori personalizate ale mărcii",
           "Widget de temă pe pagina de produs și etichete foto",
-          "Sincronizare automată a reducerilor Shopify",
+          "Rapoarte de performanță și A/B testare",
+          "Coduri de reducere la finalizarea comenzii (cupoane)",
+          "Sincronizarea și programarea automată a reducerilor Shopify",
           "Selector de produse — fără ID-uri manuale",
           "Monitorizarea stării magazinului"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Păstrați fiecare funcție Gratuit și adăugați asistență pe e-mail.",
+        "blurb": "Păstrați fiecare funcție Free și adăugați asistență prin e-mail și asistenți AI (MCP).",
         "features": [
           "Tot ce e în Gratuit",
-          "Asistență clienți pe e-mail"
+          "Conectați asistenții AI (MCP)",
+          "Asistență clienți pe e-mail",
+          "Ajutor la întrebările privind configurarea ofertei"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Cum ne comparăm cu alte aplicații",
-    "subheading": "Majoritatea aplicațiilor cu reduceri de cantitate percepe 7–30 USD/lună sau limitează planul gratuit în funcție de venituri. Aplicațiile all-in-one AOV costă mai mult și durează mai mult pentru a fi configurate. BundleStack păstrează gratuit reduceri de cantitate, BOGO, cadouri, mix and match și constructor de pachete.",
+    "subheading": "Bundler, Pumper și Kaching sunt principalele aplicații cu reduceri de cantitate, în timp ce Bold și Rebuy acoperă comercializarea mai largă. Unele planuri fără plafon în funcție de venit sau percep mai mult în fiecare lună. BundleStack își păstrează tipurile de oferte de bază – plus raportarea de bază și testarea A/B – gratuit, cu planul Pro la 2 USD/lună numai pentru asistență prin e-mail.",
     "columns": {
       "whatYouGet": "Ce primești",
       "bundleStack": "BundleStack",
       "specialists": "Aplicații cu reduceri de cantitate",
-      "suites": "AOV aplicații all-in-one"
+      "suites": "AOV și pachete de suite"
     },
     "rows": [
       {
         "label": "Prețul tipic",
-        "us": "Gratuit plan; Pro 2 USD/lună",
-        "specialists": "Adesea 7–30 USD/lună sau un plan gratuit cu plafonare a veniturilor",
-        "suites": "Adesea 20–100 USD+/lună"
+        "us": "plan gratuit; Plan pro 2 USD/lună",
+        "specialists": "Bundler: plan gratuit (Premium 9,99 USD/lună, Executive 19,99 USD/lună); Pumper: plan gratuit de până la 300 USD venit suplimentar, plătit 9,99 USD – 49,99 USD/lună; Kaching: 14,99 USD – 59,99 USD/lună",
+        "suites": "Bold Bundles: preț personalizat, adesea 29 USD – 129 USD/lună; apartamentele complete AOV costă mai mult"
       },
       {
-        "label": "Reduceri de cantitate",
-        "us": "Nelimitat în planul Gratuit, fără plafon de venit",
-        "specialists": "Da, acesta este produsul de bază",
-        "suites": "Da, plus multe alte tipuri de oferte"
+        "label": "Plan gratuit și limite de venituri",
+        "us": "Oferte de bază gratuit, fără plafon de venit",
+        "specialists": "Planul gratuit al lui Bundler nu are plafon de venit; Planul gratuit al lui Pumper este limitat la 300 USD; Kaching nu are niciun plan gratuit pentru magazinele live",
+        "suites": "De obicei, de probă sau doar plătit"
       },
       {
-        "label": "BOGO",
-        "us": "Inclus în planul Gratuit, inclusiv cu produse diferite BOGO",
-        "specialists": "De obicei, pe un plan plătit",
-        "suites": "De obicei incluse"
+        "label": "pauze de cantitate și BOGO",
+        "us": "Pauze nelimitate și BOGO gratuit, inclusiv produse diferite BOGO",
+        "specialists": "Da - produs de bază; BOGO este inclus în planul gratuit al lui Bundler, dar variază sau este plătit pe Pumper și Kaching",
+        "suites": "Da, alături de alte tipuri de promoții"
       },
       {
         "label": "Vânzări suplimentare din pagina de produs și coș",
-        "us": "Inclus în planul Gratuit",
-        "specialists": "Uneori",
+        "us": "Inclus la gratuit",
+        "specialists": "Planul gratuit al lui Bundler are vânzări suplimentare pe pagina de produs; Pumper și Kaching limitează adesea vânzările suplimentare la planuri plătite",
         "suites": "De obicei, o caracteristică emblematică"
       },
       {
-        "label": "Mix and match",
-        "us": "Inclus în planul Gratuit, cu un selector de piese pentru pagina de produs",
-        "specialists": "De obicei, pe un plan plătit",
+        "label": "Combinați și potriviți și grupați constructori",
+        "us": "Inclus gratuit, cu un selector de piese pentru pagina de produs",
+        "specialists": "Bundler Premium (9,99 USD/lună); variază sau plătit pe Pumper și Kaching",
         "suites": "De obicei incluse"
       },
       {
-        "label": "Cupoane",
-        "us": "Inclus în planul Gratuit",
-        "specialists": "Variază în funcție de aplicație",
+        "label": "Cadouri și cupoane gratuite",
+        "us": "Inclus la gratuit, cu cadouri opționale cu adăugare automată",
+        "specialists": "Variază în funcție de aplicație și plan",
         "suites": "De obicei incluse"
       },
       {
-        "label": "Cadouri",
-        "us": "Inclus în planul Gratuit, cu adăugare automată opțională",
-        "specialists": "Variază în funcție de aplicație",
-        "suites": "De obicei incluse"
-      },
-      {
-        "label": "Constructor de pachete",
-        "us": "Inclus în planul Gratuit",
-        "specialists": "Variază în funcție de aplicație",
-        "suites": "De obicei incluse"
+        "label": "Raportare și A/B testare",
+        "us": "Inclus în gratuit: vizionări oferite, clicuri, adăugare în coșuri, răscumpărări și teste de nivel A/B",
+        "specialists": "Kaching include A/B testarea; Bundler analitice este pe Executive (19,99 USD/lună); altele variază",
+        "suites": "De obicei, analize, cu A/B testare pe planuri superioare"
       },
       {
         "label": "Reduceri la checkout",
-        "us": "Shopify Function — automat",
-        "specialists": "Funcții pe unele planuri; alții încă folosesc coduri",
+        "us": "Shopify Function — automat, nu este nevoie de cod",
+        "specialists": "Shopify Funcții pe unele planuri; alții încă se bazează pe coduri de reducere",
         "suites": "De obicei automat"
       },
       {
-        "label": "Widget pentru pagina de produs",
-        "us": "Bloc temă, încorporare a aplicației și etichete foto",
-        "specialists": "De obicei",
+        "label": "Widget și insigne pe pagina de produs",
+        "us": "Bloc tematic, încorporare a aplicației, insigne panglică și etichete foto",
+        "specialists": "De obicei; mai puține opțiuni de aspect și insignă",
         "suites": "De obicei, adesea mai multe șabloane"
       },
       {
-        "label": "Asistență pe e-mail",
-        "us": "Pro",
-        "specialists": "De obicei plătit",
-        "suites": "De obicei pe nivelurile superioare"
+        "label": "Shopify POS",
+        "us": "Nu încă",
+        "specialists": "Bundler și Pumper acceptă Shopify POS; Kaching variază",
+        "suites": "Adesea incluse în planuri superioare"
+      },
+      {
+        "label": "Asistență prin e-mail",
+        "us": "Plan pro (2 USD/lună)",
+        "specialists": "De obicei plătit; Asistența Bundler se bazează pe e-mail",
+        "suites": "De obicei niveluri superioare"
       },
       {
         "label": "Recenzii și instalări",
-        "us": "Listare nouă — recenzii live pe App Store",
-        "specialists": "Adesea mii de recenzii",
+        "us": "Listare nouă — recenziile publice sunt în continuare în creștere",
+        "specialists": "Bundler 4,9★ (2.800+), Pumper 4,9★ (3.700+), Kaching 5,0★ (7.200+)",
         "suites": "Adesea mii de recenzii"
       }
     ],
-    "note": "Aplicațiile specializate includ înregistrări precum Bundler și Kaching. AOV aplicațiile includ instrumente mai ample precum Bold, Pumper și Rebuy. Prețurile și caracteristicile concurenților se modifică - verificați fiecare înregistrare din App Store. BundleStack recenzii sunt pe {link}.",
+    "note": "Aplicațiile specializate includ Bundler, Kaching și Pumper. Pachetele și AOV suite includ Bold Bundles și Rebuy. Prețurile, caracteristicile și numărul de recenzii ale concurenților se modifică - verificați fiecare înregistrare din App Store înainte de a decide. BundleStack recenzii sunt pe {link}.",
     "noteLink": "Shopify Listarea în App Store",
     "winsTitle": "Unde BundleStack câștigă",
     "wins": [
-      "Fără plafon de venit pentru planul Gratuit pentru reduceri de cantitate, BOGO, cadouri, mix and match, constructor de pachete, vânzări suplimentare în coș și cupoane.",
-      "Pro este 2 USD/lună pentru asistență pe e-mail.",
-      "Reducerile se aplică la finalizarea comenzii printr-un Shopify Function, nu un cod pe care cumpărătorii trebuie să îl introducă.",
-      "Dezinstalarea elimină reducerile BundleStack create.",
-      "Administratorul rămâne mic: alege produse, setează niveluri, lansează live."
+      "Plan gratuit fără plafon de venit pentru pauze de cantitate, BOGO, cadouri gratuite, combinații, creatori de pachete, vânzări suplimentare de coșuri și cupoane.",
+      "Pro costă 2 USD/lună pentru asistență prin e-mail - mai puțin de Bundler Premium (9,99 USD), Pumper (9,99 USD – 49,99 USD) și Kaching (14,99 USD – 59,99 USD).",
+      "Raportarea la nivel de ofertă și testarea de bază A/B sunt incluse în Free, nu sunt blocate în spatele unui nivel superior.",
+      "Reducerile se aplică automat la finalizarea comenzii printr-un Shopify Function, nu un cod pe care cumpărătorii trebuie să îl introducă.",
+      "Administratorul rămâne mic: alegeți produse, setați niveluri, lansați live — iar dezinstalarea elimină reducerile BundleStack create."
     ],
     "consTitle": "Unde alții sunt mai puternici",
     "cons": [
-      "Lista este nouă, așa că recenziile publice și numărul de instalări încă ajung din urmă cu Bundler, Kaching, Bold și Rebuy.",
-      "BundleStack este o aplicație de ofertă, nu o suită de comercializare cu fluxuri de e-mail sau teste A/B."
+      "Lista este nouă, așa că recenziile publice și numărul de instalări încă ajung din urmă cu Bundler, Pumper, Kaching, Bold și Rebuy.",
+      "BundleStack se concentrează pe pauze de cantitate, pachete și promoții. Încă nu oferă Shopify POS, analize avansate sau funcții de flux de e-mail/suită de comercializare."
     ]
   },
   "steps": {

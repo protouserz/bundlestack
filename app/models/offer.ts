@@ -56,9 +56,28 @@ export type BundleOfferInput = {
   collectionIds?: string[];
   tiers: DiscountTier[];
   widgetLook?: WidgetLook;
+  experimentEnabled?: boolean;
+  experimentSplit?: number;
+  variantBLabel?: string;
+  variantBTiers?: DiscountTier[];
   startsAt?: Date | string | null;
   endsAt?: Date | string | null;
 };
+
+export const DEFAULT_VARIANT_B_LABEL = "Variant B";
+export const MIN_EXPERIMENT_SPLIT = 5;
+export const MAX_EXPERIMENT_SPLIT = 95;
+
+/** Only quantity-break offers support tier A/B tests for now. */
+export function isExperimentEligible(offerType: string | undefined): boolean {
+  return offerType !== OFFER_TYPE_BOGO;
+}
+
+export function clampExperimentSplit(value: unknown): number {
+  const numeric = Math.round(Number(value));
+  if (!Number.isFinite(numeric)) return 50;
+  return Math.min(MAX_EXPERIMENT_SPLIT, Math.max(MIN_EXPERIMENT_SPLIT, numeric));
+}
 
 function asScheduleDate(value?: Date | string | null): Date | null {
   if (!value) return null;

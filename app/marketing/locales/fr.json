@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Tarifs",
-    "subheading": "Commencez avec le forfait Gratuit. Passez à Pro uniquement si vous souhaitez assistance par e-mail.",
+    "subheading": "Commencez le Free. Passez à Pro pour bénéficier de l'assistance par e-mail et des assistants IA (MCP).",
     "forever": "pour toujours",
     "month": "mois",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Offres de base sans frais mensuels ni plafond de revenus.",
         "features": [
-          "Offres illimitées pour remises par quantité, BOGO et cadeaux",
-          "Ventes incitatives sur les pages produits et dans le panier",
+          "Offres de réduction de quantité illimitée, BOGO, cadeaux gratuits et offres groupées",
+          "Badges en ruban, Subscribe & Save et cadeaux gratuits progressifs",
           "Mix and match avec sélecteur de pièces sur la page produit",
-          "Créateur de lots",
-          "Codes de remise au paiement (coupons)",
+          "Ventes incitatives sur les pages produits et dans le panier",
+          "Dispositions en rangées, enveloppantes et empilées avec des couleurs de marque personnalisées",
           "Widget de thème sur la page produit et étiquettes photo",
-          "Synchronisation automatique des remises Shopify",
+          "Rapports de performances et A/B tests",
+          "Codes de remise au paiement (coupons)",
+          "Synchronisation et planification automatiques des remises Shopify",
           "Sélecteur de produits - pas d'identifiant manuel",
           "Suivi de la santé de la boutique"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Conservez toutes les fonctionnalités Gratuit et ajoutez assistance par e-mail.",
+        "blurb": "Conservez toutes les fonctionnalités Free et ajoutez une assistance par e-mail et des assistants IA (MCP).",
         "features": [
           "Tout ce qui est inclus dans Gratuit",
-          "Assistance client par e-mail"
+          "Connecter les assistants IA (MCP)",
+          "Assistance client par e-mail",
+          "Aide pour les questions de configuration de l'offre"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Comment nous nous comparons à d'autres applications",
-    "subheading": "La plupart des applications de remise sur quantité facturent entre 7 et 30 $/mois ou limitent le forfait gratuit en fonction des revenus. Les applications AOV tout-en-un coûtent plus cher et prennent plus de temps à configurer. BundleStack garde remises par quantité, BOGO, cadeaux, mix and match et créateur de lots gratuitement.",
+    "subheading": "Bundler, Pumper et Kaching sont les principales applications de remise sur quantité, tandis que Bold et Rebuy couvrent un merchandising plus large. Certains forfaits gratuits plafonnent en fonction des revenus ou facturent davantage chaque mois. BundleStack conserve ses types d'offres de base, ainsi que les rapports de base et les tests A/B, gratuitement, avec le forfait Pro à 2 $/mois uniquement pour l'assistance par e-mail.",
     "columns": {
       "whatYouGet": "Ce que vous obtenez",
       "bundleStack": "BundleStack",
-      "specialists": "Applications de réduction de quantité",
-      "suites": "Applications AOV tout-en-un"
+      "specialists": "Applications de remise quantitative",
+      "suites": "AOV et suites groupées"
     },
     "rows": [
       {
         "label": "Prix ​​typique",
-        "us": "forfait Gratuit ; Pro 2 $/mois",
-        "specialists": "Souvent entre 7 et 30 $/mois, ou un forfait gratuit plafonné en revenus",
-        "suites": "Souvent 20 à 100 $+/mois"
+        "us": "Forfait gratuit ; Forfait Pro 2$/mois",
+        "specialists": "Bundler : forfait gratuit (Premium 9,99 $/mois, Executive 19,99 $/mois) ; Pumper : forfait gratuit jusqu'à 300 $ de revenus supplémentaires, payé entre 9,99 $ et 49,99 $/mois ; Kaching : 14,99 $ à 59,99 $/mois",
+        "suites": "Bold Bundles : tarification personnalisée, souvent entre 29 $ et 129 $/mois ; les suites complètes AOV coûtent plus cher"
       },
       {
-        "label": "Remises par quantité",
-        "us": "Illimité sur le forfait Gratuit, pas de plafond de revenus",
-        "specialists": "Oui, c'est le produit principal",
-        "suites": "Oui, ainsi que de nombreux autres types d'offres"
+        "label": "Forfait gratuit et plafonds de revenus",
+        "us": "Offres de base gratuites sans plafond de revenus",
+        "specialists": "Le forfait gratuit de Bundler n'a pas de plafond de revenus ; Le forfait gratuit de Pumper est plafonné à 300 $ ; Kaching n'a pas de forfait gratuit pour les magasins en direct",
+        "suites": "Généralement à l'essai ou payant uniquement"
       },
       {
-        "label": "BOGO",
-        "us": "Inclus dans le forfait Gratuit, incluant différents produits BOGO",
-        "specialists": "Généralement sur un forfait payant",
-        "suites": "Généralement inclus"
+        "label": "Remises de quantité & BOGO",
+        "us": "Réductions de quantité illimitées et BOGO gratuits, y compris différents produits BOGO",
+        "specialists": "Oui – produit de base ; BOGO est inclus dans le forfait gratuit de Bundler, mais varie ou est payé le Pumper et Kaching",
+        "suites": "Oui, aux côtés d'autres types de promotions"
       },
       {
         "label": "Ventes incitatives de page produit et de panier",
-        "us": "Inclus dans le forfait Gratuit",
-        "specialists": "Parfois",
+        "us": "Inclus gratuitement",
+        "specialists": "Le forfait gratuit de Bundler propose des ventes incitatives sur les pages de produits ; Pumper et Kaching limitent souvent les ventes incitatives aux forfaits payants",
         "suites": "Généralement une fonctionnalité phare"
       },
       {
-        "label": "Mix and match",
-        "us": "Inclus dans le plan Gratuit, avec un sélecteur de pièces sur la page produit",
-        "specialists": "Généralement sur un forfait payant",
+        "label": "Générateurs de mix & match et de bundles",
+        "us": "Inclus dans Free, avec un sélecteur de pièces sur la page produit",
+        "specialists": "Bundler Premium (9,99 $/mois) ; varie ou payé le Pumper et le Kaching",
         "suites": "Généralement inclus"
       },
       {
-        "label": "Coupons",
-        "us": "Inclus dans le forfait Gratuit",
-        "specialists": "Varie selon l'application",
+        "label": "Cadeaux et coupons gratuits",
+        "us": "Inclus dans Free, avec ajout automatique de cadeaux en option",
+        "specialists": "Varie selon l'application et le forfait",
         "suites": "Généralement inclus"
       },
       {
-        "label": "Cadeaux",
-        "us": "Inclus dans le forfait Gratuit, avec ajout automatique en option",
-        "specialists": "Varie selon l'application",
-        "suites": "Généralement inclus"
-      },
-      {
-        "label": "Créateur de lots",
-        "us": "Inclus dans le forfait Gratuit",
-        "specialists": "Varie selon l'application",
-        "suites": "Généralement inclus"
+        "label": "Rapports et A/B tests",
+        "us": "Inclus dans Free : offrez des vues, des clics, des ajouts au panier, des échanges et des tests de niveau A/B",
+        "specialists": "Kaching inclut A/B tests ; Bundler analyses sont disponibles sur Executive (19,99 $/mois) ; d'autres varient",
+        "suites": "Généralement analytique, avec A/B tests sur les forfaits supérieurs"
       },
       {
         "label": "Remises à la caisse",
-        "us": "Shopify Function — automatique",
-        "specialists": "Fonctionne sur certains plans ; d'autres utilisent encore des codes",
+        "us": "Shopify Function — automatique, aucun code requis",
+        "specialists": "Shopify Fonctions sur certains forfaits ; d'autres comptent encore sur des codes de réduction",
         "suites": "Généralement automatique"
       },
       {
-        "label": "Widget de page produit",
-        "us": "Bloc de thème, intégration d'application et balises de photo",
-        "specialists": "Généralement",
+        "label": "Widget et badges de page produit",
+        "us": "Bloc de thème, intégration d'applications, badges de ruban et balises de photo",
+        "specialists": "Généralement; moins d'options de mise en page et de badge",
         "suites": "Généralement, souvent plus de modèles"
       },
       {
+        "label": "Shopify POS",
+        "us": "Pas encore",
+        "specialists": "Bundler et Pumper prennent en charge Shopify POS ; Kaching varie",
+        "suites": "Souvent inclus dans les forfaits supérieurs"
+      },
+      {
         "label": "Assistance par e-mail",
-        "us": "Pro",
-        "specialists": "Habituellement payé",
-        "suites": "Généralement aux niveaux supérieurs"
+        "us": "Forfait Pro (2$/mois)",
+        "specialists": "Généralement payant ; Bundler l'assistance est basée sur le courrier électronique",
+        "suites": "Niveaux généralement plus élevés"
       },
       {
         "label": "Examens et installations",
-        "us": "Nouvelle annonce — avis en direct sur l'App Store",
-        "specialists": "Souvent des milliers d'avis",
+        "us": "Nouvelle inscription – les avis publics continuent de croître",
+        "specialists": "Bundler 4,9★ (2 800+), Pumper 4,9★ (3 700+), Kaching 5,0★ (7 200+)",
         "suites": "Souvent des milliers d'avis"
       }
     ],
-    "note": "Les applications spécialisées incluent des listes telles que Bundler et Kaching. Les applications AOV incluent des outils plus larges tels que Bold, Pumper et Rebuy. Les prix et les fonctionnalités des concurrents changent : vérifiez chaque liste de l'App Store. BundleStack avis sont sur le {lien}.",
+    "note": "Les applications spécialisées incluent Bundler, Kaching et Pumper. L'offre groupée et les suites AOV incluent Bold Bundles et Rebuy. Les prix, les fonctionnalités et le nombre d'avis des concurrents changent : vérifiez chaque liste de l'App Store avant de prendre une décision. BundleStack avis sont sur le {link}.",
     "noteLink": "Shopify fiche sur l'App Store",
     "winsTitle": "Où BundleStack gagne",
     "wins": [
-      "Aucun plafond de revenus sur le forfait Gratuit pour remises par quantité, BOGO, cadeaux, mix and match, créateur de lots, les ventes incitatives de panier et les coupons.",
-      "Pro coûte 2 $/mois pour assistance par e-mail.",
-      "Les réductions s'appliquent à la caisse via un Shopify Function, et non un code que les acheteurs doivent saisir.",
-      "La désinstallation supprime les remises BundleStack créées.",
-      "L'administrateur reste petit : choisissez les produits, définissez les niveaux, lancez le direct."
+      "Forfait gratuit sans plafond de revenus pour les réductions de quantité, BOGO, cadeaux gratuits, mix & match, créateurs de lots, ventes incitatives de panier et coupons.",
+      "Pro coûte 2 $/mois pour l'assistance par e-mail, soit moins que Bundler Premium (9,99 $), Pumper (9,99 $ à 49,99 $) et Kaching (14,99 $ à 59,99 $).",
+      "Les rapports au niveau de l'offre et les tests de base A/B sont inclus dans Free, et ne sont pas bloqués par un niveau supérieur.",
+      "Les réductions s'appliquent automatiquement à la caisse via un Shopify Function, et non un code que les acheteurs doivent saisir.",
+      "L'administrateur reste petit : choisissez les produits, définissez les niveaux, lancez le direct – et la désinstallation supprime les remises BundleStack créées."
     ],
     "consTitle": "Là où les autres sont plus forts",
     "cons": [
-      "La liste est nouvelle, donc les avis publics et le nombre d'installations rattrapent toujours Bundler, Kaching, Bold et Rebuy.",
-      "BundleStack est une application d'offres, pas une suite de merchandising avec des flux d'e-mails ou des tests A/B."
+      "La liste est nouvelle, donc les avis publics et le nombre d'installations rattrapent toujours Bundler, Pumper, Kaching, Bold et Rebuy.",
+      "BundleStack se concentre sur les réductions de quantité, les offres groupées et les promotions. Il n'offre pas encore de fonctionnalités Shopify POS, d'analyse avancée ou de flux de courrier électronique/suite de merchandising."
     ]
   },
   "steps": {

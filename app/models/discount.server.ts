@@ -28,6 +28,10 @@ type SerializedOffer = {
   tiers: DiscountTier[];
   widgetLook?: WidgetLook | null;
   discountIds?: string[];
+  experimentEnabled?: boolean;
+  experimentSplit?: number;
+  variantBLabel?: string;
+  variantBTiers?: DiscountTier[];
   startsAt?: Date | string | null;
   endsAt?: Date | string | null;
 };
@@ -54,6 +58,17 @@ type GraphqlResponse = {
 
 function percentageTiers(offer: SerializedOffer): DiscountTier[] {
   return offer.tiers.filter((tier) => tier.discountType === "percentage");
+}
+
+function normalizedPercentageTiers(
+  tiers: DiscountTier[] = [],
+): Array<{ minQty: number; discountValue: number }> {
+  return tiers
+    .filter((tier) => tier.discountType === "percentage")
+    .map((tier) => ({
+      minQty: tier.minQty,
+      discountValue: Math.min(50, Math.max(0, tier.discountValue)),
+    }));
 }
 
 function canSyncOfferDiscounts(offer: SerializedOffer): boolean {
@@ -126,10 +141,10 @@ export function functionConfigurationValue(offer: SerializedOffer) {
     });
   }
 
-  const tiers = percentageTiers(offer).map((tier) => ({
-    minQty: tier.minQty,
-    discountValue: Math.min(50, Math.max(0, tier.discountValue)),
-  }));
+  const tiers = normalizedPercentageTiers(percentageTiers(offer));
+  const variantBTiers = offer.experimentEnabled
+    ? normalizedPercentageTiers(offer.variantBTiers)
+    : [];
 
   const subscription = offer.widgetLook?.subscription;
   const subscriptionDiscount =
@@ -141,6 +156,15 @@ export function functionConfigurationValue(offer: SerializedOffer) {
     productIds: offer.productIds,
     collectionIds: offer.collectionIds ?? [],
     tiers,
+    ...(variantBTiers.length > 0
+      ? {
+          experiment: {
+            id: offer.id,
+            label: offer.variantBLabel ?? "Variant B",
+            variantBTiers,
+          },
+        }
+      : {}),
     ...(subscriptionDiscount > 0 ? { subscriptionDiscount } : {}),
   });
 }

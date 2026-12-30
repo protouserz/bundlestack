@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Prijzen",
-    "subheading": "Begin met het Gratis-abonnement. Upgrade alleen naar Pro als u e-mailondersteuning wilt.",
+    "subheading": "Begin op Free. Upgrade naar Pro voor e-mailondersteuning en AI-assistenten (MCP).",
     "forever": "voor altijd",
     "month": "maand",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Kernaanbiedingen zonder maandelijkse kosten en zonder omzetlimiet.",
         "features": [
-          "Onbeperkte aanbiedingen voor staffelkortingen, BOGO en gratis cadeaus",
-          "Upsells op productpagina's en in de winkelwagen",
+          "Onbeperkt aantal pauzes, BOGO, gratis geschenken en aanbiedingen voor het samenstellen van bundels",
+          "Lintbadges, Subscribe & Save en progressieve gratis geschenken",
           "Mix & match met een stukkiezer op de productpagina",
-          "Bundelbouwer",
-          "Kortingscodes bij het afrekenen (coupons)",
+          "Upsells op productpagina's en in de winkelwagen",
+          "Rij-, omloop- en gestapelde lay-outs met aangepaste merkkleuren",
           "Themawidget op de productpagina en fototags",
-          "Automatische synchronisatie van Shopify-kortingen",
+          "Prestatierapporten en A/B tests",
+          "Kortingscodes bij het afrekenen (coupons)",
+          "Automatische kortingssynchronisatie en -planning voor Shopify",
           "Productkiezer - geen handmatige ID's",
           "Monitor voor winkelstatus"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Behoud elk Gratis-element en voeg e-mailondersteuning toe.",
+        "blurb": "Behoud elke functie van Free en voeg e-mailondersteuning en AI-assistenten toe (MCP).",
         "features": [
           "Alles van Gratis",
-          "Klantenservice per e-mail"
+          "Verbind AI-assistenten (MCP)",
+          "Klantenservice per e-mail",
+          "Hulp bij vragen over het instellen van aanbiedingen"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Hoe we het vergelijken met andere apps",
-    "subheading": "De meeste apps met kwantumkorting brengen € 7-30 per maand in rekening, of beperken het gratis abonnement op omzet. Alles-in-één AOV apps kosten meer en het duurt langer om ze in te stellen. BundleStack houdt staffelkortingen, BOGO, gratis cadeaus, mix & match en bundelbouwer gratis.",
+    "subheading": "Bundler, Pumper en Kaching zijn de belangrijkste apps voor kwantumkorting, terwijl Bold en Rebuy bredere merchandising bestrijken. Sommige gratis abonnementen beperken zich op omzet of brengen elke maand meer in rekening. BundleStack houdt de belangrijkste aanbiedingstypen (plus basisrapportage en A/B testen) gratis, terwijl het Pro-abonnement alleen $ 2 per maand kost voor e-mailondersteuning.",
     "columns": {
       "whatYouGet": "Wat je krijgt",
       "bundleStack": "BundleStack",
       "specialists": "Kwantumkorting-apps",
-      "suites": "Alles-in-één AOV apps"
+      "suites": "AOV en bundelsuites"
     },
     "rows": [
       {
         "label": "Typische prijs",
-        "us": "Gratis abonnement; Pro $2/maand",
-        "specialists": "Vaak $ 7-30 per maand, of een gratis abonnement met beperkte omzet",
-        "suites": "Vaak $ 20–100+/maand"
+        "us": "Gratis abonnement; Pro-abonnement $ 2/maand",
+        "specialists": "Bundler: gratis abonnement (Premium $9,99/maand, Executive $19,99/maand); Pumper: Gratis abonnement met een extra opbrengst van $ 300, betaald tussen $ 9,99 en $ 49,99 per maand; Kaching: $ 14,99–$ 59,99/maand",
+        "suites": "Bold Bundles: aangepaste prijzen, vaak $ 29 - $ 129/maand; volledige AOV suites kosten meer"
       },
       {
-        "label": "Staffelkortingen",
-        "us": "Onbeperkt bij het Gratis-abonnement, geen opbrengstlimiet",
-        "specialists": "Ja – dit is het kernproduct",
-        "suites": "Ja, plus vele andere soorten aanbiedingen"
+        "label": "Gratis abonnement en inkomstenlimieten",
+        "us": "Kernaanbiedingen op Gratis zonder omzetlimiet",
+        "specialists": "Het gratis abonnement van Bundler kent geen opbrengstlimiet; Het gratis abonnement van Pumper is beperkt tot $ 300; Kaching heeft geen gratis abonnement voor live winkels",
+        "suites": "Meestal alleen op proef of betaald"
       },
       {
-        "label": "BOGO",
-        "us": "Inbegrepen in het Gratis-abonnement, inclusief ander product BOGO",
-        "specialists": "Meestal met een betaald abonnement",
-        "suites": "Meestal inbegrepen"
+        "label": "Hoeveelheidspauzes & BOGO",
+        "us": "Onbeperkt aantal pauzes en BOGO gratis, inclusief ander product BOGO",
+        "specialists": "Ja — kernproduct; BOGO is inbegrepen in het gratis abonnement van Bundler, maar varieert of wordt betaald op Pumper en Kaching",
+        "suites": "Ja, naast andere soorten promoties"
       },
       {
         "label": "Upsells van productpagina's en winkelwagens",
-        "us": "Inbegrepen in het Gratis-abonnement",
-        "specialists": "Soms",
+        "us": "Inbegrepen bij Gratis",
+        "specialists": "Het gratis abonnement van Bundler biedt upsells op productpagina's; Pumper en Kaching beperken upsells vaak tot betaalde abonnementen",
         "suites": "Meestal een vlaggenschipfunctie"
       },
       {
-        "label": "Mix & match",
-        "us": "Inbegrepen in het Gratis-abonnement, met een stukkiezer voor productpagina's",
-        "specialists": "Meestal met een betaald abonnement",
+        "label": "Mix & match en bundelbouwers",
+        "us": "Gratis inbegrepen, met een stukkiezer op de productpagina",
+        "specialists": "Bundler Premium ($9,99/maand); varieert of wordt betaald op Pumper en Kaching",
         "suites": "Meestal inbegrepen"
       },
       {
-        "label": "Coupons",
-        "us": "Inbegrepen in het Gratis-abonnement",
-        "specialists": "Verschilt per app",
+        "label": "Gratis geschenken en kortingsbonnen",
+        "us": "Inbegrepen bij Gratis, met optionele automatisch toegevoegde cadeaus",
+        "specialists": "Varieert per app en abonnement",
         "suites": "Meestal inbegrepen"
       },
       {
-        "label": "Gratis cadeaus",
-        "us": "Inbegrepen in het Gratis-abonnement, met optionele automatische toevoeging",
-        "specialists": "Verschilt per app",
-        "suites": "Meestal inbegrepen"
-      },
-      {
-        "label": "Bundelbouwer",
-        "us": "Inbegrepen in het Gratis-abonnement",
-        "specialists": "Verschilt per app",
-        "suites": "Meestal inbegrepen"
+        "label": "Rapportage en A/B testen",
+        "us": "Inbegrepen bij Gratis: aanbiedingsweergaven, klikken, toevoegen aan winkelwagentjes, inwisselingen en niveaustests van A/B",
+        "specialists": "Kaching omvat A/B testen; Bundler Analytics is beschikbaar op Executive ($ 19,99/maand); anderen variëren",
+        "suites": "Meestal analyses, met A/B tests op hogere abonnementen"
       },
       {
         "label": "Kortingen bij het afrekenen",
-        "us": "Shopify Function — automatisch",
-        "specialists": "Functies op sommige abonnementen; anderen gebruiken nog steeds codes",
+        "us": "Shopify Function — automatisch, geen code nodig",
+        "specialists": "Shopify Functies in sommige abonnementen; anderen vertrouwen nog steeds op kortingscodes",
         "suites": "Meestal automatisch"
       },
       {
-        "label": "Productpaginawidget",
-        "us": "Themablok, app-insluiting en fototags",
-        "specialists": "Gebruikelijk",
+        "label": "Productpaginawidget en badges",
+        "us": "Themablok, app-insluiting, lintbadges en fototags",
+        "specialists": "Gebruikelijk; minder lay-out- en badge-opties",
         "suites": "Meestal, vaak meer sjablonen"
       },
       {
+        "label": "Shopify POS",
+        "us": "Nog niet",
+        "specialists": "Bundler en Pumper ondersteunen Shopify POS; Kaching varieert",
+        "suites": "Vaak opgenomen in hogere abonnementen"
+      },
+      {
         "label": "E-mailondersteuning",
-        "us": "Pro",
-        "specialists": "Meestal betaald",
-        "suites": "Meestal op hogere niveaus"
+        "us": "Pro-abonnement ($2/maand)",
+        "specialists": "Meestal betaald; Bundler ondersteuning is gebaseerd op e-mail",
+        "suites": "Meestal hogere niveaus"
       },
       {
         "label": "Recensies en installaties",
-        "us": "Nieuwe aanbieding: recensies live in de App Store",
-        "specialists": "Vaak duizenden recensies",
+        "us": "Nieuwe vermelding – de publieke recensies groeien nog steeds",
+        "specialists": "Bundler 4,9★ (2.800+), Pumper 4,9★ (3.700+), Kaching 5,0★ (7.200+)",
         "suites": "Vaak duizenden recensies"
       }
     ],
-    "note": "Gespecialiseerde apps omvatten vermeldingen als Bundler en Kaching. AOV apps bevatten bredere tools zoals Bold, Pumper en Rebuy. Prijzen en functies van concurrenten veranderen – controleer elke vermelding in de App Store. BundleStack recensies staan ​​op de {link}.",
+    "note": "Gespecialiseerde apps zijn onder meer Bundler, Kaching en Pumper. Bundel- en AOV-suites omvatten Bold Bundles en Rebuy. Prijzen, functies en beoordelingen van concurrenten veranderen. Controleer elke vermelding in de App Store voordat u een beslissing neemt. BundleStack recensies staan ​​op de {link}.",
     "noteLink": "Shopify App Store-vermelding",
     "winsTitle": "Waar BundleStack wint",
     "wins": [
-      "Geen opbrengstlimiet voor het Gratis-abonnement voor staffelkortingen, BOGO, gratis cadeaus, mix & match, bundelbouwer, winkelwagen-upsells en kortingsbonnen.",
-      "Pro kost $ 2/maand voor e-mailondersteuning.",
-      "Kortingen zijn van toepassing bij het afrekenen via een Shopify Function, geen code die shoppers hoeven in te voeren.",
-      "Als u de installatie ongedaan maakt, worden de gemaakte kortingen BundleStack verwijderd.",
-      "De beheerder blijft klein: producten kiezen, niveaus instellen, live gaan."
+      "Gratis abonnement zonder opbrengstlimiet voor hoeveelheidsonderbrekingen, BOGO, gratis geschenken, mixen en matchen, bundelbouwers, upsells voor winkelwagentjes en kortingsbonnen.",
+      "Pro kost $ 2 per maand voor e-mailondersteuning, wat lager is dan Bundler Premium ($9,99), Pumper ($9,99–$49,99) en Kaching ($14,99–$59,99).",
+      "Rapportage op aanbiedingsniveau en basistests van A/B zijn inbegrepen bij Free, en zijn niet opgesloten achter een hoger niveau.",
+      "Kortingen worden automatisch toegepast bij het afrekenen via een Shopify Function, geen code die kopers hoeven in te voeren.",
+      "De beheerder blijft klein: kies producten, stel niveaus in, ga live en verwijder de kortingen die BundleStack zijn gemaakt."
     ],
     "consTitle": "Waar anderen sterker zijn",
     "cons": [
-      "De vermelding is nieuw, dus de openbare recensies en het aantal installaties lopen nog steeds achter op Bundler, Kaching, Bold en Rebuy.",
-      "BundleStack is een aanbiedingsapp, geen merchandisingpakket met e-mailstromen of A/B-tests."
+      "De vermelding is nieuw, dus de openbare recensies en het aantal installaties lopen nog steeds achter op Bundler, Pumper, Kaching, Bold en Rebuy.",
+      "BundleStack richt zich op hoeveelheidsaanbiedingen, bundels en promoties. Het biedt nog geen functies voor Shopify POS, geavanceerde analyses of e-mailstromen/merchandisingsuites."
     ]
   },
   "steps": {

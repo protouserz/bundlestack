@@ -31,9 +31,9 @@ Quantity breaks, bundles, mix & match, BOGO, free gifts, ribbon badges & Subscri
 
 ## App details (max 500 characters) — paragraphs only, NO bullet lists
 
-Quantity breaks and volume discounts that grow order value. Buy 2 save 10% or Buy 3 save 15%, plus Most Popular, Best Seller, or Trending ribbon badges. Enable Subscribe & Save for recurring deliveries with extra discount.
+Quantity breaks and volume discounts that grow order value. Buy 2 save 10% or Buy 3 save 15%, plus Most Popular, Best Seller, or Trending ribbon badges. Enable Subscribe & Save for recurring deliveries.
 
-Offer products or collections: BOGO, free gifts, progressive gifts with milestones, mix & match, bundle builders, upsells, and coupons. Style with row or wrap layouts, custom brand colors, and photo tags. Discounts sync automatically. Free to install.
+Offer products or collections: BOGO, free gifts, progressive gifts, mix & match, bundle builders, upsells, and coupons. Style with row or wrap layouts, custom brand colors, and photo tags. See results with offer reporting and A/B testing. Discounts sync automatically. Free to install.
 
 ## Search keywords
 
@@ -61,19 +61,24 @@ Mix and match with piece picker
 Bundle builders
 Upsells on product pages and cart
 Checkout discount codes (coupons)
-Product-page theme widget
+Product-page theme widget & photo tags
 Automatic Shopify discount sync
 Ribbon badges, Subscribe & Save & gifts
+Row, wrap & stacked layouts, brand color
+Offer reporting and A/B testing
+Store health monitor
 ```
 
 ### Pro — $2 / month
 
-**Short description:** Email customer support
+**Short description:** Email customer support and AI assistants (MCP)
 
 **Features (max 40 characters each):**
 ```
 Everything in Free
+Connect AI assistants (MCP)
 Email customer support
+Offer setup help
 ```
 
 ## Feature list (max 5, 80 characters each)
@@ -83,7 +88,7 @@ Quantity breaks, volume discounts, and tiered pricing
 Ribbon badges, BOGO, free gifts, and progressive gifts
 Subscribe & Save recurring deliveries with extra discounts
 Mix and match, bundle builder, upsells, and coupons
-Store health monitor with one-click fixes
+Offer reporting, A/B testing, layouts, and store health
 ```
 
 ## Screenshot captions

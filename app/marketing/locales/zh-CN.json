@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "定价",
-    "subheading": "从免费版计划开始。仅当您需要邮件支持时才升级到专业版。",
+    "subheading": "从 Free 开始。升级到 Pro 以获取电子邮件支持和 AI 助手 (MCP)。",
     "forever": "永远",
     "month": "月",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "核心优惠不收取月费，也没有收入上限。",
         "features": [
-          "数量折扣、BOGO和赠品无限优惠",
-          "产品页面和购物车上的追加销售",
+          "无限数量中断、BOGO、免费礼品和捆绑包生成器优惠",
+          "丝带徽章、Subscribe & Save 和累积免费礼物",
           "带商品页件数选择器的混搭",
-          "套装组合",
-          "结账优惠码",
+          "产品页面和购物车上的追加销售",
+          "具有自定义品牌颜色的行式、环绕式和堆叠式布局",
           "商品页主题小组件和图片标签",
-          "自动同步 Shopify 折扣",
+          "性能报告和A/B测试",
+          "结账优惠码",
+          "自动Shopify折扣同步和安排",
           "产品选择器 — 无手动 ID",
           "店铺状态监控"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "专业版",
         "price": "$2",
-        "blurb": "保留每个免费版功能并添加邮件支持。",
+        "blurb": "保留所有 Free 功能并添加电子邮件支持和 AI 助手 (MCP)。",
         "features": [
           "包含免费版全部功能",
-          "邮件客户支持"
+          "连接 AI 助手 (MCP)",
+          "邮件客户支持",
+          "帮助解决优惠设置问题"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "我们与其他应用程序的比较",
-    "subheading": "大多数数量折扣应用程序的收费为 7-30 美元/月，或者根据收入限制免费计划。一体化的AOV应用程序成本更高，设置时间也更长。BundleStack使数量折扣、BOGO、赠品、混搭和套装组合保持免费。",
+    "subheading": "Bundler、Pumper 和 Kaching 是主要的数量折扣应用，而 Bold 和 Rebuy 涵盖更广泛的商品推销。有些免费计划按收入设置上限或每月收取更多费用。 BundleStack 保持其核心优惠类型 - 加上基本报告和 A/B 测试 - 免费，专业版计划为每月 2 美元，仅提供电子邮件支持。",
     "columns": {
       "whatYouGet": "你得到什么",
       "bundleStack": "BundleStack",
       "specialists": "数量折扣应用程序",
-      "suites": "一体化AOV应用程序"
+      "suites": "AOV 和捆绑套​​件"
     },
     "rows": [
       {
         "label": "典型价格",
-        "us": "免费版计划；专业版$2/月",
-        "specialists": "通常为 7-30 美元/月，或有收入上限的免费计划",
-        "suites": "通常每月 20–100 美元以上"
+        "us": "免费计划；专业计划 2 美元/月",
+        "specialists": "Bundler：免费计划（Premium 9.99 美元/月，Executive 19.99 美元/月）； Pumper：免费计划，最多可增加 300 美元的收入，每月支付 9.99-49.99 美元； Kaching：$14.99–$59.99/月",
+        "suites": "Bold Bundles：自定义定价，通常为 29-129 美元/月；全套 AOV 套房价格更高"
       },
       {
-        "label": "数量折扣",
-        "us": "免费版计划无限制，无收入上限",
-        "specialists": "是的——这是核心产品",
-        "suites": "是的，还有许多其他优惠类型"
+        "label": "免费计划和收入上限",
+        "us": "免费核心优惠，无收入上限",
+        "specialists": "Bundler的免费计划没有收入上限； Pumper 的免费套餐上限为 300 美元； Kaching 没有免费的直播商店计划",
+        "suites": "通常仅试用或付费"
       },
       {
-        "label": "BOGO",
-        "us": "包含在免费版计划中，包括不同产品BOGO",
-        "specialists": "通常采用付费计划",
-        "suites": "通常包括在内"
+        "label": "数量中断 & BOGO",
+        "us": "无限数量中断和免费的 BOGO，包括不同产品 BOGO",
+        "specialists": "是的——核心产品； BOGO 包含在 Bundler 的免费套餐中，但有所不同，或者在 Pumper 和 Kaching 上付费",
+        "suites": "是的，与其他促销类型一起"
       },
       {
         "label": "产品页面和购物车追加销售",
-        "us": "包含在免费版计划中",
-        "specialists": "有时",
+        "us": "包含在免费版中",
+        "specialists": "Bundler 的免费计划包含产品页面追加销售； Pumper 和 Kaching 通常将追加销售限制为付费计划",
         "suites": "通常是旗舰功能"
       },
       {
-        "label": "混搭",
-        "us": "包含在免费版计划中，带有产品页面片段选择器",
-        "specialists": "通常采用付费计划",
+        "label": "混合搭配和捆绑构建器",
+        "us": "免费包含，带有产品页面片段选择器",
+        "specialists": "Bundler Premium（9.99 美元/月）；有所不同或已于 Pumper 和 Kaching 付款",
         "suites": "通常包括在内"
       },
       {
-        "label": "优惠券",
-        "us": "包含在免费版计划中",
-        "specialists": "因应用程序而异",
+        "label": "免费礼品和优惠券",
+        "us": "免费包含，可选自动添加礼物",
+        "specialists": "因应用程序和计划而异",
         "suites": "通常包括在内"
       },
       {
-        "label": "赠品",
-        "us": "包含在免费版计划中，可选择自动添加",
-        "specialists": "因应用程序而异",
-        "suites": "通常包括在内"
-      },
-      {
-        "label": "套装组合",
-        "us": "包含在免费版计划中",
-        "specialists": "因应用程序而异",
-        "suites": "通常包括在内"
+        "label": "报告和A/B测试",
+        "us": "免费包含：优惠查看次数、点击次数、添加到购物车、兑换和等级 A/B 测试",
+        "specialists": "Kaching 包括 A/B 测试； Bundler 分析在 Executive 上进行（19.99 美元/月）；其他各有不同",
+        "suites": "通常是分析，对更高的计划进行 A/B 测试"
       },
       {
         "label": "结账折扣",
-        "us": "Shopify Function— 自动",
-        "specialists": "某些计划的功能；其他人仍然使用代码",
+        "us": "Shopify Function — 自动，无需代码",
+        "specialists": "Shopify 某些计划的功能；其他人仍然依赖折扣代码",
         "suites": "通常是自动的"
       },
       {
-        "label": "产品页面小部件",
-        "us": "主题块、应用程序嵌入和照片标签",
-        "specialists": "通常",
+        "label": "产品页面小部件和徽章",
+        "us": "主题块、应用程序嵌入、功能区徽章和照片标签",
+        "specialists": "通常;更少的布局和徽章选项",
         "suites": "通常，往往有更多的模板"
       },
       {
-        "label": "邮件支持",
-        "us": "专业版",
-        "specialists": "通常是付费的",
-        "suites": "通常在较高层"
+        "label": "Shopify POS",
+        "us": "还没有",
+        "specialists": "Bundler 和 Pumper 支持 Shopify POS； Kaching 有所不同",
+        "suites": "通常包含在更高的计划中"
+      },
+      {
+        "label": "电子邮件支持",
+        "us": "专业计划（2 美元/月）",
+        "specialists": "通常是付费的； Bundler 支持基于电子邮件",
+        "suites": "通常级别较高"
       },
       {
         "label": "评论和安装",
-        "us": "新列表 - App Store 上实时评论",
-        "specialists": "通常有数千条评论",
+        "us": "新上市——公众评论仍在增长",
+        "specialists": "Bundler 4.9★ (2,800+), Pumper 4.9★ (3,700+), Kaching 5.0★ (7,200+)",
         "suites": "通常有数千条评论"
       }
     ],
-    "note": "专业应用程序包括Bundler和Kaching等列表。AOV应用包括更广泛的工具，例如Bold、Pumper和Rebuy。竞争对手的价格和功能发生变化 - 检查每个 App Store 列表。BundleStack条评论位于{link}。",
-    "noteLink": "Shopify应用商店列表",
-    "winsTitle": "BundleStack获胜",
+    "note": "专业应用程序包括 Bundler、Kaching 和 Pumper。 Bundle 和 AOV 套件包括 Bold Bundles 和 Rebuy。竞争对手的价格、功能和评论数量发生变化——在做出决定之前检查每个 App Store 列表。 BundleStack 条评论位于 {link} 上。",
+    "noteLink": "Shopify 应用商店列表",
+    "winsTitle": "BundleStack 获胜",
     "wins": [
-      "免费版计划的数量折扣、BOGO、赠品、混搭、套装组合、购物车追加销售和优惠券没有收入上限。",
-      "专业版的价格为邮件支持每月 2 美元。",
-      "折扣在结帐时通过Shopify Function进行，而不是购物者必须输入的代码。",
-      "卸载会删除创建的折扣BundleStack。",
-      "管理员规模较小：选择产品、设置层级、上线。"
+      "免费计划，对于数量折扣、BOGO、免费礼品、混合搭配、捆绑构建器、购物车追加销售和优惠券没有收入上限。",
+      "Pro 版的电子邮件支持费用为 2 美元/月 — 低于 Bundler Premium (9.99 美元)、Pumper (9.99-49.99 美元) 和 Kaching (14.99-59.99 美元)。",
+      "免费包含报价级别的报告和基本的 A/B 测试，而不是锁定在更高的级别之后。",
+      "折扣在结帐时通过 Shopify Function 自动应用，无需购物者输入代码。",
+      "管理员保持小规模：选择产品、设置层级、上线 - 卸载会删除创建的折扣 BundleStack。"
     ],
     "consTitle": "别人更强的地方",
     "cons": [
-      "该列表是新的，因此公众评论和安装计数仍在追赶Bundler、Kaching、Bold和Rebuy。",
-      "BundleStack是一款优惠应用，而不是带有电子邮件流或 A/B 测试的营销套件。"
+      "该列表是新的，因此公众评论和安装计数仍在追赶 Bundler、Pumper、Kaching、Bold 和 Rebuy。",
+      "BundleStack 专注于数量中断、捆绑和促销。它尚未提供 Shopify POS、高级分析或电子邮件流/营销套件功能。"
     ]
   },
   "steps": {

@@ -16,6 +16,123 @@
     return window.__bsT?.(key, vars) || "";
   }
 
+  const AB_VISITOR_KEY = "_bs_ab_visitor";
+
+  function visitorId() {
+    try {
+      let id = window.localStorage.getItem(AB_VISITOR_KEY);
+      if (!id) {
+        id =
+          window.crypto?.randomUUID?.() ||
+          `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+        window.localStorage.setItem(AB_VISITOR_KEY, id);
+      }
+      return id;
+    } catch {
+      return "";
+    }
+  }
+
+  function hashString(value) {
+    let hash = 2166136261;
+    for (let i = 0; i < value.length; i += 1) {
+      hash ^= value.charCodeAt(i);
+      hash = Math.imul(hash, 16777619);
+    }
+    return hash >>> 0;
+  }
+
+  function pickVariant(offer) {
+    if (
+      !offer?.experimentEnabled ||
+      !Array.isArray(offer.variantBTiers) ||
+      offer.variantBTiers.length === 0
+    ) {
+      return "A";
+    }
+    const splitNumber = Math.round(Number(offer.experimentSplit));
+    const split = Number.isFinite(splitNumber)
+      ? Math.max(0, Math.min(100, splitNumber))
+      : 50;
+    const id = visitorId() || "anonymous";
+    return hashString(`${id}:${offer.id}`) % 100 < split ? "B" : "A";
+  }
+
+  function trackOfferEvent(root, event) {
+    const offerId = root.dataset.bsOfferId;
+    const proxyPath = root.dataset.proxyPath;
+    if (!offerId || !proxyPath) return;
+    if (event === "view") {
+      if (root.dataset.bsViewTracked === "1") return;
+      root.dataset.bsViewTracked = "1";
+    }
+    const payload = JSON.stringify({
+      intent: "track",
+      offerId,
+      variant: root.dataset.bsVariant || "A",
+      event,
+    });
+    try {
+      if (navigator.sendBeacon) {
+        const blob = new Blob([payload], { type: "application/json" });
+        if (navigator.sendBeacon(proxyPath, blob)) return;
+      }
+    } catch {
+      // fall through to fetch
+    }
+    try {
+      fetch(proxyPath, {
+        method: "POST",
+        keepalive: true,
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: payload,
+      }).catch(() => {});
+    } catch {
+      // ignore tracking failures
+    }
+  }
+
+  async function tagCartWithVariant(root) {
+    if (root.dataset.bsVariant !== "B") return;
+    const offerId = root.dataset.bsOfferId;
+    if (!offerId) return;
+    const marker = `${offerId}:B`;
+    try {
+      const existing = [];
+      try {
+        const res = await fetch(`${cartRoot()}cart.js`, {
+          credentials: "same-origin",
+          headers: { Accept: "application/json" },
+        });
+        if (res.ok) {
+          const cart = await res.json().catch(() => null);
+          const value = cart?.attributes?._bundlestack_variant;
+          if (typeof value === "string") {
+            value
+              .split(",")
+              .map((part) => part.trim())
+              .filter(Boolean)
+              .forEach((part) => existing.push(part));
+          }
+        }
+      } catch {
+        // Fall back to writing this offer's marker.
+      }
+      if (!existing.includes(marker)) existing.push(marker);
+      await fetch(`${cartRoot()}cart/update.js`, {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          attributes: { _bundlestack_variant: existing.join(",") },
+        }),
+      });
+    } catch {
+      // ignore cart attribute failures
+    }
+  }
+
   // Translate the seeded/standard badge presets while leaving custom merchant
   // copy untouched. Keeps trailing emoji such as 🔥 or ✨.
   function localizeBadge(text) {
@@ -427,6 +544,8 @@
 
       const payload = await response.json().catch(() => null);
       if (!response.ok || payload?.status) return null;
+      await tagCartWithVariant(widgetRoot);
+      trackOfferEvent(widgetRoot, "add_to_cart");
       return payload;
     } catch {
       return null;
@@ -736,16 +855,23 @@
 
     fetchJson(url).then((data) => {
         const offers = data.offers || [];
+        const offer = offers[0];
+        const variant = offer ? pickVariant(offer) : "A";
+        const activeTiers =
+          offer && variant === "B" && Array.isArray(offer.variantBTiers) && offer.variantBTiers.length > 0
+            ? offer.variantBTiers
+            : offer?.tiers || [];
 
-        if (offers.length === 0 || !offers[0]?.tiers?.length) {
+        if (offers.length === 0 || !offer || activeTiers.length === 0) {
           hideWidget(root);
           return;
         }
 
-        const offer = offers[0];
+        root.dataset.bsOfferId = offer.id || "";
+        root.dataset.bsVariant = variant;
         window.__bundlestackApplyLook?.(root, offer.widgetLook);
         showWidget(root);
-        tiersEl.innerHTML = offer.tiers
+        tiersEl.innerHTML = activeTiers
           .map((tier) => {
             const minQty = Math.max(1, Math.floor(Number(tier.minQty)) || 1);
             const getQty = Math.max(1, Math.floor(Number(tier.getQty)) || 1);
@@ -776,7 +902,11 @@
 
         tiersEl.querySelectorAll(".bundlestack-widget__tier").forEach((tierEl) => {
           tierEl.addEventListener("click", () => {
+            const wasSelected = tierEl.classList.contains(
+              "bundlestack-widget__tier--selected"
+            );
             selectTier(root, tierEl, tierEl.dataset.minQty);
+            if (!wasSelected) trackOfferEvent(root, "click");
           });
         });
 
@@ -797,12 +927,13 @@
 
         const firstTier = tiersEl.querySelector(".bundlestack-widget__tier");
         const isBogo =
-          offer.offerType === "bogo" || Number(offer.tiers[0]?.getQty) > 0;
+          offer.offerType === "bogo" || Number(activeTiers[0]?.getQty) > 0;
         if (isBogo && firstTier) {
           selectTier(root, firstTier, firstTier.dataset.minQty);
         } else if (qtyInput) {
           syncSelectedFromQuantity(root);
         }
+        if (!root.dataset.bsViewTracked) trackOfferEvent(root, "view");
       })
       .catch(() => {
         hideWidget(root);

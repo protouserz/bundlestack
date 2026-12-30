@@ -48,12 +48,23 @@ describe("billing plans", () => {
       false,
     );
     expect(PLAN_FEATURES.free.some((feature) => /MCP/i.test(feature))).toBe(false);
-    expect(PLAN_FEATURES.starter).toContain("MCP connect for AI assistants");
+    expect(PLAN_FEATURES.starter).toContain("Connect AI assistants (MCP)");
     expect(PLAN_FEATURES.starter.some((feature) => /MCP/i.test(feature))).toBe(true);
     expect(PLAN_FEATURES.starter).not.toContain("Bundle builders");
     expect(PLAN_FEATURES.starter).toContain("Email customer support");
     expect(
       PLAN_FEATURES.starter.some((feature) => /free gift/i.test(feature)),
     ).toBe(false);
+  });
+
+  it("lists the newer storefront, reporting, and A/B features on Free", () => {
+    const free = PLAN_FEATURES.free.join(" | ");
+    expect(free).toMatch(/ribbon badges/i);
+    expect(free).toMatch(/Subscribe & Save/i);
+    expect(free).toMatch(/progressive free gifts/i);
+    expect(free).toMatch(/custom brand colors/i);
+    expect(free).toMatch(/performance reports/i);
+    expect(free).toMatch(/A\/B testing/i);
+    expect(free).toMatch(/scheduling/i);
   });
 });

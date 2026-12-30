@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Árképzés",
-    "subheading": "Kezdje a Ingyenes csomagot. Csak akkor frissítsen a(z) Pro verzióra, ha e-mailes támogatás szeretné.",
+    "subheading": "Kezdje: Free. Frissítsen a(z) Pro verzióra az e-mailes támogatásért és az AI-asszisztensekért (MCP).",
     "forever": "örökre",
     "month": "hónap",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Alapvető ajánlatok havidíj és bevételi korlát nélkül.",
         "features": [
-          "Korlátlan ajánlatok: Mennyiségi kedvezmények, BOGO és ingyenes ajándékok",
-          "Feláradás a termékoldalakon és a kosárban",
+          "Korlátlan mennyiségi szünet, BOGO, ingyenes ajándék és csomagkészítő ajánlatok",
+          "Szalagjelvények, Subscribe & Save és progresszív ajándékok",
           "Kombináld és párosítsd termékoldali darabválasztóval",
-          "Csomagkészítő",
-          "Pénztári kedvezménykódok (kuponok)",
+          "Feláradás a termékoldalakon és a kosárban",
+          "Soros, burkolt és halmozott elrendezések egyéni márkaszínekkel",
           "Termékoldali témwidget és fotócímkék",
-          "Automatikus Shopify kedvezményszinkron",
+          "Teljesítményjelentések és A/B tesztelés",
+          "Pénztári kedvezménykódok (kuponok)",
+          "Automatikus Shopify kedvezmény szinkronizálás és ütemezés",
           "Termékválasztó – nincs kézi azonosító",
           "Áruházállapot-figyelő"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Tartsa meg az összes Ingyenes funkciót, és adja hozzá a e-mailes támogatás elemet.",
+        "blurb": "Tartson meg minden Free funkciót, és adjon hozzá e-mailes támogatást és mesterséges intelligencia asszisztenseket (MCP).",
         "features": [
           "Minden, ami az Ingyenesben van",
-          "E-mailes ügyfélszolgálat"
+          "AI asszisztensek összekapcsolása (MCP)",
+          "E-mailes ügyfélszolgálat",
+          "Segítség az ajánlat beállításával kapcsolatos kérdésekben"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Hogyan viszonyulunk más alkalmazásokhoz",
-    "subheading": "A legtöbb mennyiségi kedvezményes alkalmazás havi 7–30 USD-t számol fel, vagy az ingyenes csomagot a bevétel korlátozza. A többfunkciós AOV alkalmazások többe kerülnek, és hosszabb ideig tart a beállítás. A BundleStack szabadon tartja a következőket: Mennyiségi kedvezmények, BOGO, ingyenes ajándékok, kombináld és párosítsd és csomagkészítő.",
+    "subheading": "A Bundler, a Pumper és a Kaching a fő mennyiségi kedvezményes alkalmazások, míg a Bold és a Rebuy szélesebb körű értékesítést takar. Egyes díjcsomagokat a bevétel alapján korlátoznak, vagy havonta többet számolnak fel. A BundleStack alapvető ajánlattípusait – valamint az alapszintű jelentéskészítést és a A/B tesztelést – ingyenesen tartja, a Pro csomag havi 2 dollárért csak e-mailes támogatásért.",
     "columns": {
       "whatYouGet": "Amit kapsz",
       "bundleStack": "BundleStack",
       "specialists": "Mennyiségi kedvezményes alkalmazások",
-      "suites": "All-in-one AOV alkalmazás"
+      "suites": "AOV és csomagcsomagok"
     },
     "rows": [
       {
         "label": "Tipikus ár",
-        "us": "Ingyenes terv; Pro 2 USD/hó",
-        "specialists": "Gyakran 7–30 USD/hó, vagy bevételkorlátozott ingyenes csomag",
-        "suites": "Gyakran 20-100 USD/hó"
+        "us": "Ingyenes terv; Pro csomag 2 dollár/hó",
+        "specialists": "Bundler: Ingyenes csomag (Premium 9,99 USD/hó, Executive 19,99 USD/hó); Pumper: Ingyenes csomag 300 USD hozzáadott bevételig, havi 9,99–49,99 USD fizetéssel; Kaching: 14,99 USD–59,99 USD/hó",
+        "suites": "Bold Bundles: egyedi árképzés, gyakran 29–129 USD/hó; a teljes AOV lakosztály többe kerül"
       },
       {
-        "label": "Mennyiségi kedvezmények",
-        "us": "Korlátlan a Ingyenes csomagban, nincs bevételi korlát",
-        "specialists": "Igen – ez az alaptermék",
-        "suites": "Igen, plusz sok más típusú ajánlat"
+        "label": "Ingyenes csomag és bevételi korlátok",
+        "us": "Alapvető ajánlatok ingyenesen, bevételi korlát nélkül",
+        "specialists": "Bundler ingyenes csomagjában nincs bevételi korlát; Pumper ingyenes csomagja 300 USD; Kaching nem rendelkezik ingyenes csomaggal az élő üzletekhez",
+        "suites": "Általában próba vagy csak fizetős"
       },
       {
-        "label": "BOGO",
-        "us": "Tartalmazza a(z) Ingyenes csomagot, amely magában foglalja a különböző terméket BOGO",
-        "specialists": "Általában fizetős csomaggal",
-        "suites": "Általában benne van"
+        "label": "Mennyiségi szünetek és BOGO",
+        "us": "Korlátlan mennyiségi szünetek és BOGO ingyenesen, beleértve a különböző terméket BOGO",
+        "specialists": "Igen – alaptermék; A(z) BOGO szerepel Bundler ingyenes csomagjában, de változó, vagy a következő napon fizetendő: Pumper és Kaching",
+        "suites": "Igen, más promóciós típusok mellett"
       },
       {
         "label": "Termékoldalak és kosárfeláruk",
-        "us": "A Ingyenes csomag tartalmazza",
-        "specialists": "Néha",
+        "us": "Ingyenesen tartalmazza",
+        "specialists": "Bundler ingyenes csomagjában termékoldali felárak vannak; A Pumper és a Kaching gyakran korlátozza a felárértékesítést a fizetős csomagokra",
         "suites": "Általában zászlóshajó funkció"
       },
       {
-        "label": "Kombináld és párosítsd",
-        "us": "Tartalmazza a Ingyenes tervben, termékoldali darabválasztóval",
-        "specialists": "Általában fizetős csomaggal",
+        "label": "Mix & match és csomagépítők",
+        "us": "Ingyenes, termékoldali darabválasztóval",
+        "specialists": "Bundler Premium (9,99 USD/hó); változó vagy fizetett Pumper és Kaching napon",
         "suites": "Általában benne van"
       },
       {
-        "label": "Kuponok",
-        "us": "A Ingyenes csomag tartalmazza",
-        "specialists": "Alkalmazásonként változik",
+        "label": "Ingyenes ajándékok és kuponok",
+        "us": "Ingyenes, opcionális automatikusan hozzáadható ajándékokkal",
+        "specialists": "Alkalmazásonként és tervenként eltérő",
         "suites": "Általában benne van"
       },
       {
-        "label": "Ingyenes ajándékok",
-        "us": "Tartalmazza a Ingyenes csomagot, opcionális automatikus hozzáadással",
-        "specialists": "Alkalmazásonként változik",
-        "suites": "Általában benne van"
-      },
-      {
-        "label": "Csomagkészítő",
-        "us": "A Ingyenes csomag tartalmazza",
-        "specialists": "Alkalmazásonként változik",
-        "suites": "Általában benne van"
+        "label": "Jelentéskészítés és A/B tesztelés",
+        "us": "Tartalmazza az ingyenesen: ajánlatmegtekintések, kattintások, kosárba helyezés, beváltások és A/B. szintű tesztek",
+        "specialists": "Kaching tartalmazza a A/B tesztelését; Bundler analytics: Executive (19,99 USD/hó); mások változnak",
+        "suites": "Általában analitika, A/B teszteléssel magasabb terveken"
       },
       {
         "label": "Pénztári kedvezmények",
-        "us": "Shopify Function – automatikus",
-        "specialists": "Funkciók egyes terveken; mások még mindig kódokat használnak",
+        "us": "Shopify Function – automatikus, nincs szükség kódra",
+        "specialists": "Shopify Egyes tervek funkciói; mások továbbra is a kedvezményes kódokra hagyatkoznak",
         "suites": "Általában automatikus"
       },
       {
-        "label": "Termékoldal widget",
-        "us": "Témablokk, alkalmazásbeágyazás és fotócímkék",
-        "specialists": "Általában",
+        "label": "Termékoldal widget és jelvények",
+        "us": "Témablokk, alkalmazásbeágyazás, szalagjelvények és fotócímkék",
+        "specialists": "Általában; kevesebb elrendezési és jelvényi lehetőség",
         "suites": "Általában gyakran több sablon"
       },
       {
+        "label": "Shopify POS",
+        "us": "Még nem",
+        "specialists": "Bundler és Pumper támogatása Shopify POS; Kaching változó",
+        "suites": "Gyakran szerepel a magasabb tervekben"
+      },
+      {
         "label": "E-mailes támogatás",
-        "us": "Pro",
-        "specialists": "Általában fizetős",
-        "suites": "Általában magasabb szinteken"
+        "us": "Pro csomag (2 USD/hó)",
+        "specialists": "Általában fizetett; A Bundler támogatás e-mail alapú",
+        "suites": "Általában magasabb szintek"
       },
       {
         "label": "Felülvizsgálatok és telepítések",
-        "us": "Új adatlap – az App Store-ban élő vélemények",
-        "specialists": "Gyakran több ezer vélemény",
+        "us": "Új lista – a nyilvános vélemények továbbra is növekszenek",
+        "specialists": "Bundler 4,9★ (2800+), Pumper 4,9★ (3700+), Kaching 5,0★ (7200+)",
         "suites": "Gyakran több ezer vélemény"
       }
     ],
-    "note": "A speciális alkalmazások között olyan adatok szerepelnek, mint a Bundler és a Kaching. A AOV alkalmazások szélesebb körű eszközöket tartalmaznak, mint például a Bold, Pumper és Rebuy. Változnak a versenytársak árai és szolgáltatásai – ellenőrizze az egyes App Store-adatokat. BundleStack vélemény található a {link} oldalon.",
+    "note": "A speciális alkalmazások közé tartozik: Bundler, Kaching és Pumper. A csomag és a AOV csomag tartalmazza a következőket: Bold Bundles és Rebuy. Változnak a versenytársak árai, a szolgáltatások és az értékelések száma – mielőtt döntene, ellenőrizze az App Store minden egyes bejegyzését. BundleStack vélemény található a következőn: {link}.",
     "noteLink": "Shopify App Store adatlap",
     "winsTitle": "Ahol BundleStack nyer",
     "wins": [
-      "A(z) Ingyenes csomagban nincs bevételi korlát: Mennyiségi kedvezmények, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő, kosár-felárértékesítés és kupon.",
-      "A Pro ára 2 USD/hó a következőért: E-mailes támogatás.",
-      "A kedvezmények fizetéskor érvényesek a Shopify Function kódon keresztül, a vásárlóknak nem kell kódot megadniuk.",
-      "Az eltávolítás eltávolítja a létrehozott BundleStack kedvezményeket.",
-      "Az adminisztrátor kicsi marad: válasszon termékeket, állítson be szinteket, és élesítsen."
+      "Ingyenes csomag bevételi korlát nélkül mennyiségi szünetekre, BOGO, ingyenes ajándékokra, mix & match-re, csomagkészítőkre, kosárfelvásárlásokra és kuponokra.",
+      "A Pro 2 USD/hó az e-mailes támogatásért – alacsonyabb, mint a Bundler Premium (9,99 USD), a Pumper (9,99 USD–49,99 USD) és a Kaching (14,99–59,99 USD).",
+      "Az ajánlatszintű jelentéseket és az alapvető A/B tesztelést az ingyenes, nem egy magasabb szint mögé zárják.",
+      "A kedvezmények automatikusan érvényesülnek a fizetéskor a Shopify Function segítségével, a vásárlóknak nem kell kódot megadniuk.",
+      "Az adminisztrátor kicsi marad: válasszon termékeket, állítson be szinteket, éljen – és az eltávolítás eltávolítja a létrehozott BundleStack kedvezményeket."
     ],
     "consTitle": "Ahol mások erősebbek",
     "cons": [
-      "Az adatlap új, így a nyilvános vélemények és a telepítések száma továbbra is utoléri a következőt: Bundler, Kaching, Bold és Rebuy.",
-      "A BundleStack egy ajánlatalkalmazás, nem egy kereskedelmi csomag e-mail-folyamatokkal vagy A/B-tesztekkel."
+      "Az adatlap új, így a nyilvános vélemények és a telepítések száma továbbra is utoléri a következőket: Bundler, Pumper, Kaching, Bold és Rebuy.",
+      "A BundleStack a mennyiségi szünetekre, a csomagokra és a promóciókra összpontosít. Még nem kínál Shopify POS, speciális elemzési vagy e-mail-folyamat/merchandising-suite funkciókat."
     ]
   },
   "steps": {

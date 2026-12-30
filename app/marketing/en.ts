@@ -129,7 +129,7 @@ export const en = {
   pricing: {
     heading: "Pricing",
     subheading:
-      "Start on Free. Upgrade to Pro only if you want email support.",
+      "Start on Free. Upgrade to Pro for email support and AI assistants (MCP).",
     forever: "forever",
     month: "month",
     plans: [
@@ -139,13 +139,15 @@ export const en = {
         price: "$0",
         blurb: "Core offers with no monthly fee and no revenue cap.",
         features: [
-          "Unlimited quantity-break, BOGO, and free gift offers",
-          "Upsells on product pages and in the cart",
+          "Unlimited quantity-break, BOGO, free gift, and bundle builder offers",
+          "Ribbon badges, Subscribe & Save, and progressive free gifts",
           "Mix & match with a product-page piece picker",
-          "Bundle builders",
-          "Checkout discount codes (coupons)",
+          "Upsells on product pages and in the cart",
+          "Row, wrap, and stacked layouts with custom brand colors",
           "Product-page theme widget and photo tags",
-          "Automatic Shopify discount sync",
+          "Performance reports and A/B testing",
+          "Checkout discount codes (coupons)",
+          "Automatic Shopify discount sync and scheduling",
           "Product picker — no manual IDs",
           "Store health monitor",
         ],
@@ -154,111 +156,116 @@ export const en = {
         id: "starter",
         name: "Pro",
         price: "$2",
-        blurb: "Keep every Free feature and add email support.",
-        features: ["Everything in Free", "Email customer support"],
+        blurb:
+          "Keep every Free feature and add email support and AI assistants (MCP).",
+        features: [
+          "Everything in Free",
+          "Connect AI assistants (MCP)",
+          "Email customer support",
+          "Help with offer setup questions",
+        ],
       },
     ],
     cta: "Install on Shopify App Store",
   },
   compare: {
-    heading: "How we compare to other apps",
-    subheading:
-      "Most quantity-break apps charge $7–30/month or cap the free plan by revenue. All-in-one AOV suites cost more and take longer to set up. BundleStack keeps quantity breaks, BOGO, free gifts, mix and match, and bundle builders free.",
-    columns: {
-      whatYouGet: "What you get",
-      bundleStack: "BundleStack",
-      specialists: "Quantity-break apps",
-      suites: "AOV suites",
+    "heading": "How we compare to other apps",
+    "subheading": "Bundler, Pumper, and Kaching lead quantity breaks, while Bold and Rebuy cover broader merchandising. Some cap free plans by revenue or charge more each month. BundleStack keeps its core offer types — plus basic reporting and A/B testing — free, with Pro at $2/month only for email support.",
+    "columns": {
+      "whatYouGet": "What you get",
+      "bundleStack": "BundleStack",
+      "specialists": "Quantity-break apps",
+      "suites": "AOV / bundle suites"
     },
-    rows: [
+    "rows": [
       {
-        label: "Typical price",
-        us: "Free; Pro $2/mo",
-        specialists: "Often $7–30/mo, or a revenue-capped free plan",
-        suites: "Often $20–100+/mo",
+        "label": "Typical price",
+        "us": "Free; Pro $2/mo",
+        "specialists": "Bundler: Free (Premium $9.99/mo, Executive $19.99/mo); Pumper: Free up to $300 added revenue, paid $9.99–$49.99/mo; Kaching: $14.99–$59.99/mo",
+        "suites": "Bold Bundles: custom pricing, often $29–$129/mo; full AOV suites cost more"
       },
       {
-        label: "Quantity breaks",
-        us: "Unlimited on Free, no revenue cap",
-        specialists: "Yes — this is the core product",
-        suites: "Yes, plus many other offer types",
+        "label": "Free plan & revenue caps",
+        "us": "Core offers on Free with no revenue cap",
+        "specialists": "Bundler Free has no revenue cap; Pumper Free is capped at $300; Kaching has no live-store free plan",
+        "suites": "Usually trial or paid only"
       },
       {
-        label: "BOGO",
-        us: "Included on Free, including different-product BOGO",
-        specialists: "Usually on a paid plan",
-        suites: "Usually included",
+        "label": "Quantity breaks & BOGO",
+        "us": "Unlimited quantity breaks and BOGO on Free, including different-product BOGO",
+        "specialists": "Yes — core product; BOGO is included in Bundler Free, but varies or is paid on Pumper and Kaching",
+        "suites": "Yes, alongside other promotion types"
       },
       {
-        label: "Product-page and cart upsells",
-        us: "Included on Free",
-        specialists: "Sometimes",
-        suites: "Usually a flagship feature",
+        "label": "Product-page and cart upsells",
+        "us": "Included on Free",
+        "specialists": "Bundler Free has product-page upsells; Pumper and Kaching often gate upsells to paid plans",
+        "suites": "Usually a flagship feature"
       },
       {
-        label: "Mix and match",
-        us: "Included on Free, with a product-page piece picker",
-        specialists: "Usually on a paid plan",
-        suites: "Usually included",
+        "label": "Mix & match and bundle builders",
+        "us": "Included on Free, with a product-page piece picker",
+        "specialists": "Bundler Premium ($9.99/mo); varies or paid on Pumper and Kaching",
+        "suites": "Usually included"
       },
       {
-        label: "Coupons",
-        us: "Included on Free",
-        specialists: "Varies by app",
-        suites: "Usually included",
+        "label": "Free gifts and coupons",
+        "us": "Included on Free, with optional auto-add gifts",
+        "specialists": "Varies by app and plan",
+        "suites": "Usually included"
       },
       {
-        label: "Free gifts",
-        us: "Included on Free, with optional auto-add",
-        specialists: "Varies by app",
-        suites: "Usually included",
+        "label": "Reporting & A/B testing",
+        "us": "Included on Free: offer views, clicks, add-to-carts, redemptions, and tier A/B tests",
+        "specialists": "Kaching includes A/B testing; Bundler analytics is on Executive ($19.99/mo); others vary",
+        "suites": "Usually analytics, with A/B testing on higher plans"
       },
       {
-        label: "Bundle builders",
-        us: "Included on Free",
-        specialists: "Varies by app",
-        suites: "Usually included",
+        "label": "Checkout discounts",
+        "us": "Shopify Function — automatic, no code needed",
+        "specialists": "Functions on some plans; others still rely on discount codes",
+        "suites": "Usually automatic"
       },
       {
-        label: "Checkout discounts",
-        us: "Shopify Function — automatic",
-        specialists: "Functions on some plans; others still use codes",
-        suites: "Usually automatic",
+        "label": "Product-page widget & badges",
+        "us": "Theme block, app embed, ribbon badges, and photo tags",
+        "specialists": "Usually; fewer layout and badge options",
+        "suites": "Usually, often more templates"
       },
       {
-        label: "Product-page widget",
-        us: "Theme block, app embed, and photo tags",
-        specialists: "Usually",
-        suites: "Usually, often more templates",
+        "label": "Shopify POS",
+        "us": "Not yet",
+        "specialists": "Bundler and Pumper support Shopify POS; Kaching varies",
+        "suites": "Often included on higher plans"
       },
       {
-        label: "Email support",
-        us: "Pro",
-        specialists: "Usually paid",
-        suites: "Usually on higher tiers",
+        "label": "Email support",
+        "us": "Pro ($2/mo)",
+        "specialists": "Usually paid; Bundler support is email based",
+        "suites": "Usually higher tiers"
       },
       {
-        label: "Reviews and installs",
-        us: "New listing — reviews live on the App Store",
-        specialists: "Often thousands of reviews",
-        suites: "Often thousands of reviews",
-      },
+        "label": "Reviews and installs",
+        "us": "New listing — public reviews are still growing",
+        "specialists": "Bundler 4.9★ (2,800+), Pumper 4.9★ (3,700+), Kaching 5.0★ (7,200+)",
+        "suites": "Often thousands of reviews"
+      }
     ],
-    note: "Specialist apps include listings like Bundler and Kaching. AOV suites include broader tools like Bold, Pumper, and Rebuy. Competitor prices and features change — check each App Store listing. BundleStack reviews are on the {link}.",
-    noteLink: "Shopify App Store listing",
-    winsTitle: "Where BundleStack wins",
-    wins: [
-      "No revenue cap on Free for quantity breaks, BOGO, free gifts, mix and match, bundle builders, cart upsells, and coupons.",
-      "Pro is $2/month for email support.",
-      "Discounts apply at checkout through a Shopify Function, not a code shoppers have to enter.",
-      "Uninstall removes the discounts BundleStack created.",
-      "Admin stays small: pick products, set tiers, go live.",
+    "note": "Specialist apps include Bundler, Kaching, and Pumper. Bundle / AOV suites include Bold Bundles and Rebuy. Competitor prices, features, and review counts change — check each App Store listing before deciding. BundleStack reviews are on the {link}.",
+    "noteLink": "Shopify App Store listing",
+    "winsTitle": "Where BundleStack wins",
+    "wins": [
+      "Free plan with no revenue cap for quantity breaks, BOGO, free gifts, mix & match, bundle builders, cart upsells, and coupons.",
+      "Pro is $2/month for email support — lower than Bundler Premium ($9.99), Pumper ($9.99–$49.99), and Kaching ($14.99–$59.99).",
+      "Offer-level reporting and basic A/B testing are included on Free, not locked behind a higher tier.",
+      "Discounts apply automatically at checkout through a Shopify Function, not a code shoppers have to enter.",
+      "Admin stays small: pick products, set tiers, go live — and uninstall removes discounts BundleStack created."
     ],
-    consTitle: "Where others are stronger",
-    cons: [
-      "The listing is new, so public reviews and install counts are still catching up with Bundler, Kaching, Bold, and Rebuy.",
-      "BundleStack is an offer app, not a merchandising suite with email flows or A/B tests.",
-    ],
+    "consTitle": "Where others are stronger",
+    "cons": [
+      "The listing is new, so public reviews and install counts are still catching up with Bundler, Pumper, Kaching, Bold, and Rebuy.",
+      "BundleStack focuses on quantity breaks, bundles, and promotions. It does not yet offer Shopify POS, advanced analytics, or email-flow / merchandising-suite features."
+    ]
   },
   steps: {
     heading: "Up and running in 3 steps",

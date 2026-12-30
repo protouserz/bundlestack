@@ -4,12 +4,15 @@ import { SUPPORT_PLAN } from "../billing.plans";
 import { getTierForShopifyPlan } from "../billing.shopify";
 import { safeJsonParse } from "../utils/json.server";
 import {
+  DEFAULT_VARIANT_B_LABEL,
   OFFER_TYPE_BOGO,
   OFFER_TYPE_QUANTITY_BREAK,
   PREVIEW_EXAMPLE_AMOUNT,
   bogoLabel,
+  clampExperimentSplit,
   isBogoOffer,
   isCatalogOffer,
+  isExperimentEligible,
   isOfferLive,
   isOfferType,
   offerAppliesToProduct,
@@ -34,6 +37,7 @@ export {
   OFFER_TYPE_QUANTITY_BREAK,
   OFFER_TYPES,
   bogoLabel,
+  clampExperimentSplit,
   isBogoOffer,
   isCatalogOffer,
   isOfferLive,
@@ -75,6 +79,10 @@ export function serializeOffer(offer: {
   discountUses?: number;
   revenueGenerated: number;
   widgetLook?: string;
+  experimentEnabled?: boolean;
+  experimentSplit?: number;
+  variantBLabel?: string;
+  variantBTiers?: string;
   startsAt?: Date | null;
   endsAt?: Date | null;
   createdAt: Date;
@@ -89,10 +97,15 @@ export function serializeOffer(offer: {
       ? safeJsonParse<string[]>(offer.discountIds, [])
       : [],
     widgetLook: parseWidgetLook(safeJsonParse(offer.widgetLook ?? "{}", {})),
+    experimentEnabled: Boolean(offer.experimentEnabled),
+    experimentSplit: clampExperimentSplit(offer.experimentSplit ?? 50),
+    variantBLabel: (offer.variantBLabel ?? "").trim() || DEFAULT_VARIANT_B_LABEL,
+    variantBTiers: parseTiers(offer.variantBTiers ?? "[]"),
     startsAt: offer.startsAt ? offer.startsAt.toISOString() : null,
     endsAt: offer.endsAt ? offer.endsAt.toISOString() : null,
   };
 }
+
 
 export async function listOffers(shop: string) {
   const offers = await prisma.bundleOffer.findMany({
@@ -122,6 +135,10 @@ export async function createOffer(shop: string, input: BundleOfferInput) {
       collectionIds: JSON.stringify(input.collectionIds ?? []),
       tiers: JSON.stringify(input.tiers),
       widgetLook: JSON.stringify(parseWidgetLook(input.widgetLook)),
+      experimentEnabled: Boolean(input.experimentEnabled),
+      experimentSplit: clampExperimentSplit(input.experimentSplit ?? 50),
+      variantBLabel: (input.variantBLabel ?? "").trim() || DEFAULT_VARIANT_B_LABEL,
+      variantBTiers: JSON.stringify(input.variantBTiers ?? []),
       startsAt: input.startsAt ? new Date(input.startsAt) : null,
       endsAt: input.endsAt ? new Date(input.endsAt) : null,
       discountIds: "[]",
@@ -173,6 +190,21 @@ export async function updateOffer(
       ...(input.tiers !== undefined ? { tiers: JSON.stringify(input.tiers) } : {}),
       ...(input.widgetLook !== undefined
         ? { widgetLook: JSON.stringify(parseWidgetLook(input.widgetLook)) }
+        : {}),
+      ...(input.experimentEnabled !== undefined
+        ? { experimentEnabled: Boolean(input.experimentEnabled) }
+        : {}),
+      ...(input.experimentSplit !== undefined
+        ? { experimentSplit: clampExperimentSplit(input.experimentSplit) }
+        : {}),
+      ...(input.variantBLabel !== undefined
+        ? {
+            variantBLabel:
+              (input.variantBLabel ?? "").trim() || DEFAULT_VARIANT_B_LABEL,
+          }
+        : {}),
+      ...(input.variantBTiers !== undefined
+        ? { variantBTiers: JSON.stringify(input.variantBTiers) }
         : {}),
       ...(input.startsAt !== undefined
         ? { startsAt: input.startsAt ? new Date(input.startsAt) : null }
@@ -845,6 +877,78 @@ export async function claimReviewPrompt(shop: string): Promise<boolean> {
   return result.count > 0;
 }
 
+function parseVariantBTiers(raw: string): DiscountTier[] {
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(raw);
+  } catch {
+    throw new Response("Invalid Variant B tier data", { status: 400 });
+  }
+  if (!Array.isArray(parsed)) {
+    throw new Response("Invalid Variant B tier data", { status: 400 });
+  }
+  if (parsed.length === 0) {
+    throw new Response("Variant B needs at least one quantity tier", {
+      status: 400,
+    });
+  }
+  return parsed.map((tier, index) => {
+    if (!tier || typeof tier !== "object") {
+      throw new Response(
+        `Variant B tier ${index + 1}: invalid configuration`,
+        { status: 400 },
+      );
+    }
+    const record = tier as Record<string, unknown>;
+    const minQty = Number(record.minQty);
+    const discountValue = Number(record.discountValue);
+    const discountType = String(record.discountType ?? "percentage");
+    const label =
+      typeof record.label === "string" ? record.label.trim() : undefined;
+    const badge =
+      typeof record.badge === "string"
+        ? record.badge.trim().slice(0, 40)
+        : undefined;
+    if (!Number.isInteger(minQty) || minQty < 2) {
+      throw new Response(
+        `Variant B tier ${index + 1}: minimum quantity must be an integer of 2 or more`,
+        { status: 400 },
+      );
+    }
+    if (discountType !== "percentage" && discountType !== "fixed") {
+      throw new Response(
+        `Variant B tier ${index + 1}: discount type must be percentage or fixed`,
+        { status: 400 },
+      );
+    }
+    if (!Number.isFinite(discountValue) || discountValue <= 0) {
+      throw new Response(
+        `Variant B tier ${index + 1}: discount value must be a positive number`,
+        { status: 400 },
+      );
+    }
+    if (discountType === "percentage" && discountValue > 50) {
+      throw new Response(
+        `Variant B tier ${index + 1}: percentage discount cannot exceed 50%`,
+        { status: 400 },
+      );
+    }
+    if (discountType === "fixed" && discountValue > 100_000) {
+      throw new Response(
+        `Variant B tier ${index + 1}: fixed discount is unreasonably large`,
+        { status: 400 },
+      );
+    }
+    return {
+      minQty,
+      discountType,
+      discountValue,
+      ...(label ? { label } : {}),
+      ...(badge ? { badge } : {}),
+    };
+  });
+}
+
 export function parseOfferForm(formData: FormData): BundleOfferInput {
   const title = String(formData.get("title") ?? "").trim();
   const status = String(formData.get("status") ?? "draft");
@@ -975,6 +1079,10 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
       productIds,
       collectionIds,
       widgetLook,
+      experimentEnabled: false,
+      experimentSplit: 50,
+      variantBLabel: DEFAULT_VARIANT_B_LABEL,
+      variantBTiers: [],
       tiers: [
         {
           minQty: buyQty,
@@ -1059,6 +1167,32 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
     throw new Response("End date must be after start date", { status: 400 });
   }
 
+  const experimentRequested =
+    formData.get("experimentEnabled") === "on" ||
+    formData.get("experimentEnabled") === "true" ||
+    formData.get("experimentEnabled") === "1";
+  const experimentEnabled =
+    experimentRequested && isExperimentEligible(offerType);
+  let experimentSplit = 50;
+  if (experimentEnabled) {
+    const splitRaw = formData.get("experimentSplit");
+    experimentSplit = clampExperimentSplit(splitRaw ?? 50);
+    if (
+      splitRaw !== null &&
+      String(splitRaw).trim() !== "" &&
+      !Number.isFinite(Number(splitRaw))
+    ) {
+      throw new Response("Variant B traffic split must be a number", {
+        status: 400,
+      });
+    }
+  }
+  const variantBLabelRaw = String(formData.get("variantBLabel") ?? "").trim();
+  const variantBLabel = variantBLabelRaw.slice(0, 40) || DEFAULT_VARIANT_B_LABEL;
+  const variantBTiers = experimentEnabled
+    ? parseVariantBTiers(String(formData.get("variantBTiers") ?? "[]"))
+    : [];
+
   return {
     title,
     status,
@@ -1067,6 +1201,10 @@ export function parseOfferForm(formData: FormData): BundleOfferInput {
     collectionIds,
     tiers,
     widgetLook,
+    experimentEnabled,
+    experimentSplit,
+    variantBLabel,
+    variantBTiers,
     startsAt,
     endsAt,
   };

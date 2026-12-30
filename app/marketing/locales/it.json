@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Prezzi",
-    "subheading": "Inizia con il piano Gratis. Esegui l'upgrade a Pro solo se vuoi assistenza email.",
+    "subheading": "Inizia il Free. Esegui l'upgrade a Pro per supporto via email e assistenti AI (MCP).",
     "forever": "per sempre",
     "month": "mese",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Offerte principali senza canone mensile e senza limite di entrate.",
         "features": [
-          "Offerte illimitate per sconti quantità, BOGO e omaggi",
-          "Upsell sulle pagine dei prodotti e nel carrello",
+          "Offerte di quantità illimitate, BOGO, regali gratuiti e creazione di pacchetti",
+          "Badge a nastro, Subscribe & Save e omaggi progressivi",
           "Mix and match con selettore di pezzi nella pagina prodotto",
-          "Creatore di bundle",
-          "Codici sconto al checkout (coupon)",
+          "Upsell sulle pagine dei prodotti e nel carrello",
+          "Layout in fila, a capo e impilati con colori del marchio personalizzati",
           "Widget del tema nella pagina prodotto e tag sulle foto",
-          "Sincronizzazione automatica degli sconti Shopify",
+          "Rapporti sulle prestazioni e test A/B",
+          "Codici sconto al checkout (coupon)",
+          "Sincronizzazione e pianificazione automatica degli sconti Shopify",
           "Selettore prodotto: nessun ID manuale",
           "Monitoraggio dello stato del negozio"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Mantieni tutte le funzionalità Gratis e aggiungi assistenza email.",
+        "blurb": "Mantieni tutte le funzionalità di Free e aggiungi supporto via email e assistenti IA (MCP).",
         "features": [
           "Tutto ciò che è in Gratis",
-          "Assistenza clienti via email"
+          "Connetti gli assistenti AI (MCP)",
+          "Assistenza clienti via email",
+          "Aiuto con domande sulla configurazione dell'offerta"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Come ci confrontiamo con altre app",
-    "subheading": "La maggior parte delle app con sconti sulla quantità addebita $ 7-30 al mese o limita il piano gratuito in base alle entrate. Le app AOV all-in-one costano di più e richiedono più tempo per la configurazione. BundleStack mantiene sconti quantità, BOGO, omaggi, mix and match e creatore di bundle gratuiti.",
+    "subheading": "Bundler, Pumper e Kaching sono le principali app di sconti sulla quantità, mentre Bold e Rebuy coprono un merchandising più ampio. Alcuni piani gratuiti limitano le entrate o addebitano di più ogni mese. BundleStack mantiene i suoi tipi di offerta principali, oltre ai report di base e ai test di A/B, gratuiti, con il piano Pro a $ 2 al mese solo per il supporto via email.",
     "columns": {
       "whatYouGet": "Cosa ottieni",
       "bundleStack": "BundleStack",
       "specialists": "App per sconti quantità",
-      "suites": "App AOV tutto in uno"
+      "suites": "AOV e suite in bundle"
     },
     "rows": [
       {
         "label": "Prezzo tipico",
-        "us": "Gratis piano; Pro $ 2/mese",
-        "specialists": "Spesso $ 7-30 al mese o un piano gratuito con limite di entrate",
-        "suites": "Spesso $ 20-100+/mese"
+        "us": "Piano gratuito; Piano Pro $ 2 al mese",
+        "specialists": "Bundler: piano gratuito (Premium $ 9,99/mese, Executive $ 19,99/mese); Pumper: piano gratuito fino a $ 300 di entrate aggiuntive, pagato $ 9,99-$ 49,99 al mese; Kaching: $ 14,99–$ 59,99/mese",
+        "suites": "Bold Bundles: prezzi personalizzati, spesso $ 29-$ 129/mese; le suite complete AOV costano di più"
       },
       {
-        "label": "Sconti quantità",
-        "us": "Illimitato sul piano Gratis, nessun limite alle entrate",
-        "specialists": "Sì, questo è il prodotto principale",
-        "suites": "Sì, oltre a molti altri tipi di offerte"
+        "label": "Piano gratuito e limiti di entrate",
+        "us": "Offerte principali gratuite senza limite di entrate",
+        "specialists": "Il piano gratuito di Bundler non prevede alcun limite alle entrate; Il piano gratuito di Pumper ha un limite massimo di $ 300; Kaching non ha un piano gratuito per i negozi attivi",
+        "suites": "Di solito solo prova o a pagamento"
       },
       {
-        "label": "BOGO",
-        "us": "Incluso nel piano Gratis, inclusi prodotti diversi BOGO",
-        "specialists": "Di solito con un piano a pagamento",
-        "suites": "Solitamente incluso"
+        "label": "Riduzioni di quantità e BOGO",
+        "us": "Riduzioni di quantità illimitate e BOGO gratuiti, inclusi prodotti diversi BOGO",
+        "specialists": "Sì: prodotto principale; BOGO è incluso nel piano gratuito di Bundler, ma varia o viene pagato su Pumper e Kaching",
+        "suites": "Sì, insieme ad altri tipi di promozione"
       },
       {
         "label": "Upsell della pagina del prodotto e del carrello",
-        "us": "Incluso nel piano Gratis",
-        "specialists": "A volte",
+        "us": "Incluso in Gratis",
+        "specialists": "Il piano gratuito di Bundler prevede upsell delle pagine dei prodotti; Pumper e Kaching spesso limitano gli upsell ai piani a pagamento",
         "suites": "Di solito una caratteristica di punta"
       },
       {
-        "label": "Mix and match",
-        "us": "Incluso nel piano Gratis, con un selettore di pezzi della pagina del prodotto",
-        "specialists": "Di solito con un piano a pagamento",
+        "label": "Mescola e abbina e crea pacchetti",
+        "us": "Incluso nella versione gratuita, con un selettore di pezzi della pagina del prodotto",
+        "specialists": "Bundler Premium ($ 9,99/mese); varia o pagato il giorno Pumper e Kaching",
         "suites": "Solitamente incluso"
       },
       {
-        "label": "Buoni",
-        "us": "Incluso nel piano Gratis",
-        "specialists": "Varia in base all'app",
+        "label": "Omaggi e coupon",
+        "us": "Incluso nella versione gratuita, con regali aggiunti automaticamente opzionali",
+        "specialists": "Varia in base all'app e al piano",
         "suites": "Solitamente incluso"
       },
       {
-        "label": "Omaggi",
-        "us": "Incluso nel piano Gratis, con aggiunta automatica opzionale",
-        "specialists": "Varia in base all'app",
-        "suites": "Solitamente incluso"
-      },
-      {
-        "label": "Creatore di bundle",
-        "us": "Incluso nel piano Gratis",
-        "specialists": "Varia in base all'app",
-        "suites": "Solitamente incluso"
+        "label": "Reporting e A/B test",
+        "us": "Incluso nella versione gratuita: offerte di visualizzazioni, clic, aggiunta ai carrelli, riscatti e test di livello A/B",
+        "specialists": "Kaching include A/B test; Bundler Analytics è su Executive ($ 19,99/mese); altri variano",
+        "suites": "Solitamente analisi, con A/B test sui piani superiori"
       },
       {
         "label": "Sconti alla cassa",
-        "us": "Shopify Function: automatico",
-        "specialists": "Funzioni su alcuni piani; altri usano ancora i codici",
+        "us": "Shopify Function: automatico, senza bisogno di codice",
+        "specialists": "Shopify Funzioni su alcuni piani; altri ancora si affidano ai codici sconto",
         "suites": "Di solito automatico"
       },
       {
-        "label": "Widget della pagina del prodotto",
-        "us": "Blocco temi, incorporamento di app e tag foto",
-        "specialists": "Generalmente",
+        "label": "Widget e badge della pagina del prodotto",
+        "us": "Blocco temi, incorporamento di app, badge a nastro e tag foto",
+        "specialists": "Generalmente; meno opzioni di layout e badge",
         "suites": "Di solito, spesso più modelli"
       },
       {
-        "label": "Assistenza email",
-        "us": "Pro",
-        "specialists": "Di solito pagato",
-        "suites": "Di solito ai livelli più alti"
+        "label": "Shopify POS",
+        "us": "Non ancora",
+        "specialists": "Bundler e Pumper supportano Shopify POS; Kaching varia",
+        "suites": "Spesso incluso nei piani superiori"
+      },
+      {
+        "label": "Supporto via e-mail",
+        "us": "Piano Pro ($ 2/mese)",
+        "specialists": "Di solito pagato; Il supporto di Bundler è basato sulla posta elettronica",
+        "suites": "Solitamente livelli più alti"
       },
       {
         "label": "Recensioni e installazioni",
-        "us": "Nuova inserzione: recensioni in diretta sull'App Store",
-        "specialists": "Spesso migliaia di recensioni",
+        "us": "Nuova inserzione: le recensioni pubbliche sono ancora in crescita",
+        "specialists": "Bundler 4,9★ (2.800+), Pumper 4,9★ (3.700+), Kaching 5,0★ (7.200+)",
         "suites": "Spesso migliaia di recensioni"
       }
     ],
-    "note": "Le app specializzate includono elenchi come Bundler e Kaching. AOV app includono strumenti più ampi come Bold, Pumper e Rebuy. I prezzi e le funzionalità della concorrenza cambiano: controlla ogni elenco dell'App Store. BundleStack recensioni sono su {link}.",
+    "note": "Le app specializzate includono Bundler, Kaching e Pumper. Il pacchetto e le suite AOV includono Bold Bundles e Rebuy. I prezzi, le funzionalità e il conteggio delle recensioni della concorrenza cambiano: controlla ogni elenco dell'App Store prima di decidere. BundleStack recensioni sono su {link}.",
     "noteLink": "Shopify scheda dell'App Store",
     "winsTitle": "Dove vince BundleStack",
     "wins": [
-      "Nessun limite alle entrate sul piano Gratis per sconti quantità, BOGO, omaggi, mix and match, creatore di bundle, upsell del carrello e coupon.",
-      "Pro costa $ 2 al mese per assistenza email.",
-      "Gli sconti si applicano al momento del pagamento tramite un Shopify Function, non un codice che gli acquirenti devono inserire.",
-      "La disinstallazione rimuove gli sconti BundleStack creati.",
-      "L'amministratore rimane piccolo: scegli i prodotti, imposta i livelli, vai in diretta."
+      "Piano gratuito senza limite di entrate per interruzioni di quantità, BOGO, omaggi, mix & match, creazione di pacchetti, upsell del carrello e coupon.",
+      "Pro costa $ 2 al mese per il supporto via email: inferiore a Bundler Premium ($ 9,99), Pumper ($ 9,99–$ 49,99) e Kaching ($ 14,99–$ 59,99).",
+      "I report a livello di offerta e i test di base di A/B sono inclusi nella versione gratuita e non sono bloccati da un livello superiore.",
+      "Gli sconti si applicano automaticamente al momento del pagamento tramite un Shopify Function, non un codice che gli acquirenti devono inserire.",
+      "L'amministratore rimane piccolo: scegli prodotti, imposta livelli, pubblica e la disinstallazione rimuove gli sconti BundleStack creati."
     ],
     "consTitle": "Dove gli altri sono più forti",
     "cons": [
-      "L'elenco è nuovo, quindi le recensioni pubbliche e i conteggi delle installazioni stanno ancora raggiungendo Bundler, Kaching, Bold e Rebuy.",
-      "BundleStack è un'app per offerte, non una suite di merchandising con flussi di posta elettronica o test A/B."
+      "L'elenco è nuovo, quindi le recensioni pubbliche e i conteggi delle installazioni stanno ancora raggiungendo Bundler, Pumper, Kaching, Bold e Rebuy.",
+      "BundleStack si concentra su sconti quantitativi, pacchetti e promozioni. Non offre ancora Shopify POS, analisi avanzate o funzionalità di flusso di posta elettronica/suite di merchandising."
     ]
   },
   "steps": {

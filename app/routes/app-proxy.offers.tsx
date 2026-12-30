@@ -1,4 +1,4 @@
-import type { LoaderFunctionArgs } from "react-router";
+import type { ActionFunctionArgs, LoaderFunctionArgs } from "react-router";
 import { authenticate, unauthenticated } from "../shopify.server";
 import {
   attachCollectionOfferPieces,
@@ -23,6 +23,10 @@ import {
   writeProxyCache,
 } from "../models/proxy-cache.server";
 import { ensureShopDiscountFunctionMetafields } from "../models/discount.server";
+import {
+  normalizeOfferEvent,
+  recordOfferEvent,
+} from "../models/offer-reporting.server";
 
 type AdminClient = {
   graphql: (
@@ -322,4 +326,59 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
   const body = JSON.stringify({ offers, promotions });
   writeProxyCache(cacheKey, body);
   return cachedJson(body);
+};
+
+/**
+ * Storefront analytics beacon: POST /apps/bundlestack/offers
+ * Body: { intent: "track", offerId, event: "view" | "click" | "add_to_cart", variant?: "A" | "B" }
+ */
+export const action = async ({ request }: ActionFunctionArgs) => {
+  if (request.method !== "POST") {
+    return uncachedJson(JSON.stringify({ ok: false, error: "method_not_allowed" }), 405);
+  }
+
+  const url = new URL(request.url);
+  let shop: string | null = null;
+  try {
+    const proxy = await authenticate.public.appProxy(request);
+    shop = proxy.session?.shop ?? url.searchParams.get("shop");
+  } catch {
+    if (process.env.NODE_ENV === "production") {
+      return uncachedJson(JSON.stringify({ ok: false, error: "unauthorized" }), 401);
+    }
+  }
+  if (!shop && process.env.NODE_ENV !== "production") {
+    shop = url.searchParams.get("shop");
+  }
+  if (!shop) {
+    return uncachedJson(JSON.stringify({ ok: false, error: "unauthorized" }), 401);
+  }
+
+  let body: Record<string, unknown>;
+  try {
+    body = (await request.json()) as Record<string, unknown>;
+  } catch {
+    return uncachedJson(JSON.stringify({ ok: false, error: "invalid_json" }), 400);
+  }
+
+  if (body.intent !== "track") {
+    return uncachedJson(JSON.stringify({ ok: false, error: "unknown_intent" }), 400);
+  }
+
+  const offerId = String(body.offerId ?? "").trim();
+  const event = normalizeOfferEvent(body.event);
+  if (!offerId || !event) {
+    return uncachedJson(JSON.stringify({ ok: false, error: "invalid_event" }), 400);
+  }
+
+  try {
+    const ok = await recordOfferEvent(shop, {
+      offerId,
+      event,
+      variant: typeof body.variant === "string" ? body.variant : "A",
+    });
+    return uncachedJson(JSON.stringify({ ok }));
+  } catch {
+    return uncachedJson(JSON.stringify({ ok: false, error: "tracking_failed" }), 500);
+  }
 };

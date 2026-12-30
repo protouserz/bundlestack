@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Harga",
-    "subheading": "Mulai dengan rencana Gratis. Tingkatkan ke Pro hanya jika Anda ingin dukungan email.",
+    "subheading": "Mulai pada Free. Tingkatkan ke Pro untuk dukungan email dan asisten AI (MCP).",
     "forever": "selamanya",
     "month": "bulan",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Penawaran inti tanpa biaya bulanan dan tanpa batasan pendapatan.",
         "features": [
-          "Penawaran tak terbatas untuk diskon kuantitas, BOGO, dan hadiah gratis",
-          "Upsell di halaman produk dan di keranjang",
+          "Penawaran diskon kuantitas tak terbatas, BOGO, hadiah gratis, dan pembuat paket",
+          "Lencana pita, Subscribe & Save, dan hadiah gratis progresif",
           "Campur & cocokkan dengan pemilih potongan di halaman produk",
-          "Pembuat bundel",
-          "Kode diskon checkout (kupon)",
+          "Upsell di halaman produk dan di keranjang",
+          "Tata letak baris, bungkus, dan tumpuk dengan warna merek khusus",
           "Widget tema halaman produk dan tag foto",
-          "Sinkronisasi diskon Shopify otomatis",
+          "Laporan kinerja dan pengujian A/B",
+          "Kode diskon checkout (kupon)",
+          "Sinkronisasi dan penjadwalan diskon Shopify otomatis",
           "Pemilih produk — tanpa ID manual",
           "Pemantau kesehatan toko"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Pertahankan setiap fitur Gratis dan tambahkan dukungan email.",
+        "blurb": "Pertahankan setiap fitur Free dan tambahkan dukungan email dan asisten AI (MCP).",
         "features": [
           "Semua yang ada di Gratis",
-          "Dukungan pelanggan email"
+          "Hubungkan asisten AI (MCP)",
+          "Dukungan pelanggan email",
+          "Bantuan dengan pertanyaan pengaturan penawaran"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Bagaimana kami membandingkannya dengan aplikasi lain",
-    "subheading": "Sebagian besar aplikasi diskon kuantitas mengenakan biaya $7–30/bulan atau membatasi paket gratis berdasarkan pendapatan. Aplikasi AOV all-in-one lebih mahal dan membutuhkan waktu lebih lama untuk disiapkan. BundleStack membuat diskon kuantitas, BOGO, hadiah gratis, campur & cocokkan, dan pembuat bundel tetap gratis.",
+    "subheading": "Bundler, Pumper, dan Kaching adalah aplikasi diskon kuantitas utama, sedangkan Bold dan Rebuy mencakup merchandising yang lebih luas. Beberapa paket bebas batasan berdasarkan pendapatan atau mengenakan biaya lebih banyak setiap bulannya. BundleStack mempertahankan jenis penawaran intinya — ditambah pelaporan dasar dan pengujian A/B — gratis, dengan paket Pro seharga $2/bulan hanya untuk dukungan email.",
     "columns": {
       "whatYouGet": "Apa yang Anda dapatkan",
       "bundleStack": "BundleStack",
       "specialists": "Aplikasi diskon kuantitas",
-      "suites": "AOV aplikasi lengkap"
+      "suites": "AOV dan rangkaian paket"
     },
     "rows": [
       {
         "label": "Harga khas",
-        "us": "Gratis rencana; Pro $2/bln",
-        "specialists": "Seringkali $7–30/bln, atau paket gratis dengan batasan pendapatan",
-        "suites": "Seringkali $20–100+/bln"
+        "us": "Paket gratis; Paket Pro $2/bulan",
+        "specialists": "Bundler: Paket gratis (Premium $9,99/bulan, Executive $19,99/bulan); Pumper: Paket gratis hingga $300 pendapatan tambahan, dibayar $9,99–$49,99/bulan; Kaching: $14,99–$59,99/bulan",
+        "suites": "Bold Bundles: harga khusus, seringkali $29–$129/bulan; AOV suite lengkap harganya lebih mahal"
       },
       {
-        "label": "Diskon kuantitas",
-        "us": "Tidak terbatas pada paket Gratis, tanpa batas pendapatan",
-        "specialists": "Ya — ini adalah produk inti",
-        "suites": "Ya, ditambah banyak jenis penawaran lainnya"
+        "label": "Paket gratis dan batas pendapatan",
+        "us": "Penawaran inti Gratis tanpa batas pendapatan",
+        "specialists": "Paket gratis Bundler tidak memiliki batasan pendapatan; Paket gratis Pumper dibatasi hingga $300; Kaching tidak memiliki paket gratis untuk toko langsung",
+        "suites": "Biasanya trial atau berbayar saja"
       },
       {
-        "label": "BOGO",
-        "us": "Termasuk dalam paket Gratis, termasuk produk berbeda BOGO",
-        "specialists": "Biasanya pada paket berbayar",
-        "suites": "Biasanya disertakan"
+        "label": "Istirahat kuantitas & BOGO",
+        "us": "Istirahat dalam jumlah tak terbatas dan BOGO Gratis, termasuk produk berbeda BOGO",
+        "specialists": "Ya — produk inti; BOGO termasuk dalam paket gratis Bundler, tetapi bervariasi atau berbayar pada Pumper dan Kaching",
+        "suites": "Ya, di samping jenis promosi lainnya"
       },
       {
         "label": "Peningkatan penjualan halaman produk dan keranjang",
-        "us": "Termasuk dalam paket Gratis",
-        "specialists": "Kadang-kadang",
+        "us": "Termasuk di Gratis",
+        "specialists": "Paket gratis Bundler memiliki peningkatan penjualan pada halaman produk; Pumper dan Kaching sering kali membatasi peningkatan penjualan pada paket berbayar",
         "suites": "Biasanya merupakan fitur andalan"
       },
       {
-        "label": "Campur & cocokkan",
-        "us": "Termasuk dalam paket Gratis, dengan pemilih bagian halaman produk",
-        "specialists": "Biasanya pada paket berbayar",
+        "label": "Padu padankan dan pembuat bundel",
+        "us": "Termasuk di Gratis, dengan pemilih bagian halaman produk",
+        "specialists": "Bundler Premium ($9,99/bulan); bervariasi atau dibayar pada tanggal Pumper dan Kaching",
         "suites": "Biasanya disertakan"
       },
       {
-        "label": "Kupon",
-        "us": "Termasuk dalam paket Gratis",
-        "specialists": "Bervariasi berdasarkan aplikasi",
+        "label": "Hadiah dan kupon gratis",
+        "us": "Termasuk dalam Gratis, dengan hadiah tambahan otomatis opsional",
+        "specialists": "Bervariasi berdasarkan aplikasi dan paket",
         "suites": "Biasanya disertakan"
       },
       {
-        "label": "Hadiah gratis",
-        "us": "Termasuk dalam paket Gratis, dengan penambahan otomatis opsional",
-        "specialists": "Bervariasi berdasarkan aplikasi",
-        "suites": "Biasanya disertakan"
-      },
-      {
-        "label": "Pembuat bundel",
-        "us": "Termasuk dalam paket Gratis",
-        "specialists": "Bervariasi berdasarkan aplikasi",
-        "suites": "Biasanya disertakan"
+        "label": "Pelaporan & A/B pengujian",
+        "us": "Termasuk dalam Gratis: tampilan penawaran, klik, tambahkan ke keranjang, penukaran, dan pengujian tingkat A/B",
+        "specialists": "Kaching mencakup A/B pengujian; Bundler analitik aktif pada Executive ($19,99/bln); lainnya bervariasi",
+        "suites": "Biasanya analitik, dengan A/B pengujian pada paket yang lebih tinggi"
       },
       {
         "label": "Diskon pembayaran",
-        "us": "Shopify Function — otomatis",
-        "specialists": "Berfungsi pada beberapa rencana; yang lain masih menggunakan kode",
+        "us": "Shopify Function — otomatis, tidak diperlukan kode",
+        "specialists": "Shopify Berfungsi pada beberapa paket; yang lain masih mengandalkan kode diskon",
         "suites": "Biasanya otomatis"
       },
       {
-        "label": "Widget halaman produk",
-        "us": "Blok tema, penyematan aplikasi, dan tag foto",
-        "specialists": "Biasanya",
+        "label": "Widget & lencana halaman produk",
+        "us": "Blok tema, penyematan aplikasi, lencana pita, dan tag foto",
+        "specialists": "Biasanya; lebih sedikit opsi tata letak dan lencana",
         "suites": "Biasanya, seringkali lebih banyak template"
       },
       {
+        "label": "Shopify POS",
+        "us": "Belum",
+        "specialists": "Bundler dan Pumper mendukung Shopify POS; Kaching bervariasi",
+        "suites": "Seringkali disertakan dalam rencana yang lebih tinggi"
+      },
+      {
         "label": "Dukungan email",
-        "us": "Pro",
-        "specialists": "Biasanya berbayar",
-        "suites": "Biasanya pada tingkatan yang lebih tinggi"
+        "us": "Paket Pro ($2/bulan)",
+        "specialists": "Biasanya berbayar; Bundler dukungan berbasis email",
+        "suites": "Biasanya tingkatannya lebih tinggi"
       },
       {
         "label": "Ulasan dan pemasangan",
-        "us": "Daftar baru — ulasan langsung di App Store",
-        "specialists": "Seringkali ribuan ulasan",
+        "us": "Daftar baru — ulasan publik masih terus bertambah",
+        "specialists": "Bundler 4,9★ (2,800+), Pumper 4,9★ (3,700+), Kaching 5,0★ (7,200+)",
         "suites": "Seringkali ribuan ulasan"
       }
     ],
-    "note": "Aplikasi spesialis menyertakan listingan seperti Bundler dan Kaching. AOV aplikasi menyertakan alat yang lebih luas seperti Bold, Pumper, dan Rebuy. Harga dan fitur pesaing berubah — periksa setiap daftar App Store. BundleStack ulasan ada di {link}.",
+    "note": "Aplikasi spesialis mencakup Bundler, Kaching, dan Pumper. Paket dan AOV suite mencakup Bold Bundles dan Rebuy. Harga, fitur, dan jumlah ulasan pesaing berubah — periksa setiap daftar App Store sebelum memutuskan. BundleStack ulasan ada di {link}.",
     "noteLink": "Shopify Daftar App Store",
     "winsTitle": "Dimana BundleStack menang",
     "wins": [
-      "Tidak ada batasan pendapatan pada paket Gratis untuk diskon kuantitas, BOGO, hadiah gratis, campur & cocokkan, pembuat bundel, peningkatan penjualan keranjang, dan kupon.",
-      "Pro adalah $2/bulan untuk dukungan email.",
-      "Diskon berlaku saat checkout melalui Shopify Function, bukan kode yang harus dimasukkan pembeli.",
-      "Uninstall akan menghapus diskon yang BundleStack dibuat.",
-      "Admin tetap kecil: pilih produk, tetapkan tingkatan, tayangkan."
+      "Paket gratis tanpa batas pendapatan untuk jeda kuantitas, BOGO, hadiah gratis, padu padan, pembuat bundel, peningkatan penjualan keranjang, dan kupon.",
+      "Pro adalah $2/bulan untuk dukungan email — lebih rendah dari Bundler Premium ($9,99), Pumper ($9,99–$49,99), dan Kaching ($14,99–$59,99).",
+      "Pelaporan tingkat penawaran dan pengujian A/B dasar disertakan di Gratis, tidak dikunci di tingkat yang lebih tinggi.",
+      "Diskon berlaku otomatis saat checkout melalui Shopify Function, bukan kode yang harus dimasukkan pembeli.",
+      "Admin tetap kecil: pilih produk, tetapkan tingkatan, tayangkan — dan hapus instalan, hapus diskon yang dibuat."
     ],
     "consTitle": "Dimana orang lain lebih kuat",
     "cons": [
-      "Listingannya masih baru, jadi ulasan publik dan jumlah pemasangan masih sama dengan Bundler, Kaching, Bold, dan Rebuy.",
-      "BundleStack adalah aplikasi penawaran, bukan rangkaian merchandising dengan alur email atau pengujian A/B."
+      "Listingannya masih baru, sehingga ulasan publik dan jumlah pemasangan masih mengikuti Bundler, Pumper, Kaching, Bold, dan Rebuy.",
+      "BundleStack berfokus pada jeda kuantitas, paket, dan promosi. Ini belum menawarkan fitur Shopify POS, analisis lanjutan, atau alur email/rangkaian merchandising."
     ]
   },
   "steps": {

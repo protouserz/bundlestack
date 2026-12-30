@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Kainodara",
-    "subheading": "Pradėkite nuo Nemokama plano. Naujovinkite į Pro, tik jei norite pagalba el. paštu.",
+    "subheading": "Pradėkite Free. Naujovinkite į Pro, kad gautumėte palaikymą el. paštu ir AI padėjėjus (MCP).",
     "forever": "amžinai",
     "month": "mėnuo",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Pagrindiniai pasiūlymai be mėnesinio mokesčio ir pajamų ribos.",
         "features": [
-          "Neriboti pasiūlymai kiekio nuolaidos, BOGO ir nemokamos dovanos",
-          "Papildomas pardavimas produktų puslapiuose ir krepšelyje",
+          "Neriboto kiekio pertrauka, BOGO, nemokamų dovanų ir rinkinių kūrėjo pasiūlymai",
+          "Juostelės ženkleliai, Subscribe & Save ir laipsniškos nemokamos dovanos",
           "Maišykite ir derinkite su dalių pasirinkimu produkto puslapyje",
-          "Rinkinio kūrėjas",
-          "Atsiskaitymo nuolaidų kodai (kuponai)",
+          "Papildomas pardavimas produktų puslapiuose ir krepšelyje",
+          "Eilučių, apvyniojimo ir sudėtų išdėstymai su tinkintomis prekės ženklo spalvomis",
           "Produkto puslapio temos valdiklis ir nuotraukų žymos",
-          "Automatinis Shopify nuolaidų sinchronizavimas",
+          "Našumo ataskaitos ir A/B testavimas",
+          "Atsiskaitymo nuolaidų kodai (kuponai)",
+          "Automatinis Shopify nuolaidų sinchronizavimas ir planavimas",
           "Produktų rinkiklis – nėra rankinių ID",
           "Parduotuvės būklės stebėjimas"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Išsaugokite kiekvieną Nemokama funkciją ir pridėkite pagalba el. paštu.",
+        "blurb": "Išsaugokite kiekvieną Free funkciją ir pridėkite palaikymą el. paštu bei AI padėjėjus (MCP).",
         "features": [
           "Viskas iš Nemokamo",
-          "Klientų pagalba el. paštu"
+          "Prijunkite AI padėjėjus (MCP)",
+          "Klientų pagalba el. paštu",
+          "Pagalba su pasiūlymo nustatymo klausimais"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Kaip mes palyginame su kitomis programomis",
-    "subheading": "Dauguma nuolaidų programų apmokestina 7–30 USD per mėnesį arba apriboja nemokamą planą pagal pajamas. „Viskas viename“ AOV programos kainuoja daugiau ir užtrunka ilgiau. BundleStack išlaiko kiekio nuolaidos, BOGO, nemokamos dovanos, maišykite ir derinkite ir rinkinio kūrėjas laisvus.",
+    "subheading": "Bundler, Pumper ir Kaching yra pagrindinės nuolaidų programos, o Bold ir Rebuy apima platesnę prekybą. Kai kurie nemokami planai riboja pajamas arba apmokestinami daugiau kiekvieną mėnesį. BundleStack išlaiko savo pagrindinių pasiūlymų tipus, įskaitant pagrindines ataskaitas ir A/B testavimą, nemokamus, o „Pro“ planas kainuoja 2 USD per mėnesį tik palaikymui el. paštu.",
     "columns": {
       "whatYouGet": "Ką gauni",
       "bundleStack": "BundleStack",
       "specialists": "Kiekio nuolaidų programos",
-      "suites": "Visapusiškos AOV programos"
+      "suites": "AOV ir komplektuoti rinkinius"
     },
     "rows": [
       {
         "label": "Tipinė kaina",
-        "us": "Nemokama planas; Pro 2 USD/mėn",
-        "specialists": "Dažnai 7–30 USD per mėnesį arba nemokamas planas, ribojantis pajamas",
-        "suites": "Dažnai 20–100 USD per mėnesį"
+        "us": "Nemokamas planas; Pro planas 2 USD per mėnesį",
+        "specialists": "Bundler: nemokamas planas (Premium 9,99 USD per mėnesį, Executive 19,99 USD per mėnesį); Pumper: nemokamas planas iki 300 USD papildomų pajamų, mokama 9,99–49,99 USD per mėnesį; Kaching: 14,99–59,99 USD per mėnesį",
+        "suites": "Bold Bundles: pritaikyta kaina, dažnai 29–129 USD per mėnesį; pilni AOV apartamentai kainuoja daugiau"
       },
       {
-        "label": "Kiekio nuolaidos",
-        "us": "Neribotas Nemokama planas, nėra pajamų ribos",
-        "specialists": "Taip – ​​tai pagrindinis produktas",
-        "suites": "Taip, ir daugelis kitų pasiūlymų tipų"
+        "label": "Nemokamas planas ir pajamų ribos",
+        "us": "Pagrindiniai pasiūlymai nemokamai be pajamų ribos",
+        "specialists": "Bundler nemokamas planas neturi pajamų ribos; Pumper nemokamas planas yra 300 USD; Kaching neturi nemokamo plano tiesioginėms parduotuvėms",
+        "suites": "Paprastai tik bandomasis arba mokamas"
       },
       {
-        "label": "BOGO",
-        "us": "Įtraukta į Nemokama planą, įskaitant kitokį produktą BOGO",
-        "specialists": "Paprastai pagal mokamą planą",
-        "suites": "Paprastai įtraukiama"
+        "label": "Kiekio pertraukos ir BOGO",
+        "us": "Neribotos kiekio pertraukos ir BOGO nemokamai, įskaitant kitokį produktą BOGO",
+        "specialists": "Taip – ​​pagrindinis produktas; BOGO yra įtrauktas į nemokamą Bundler planą, bet skiriasi arba yra mokamas Pumper ir Kaching",
+        "suites": "Taip, kartu su kitais reklamos tipais"
       },
       {
         "label": "Prekių puslapių ir krepšelio papildymas",
-        "us": "Įtraukta į Nemokama planą",
-        "specialists": "Kartais",
+        "us": "Įtraukta nemokamai",
+        "specialists": "Bundler nemokamame plane yra produktų puslapių padidinimas; Pumper ir Kaching dažnai riboja papildomą pardavimą pagal mokamus planus",
         "suites": "Paprastai pavyzdinė funkcija"
       },
       {
-        "label": "Maišykite ir derinkite",
-        "us": "Įtraukta į Nemokama planą su produkto puslapio dalių rinkikliu",
-        "specialists": "Paprastai pagal mokamą planą",
+        "label": "Maišykite ir derinkite bei sugrupuokite kūrėjus",
+        "us": "Įtraukta nemokamai, su produkto puslapio dalių rinkikliu",
+        "specialists": "Bundler Premium (9,99 USD per mėnesį); skiriasi arba mokama Pumper ir Kaching",
         "suites": "Paprastai įtraukiama"
       },
       {
-        "label": "Kuponai",
-        "us": "Įtraukta į Nemokama planą",
-        "specialists": "Skiriasi priklausomai nuo programos",
+        "label": "Nemokamos dovanos ir kuponai",
+        "us": "Įtraukta nemokamai, su pasirenkamomis automatiškai pridedamomis dovanomis",
+        "specialists": "Skiriasi priklausomai nuo programos ir plano",
         "suites": "Paprastai įtraukiama"
       },
       {
-        "label": "Nemokamos dovanos",
-        "us": "Įtraukta į Nemokama planą su pasirenkamu automatiniu pridėjimu",
-        "specialists": "Skiriasi priklausomai nuo programos",
-        "suites": "Paprastai įtraukiama"
-      },
-      {
-        "label": "Rinkinio kūrėjas",
-        "us": "Įtraukta į Nemokama planą",
-        "specialists": "Skiriasi priklausomai nuo programos",
-        "suites": "Paprastai įtraukiama"
+        "label": "Ataskaitų teikimas ir A/B testavimas",
+        "us": "Įtraukta į nemokamai: pasiūlymų peržiūros, paspaudimai, įtraukimas į krepšelį, išpirkimas ir A/B pakopos testai",
+        "specialists": "Kaching apima A/B testavimą; Bundler analytics yra Executive (19,99 USD per mėnesį); kiti skiriasi",
+        "suites": "Paprastai analizė, naudojant A/B aukštesnius planus"
       },
       {
         "label": "Patikrinimo nuolaidos",
-        "us": "Shopify Function – automatinis",
-        "specialists": "Funkcijos pagal kai kuriuos planus; kiti vis dar naudoja kodus",
+        "us": "Shopify Function – automatinis, kodo nereikia",
+        "specialists": "Shopify Kai kurių planų funkcijos; kiti vis dar pasikliauja nuolaidų kodais",
         "suites": "Paprastai automatinis"
       },
       {
-        "label": "Produkto puslapio valdiklis",
-        "us": "Temų blokas, programos įterpimas ir nuotraukų žymos",
-        "specialists": "Paprastai",
+        "label": "Produkto puslapio valdiklis ir ženkleliai",
+        "us": "Temų blokas, programos įterpimas, juostelės ženkleliai ir nuotraukų žymos",
+        "specialists": "Paprastai; mažiau išdėstymo ir ženklelio parinkčių",
         "suites": "Paprastai dažnai daugiau šablonų"
       },
       {
+        "label": "Shopify POS",
+        "us": "Dar ne",
+        "specialists": "Bundler ir Pumper palaiko Shopify POS; Kaching skiriasi",
+        "suites": "Dažnai įtraukiamas į aukštesnius planus"
+      },
+      {
         "label": "Pagalba el. paštu",
-        "us": "Pro",
-        "specialists": "Paprastai mokama",
-        "suites": "Paprastai aukštesnėse pakopose"
+        "us": "Pro planas (2 USD per mėnesį)",
+        "specialists": "Paprastai mokama; Bundler palaikymas teikiamas el. paštu",
+        "suites": "Paprastai aukštesnės pakopos"
       },
       {
         "label": "Atsiliepimai ir diegimas",
-        "us": "Naujas įrašas – apžvalgos tiesiogiai „App Store“.",
-        "specialists": "Dažnai tūkstančiai atsiliepimų",
+        "us": "Naujas sąrašas – visuomenės atsiliepimai vis dar auga",
+        "specialists": "Bundler 4,9 ★ (2 800 ir daugiau), Pumper 4,9 ★ (3 700 ir daugiau), Kaching 5,0 ★ (7 200 ir daugiau)",
         "suites": "Dažnai tūkstančiai atsiliepimų"
       }
     ],
-    "note": "Specializuotose programose yra tokių sąrašų kaip Bundler ir Kaching. AOV programose yra platesnių įrankių, pvz., Bold, Pumper ir Rebuy. Keičiasi konkurentų kainos ir funkcijos – patikrinkite kiekvieną „App Store“ sąrašą. BundleStack atsiliepimai yra {link}.",
+    "note": "Specializuotos programos apima Bundler, Kaching ir Pumper. Paketas ir AOV rinkiniai apima Bold Bundles ir Rebuy. Keičiasi konkurentų kainos, funkcijos ir peržiūrų skaičius – prieš nuspręsdami patikrinkite kiekvieną „App Store“ sąrašą. BundleStack atsiliepimai yra {link}.",
     "noteLink": "Shopify „App Store“ įrašas",
     "winsTitle": "Kur BundleStack laimi",
     "wins": [
-      "Plane Nemokama, kiekio nuolaidos, BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas, krepšelio papildomo pardavimo ir kuponų, pajamų ribos nėra.",
-      "Pro kainuoja 2 USD per mėnesį už pagalba el. paštu.",
-      "Nuolaidos taikomos atsiskaitant per Shopify Function, o ne pirkėjai turi įvesti kodą.",
-      "Pašalinus pašalinamos sukurtos nuolaidos BundleStack.",
-      "Administratorius išlieka mažas: išsirinkite produktus, nustatykite pakopas ir paskelbkite."
+      "Nemokamas planas be pajamų ribos, skirtos kiekio pertraukoms, BOGO, nemokamoms dovanoms, derinimui, rinkinių kūrėjams, krepšelių papildymui ir kuponams.",
+      "Pro palaikymas el. paštu kainuoja 2 USD per mėnesį – mažesnė nei Bundler Premium (9,99 USD), Pumper (9,99–49,99 USD) ir Kaching (14,99–59,99 USD).",
+      "Pasiūlymo lygio ataskaitų teikimas ir pagrindinis A/B testavimas įtrauktas į nemokamą, o ne už aukštesnės pakopos.",
+      "Nuolaidos taikomos automatiškai atsiskaitant per Shopify Function, o ne pirkėjai turi įvesti kodą.",
+      "Administratorius lieka mažas: pasirinkite produktus, nustatykite pakopas, paskelbkite – o pašalinimas pašalina sukurtas nuolaidas BundleStack."
     ],
     "consTitle": "Kur kiti stipresni",
     "cons": [
-      "Sąrašas yra naujas, todėl viešų atsiliepimų ir įdiegimų skaičius vis dar vejasi Bundler, Kaching, Bold ir Rebuy.",
-      "BundleStack yra pasiūlymo programa, o ne prekybos rinkinys su el. pašto srautais ar A/B testais."
+      "Įrašas yra naujas, todėl viešų atsiliepimų ir įdiegimų skaičius vis dar vejasi Bundler, Pumper, Kaching, Bold ir Rebuy.",
+      "BundleStack dėmesys skiriamas kiekio pertraukoms, paketams ir reklamoms. Ji dar nesiūlo Shopify POS, išplėstinės analizės arba el. pašto srauto / prekybos rinkinio funkcijų."
     ]
   },
   "steps": {

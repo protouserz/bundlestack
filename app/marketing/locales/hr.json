@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Cijene",
-    "subheading": "Počnite s planom Besplatno. Nadogradite na Pro samo ako želite podrška e-poštom.",
+    "subheading": "Započni Free. Nadogradite na Pro za podršku e-poštom i AI asistente (MCP).",
     "forever": "zauvijek",
     "month": "mjesec",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Osnovne ponude bez mjesečne naknade i ograničenja prihoda.",
         "features": [
-          "Neograničene ponude za količinski popusti, BOGO i besplatni pokloni",
-          "Upsells na stranicama proizvoda i u košarici",
+          "Neograničena pauza u količini, BOGO, besplatni dar i ponude za izgradnju paketa",
+          "Značke s vrpcom, Subscribe & Save i progresivni besplatni darovi",
           "Miješaj i kombiniraj s odabirom dijelova na stranici proizvoda",
-          "Sastavljač paketa",
-          "Kodovi za popust pri naplati (kuponi)",
+          "Upsells na stranicama proizvoda i u košarici",
+          "Redovi, omoti i naslagani rasporedi s prilagođenim bojama robne marke",
           "Widget teme na stranici proizvoda i oznake na fotografijama",
-          "Automatska sinkronizacija popusta u Shopifyju",
+          "Izvješća o izvedbi i A/B testiranje",
+          "Kodovi za popust pri naplati (kuponi)",
+          "Automatska Shopify sinkronizacija popusta i zakazivanje",
           "Alat za odabir proizvoda — nema ručnih ID-ova",
           "Nadzor stanja trgovine"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Zadrži svaku značajku Besplatno i dodaj podrška e-poštom.",
+        "blurb": "Zadržite svaku značajku Free i dodajte podršku putem e-pošte i AI pomoćnike (MCP).",
         "features": [
           "Sve iz Besplatnog",
-          "Korisnička podrška e-poštom"
+          "Povežite AI asistente (MCP)",
+          "Korisnička podrška e-poštom",
+          "Pomoć s pitanjima o postavljanju ponude"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Kako se uspoređujemo s drugim aplikacijama",
-    "subheading": "Većina aplikacija za količinski popust naplaćuje 7–30 USD mjesečno ili ograničava besplatni plan prema prihodu. Sve-u-jednom AOV aplikacije koštaju više i zahtijevaju više vremena za postavljanje. BundleStack ostavlja količinski popusti, BOGO, besplatni pokloni, miješaj i kombiniraj i sastavljač paketa slobodnima.",
+    "subheading": "Bundler, Pumper i Kaching glavne su aplikacije za količinski popust, dok Bold i Rebuy pokrivaju širu prodaju robe. Neki ograničavaju besplatne planove prihodima ili naplaćuju više svaki mjesec. BundleStack zadržava svoje osnovne vrste ponuda — plus osnovno izvješćivanje i A/B testiranje — besplatno, s Pro planom od 2 USD mjesečno samo za podršku putem e-pošte.",
     "columns": {
       "whatYouGet": "Što dobijete",
       "bundleStack": "BundleStack",
       "specialists": "Aplikacije za količinski popust",
-      "suites": "Sve-u-jednom AOV aplikacije"
+      "suites": "AOV i skupovi paketa"
     },
     "rows": [
       {
         "label": "Tipična cijena",
-        "us": "Besplatno plan; Pro 2 USD mjesečno",
-        "specialists": "Često 7–30 USD mjesečno ili besplatni plan s ograničenjem prihoda",
-        "suites": "Često $20-100+/mj"
+        "us": "Besplatan plan; Pro plan 2 USD mjesečno",
+        "specialists": "Bundler: besplatni plan (Premium 9,99 USD mjesečno, Executive 19,99 USD mjesečno); Pumper: besplatni plan do 300 USD dodatnog prihoda, plaća se 9,99 USD – 49,99 USD mjesečno; Kaching: 14,99 USD – 59,99 USD mjesečno",
+        "suites": "Bold Bundles: prilagođene cijene, često 29–129 USD mjesečno; puni AOV apartmani koštaju više"
       },
       {
-        "label": "Količinski popusti",
-        "us": "Neograničeno na planu Besplatno, bez ograničenja prihoda",
-        "specialists": "Da — ovo je osnovni proizvod",
-        "suites": "Da, plus mnoge druge vrste ponuda"
+        "label": "Besplatni plan i ograničenja prihoda",
+        "us": "Osnovne besplatne ponude bez ograničenja prihoda",
+        "specialists": "Besplatni plan Bundler nema ograničenje prihoda; Besplatni plan Pumper ograničen je na 300 USD; Kaching nema besplatni plan za žive trgovine",
+        "suites": "Obično probni ili samo plaćeni"
       },
       {
-        "label": "BOGO",
-        "us": "Uključeno u plan Besplatno, uključujući različite proizvode BOGO",
-        "specialists": "Obično na plaćenom planu",
-        "suites": "Obično uključeno"
+        "label": "Pauze u količini i BOGO",
+        "us": "Neograničena količina pauza i BOGO besplatno, uključujući različite proizvode BOGO",
+        "specialists": "Da — osnovni proizvod; BOGO uključeno je u besplatni plan Bundler, ali varira ili se plaća Pumper i Kaching",
+        "suites": "Da, uz druge vrste promocije"
       },
       {
         "label": "Dodatna prodaja na stranici proizvoda i u košarici",
-        "us": "Uključeno u plan Besplatno",
-        "specialists": "Ponekad",
+        "us": "Uključeno besplatno",
+        "specialists": "Besplatni plan Bundler ima povećanje prodaje na stranici proizvoda; Pumper i Kaching često ograničavaju povećanje prodaje na plaćene planove",
         "suites": "Obično glavna značajka"
       },
       {
-        "label": "Miješaj i kombiniraj",
-        "us": "Uključeno u Besplatno plan, s alatom za odabir komada na stranici proizvoda",
-        "specialists": "Obično na plaćenom planu",
+        "label": "Mix & match i sastavljači paketa",
+        "us": "Uključeno besplatno, s alatom za odabir komada na stranici proizvoda",
+        "specialists": "Bundler Premium (9,99 USD mjesečno); varira ili se plaća Pumper i Kaching",
         "suites": "Obično uključeno"
       },
       {
-        "label": "Kuponi",
-        "us": "Uključeno u plan Besplatno",
-        "specialists": "Razlikuje se ovisno o aplikaciji",
+        "label": "Besplatni darovi i kuponi",
+        "us": "Uključeno besplatno, s opcijskim automatskim dodavanjem darova",
+        "specialists": "Razlikuje se ovisno o aplikaciji i planu",
         "suites": "Obično uključeno"
       },
       {
-        "label": "Besplatni pokloni",
-        "us": "Uključeno u plan Besplatno, s izbornim automatskim dodavanjem",
-        "specialists": "Razlikuje se ovisno o aplikaciji",
-        "suites": "Obično uključeno"
-      },
-      {
-        "label": "Sastavljač paketa",
-        "us": "Uključeno u plan Besplatno",
-        "specialists": "Razlikuje se ovisno o aplikaciji",
-        "suites": "Obično uključeno"
+        "label": "Izvještavanje i A/B testiranje",
+        "us": "Uključeno besplatno: nudi preglede, klikove, dodavanja u košarice, otkupe i testove razine A/B",
+        "specialists": "Kaching uključuje A/B testiranje; Bundler analitika je na Executive (19,99 USD mjesečno); drugi variraju",
+        "suites": "Obično analitika, s A/B testiranjem na višim planovima"
       },
       {
         "label": "Popusti na blagajni",
-        "us": "Shopify Function — automatski",
-        "specialists": "Funkcije na nekim planovima; drugi još uvijek koriste šifre",
+        "us": "Shopify Function — automatski, kod nije potreban",
+        "specialists": "Shopify Funkcije na nekim planovima; drugi se i dalje oslanjaju na kodove za popust",
         "suites": "Obično automatski"
       },
       {
-        "label": "Widget stranice proizvoda",
-        "us": "Blok teme, ugradnja aplikacije i oznake fotografija",
-        "specialists": "Obično",
+        "label": "Widget i značke na stranici proizvoda",
+        "us": "Blok teme, ugradnja aplikacije, značke na vrpci i oznake fotografija",
+        "specialists": "Obično; manje opcija izgleda i bedževa",
         "suites": "Obično, često više šablona"
       },
       {
+        "label": "Shopify POS",
+        "us": "Ne još",
+        "specialists": "Bundler i Pumper podržavaju Shopify POS; Kaching varira",
+        "suites": "Često uključeno u više planove"
+      },
+      {
         "label": "Podrška e-poštom",
-        "us": "Pro",
-        "specialists": "Obično se plaća",
-        "suites": "Obično na višim razinama"
+        "us": "Pro plan (2 USD mjesečno)",
+        "specialists": "Obično se plaća; Bundler podrška se temelji na e-pošti",
+        "suites": "Obično više razine"
       },
       {
         "label": "Recenzije i instalacije",
-        "us": "Novi popis — recenzije uživo na App Storeu",
-        "specialists": "Često tisuće recenzija",
+        "us": "Novi popis — javne recenzije i dalje rastu",
+        "specialists": "Bundler 4,9★ (2800+), Pumper 4,9★ (3700+), Kaching 5,0★ (7200+)",
         "suites": "Često tisuće recenzija"
       }
     ],
-    "note": "Specijalizirane aplikacije uključuju popise kao što su Bundler i Kaching. AOV aplikacije uključuju šire alate kao što su Bold, Pumper i Rebuy. Cijene i značajke konkurenata se mijenjaju — provjerite svaki unos u App Storeu. BundleStack recenzija nalazi se na {link}.",
+    "note": "Specijalizirane aplikacije uključuju Bundler, Kaching i Pumper. Paket i AOV paketi uključuju Bold Bundles i Rebuy. Cijene konkurenata, značajke i broj pregleda se mijenjaju — prije odluke provjerite svaki unos u App Storeu. BundleStack recenzija nalazi se na {link}.",
     "noteLink": "Shopify Popis u App Storeu",
     "winsTitle": "Gdje BundleStack pobjeđuje",
     "wins": [
-      "Nema ograničenja prihoda u planu Besplatno za količinski popusti, BOGO, besplatni pokloni, miješaj i kombiniraj, sastavljač paketa, skuplje cijene košarica i kupone.",
-      "Pro je 2 USD mjesečno za podrška e-poštom.",
-      "Popusti se primjenjuju pri naplati putem Shopify Function, a ne koda koji kupci moraju unijeti.",
-      "Deinstalacija uklanja stvorene popuste BundleStack.",
-      "Administrator ostaje mali: odaberite proizvode, postavite razine, krenite uživo."
+      "Besplatan plan bez ograničenja prihoda za količinske pauze, BOGO, besplatne darove, kombiniranje, sastavljanje paketa, skuplje cijene košarica i kupone.",
+      "Pro košta 2 USD mjesečno za podršku putem e-pošte — niže od Bundler Premium (9,99 USD), Pumper (9,99 USD – 49,99 USD) i Kaching (14,99 USD – 59,99 USD).",
+      "Izvješćivanje na razini ponude i osnovno A/B testiranje uključeni su u Besplatno, nisu zaključani iza više razine.",
+      "Popusti se primjenjuju automatski pri naplati putem Shopify Function, a ne koda koji kupci moraju unijeti.",
+      "Administrator ostaje mali: odaberite proizvode, postavite razine, objavite — i deinstalacija uklanja popuste BundleStack stvorene."
     ],
     "consTitle": "Gdje su drugi jači",
     "cons": [
-      "Popis je nov, tako da javne recenzije i brojevi instaliranja još uvijek sustižu Bundler, Kaching, Bold i Rebuy.",
-      "BundleStack je aplikacija za ponudu, a ne paket za prodaju s tokovima e-pošte ili A/B testovima."
+      "Popis je nov, tako da javne recenzije i brojevi instaliranja još uvijek sustižu Bundler, Pumper, Kaching, Bold i Rebuy.",
+      "BundleStack se fokusira na količinske pauze, pakete i promocije. Još ne nudi Shopify POS, naprednu analitiku ili značajke tijeka e-pošte/prodajnog paketa."
     ]
   },
   "steps": {

@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Stanovenie cien",
-    "subheading": "Začnite s plánom Zadarmo. Inovujte na Pro, iba ak chcete e-mailová podpora.",
+    "subheading": "Začnite Free. Inovujte na Pro a získajte e-mailovú podporu a asistentov AI (MCP).",
     "forever": "navždy",
     "month": "mesiac",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Základné ponuky bez mesačného poplatku a bez obmedzenia príjmu.",
         "features": [
-          "Neobmedzené ponuky pre množstevné zľavy, BOGO a darčeky zadarmo",
-          "Upsells na produktových stránkach a v košíku",
+          "Neobmedzená množstevná prestávka, BOGO, bezplatný darček a ponuky na tvorbu balíkov",
+          "Odznaky so stužkami Subscribe & Save a progresívne bezplatné darčeky",
           "Mix and match s výberom dielov na stránke produktu",
-          "Zostavovač balíkov",
-          "Zľavové kódy pri pokladni (kupóny)",
+          "Upsells na produktových stránkach a v košíku",
+          "Riadkové, zalamovacie a skladané rozloženia s vlastnými farbami značky",
           "Widget témy na stránke produktu a štítky na fotkách",
-          "Automatická synchronizácia zliav Shopify",
+          "Prehľady výkonnosti a A/B testovanie",
+          "Zľavové kódy pri pokladni (kupóny)",
+          "Automatická Shopify synchronizácia a plánovanie zliav",
           "Výber produktu – žiadne manuálne ID",
           "Monitor stavu obchodu"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Ponechajte všetky funkcie Zadarmo a pridajte e-mailová podpora.",
+        "blurb": "Ponechajte si všetky funkcie Free a pridajte si e-mailovú podporu a asistentov AI (MCP).",
         "features": [
           "Všetko zo Zadarmo",
-          "E-mailová zákaznícka podpora"
+          "Pripojiť asistentov AI (MCP)",
+          "E-mailová zákaznícka podpora",
+          "Pomoc s otázkami nastavenia ponuky"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Ako sme na tom v porovnaní s inými aplikáciami",
-    "subheading": "Väčšina aplikácií s množstevnými zľavami si účtuje 7 – 30 USD mesačne alebo obmedzuje bezplatný plán podľa výnosov. Aplikácie typu všetko v jednom AOV sú drahšie a ich nastavenie trvá dlhšie. BundleStack ponecháva množstevné zľavy, BOGO, darčeky zadarmo, mix and match a zostavovač balíkov zadarmo.",
+    "subheading": "Bundler, Pumper a Kaching sú hlavné aplikácie s množstevnou zľavou, zatiaľ čo Bold a Rebuy pokrývajú širší merchandising. Niektoré plány zadarmo podľa príjmu alebo účtujú viac každý mesiac. BundleStack si ponecháva svoje základné typy ponúk – plus základné prehľady a A/B testovanie – zadarmo, s plánom Pro za 2 $/mesiac len za e-mailovú podporu.",
     "columns": {
       "whatYouGet": "Čo získate",
       "bundleStack": "BundleStack",
-      "specialists": "Aplikácie na množstevné zľavy",
-      "suites": "All-in-one AOV aplikácie"
+      "specialists": "Aplikácie s množstevnou zľavou",
+      "suites": "AOV a balík apartmánov"
     },
     "rows": [
       {
         "label": "Typická cena",
-        "us": "plán Zadarmo; Pro $2/mes",
-        "specialists": "Často 7 – 30 $ mesačne alebo bezplatný plán s obmedzeným príjmom",
-        "suites": "Často 20 – 100 $/mesiac"
+        "us": "bezplatný plán; Pro plán 2 doláre mesačne",
+        "specialists": "Bundler: Bezplatná tarifa (Premium 9,99 USD/mesiac, Executive 19,99 USD/mesiac); Pumper: bezplatný plán s pridanými výnosmi až do 300 USD, vyplácaných 9,99 – 49,99 USD mesačne; Kaching: 14,99 – 59,99 USD mesačne",
+        "suites": "Bold Bundles: vlastné ceny, často 29 – 129 USD mesačne; celých AOV apartmánov je drahšie"
       },
       {
-        "label": "Množstevné zľavy",
-        "us": "Neobmedzené na pláne Zadarmo, bez obmedzenia príjmu",
-        "specialists": "Áno – toto je hlavný produkt",
-        "suites": "Áno, plus mnoho ďalších typov ponúk"
+        "label": "Bezplatný plán a limity výnosov",
+        "us": "Základné ponuky zadarmo bez obmedzenia príjmov",
+        "specialists": "Bezplatný plán spoločnosti Bundler nemá žiadne obmedzenie príjmu; Bezplatný plán spoločnosti Pumper je obmedzený na 300 USD; Kaching nemá žiadny bezplatný plán pre živé obchody",
+        "suites": "Zvyčajne len na skúšku alebo len za poplatok"
       },
       {
-        "label": "BOGO",
-        "us": "Zahrnuté v pláne Zadarmo vrátane iného produktu BOGO",
-        "specialists": "Zvyčajne na platenom pláne",
-        "suites": "Zvyčajne zahrnuté"
+        "label": "Množstevné prestávky a BOGO",
+        "us": "Neobmedzené množstevné prestávky a BOGO zadarmo, vrátane rôznych produktov BOGO",
+        "specialists": "Áno – hlavný produkt; BOGO je zahrnutá v bezplatnom programe Bundler, ale líši sa alebo je platená na Pumper a Kaching",
+        "suites": "Áno, popri iných typoch propagácie"
       },
       {
         "label": "Upsells produktovej stránky a košíka",
-        "us": "Zahrnuté v pláne Zadarmo",
-        "specialists": "Niekedy",
+        "us": "Zahrnuté na Free",
+        "specialists": "Bezplatný plán spoločnosti Bundler má upsells stránky produktu; Pumper a Kaching často obmedzujú dodatočné predaje na platené programy",
         "suites": "Zvyčajne funkcia vlajkovej lode"
       },
       {
-        "label": "Mix and match",
-        "us": "Zahrnuté v pláne Zadarmo s výberom kusov na stránke produktu",
-        "specialists": "Zvyčajne na platenom pláne",
+        "label": "Mix & match a balíčkov",
+        "us": "Zahrnuté zadarmo, s výberom kusov na stránke produktu",
+        "specialists": "Bundler Premium (9,99 USD mesačne); sa líši alebo platí na Pumper a Kaching",
         "suites": "Zvyčajne zahrnuté"
       },
       {
-        "label": "kupóny",
-        "us": "Zahrnuté v pláne Zadarmo",
-        "specialists": "Líši sa podľa aplikácie",
+        "label": "Bezplatné darčeky a kupóny",
+        "us": "Zahrnuté v bezplatnej verzii s voliteľným automatickým pridávaním darčekov",
+        "specialists": "Líši sa podľa aplikácie a plánu",
         "suites": "Zvyčajne zahrnuté"
       },
       {
-        "label": "Darčeky zadarmo",
-        "us": "Zahrnuté v pláne Zadarmo s voliteľným automatickým pridávaním",
-        "specialists": "Líši sa podľa aplikácie",
-        "suites": "Zvyčajne zahrnuté"
-      },
-      {
-        "label": "Zostavovač balíkov",
-        "us": "Zahrnuté v pláne Zadarmo",
-        "specialists": "Líši sa podľa aplikácie",
-        "suites": "Zvyčajne zahrnuté"
+        "label": "Hlásenie a A/B testovanie",
+        "us": "Zahrnuté v bezplatnej verzii: ponúkané zobrazenia, kliknutia, pridanie do košíka, uplatnenia a testy úrovne A/B",
+        "specialists": "Kaching zahŕňa A/B testovanie; Bundler analytika je na Executive (19,99 USD/mes.); iné sa líšia",
+        "suites": "Zvyčajne analytické, s A/B testovaním na vyšších plánoch"
       },
       {
         "label": "Pokladničné zľavy",
-        "us": "Shopify Function – automaticky",
-        "specialists": "Funkcie na niektorých plánoch; iní stále používajú kódy",
+        "us": "Shopify Function – automaticky, nie je potrebný žiadny kód",
+        "specialists": "Shopify Funkcie na niektorých plánoch; iní sa stále spoliehajú na zľavové kódy",
         "suites": "Zvyčajne automaticky"
       },
       {
-        "label": "Miniaplikácia stránky produktu",
-        "us": "Blok motívov, vloženie aplikácie a značky fotografií",
-        "specialists": "Zvyčajne",
+        "label": "Miniaplikácia a odznaky stránky produktu",
+        "us": "Tématický blok, vloženie aplikácie, odznaky na páse a značky fotografií",
+        "specialists": "Zvyčajne; menej možností rozloženia a odznaku",
         "suites": "Zvyčajne, často viac šablón"
       },
       {
+        "label": "Shopify POS",
+        "us": "Ešte nie",
+        "specialists": "Bundler a Pumper podporujú Shopify POS; Kaching sa líši",
+        "suites": "Často zahrnuté vo vyšších plánoch"
+      },
+      {
         "label": "E-mailová podpora",
-        "us": "Pro",
-        "specialists": "Zvyčajne platené",
-        "suites": "Zvyčajne na vyšších úrovniach"
+        "us": "Pro plán (2 doláre mesačne)",
+        "specialists": "Zvyčajne sa platí; Podpora Bundler je založená na e-mailoch",
+        "suites": "Zvyčajne vyššie úrovne"
       },
       {
         "label": "Recenzie a inštalácie",
-        "us": "Nový záznam – recenzie naživo v App Store",
-        "specialists": "Často tisíce recenzií",
+        "us": "Nový záznam – verejné recenzie stále rastú",
+        "specialists": "Bundler 4,9★ (2 800+), Pumper 4,9★ (3 700+), Kaching 5,0★ (7 200+)",
         "suites": "Často tisíce recenzií"
       }
     ],
-    "note": "Medzi špecializované aplikácie patria záznamy ako Bundler a Kaching. Aplikácie AOV zahŕňajú širšie nástroje ako Bold, Pumper a Rebuy. Ceny a funkcie konkurentov sa menia – skontrolujte každý záznam v obchode App Store. BundleStack recenzií nájdete na {link}.",
+    "note": "Medzi špecializované aplikácie patria Bundler, Kaching a Pumper. Balík a AOV suity zahŕňajú Bold Bundles a Rebuy. Ceny, funkcie a počet recenzií konkurentov sa menia – pred rozhodnutím skontrolujte každý záznam v App Store. BundleStack recenzie sú na {link}.",
     "noteLink": "Shopify Záznam v obchode App Store",
     "winsTitle": "Kde vyhráva BundleStack",
     "wins": [
-      "Žiadne obmedzenie príjmu v pláne Zadarmo pre množstevné zľavy, BOGO, darčeky zadarmo, mix and match, zostavovač balíkov, dodatočné predaje košíka a kupóny.",
-      "Pro je 2 $/mesiac za e-mailová podpora.",
-      "Zľavy sa uplatňujú pri pokladni prostredníctvom Shopify Function, nie kód, ktorý musia zákazníci zadať.",
-      "Odinštalovaním sa odstránia vytvorené zľavy BundleStack.",
-      "Administrátor zostáva malý: vyberte produkty, nastavte úrovne, spustite prevádzku."
+      "Bezplatný plán bez obmedzenia výnosov pre množstevné prestávky, BOGO, bezplatné darčeky, mix & match, zostavy balíkov, dodatočné predaje košíkov a kupóny.",
+      "Pro je 2 $ mesačne za e-mailovú podporu – menej ako Bundler Premium (9,99 $), Pumper (9,99 $ – 49,99 $) a Kaching (14,99 $ – 59,99 $).",
+      "Prehľady na úrovni ponuky a základné A/B testovanie sú zahrnuté v bezplatnej verzii, nie sú uzamknuté za vyššou úrovňou.",
+      "Zľavy sa uplatňujú automaticky pri pokladni prostredníctvom Shopify Function, nie je potrebné, aby kupujúci zadával kód.",
+      "Správca zostáva malý: vyberajte produkty, nastavujte úrovne, spúšťajte – a odinštalovaním sa odstránia zľavy BundleStack vytvorené."
     ],
     "consTitle": "Kde sú ostatní silnejší",
     "cons": [
-      "Zoznam je nový, takže verejné recenzie a počty inštalácií stále dobiehajú Bundler, Kaching, Bold a Rebuy.",
-      "BundleStack je aplikácia na ponuku, nie reklamný balík s e-mailovými tokmi alebo A/B testami."
+      "Zoznam je nový, takže verejné recenzie a počty inštalácií stále dobiehajú Bundler, Pumper, Kaching, Bold a Rebuy.",
+      "BundleStack sa zameriava na množstevné prestávky, balíky a propagačné akcie. Zatiaľ neponúka Shopify POS, pokročilé analytické funkcie ani funkcie toku e-mailov/súboru merchandisingu."
     ]
   },
   "steps": {

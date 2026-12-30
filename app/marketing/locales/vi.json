@@ -133,7 +133,7 @@
   },
   "pricing": {
     "heading": "Định giá",
-    "subheading": "Bắt đầu với kế hoạch Miễn phí. Chỉ nâng cấp lên Pro nếu bạn muốn hỗ trợ email.",
+    "subheading": "Bắt đầu vào Free. Nâng cấp lên Pro để được hỗ trợ qua email và trợ lý AI (MCP).",
     "forever": "mãi mãi",
     "month": "tháng",
     "plans": [
@@ -143,13 +143,15 @@
         "price": "$0",
         "blurb": "Ưu đãi cốt lõi không có phí hàng tháng và không có giới hạn doanh thu.",
         "features": [
-          "Ưu đãi không giới hạn cho giảm giá theo số lượng, BOGO và quà tặng",
-          "Bán thêm trên trang sản phẩm và trong giỏ hàng",
+          "Ưu đãi giảm số lượng không giới hạn, BOGO, quà tặng miễn phí và ưu đãi xây dựng gói",
+          "Huy hiệu ruy băng, Subscribe & Save và quà tặng miễn phí lũy tiến",
           "Phối hợp sản phẩm với bộ chọn món trên trang sản phẩm",
-          "Bộ dựng combo",
-          "Mã giảm giá khi thanh toán",
+          "Bán thêm trên trang sản phẩm và trong giỏ hàng",
+          "Bố cục hàng, bọc và xếp chồng với màu sắc thương hiệu tùy chỉnh",
           "Widget giao diện trang sản phẩm và thẻ ảnh",
-          "Đồng bộ giảm giá Shopify tự động",
+          "Báo cáo hiệu suất và thử nghiệm A/B",
+          "Mã giảm giá khi thanh toán",
+          "Tự động đồng bộ hóa và lập lịch giảm giá Shopify",
           "Bộ chọn sản phẩm - không có ID thủ công",
           "Theo dõi tình trạng cửa hàng"
         ]
@@ -158,10 +160,12 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Giữ lại mọi tính năng Miễn phí và thêm hỗ trợ email.",
+        "blurb": "Giữ lại mọi tính năng Free và thêm hỗ trợ qua email và trợ lý AI (MCP).",
         "features": [
           "Mọi thứ trong gói miễn phí",
-          "Hỗ trợ khách hàng qua email"
+          "Kết nối trợ lý AI (MCP)",
+          "Hỗ trợ khách hàng qua email",
+          "Trợ giúp với các câu hỏi về thiết lập phiếu mua hàng"
         ]
       }
     ],
@@ -169,101 +173,101 @@
   },
   "compare": {
     "heading": "Cách chúng tôi so sánh với các ứng dụng khác",
-    "subheading": "Hầu hết các ứng dụng giảm giá theo số lượng đều tính phí từ 7–30 USD/tháng hoặc giới hạn gói miễn phí theo doanh thu. AOV ứng dụng tất cả trong một có chi phí cao hơn và mất nhiều thời gian thiết lập hơn. BundleStack giữ cho giảm giá theo số lượng, BOGO, quà tặng, phối hợp sản phẩm và bộ dựng combo miễn phí.",
+    "subheading": "Bundler, Pumper và Kaching là các ứng dụng giảm giá theo số lượng chính, trong khi Bold và Rebuy bao gồm hoạt động bán hàng rộng hơn. Một số gói miễn phí giới hạn theo doanh thu hoặc tính phí nhiều hơn mỗi tháng. BundleStack giữ các loại ưu đãi cốt lõi — cộng với báo cáo cơ bản và thử nghiệm A/B — miễn phí, với gói Pro chỉ có giá $2/tháng cho hỗ trợ qua email.",
     "columns": {
       "whatYouGet": "Những gì bạn nhận được",
       "bundleStack": "BundleStack",
-      "specialists": "Ứng dụng giảm giá số lượng",
-      "suites": "Ứng dụng AOV tất cả trong một"
+      "specialists": "Ứng dụng giảm giá theo số lượng",
+      "suites": "AOV và gói gói"
     },
     "rows": [
       {
         "label": "Giá điển hình",
-        "us": "kế hoạch Miễn phí; Pro $2/tháng",
-        "specialists": "Thường là $7–30/tháng hoặc gói miễn phí có giới hạn doanh thu",
-        "suites": "Thường $20–100+/tháng"
+        "us": "Gói miễn phí; Gói chuyên nghiệp $2/tháng",
+        "specialists": "Bundler: Gói miễn phí (Premium $9,99/tháng, Executive $19,99/tháng); Pumper: Gói miễn phí có thêm doanh thu lên tới $300, được trả $9,99–$49,99/tháng; Kaching: $14,99–$59,99/tháng",
+        "suites": "Bold Bundles: giá tùy chỉnh, thường là $29–$129/tháng; bộ AOV đầy đủ có giá cao hơn"
       },
       {
-        "label": "Giảm giá theo số lượng",
-        "us": "Không giới hạn trên gói Miễn phí, không có giới hạn doanh thu",
-        "specialists": "Có - đây là sản phẩm cốt lõi",
-        "suites": "Có, cộng với nhiều loại ưu đãi khác"
+        "label": "Gói miễn phí và giới hạn doanh thu",
+        "us": "Ưu đãi cốt lõi về Miễn phí không có giới hạn doanh thu",
+        "specialists": "Gói miễn phí của Bundler không có giới hạn doanh thu; Gói miễn phí của Pumper được giới hạn ở mức $300; Kaching không có gói miễn phí dành cho cửa hàng trực tiếp",
+        "suites": "Thường chỉ dùng thử hoặc trả phí"
       },
       {
-        "label": "BOGO",
-        "us": "Bao gồm trong gói Miễn phí, bao gồm cả sản phẩm khác BOGO",
-        "specialists": "Thông thường trên gói trả phí",
-        "suites": "Thường bao gồm"
+        "label": "Giảm số lượng & BOGO",
+        "us": "Giảm số lượng không giới hạn và BOGO miễn phí, bao gồm cả sản phẩm khác nhau BOGO",
+        "specialists": "Có - sản phẩm cốt lõi; BOGO được bao gồm trong gói miễn phí của Bundler, nhưng thay đổi hoặc được thanh toán vào Pumper và Kaching",
+        "suites": "Có, cùng với các loại hình khuyến mãi khác"
       },
       {
         "label": "Bán thêm trang sản phẩm và giỏ hàng",
-        "us": "Bao gồm trong gói Miễn phí",
-        "specialists": "Thỉnh thoảng",
+        "us": "Bao gồm trên miễn phí",
+        "specialists": "Gói miễn phí của Bundler có tính năng bán thêm trên trang sản phẩm; Pumper và Kaching thường giới hạn việc bán thêm ở các gói trả phí",
         "suites": "Thường là một tính năng hàng đầu"
       },
       {
-        "label": "Phối hợp sản phẩm",
-        "us": "Được bao gồm trong gói Miễn phí, với bộ chọn phần trên trang sản phẩm",
-        "specialists": "Thông thường trên gói trả phí",
+        "label": "Trình tạo kết hợp và kết hợp và gói",
+        "us": "Được bao gồm trong Miễn phí, với bộ chọn phần trên trang sản phẩm",
+        "specialists": "Bundler Premium ($9,99/tháng); thay đổi hoặc được thanh toán vào Pumper và Kaching",
         "suites": "Thường bao gồm"
       },
       {
-        "label": "Phiếu giảm giá",
-        "us": "Bao gồm trong gói Miễn phí",
-        "specialists": "Khác nhau tùy theo ứng dụng",
+        "label": "Quà tặng và phiếu giảm giá miễn phí",
+        "us": "Được bao gồm trong Miễn phí, với quà tặng tự động thêm tùy chọn",
+        "specialists": "Thay đổi tùy theo ứng dụng và gói",
         "suites": "Thường bao gồm"
       },
       {
-        "label": "Quà tặng",
-        "us": "Bao gồm trong gói Miễn phí, với tính năng tự động thêm tùy chọn",
-        "specialists": "Khác nhau tùy theo ứng dụng",
-        "suites": "Thường bao gồm"
-      },
-      {
-        "label": "Bộ dựng combo",
-        "us": "Bao gồm trong gói Miễn phí",
-        "specialists": "Khác nhau tùy theo ứng dụng",
-        "suites": "Thường bao gồm"
+        "label": "Báo cáo và kiểm tra A/B",
+        "us": "Được bao gồm trong Miễn phí: cung cấp lượt xem, số lần nhấp, thêm vào giỏ hàng, đổi quà và kiểm tra cấp độ A/B",
+        "specialists": "Kaching bao gồm thử nghiệm A/B; Bundler phân tích có trên Executive ($19,99/tháng); những người khác khác nhau",
+        "suites": "Thường là phân tích, với thử nghiệm A/B ở các gói cao hơn"
       },
       {
         "label": "Giảm giá thanh toán",
-        "us": "Shopify Function — tự động",
-        "specialists": "Chức năng trên một số kế hoạch; những người khác vẫn sử dụng mã",
+        "us": "Shopify Function — tự động, không cần mã",
+        "specialists": "Shopify Chức năng trên một số gói; những người khác vẫn dựa vào mã giảm giá",
         "suites": "Thường tự động"
       },
       {
-        "label": "Tiện ích trang sản phẩm",
-        "us": "Khối chủ đề, nhúng ứng dụng và thẻ ảnh",
-        "specialists": "Thường xuyên",
+        "label": "Tiện ích và huy hiệu của trang sản phẩm",
+        "us": "Khối chủ đề, nhúng ứng dụng, huy hiệu ruy băng và thẻ ảnh",
+        "specialists": "Thường xuyên; ít tùy chọn bố cục và huy hiệu hơn",
         "suites": "Thông thường, thường có nhiều mẫu hơn"
       },
       {
-        "label": "Hỗ trợ email",
-        "us": "Pro",
-        "specialists": "Thường được trả tiền",
-        "suites": "Thông thường ở cấp độ cao hơn"
+        "label": "Shopify POS",
+        "us": "Chưa",
+        "specialists": "Bundler và Pumper hỗ trợ Shopify POS; Kaching khác nhau",
+        "suites": "Thường được bao gồm trong các gói cao hơn"
+      },
+      {
+        "label": "Hỗ trợ qua email",
+        "us": "Gói chuyên nghiệp ($2/tháng)",
+        "specialists": "Thường được trả tiền; Hỗ trợ Bundler dựa trên email",
+        "suites": "Thường cấp cao hơn"
       },
       {
         "label": "Đánh giá và cài đặt",
-        "us": "Danh sách mới - đánh giá trực tiếp trên App Store",
-        "specialists": "Thường có hàng ngàn đánh giá",
+        "us": "Danh sách mới - đánh giá của công chúng vẫn đang tăng lên",
+        "specialists": "Bundler 4,9★ (2.800+), Pumper 4,9★ (3.700+), Kaching 5,0★ (7.200+)",
         "suites": "Thường có hàng ngàn đánh giá"
       }
     ],
-    "note": "Các ứng dụng chuyên biệt bao gồm các danh sách như Bundler và Kaching. Ứng dụng AOV bao gồm các công cụ rộng hơn như Bold, Pumper và Rebuy. Giá và tính năng của đối thủ cạnh tranh thay đổi - hãy kiểm tra từng danh sách trên App Store. BundleStack bài đánh giá có trên {link}.",
+    "note": "Các ứng dụng chuyên biệt bao gồm Bundler, Kaching và Pumper. Bộ gói và bộ AOV bao gồm Bold Bundles và Rebuy. Giá, tính năng và số lượng đánh giá của đối thủ cạnh tranh thay đổi - hãy kiểm tra từng danh sách trên App Store trước khi quyết định. BundleStack bài đánh giá có trên {link}.",
     "noteLink": "Shopify danh sách App Store",
     "winsTitle": "Nơi BundleStack thắng",
     "wins": [
-      "Không có giới hạn doanh thu đối với gói Miễn phí dành cho giảm giá theo số lượng, BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo, bán thêm hàng trong giỏ hàng và phiếu giảm giá.",
-      "Pro là $2/tháng cho hỗ trợ email.",
-      "Giảm giá áp dụng khi thanh toán thông qua Shopify Function, không phải mã mà người mua hàng phải nhập.",
-      "Gỡ cài đặt sẽ xóa các ưu đãi giảm giá BundleStack đã tạo.",
-      "Quản trị viên vẫn ở quy mô nhỏ: chọn sản phẩm, đặt cấp độ, đưa vào hoạt động."
+      "Gói miễn phí không có giới hạn doanh thu khi giảm số lượng, BOGO, quà tặng miễn phí, kết hợp và kết hợp, trình tạo gói, bán thêm giỏ hàng và phiếu giảm giá.",
+      "Gói Pro có giá $2/tháng cho hỗ trợ qua email — thấp hơn Bundler Premium ($9,99), Pumper ($9,99–$49,99) và Kaching ($14,99–$59,99).",
+      "Báo cáo cấp ưu đãi và thử nghiệm A/B cơ bản được bao gồm trong Miễn phí, không bị giới hạn ở cấp cao hơn.",
+      "Giảm giá được áp dụng tự động khi thanh toán thông qua Shopify Function, không phải mã mà người mua hàng phải nhập.",
+      "Quản trị viên vẫn ở quy mô nhỏ: chọn sản phẩm, đặt cấp độ, đưa vào hoạt động — và gỡ cài đặt sẽ xóa các khoản giảm giá BundleStack đã tạo."
     ],
     "consTitle": "Nơi người khác mạnh hơn",
     "cons": [
-      "Danh sách này mới nên các bài đánh giá công khai và số lượt cài đặt vẫn đang bắt kịp với Bundler, Kaching, Bold và Rebuy.",
-      "BundleStack là một ứng dụng ưu đãi, không phải là bộ sản phẩm bán hàng với các luồng email hoặc thử nghiệm A/B."
+      "Danh sách này mới nên các bài đánh giá công khai và số lượt cài đặt vẫn đang bắt kịp với Bundler, Pumper, Kaching, Bold và Rebuy.",
+      "BundleStack tập trung vào việc giảm số lượng, gói và khuyến mãi. Nó chưa cung cấp các tính năng Shopify POS, phân tích nâng cao hoặc luồng email/bộ bán hàng."
     ]
   },
   "steps": {

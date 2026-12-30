@@ -45,6 +45,10 @@ type OfferFormProps = {
   error?: string;
   discountUses?: number;
   discountCount?: number;
+  defaultExperimentEnabled?: boolean;
+  defaultExperimentSplit?: number;
+  defaultVariantBLabel?: string;
+  defaultVariantBTiers?: DiscountTier[];
   deleteButton?: ReactNode;
   isSaving?: boolean;
 };
@@ -64,10 +68,28 @@ export function OfferForm({
   error,
   discountUses,
   discountCount,
+  defaultExperimentEnabled = false,
+  defaultExperimentSplit = 50,
+  defaultVariantBLabel = "Variant B",
+  defaultVariantBTiers,
   deleteButton,
   isSaving = false,
 }: OfferFormProps) {
   const [tiers, setTiers] = useState<DiscountTier[]>(initialTiers);
+  const [experimentEnabled, setExperimentEnabled] = useState(
+    Boolean(defaultExperimentEnabled),
+  );
+  const [experimentSplit, setExperimentSplit] = useState(
+    Math.min(95, Math.max(5, Math.round(defaultExperimentSplit || 50))),
+  );
+  const [variantBLabel, setVariantBLabel] = useState(
+    defaultVariantBLabel || "Variant B",
+  );
+  const [variantBTiers, setVariantBTiers] = useState<DiscountTier[]>(
+    defaultVariantBTiers && defaultVariantBTiers.length > 0
+      ? defaultVariantBTiers
+      : DEFAULT_TIERS,
+  );
   const [title, setTitle] = useState(defaultTitle);
   const [status, setStatus] = useState(defaultStatus);
   const [startsAt, setStartsAt] = useState(toDateInputValue(defaultStartsAt));
@@ -126,6 +148,7 @@ export function OfferForm({
   const handleOfferTypeChange = (value: string) => {
     setOfferType(value);
     if (value === "bogo") {
+      setExperimentEnabled(false);
       setTiers((current) =>
         current.length === 1 && (current[0].getQty ?? 0) > 0
           ? current
@@ -185,6 +208,51 @@ export function OfferForm({
 
   const removeTier = (index: number) => {
     setTiers((current) => current.filter((_, i) => i !== index));
+  };
+
+  const updateVariantBTier = (
+    index: number,
+    field: keyof DiscountTier,
+    value: string,
+  ) => {
+    setVariantBTiers((current) =>
+      current.map((tier, i) => {
+        if (i !== index) return tier;
+        if (field === "minQty" || field === "discountValue") {
+          const numeric = Number(value) || 0;
+          const next = { ...tier, [field]: numeric };
+          if (field === "discountValue") {
+            next.label = `Save ${numeric}%`;
+          }
+          return next;
+        }
+        if (field === "badge") {
+          return { ...tier, badge: value.trim().slice(0, 40) };
+        }
+        return { ...tier, [field]: value };
+      }),
+    );
+  };
+
+  const addVariantBTier = () => {
+    setVariantBTiers((current) => {
+      const last = current.at(-1);
+      const nextQty = (last?.minQty ?? 1) + 1;
+      const nextDiscount = Math.min((last?.discountValue ?? 10) + 5, 50);
+      return [
+        ...current,
+        {
+          minQty: nextQty,
+          discountType: "percentage",
+          discountValue: nextDiscount,
+          label: `Save ${nextDiscount}%`,
+        },
+      ];
+    });
+  };
+
+  const removeVariantBTier = (index: number) => {
+    setVariantBTiers((current) => current.filter((_, i) => i !== index));
   };
 
   const handleProductsChange = useCallback((count: number) => {
@@ -274,6 +342,14 @@ export function OfferForm({
         value={JSON.stringify(subscription)}
       />
       <input type="hidden" name="offerType" value={offerType} />
+      <input type="hidden" name="experimentSplit" value={experimentSplit} readOnly />
+      <input type="hidden" name="variantBLabel" value={variantBLabel} readOnly />
+      <input
+        type="hidden"
+        name="variantBTiers"
+        value={JSON.stringify(variantBTiers)}
+        readOnly
+      />
       <input type="hidden" name="targeting" value={targeting} />
       {targeting === "all" ? (
         <input type="hidden" name="allProducts" value="true" />
@@ -508,6 +584,174 @@ export function OfferForm({
               </>
             )}
           </section>
+
+          {!isBogoOffer(offerType) ? (
+            <section className={styles.card}>
+              <h2 className={styles.cardTitle}>{t("offers.abTitle")}</h2>
+              <p className={styles.cardDescription}>{t("offers.abHelp")}</p>
+              <label className={styles.checkboxRow}>
+                <input
+                  type="checkbox"
+                  name="experimentEnabled"
+                  value="on"
+                  checked={experimentEnabled}
+                  onChange={(event) => {
+                    const next = event.target.checked;
+                    setExperimentEnabled(next);
+                    if (next && variantBTiers.length === 0) {
+                      setVariantBTiers(
+                        tiers.map((tier) => ({ ...tier })),
+                      );
+                    }
+                  }}
+                />
+                <span>{t("offers.abEnable")}</span>
+              </label>
+              {experimentEnabled ? (
+                <>
+                  <div className={styles.fieldGrid}>
+                    <label className={styles.field}>
+                      <span className={styles.fieldLabel}>
+                        {t("offers.abSplit")}
+                      </span>
+                      <input
+                        className={styles.input}
+                        type="number"
+                        min={5}
+                        max={95}
+                        value={experimentSplit}
+                        onChange={(event) => {
+                          const next = Math.round(Number(event.target.value));
+                          setExperimentSplit(
+                            Number.isFinite(next)
+                              ? Math.min(95, Math.max(5, next))
+                              : 50,
+                          );
+                        }}
+                      />
+                    </label>
+                    <label className={styles.field}>
+                      <span className={styles.fieldLabel}>
+                        {t("offers.abVariantBLabel")}
+                      </span>
+                      <input
+                        className={styles.input}
+                        maxLength={40}
+                        value={variantBLabel}
+                        placeholder={t("offers.abVariantBLabelPh")}
+                        onChange={(event) =>
+                          setVariantBLabel(event.target.value.slice(0, 40))
+                        }
+                      />
+                    </label>
+                  </div>
+                  <p className={styles.cardDescription}>
+                    {t("offers.abSplitHelp")}
+                  </p>
+                  <p className={styles.fieldLabel}>
+                    {t("offers.abVariantBTiers")}
+                  </p>
+                  <table className={styles.tierTable}>
+                    <thead>
+                      <tr>
+                        <th>{t("offers.minQty")}</th>
+                        <th>{t("offers.discount")}</th>
+                        <th>{t("offers.abTierBadge")}</th>
+                        <th aria-label={t("common.actions")} />
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {variantBTiers.map((tier, index) => (
+                        <tr key={index}>
+                          <td>
+                            <input
+                              className={styles.tierInput}
+                              type="number"
+                              min={2}
+                              value={tier.minQty}
+                              onChange={(event) =>
+                                updateVariantBTier(
+                                  index,
+                                  "minQty",
+                                  event.target.value,
+                                )
+                              }
+                            />
+                          </td>
+                          <td>
+                            <select
+                              className={styles.tierSelect}
+                              value={tier.discountValue}
+                              onChange={(event) =>
+                                updateVariantBTier(
+                                  index,
+                                  "discountValue",
+                                  event.target.value,
+                                )
+                              }
+                            >
+                              {Array.from(
+                                new Set([
+                                  5, 10, 15, 20, 25, 30, 35, 40, 50,
+                                  tier.discountValue,
+                                ]),
+                              )
+                                .sort((a, b) => a - b)
+                                .map((value) => (
+                                  <option key={value} value={value}>
+                                    {value}%
+                                  </option>
+                                ))}
+                            </select>
+                          </td>
+                          <td>
+                            <input
+                              className={styles.tierInput}
+                              list="bs-tier-badge-presets"
+                              maxLength={40}
+                              value={tier.badge ?? ""}
+                              placeholder={t("offers.tierBadgePh")}
+                              onChange={(event) =>
+                                updateVariantBTier(
+                                  index,
+                                  "badge",
+                                  event.target.value,
+                                )
+                              }
+                            />
+                          </td>
+                          <td>
+                            {variantBTiers.length > 1 && (
+                              <SButton
+                                type="button"
+                                variant="tertiary"
+                                tone="critical"
+                                onClick={() => removeVariantBTier(index)}
+                                accessibilityLabel={t("offers.removeTier", {
+                                  n: index + 1,
+                                })}
+                              >
+                                {t("offers.remove")}
+                              </SButton>
+                            )}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                  <div className={styles.addTierButton}>
+                    <SButton
+                      type="button"
+                      variant="secondary"
+                      onClick={addVariantBTier}
+                    >
+                      {t("offers.abAddTier")}
+                    </SButton>
+                  </div>
+                </>
+              ) : null}
+            </section>
+          ) : null}
 
           {!isBogoOffer(offerType) ? (
             <section className={styles.card}>

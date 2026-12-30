@@ -43,29 +43,19 @@ export type RunAgentOptions = {
   fetchImpl?: typeof fetch;
 };
 
-type ModelToolCall = {
-  id: string;
-  type: "function";
-  function: { name: string; arguments: string };
+type AgentMessage = {
+  role: "system" | "user" | "assistant";
+  content: string;
 };
 
-type ChatMessage =
-  | { role: "system" | "user"; content: string }
-  | { role: "assistant"; content: string; tool_calls?: ModelToolCall[] }
-  | {
-      role: "tool";
-      tool_call_id: string;
-      name: string;
-      content: string;
-    };
-
-type ModelMessage = {
-  role?: string;
-  content?: unknown;
-  tool_calls?: unknown;
+type AgentDecision = {
+  tool: string | null;
+  arguments: Record<string, unknown>;
+  reply: string;
 };
 
 const DEFAULT_TIMEOUT_MS = 180_000;
+const EMPTY_RETRIES = 2;
 
 export function getAgentConfig(): AgentConfig {
   const baseUrl = (process.env.AGENT_API_URL || "")
@@ -89,75 +79,7 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return Boolean(value) && typeof value === "object" && !Array.isArray(value);
 }
 
-function normalizeToolCalls(message: ModelMessage): ModelToolCall[] {
-  const raw = Array.isArray(message.tool_calls) ? message.tool_calls : [];
-  const calls: ModelToolCall[] = [];
-  raw.forEach((item, index) => {
-    if (!isRecord(item)) return;
-    const fn = isRecord(item.function) ? item.function : {};
-    const name = typeof fn.name === "string" ? fn.name.trim() : "";
-    if (!name) return;
-    let args = "{}";
-    if (typeof fn.arguments === "string" && fn.arguments.trim()) {
-      args = fn.arguments;
-    } else if (isRecord(fn.arguments)) {
-      args = JSON.stringify(fn.arguments);
-    }
-    const id =
-      typeof item.id === "string" && item.id.trim()
-        ? item.id
-        : `call_${index + 1}`;
-    calls.push({
-      id,
-      type: "function",
-      function: { name, arguments: args },
-    });
-  });
-  return calls;
-}
-
-function parseEmbeddedToolCall(
-  content: string,
-): { name: string; arguments: Record<string, unknown> } | null {
-  const text = content.trim();
-  if (!text) return null;
-  const candidates: string[] = [];
-  const tagMatch = text.match(/<tool_call>\s*([\s\S]*?)\s*<\/tool_call>/);
-  if (tagMatch) candidates.push(tagMatch[1]);
-  if (text.startsWith("{") && text.endsWith("}")) candidates.push(text);
-  for (const candidate of candidates) {
-    try {
-      const parsed: unknown = JSON.parse(candidate);
-      if (!isRecord(parsed)) continue;
-      const fn = isRecord(parsed.function) ? parsed.function : parsed;
-      const name =
-        typeof fn.name === "string"
-          ? fn.name.trim()
-          : typeof fn.tool === "string"
-            ? fn.tool.trim()
-            : "";
-      let args: unknown = fn.arguments ?? fn.args ?? {};
-      if (typeof args === "string") {
-        try {
-          args = JSON.parse(args);
-        } catch {
-          continue;
-        }
-      }
-      if (name && isRecord(args)) {
-        return { name, arguments: args };
-      }
-    } catch {
-      // Not JSON; keep looking.
-    }
-  }
-  return null;
-}
-
-function firstDefined(
-  row: Record<string, unknown>,
-  keys: string[],
-): unknown {
+function firstDefined(row: Record<string, unknown>, keys: string[]): unknown {
   for (const key of keys) {
     const value = row[key];
     if (value !== undefined && value !== null && value !== "") {
@@ -244,36 +166,72 @@ function normalizeModelToolArgs(
   return out;
 }
 
-function parseToolArguments(
-  raw: string,
-): { args: Record<string, unknown> } | { error: string } {
-  try {
-    const parsed: unknown = JSON.parse(raw || "{}");
-    if (isRecord(parsed)) {
-      return { args: parsed };
-    }
-    return { error: "Tool arguments must be a JSON object" };
-  } catch {
-    return { error: "Tool arguments were not valid JSON" };
-  }
-}
-
 function toolErrorMessage(payload: unknown): string {
   if (isRecord(payload)) {
     const error = payload.error;
     if (typeof error === "string" && error.trim()) {
       return error.trim();
     }
+    if (isRecord(error) && typeof error.message === "string") {
+      return error.message.trim() || "AI agent request failed";
+    }
   }
   return "AI agent request failed";
 }
 
-async function callModel(
+function buildToolCatalog(tools: AgentToolDefinition[]): string {
+  return tools
+    .map((tool) => {
+      const schema = isRecord(tool.inputSchema) ? tool.inputSchema : {};
+      const properties = isRecord(schema.properties) ? schema.properties : {};
+      const required = Array.isArray(schema.required) ? schema.required : [];
+      const requiredPart = required.length
+        ? ` required=${JSON.stringify(required)}`
+        : "";
+      return `- ${tool.name}: ${tool.description} arguments=${JSON.stringify(
+        properties,
+      )}${requiredPart}`;
+    })
+    .join("\n");
+}
+
+function buildDecisionSchema(tools: AgentToolDefinition[]) {
+  return {
+    type: "object",
+    properties: {
+      tool: {
+        type: "string",
+        enum: [...tools.map((tool) => tool.name), "none"],
+      },
+      arguments: { type: "object" },
+      reply: { type: "string" },
+    },
+    required: ["tool"],
+  };
+}
+
+function parseDecision(content: string): AgentDecision | null {
+  try {
+    const parsed: unknown = JSON.parse(content);
+    if (!isRecord(parsed)) return null;
+    const rawTool = typeof parsed.tool === "string" ? parsed.tool.trim() : "";
+    const tool = rawTool && rawTool !== "none" ? rawTool : null;
+    return {
+      tool,
+      arguments: isRecord(parsed.arguments) ? parsed.arguments : {},
+      reply: typeof parsed.reply === "string" ? parsed.reply.trim() : "",
+    };
+  } catch {
+    return null;
+  }
+}
+
+async function callStructuredModel(
   config: AgentConfig,
   fetchImpl: typeof fetch,
   body: Record<string, unknown>,
-): Promise<ModelMessage> {
-  const response = await fetchImpl(`${config.baseUrl}/v1/chat/completions`, {
+): Promise<string> {
+  const response = await fetchImpl(`${config.baseUrl}/v1/structured/chat`, {
     method: "POST",
     headers: {
       Authorization: `Bearer ${config.apiToken}`,
@@ -294,14 +252,12 @@ async function callModel(
       `AI agent request failed (${response.status}): ${toolErrorMessage(parsed)}`,
     );
   }
-  const choices =
-    isRecord(parsed) && Array.isArray(parsed.choices) ? parsed.choices : [];
-  const first = choices[0];
-  const message = isRecord(first) && isRecord(first.message) ? first.message : null;
+  const message =
+    isRecord(parsed) && isRecord(parsed.message) ? parsed.message : null;
   if (!message) {
     throw new Error("AI agent returned no message");
   }
-  return message as ModelMessage;
+  return typeof message.content === "string" ? message.content.trim() : "";
 }
 
 export async function runAgentRequest(
@@ -323,35 +279,35 @@ export async function runAgentRequest(
   const fetchImpl = options.fetchImpl ?? fetch;
   const confirm = Boolean(options.confirm);
   const maxSteps = Math.max(1, options.maxSteps ?? 8);
-  const toolDefs = options.tools.map((tool) => ({
-    type: "function" as const,
-    function: {
-      name: tool.name,
-      description: tool.description,
-      parameters: tool.inputSchema,
-    },
-  }));
+  const toolNames = new Set(options.tools.map((tool) => tool.name));
+  const format = buildDecisionSchema(options.tools);
+  const toolCatalog = buildToolCatalog(options.tools);
 
   const systemPrompt = [
     "You are BundleStack's store assistant for Shopify merchants.",
-    "The merchant describes what they want done in plain language. Choose the right BundleStack tools and call them to carry it out.",
+    'Reply with one JSON object matching the schema: {"tool": string, "arguments": object, "reply": string}.',
+    "Choose exactly one tool from the catalog, put its arguments in arguments, and wait for the tool result before choosing the next step.",
+    'When the request is finished, set tool to "none" and put the final short answer for the merchant in reply.',
     "Rules:",
     "- Use tools for store data. Never invent offer IDs, product IDs, collection IDs, or discount values.",
     "- Offer, promotion, and coupon IDs are internal IDs returned by list_* tools, never titles or codes. If the merchant names one, call the matching list tool first and use an exact id from its result.",
     "- Call exactly one tool at a time and wait for its result before choosing the next tool.",
     "- For reads, call the list or get tool first.",
-    "- Quantity tiers are objects like {\"minQty\":2,\"discountType\":\"percentage\",\"discountValue\":10}.",
+    '- Quantity tiers are objects like {"minQty":2,"discountType":"percentage","discountValue":10}.',
     "- Target with productIds or collectionIds, or allProducts: true, never both.",
     "- Write tools return a preview (needsConfirm) until the merchant confirms. When a write tool result has needsConfirm:true, never say it was created, updated, paused, or applied; show the preview and ask for approval. When writes are confirmed for the request, approved write tools apply.",
     "- If a tool returns ok:false, correct the call or tell the merchant what failed. Never claim success for a failed step.",
     "- Never claim a change was applied unless the tool result shows it was applied.",
     "- Keep the final reply short and clear about what you found or did.",
+    "Available tools:",
+    toolCatalog,
   ].join("\n");
+
   const confirmNote = confirm
     ? "The merchant has confirmed writes for this request, so approved write tools will apply."
     : "The merchant has not confirmed writes yet; write tools return a preview (needsConfirm) instead of applying.";
 
-  const messages: ChatMessage[] = [
+  const messages: AgentMessage[] = [
     { role: "system", content: systemPrompt },
     {
       role: "user",
@@ -362,34 +318,26 @@ export async function runAgentRequest(
   let pendingConfirmation = false;
   let reply = "";
 
-  const runToolCall = async (
+  const executeTool = async (
     toolName: string,
-    rawArgs: string,
-    callId: string,
+    modelArgs: Record<string, unknown>,
   ) => {
-    const parsed = parseToolArguments(rawArgs);
-    let cleanArgs: Record<string, unknown> = {};
-    let executedArgs: Record<string, unknown> = {};
-    let outcome: { ok: boolean; result: unknown; arguments?: Record<string, unknown> };
-    if ("error" in parsed) {
-      outcome = { ok: false, result: { error: parsed.error } };
-    } else {
-      cleanArgs = normalizeModelToolArgs(parsed.args);
-      delete cleanArgs.confirm;
-      executedArgs = cleanArgs;
-      try {
-        outcome = await options.execute(toolName, cleanArgs, confirm);
-        if (outcome.arguments) {
-          executedArgs = outcome.arguments;
-        }
-      } catch (error) {
-        outcome = {
-          ok: false,
-          result: {
-            error: error instanceof Error ? error.message : "Tool failed",
-          },
-        };
-      }
+    const cleanArgs = normalizeModelToolArgs(modelArgs);
+    delete cleanArgs.confirm;
+    let outcome: {
+      ok: boolean;
+      result: unknown;
+      arguments?: Record<string, unknown>;
+    };
+    try {
+      outcome = await options.execute(toolName, cleanArgs, confirm);
+    } catch (error) {
+      outcome = {
+        ok: false,
+        result: {
+          error: error instanceof Error ? error.message : "Tool failed",
+        },
+      };
     }
     if (
       outcome.ok &&
@@ -400,89 +348,51 @@ export async function runAgentRequest(
     }
     steps.push({
       tool: toolName,
-      arguments: executedArgs,
+      arguments: outcome.arguments ?? cleanArgs,
       ok: outcome.ok,
       result: outcome.result,
     });
-    messages.push({
-      role: "tool",
-      tool_call_id: callId,
-      name: toolName,
-      content: JSON.stringify(outcome),
-    });
+    return outcome;
   };
 
-  const maxEmptyRetries = 2;
   for (let iteration = 0; iteration < maxSteps; iteration += 1) {
     let content = "";
-    let toolCalls: ModelToolCall[] = [];
-    let embedded: ReturnType<typeof parseEmbeddedToolCall> = null;
-    let answered = false;
-    for (let attempt = 0; attempt <= maxEmptyRetries; attempt += 1) {
-      const message = await callModel(config, fetchImpl, {
+    for (let attempt = 0; attempt <= EMPTY_RETRIES && !content; attempt += 1) {
+      content = await callStructuredModel(config, fetchImpl, {
         model: config.model,
         messages,
-        tools: toolDefs,
-        tool_choice: "auto",
-        temperature: 0.1,
-        stream: false,
+        format,
+        options: { temperature: 0.1 },
       });
-      content =
-        typeof message.content === "string" ? message.content.trim() : "";
-      // Small models often batch dependent calls (for example list then update
-      // by a guessed ID). Run one call per turn so each next call sees results.
-      toolCalls = normalizeToolCalls(message).slice(0, 1);
-      embedded =
-        toolCalls.length === 0 && content
-          ? parseEmbeddedToolCall(content)
-          : null;
-      if (content || toolCalls.length > 0 || embedded) {
-        answered = true;
-        break;
-      }
-      // An empty turn happens when the upstream server drops a malformed tool
-      // call. Retrying the same turn usually returns a valid call.
     }
-    if (!answered) {
+    if (!content) {
       break;
     }
 
-    if (toolCalls.length === 0) {
-      if (embedded && iteration < maxSteps - 1) {
-        const callId = `call_embedded_${iteration + 1}`;
-        messages.push({
-          role: "assistant",
-          content: "",
-          tool_calls: [
-            {
-              id: callId,
-              type: "function",
-              function: {
-                name: embedded.name,
-                arguments: JSON.stringify(embedded.arguments),
-              },
-            },
-          ],
-        });
-        await runToolCall(
-          embedded.name,
-          JSON.stringify(embedded.arguments),
-          callId,
-        );
-        continue;
-      }
+    const decision = parseDecision(content);
+    if (!decision) {
       reply = content;
       break;
     }
-
-    messages.push({
-      role: "assistant",
-      content,
-      tool_calls: toolCalls,
-    });
-    for (const call of toolCalls) {
-      await runToolCall(call.function.name, call.function.arguments, call.id);
+    if (!decision.tool) {
+      reply = decision.reply;
+      break;
     }
+    if (!toolNames.has(decision.tool)) {
+      messages.push({ role: "assistant", content });
+      messages.push({
+        role: "user",
+        content: `The tool "${decision.tool}" is not available. Choose one tool from the catalog or "none".`,
+      });
+      continue;
+    }
+
+    messages.push({ role: "assistant", content });
+    const outcome = await executeTool(decision.tool, decision.arguments);
+    messages.push({
+      role: "user",
+      content: `Tool ${decision.tool} result: ${JSON.stringify(outcome)}`,
+    });
   }
 
   if (!reply) {

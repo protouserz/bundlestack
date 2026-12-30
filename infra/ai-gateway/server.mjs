@@ -142,6 +142,64 @@ async function handleModels(res) {
   }
 }
 
+async function handleStructuredChat(req, res) {
+  let body;
+  try {
+    body = await readJsonBody(req);
+  } catch (error) {
+    openAiError(res, 400, error.message, "invalid_body");
+    return;
+  }
+  if (!body || typeof body !== "object" || Array.isArray(body)) {
+    openAiError(res, 400, "JSON object body required", "invalid_body");
+    return;
+  }
+  if (!Array.isArray(body.messages) || body.messages.length === 0) {
+    openAiError(res, 400, "messages array is required", "invalid_body");
+    return;
+  }
+  if (!body.format || typeof body.format !== "object") {
+    openAiError(res, 400, "format schema object is required", "invalid_body");
+    return;
+  }
+
+  const payload = {
+    model: DEFAULT_MODEL,
+    messages: body.messages,
+    format: body.format,
+    stream: false,
+    keep_alive: -1,
+    ...(body.options && typeof body.options === "object"
+      ? { options: body.options }
+      : {}),
+  };
+
+  try {
+    const upstream = await upstreamFetch("/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    const text = await upstream.text();
+    let parsed;
+    try {
+      parsed = JSON.parse(text);
+    } catch {
+      parsed = { error: { message: text || "Upstream error" } };
+    }
+    sendJson(res, upstream.status, parsed);
+  } catch (error) {
+    const timedOut =
+      error && (error.name === "TimeoutError" || error.name === "AbortError");
+    openAiError(
+      res,
+      timedOut ? 504 : 502,
+      timedOut ? "Model request timed out" : "Model server unavailable",
+      timedOut ? "upstream_timeout" : "upstream_error",
+    );
+  }
+}
+
 async function handleChatCompletions(req, res) {
   let body;
   try {
@@ -268,6 +326,10 @@ const server = http.createServer(async (req, res) => {
   }
   if (req.method === "POST" && pathname === "/v1/chat/completions") {
     await handleChatCompletions(req, res);
+    return;
+  }
+  if (req.method === "POST" && pathname === "/v1/structured/chat") {
+    await handleStructuredChat(req, res);
     return;
   }
 

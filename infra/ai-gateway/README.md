@@ -4,6 +4,15 @@ Token-gated OpenAI-compatible gateway in front of a self-hosted Ollama model on
 the Hetzner server. BundleStack's MCP `assistant` tool calls this gateway to
 turn plain-language merchant requests into BundleStack tool calls.
 
+## Endpoints
+
+| Method | Path | Auth | Purpose |
+| --- | --- | --- | --- |
+| GET | `/health` | none | Liveness and model name |
+| GET | `/v1/models` | Bearer | List installed models |
+| POST | `/v1/chat/completions` | Bearer | OpenAI-compatible chat |
+| POST | `/v1/structured/chat` | Bearer | Ollama `/api/chat` with a JSON `format` schema, used by BundleStack's agent for reliable tool selection |
+
 ## Containers (Hetzner, Docker network `coolify`)
 
 - `ai-ollama` — `ollama/ollama` with `qwen2.5:3b`, internal only, persisted in

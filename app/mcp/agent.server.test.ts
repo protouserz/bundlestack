@@ -29,6 +29,11 @@ const tools: AgentToolDefinition[] = [
       required: ["id", "status"],
     },
   },
+  {
+    name: "create_quantity_offer",
+    description: "Create quantity offer",
+    inputSchema: { type: "object", properties: {} },
+  },
 ];
 
 function jsonResponse(payload: unknown, status = 200) {
@@ -38,44 +43,28 @@ function jsonResponse(payload: unknown, status = 200) {
   });
 }
 
+function structuredResponse(decision: Record<string, unknown>) {
+  return jsonResponse({
+    message: { role: "assistant", content: JSON.stringify(decision) },
+  });
+}
+
 describe("MCP agent", () => {
   it("reads config and reports missing tokens", () => {
     expect(agentConfigured({ ...config, apiToken: "" })).toBe(false);
     expect(getAgentConfig().model).toBeTruthy();
   });
 
-  it("executes model tool calls and returns the final reply", async () => {
+  it("uses structured decisions to run tools and return the final reply", async () => {
     const fetchImpl = vi
       .fn<typeof fetch>()
       .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            {
-              message: {
-                role: "assistant",
-                content: "",
-                tool_calls: [
-                  {
-                    id: "call_1",
-                    type: "function",
-                    function: { name: "list_offers", arguments: "{}" },
-                  },
-                ],
-              },
-            },
-          ],
-        }),
+        structuredResponse({ tool: "list_offers", arguments: {} }),
       )
       .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            {
-              message: {
-                role: "assistant",
-                content: "You have one active offer: Summer sale.",
-              },
-            },
-          ],
+        structuredResponse({
+          tool: "none",
+          reply: "You have one active offer: Summer sale.",
         }),
       );
     const execute = vi
@@ -96,47 +85,34 @@ describe("MCP agent", () => {
     expect(execute).toHaveBeenCalledWith("list_offers", {}, false);
     expect(fetchImpl).toHaveBeenCalledTimes(2);
     const firstCall = fetchImpl.mock.calls[0];
-    expect(firstCall[0]).toBe("https://ai.example.test/v1/chat/completions");
+    expect(firstCall[0]).toBe("https://ai.example.test/v1/structured/chat");
     const headers = firstCall[1]?.headers as Record<string, string>;
     expect(headers.Authorization).toBe("Bearer test-token");
+    const body = JSON.parse(String(firstCall[1]?.body)) as {
+      format: { properties: { tool: { enum: string[] } } };
+      messages: Array<{ role: string; content: string }>;
+    };
+    expect(body.format.properties.tool.enum).toEqual(
+      expect.arrayContaining(["list_offers", "set_offer_status", "none"]),
+    );
+    const userMessage = body.messages.find((message) => message.role === "user");
+    expect(userMessage?.content).toContain("list my offers");
+    expect(userMessage?.content).toContain("demo.myshopify.com");
   });
 
   it("forces confirmation gates and strips model-supplied confirm flags", async () => {
     const fetchImpl = vi
       .fn<typeof fetch>()
       .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            {
-              message: {
-                role: "assistant",
-                content: "",
-                tool_calls: [
-                  {
-                    id: "call_1",
-                    type: "function",
-                    function: {
-                      name: "set_offer_status",
-                      arguments:
-                        '{"id":"offer-1","status":"paused","confirm":true}',
-                    },
-                  },
-                ],
-              },
-            },
-          ],
+        structuredResponse({
+          tool: "set_offer_status",
+          arguments: { id: "offer-1", status: "paused", confirm: true },
         }),
       )
       .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            {
-              message: {
-                role: "assistant",
-                content: "Preview ready. Confirm to pause the offer.",
-              },
-            },
-          ],
+        structuredResponse({
+          tool: "none",
+          reply: "Preview ready. Confirm to pause the offer.",
         }),
       );
     const execute = vi.fn().mockResolvedValue({
@@ -162,202 +138,26 @@ describe("MCP agent", () => {
     });
   });
 
-  it("parses embedded JSON tool calls from smaller models", async () => {
-    const fetchImpl = vi
-      .fn<typeof fetch>()
-      .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            {
-              message: {
-                role: "assistant",
-                content: '{"name":"list_offers","arguments":{}}',
-              },
-            },
-          ],
-        }),
-      )
-      .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            { message: { role: "assistant", content: "No offers yet." } },
-          ],
-        }),
-      );
-    const execute = vi.fn().mockResolvedValue({ ok: true, result: [] });
-
-    const result = await runAgentRequest("demo.myshopify.com", "list offers", {
-      tools,
-      execute,
-      config,
-      fetchImpl,
-    });
-
-    expect(result.reply).toBe("No offers yet.");
-    expect(execute).toHaveBeenCalledWith("list_offers", {}, false);
-  });
-
-  it("runs only one tool call per model turn", async () => {
-    const fetchImpl = vi
-      .fn<typeof fetch>()
-      .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            {
-              message: {
-                role: "assistant",
-                content: "",
-                tool_calls: [
-                  {
-                    id: "call_1",
-                    type: "function",
-                    function: { name: "list_offers", arguments: "{}" },
-                  },
-                  {
-                    id: "call_2",
-                    type: "function",
-                    function: {
-                      name: "set_offer_status",
-                      arguments: '{"id":"guessed","status":"paused"}',
-                    },
-                  },
-                ],
-              },
-            },
-          ],
-        }),
-      )
-      .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            {
-              message: { role: "assistant", content: "Preview ready." },
-            },
-          ],
-        }),
-      );
-    const execute = vi.fn().mockResolvedValueOnce({
-      ok: true,
-      result: [{ id: "offer-1", status: "active" }],
-    });
-
-    const result = await runAgentRequest("demo.myshopify.com", "list offers", {
-      tools,
-      execute,
-      config,
-      fetchImpl,
-    });
-
-    expect(execute).toHaveBeenCalledTimes(1);
-    expect(execute).toHaveBeenCalledWith("list_offers", {}, false);
-    expect(result.steps).toHaveLength(1);
-    const secondMessages = JSON.parse(
-      String(fetchImpl.mock.calls[1]?.[1]?.body),
-    ).messages as Array<{ role: string; tool_calls?: unknown[] }>;
-    const assistantTurn = secondMessages.find(
-      (message) => message.role === "assistant",
-    );
-    expect(assistantTurn?.tool_calls).toHaveLength(1);
-  });
-
-  it("retries empty model turns after a dropped tool call", async () => {
-    const fetchImpl = vi
-      .fn<typeof fetch>()
-      .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            { message: { role: "assistant", content: "" } },
-          ],
-        }),
-      )
-      .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            {
-              message: {
-                role: "assistant",
-                content: "",
-                tool_calls: [
-                  {
-                    id: "call_1",
-                    type: "function",
-                    function: { name: "list_offers", arguments: "{}" },
-                  },
-                ],
-              },
-            },
-          ],
-        }),
-      )
-      .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            { message: { role: "assistant", content: "No offers yet." } },
-          ],
-        }),
-      );
-    const execute = vi.fn().mockResolvedValue({ ok: true, result: [] });
-
-    const result = await runAgentRequest("demo.myshopify.com", "list offers", {
-      tools,
-      execute,
-      config,
-      fetchImpl,
-    });
-
-    expect(result.reply).toBe("No offers yet.");
-    expect(result.steps).toHaveLength(1);
-    expect(fetchImpl).toHaveBeenCalledTimes(3);
-  });
-
   it("normalizes tier aliases and conflicting targeting from small models", async () => {
     const fetchImpl = vi
       .fn<typeof fetch>()
       .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            {
-              message: {
-                role: "assistant",
-                content: "",
-                tool_calls: [
-                  {
-                    id: "call_1",
-                    type: "function",
-                    function: {
-                      name: "create_quantity_offer",
-                      arguments: JSON.stringify({
-                        title: "AI Test",
-                        allProducts: true,
-                        productIds: ["gid://shopify/Product/1"],
-                        status: "active",
-                        tiers: [
-                          {
-                            buyQuantity: 2,
-                            getDiscount: 0.1,
-                            getQuantity: 1,
-                          },
-                          {
-                            minQuantity: "3",
-                            type: "percentage",
-                            percent: "15%",
-                          },
-                        ],
-                      }),
-                    },
-                  },
-                ],
-              },
-            },
-          ],
+        structuredResponse({
+          tool: "create_quantity_offer",
+          arguments: {
+            title: "AI Test",
+            allProducts: true,
+            productIds: ["gid://shopify/Product/1"],
+            status: "active",
+            tiers: [
+              { buyQuantity: 2, getDiscount: 0.1, getQuantity: 1 },
+              { minQuantity: "3", type: "percentage", percent: "15%" },
+            ],
+          },
         }),
       )
       .mockResolvedValueOnce(
-        jsonResponse({
-          choices: [
-            { message: { role: "assistant", content: "Offer created." } },
-          ],
-        }),
+        structuredResponse({ tool: "none", reply: "Offer created." }),
       );
     const execute = vi.fn().mockResolvedValue({
       ok: true,
@@ -367,20 +167,7 @@ describe("MCP agent", () => {
     const result = await runAgentRequest(
       "demo.myshopify.com",
       "create the offer",
-      {
-        tools: [
-          ...tools,
-          {
-            name: "create_quantity_offer",
-            description: "Create offer",
-            inputSchema: { type: "object", properties: {} },
-          },
-        ],
-        execute,
-        confirm: true,
-        config,
-        fetchImpl,
-      },
+      { tools, execute, confirm: true, config, fetchImpl },
     );
 
     expect(execute).toHaveBeenCalledWith(
@@ -406,6 +193,84 @@ describe("MCP agent", () => {
       true,
     );
     expect(result.reply).toBe("Offer created.");
+  });
+
+  it("retries empty model responses", async () => {
+    const fetchImpl = vi
+      .fn<typeof fetch>()
+      .mockResolvedValueOnce(
+        jsonResponse({ message: { role: "assistant", content: "" } }),
+      )
+      .mockResolvedValueOnce(
+        structuredResponse({ tool: "list_offers", arguments: {} }),
+      )
+      .mockResolvedValueOnce(
+        structuredResponse({ tool: "none", reply: "No offers yet." }),
+      );
+    const execute = vi.fn().mockResolvedValue({ ok: true, result: [] });
+
+    const result = await runAgentRequest("demo.myshopify.com", "list offers", {
+      tools,
+      execute,
+      config,
+      fetchImpl,
+    });
+
+    expect(result.reply).toBe("No offers yet.");
+    expect(result.steps).toHaveLength(1);
+    expect(fetchImpl).toHaveBeenCalledTimes(3);
+  });
+
+  it("corrects unavailable tool choices and continues", async () => {
+    const fetchImpl = vi
+      .fn<typeof fetch>()
+      .mockResolvedValueOnce(
+        structuredResponse({ tool: "assistant", arguments: {} }),
+      )
+      .mockResolvedValueOnce(
+        structuredResponse({ tool: "list_offers", arguments: {} }),
+      )
+      .mockResolvedValueOnce(
+        structuredResponse({ tool: "none", reply: "Found four offers." }),
+      );
+    const execute = vi.fn().mockResolvedValue({ ok: true, result: [] });
+
+    const result = await runAgentRequest("demo.myshopify.com", "list offers", {
+      tools,
+      execute,
+      config,
+      fetchImpl,
+    });
+
+    expect(result.reply).toBe("Found four offers.");
+    expect(execute).toHaveBeenCalledTimes(1);
+    const secondBody = JSON.parse(
+      String(fetchImpl.mock.calls[1]?.[1]?.body),
+    ) as { messages: Array<{ role: string; content: string }> };
+    expect(
+      secondBody.messages.some((message) =>
+        message.content.includes('"assistant" is not available'),
+      ),
+    ).toBe(true);
+  });
+
+  it("accepts plain text replies without a decision object", async () => {
+    const fetchImpl = vi.fn<typeof fetch>().mockResolvedValueOnce(
+      jsonResponse({
+        message: { role: "assistant", content: "I need more details first." },
+      }),
+    );
+    const execute = vi.fn();
+
+    const result = await runAgentRequest("demo.myshopify.com", "help", {
+      tools,
+      execute,
+      config,
+      fetchImpl,
+    });
+
+    expect(result.reply).toBe("I need more details first.");
+    expect(execute).not.toHaveBeenCalled();
   });
 
   it("surfaces model HTTP failures", async () => {

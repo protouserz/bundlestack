@@ -412,23 +412,42 @@ export async function runAgentRequest(
     });
   };
 
+  const maxEmptyRetries = 2;
   for (let iteration = 0; iteration < maxSteps; iteration += 1) {
-    const message = await callModel(config, fetchImpl, {
-      model: config.model,
-      messages,
-      tools: toolDefs,
-      tool_choice: "auto",
-      temperature: 0.1,
-      stream: false,
-    });
-    const content =
-      typeof message.content === "string" ? message.content.trim() : "";
-    // Small models often batch dependent calls (for example list then update by
-    // a guessed ID). Run one call per turn so each next call sees real results.
-    const toolCalls = normalizeToolCalls(message).slice(0, 1);
+    let content = "";
+    let toolCalls: ModelToolCall[] = [];
+    let embedded: ReturnType<typeof parseEmbeddedToolCall> = null;
+    let answered = false;
+    for (let attempt = 0; attempt <= maxEmptyRetries; attempt += 1) {
+      const message = await callModel(config, fetchImpl, {
+        model: config.model,
+        messages,
+        tools: toolDefs,
+        tool_choice: "auto",
+        temperature: 0.1,
+        stream: false,
+      });
+      content =
+        typeof message.content === "string" ? message.content.trim() : "";
+      // Small models often batch dependent calls (for example list then update
+      // by a guessed ID). Run one call per turn so each next call sees results.
+      toolCalls = normalizeToolCalls(message).slice(0, 1);
+      embedded =
+        toolCalls.length === 0 && content
+          ? parseEmbeddedToolCall(content)
+          : null;
+      if (content || toolCalls.length > 0 || embedded) {
+        answered = true;
+        break;
+      }
+      // An empty turn happens when the upstream server drops a malformed tool
+      // call. Retrying the same turn usually returns a valid call.
+    }
+    if (!answered) {
+      break;
+    }
 
     if (toolCalls.length === 0) {
-      const embedded = content ? parseEmbeddedToolCall(content) : null;
       if (embedded && iteration < maxSteps - 1) {
         const callId = `call_embedded_${iteration + 1}`;
         messages.push({
@@ -458,7 +477,7 @@ export async function runAgentRequest(
 
     messages.push({
       role: "assistant",
-      content: typeof message.content === "string" ? message.content : "",
+      content,
       tool_calls: toolCalls,
     });
     for (const call of toolCalls) {

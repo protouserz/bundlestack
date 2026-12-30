@@ -260,6 +260,56 @@ describe("MCP agent", () => {
     expect(assistantTurn?.tool_calls).toHaveLength(1);
   });
 
+  it("retries empty model turns after a dropped tool call", async () => {
+    const fetchImpl = vi
+      .fn<typeof fetch>()
+      .mockResolvedValueOnce(
+        jsonResponse({
+          choices: [
+            { message: { role: "assistant", content: "" } },
+          ],
+        }),
+      )
+      .mockResolvedValueOnce(
+        jsonResponse({
+          choices: [
+            {
+              message: {
+                role: "assistant",
+                content: "",
+                tool_calls: [
+                  {
+                    id: "call_1",
+                    type: "function",
+                    function: { name: "list_offers", arguments: "{}" },
+                  },
+                ],
+              },
+            },
+          ],
+        }),
+      )
+      .mockResolvedValueOnce(
+        jsonResponse({
+          choices: [
+            { message: { role: "assistant", content: "No offers yet." } },
+          ],
+        }),
+      );
+    const execute = vi.fn().mockResolvedValue({ ok: true, result: [] });
+
+    const result = await runAgentRequest("demo.myshopify.com", "list offers", {
+      tools,
+      execute,
+      config,
+      fetchImpl,
+    });
+
+    expect(result.reply).toBe("No offers yet.");
+    expect(result.steps).toHaveLength(1);
+    expect(fetchImpl).toHaveBeenCalledTimes(3);
+  });
+
   it("normalizes tier aliases and conflicting targeting from small models", async () => {
     const fetchImpl = vi
       .fn<typeof fetch>()

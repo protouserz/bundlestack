@@ -18,6 +18,7 @@ module.exports = {
     browser: true,
     commonjs: true,
     es6: true,
+    es2022: true,
   },
   ignorePatterns: ["!**/.server", "!**/.client", "extensions/"],
 
@@ -50,6 +51,9 @@ module.exports = {
       },
       rules: {
         "react/no-unknown-property": ["error", { ignore: ["variant"] }],
+        // Props are validated by TypeScript in this project; the rule only
+        // misfires on generated JavaScript (e.g. the javascript branch).
+        "react/prop-types": "off",
       },
     },
 
@@ -91,6 +95,7 @@ module.exports = {
     },
   ],
   globals: {
+    process: "readonly",
     shopify: "readonly"
   },
 };

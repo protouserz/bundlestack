@@ -9,10 +9,16 @@ Canonical English copy lives in [`docs/app-store-listing.md`](../app-store-listi
 | Field | Live copy |
 |-------|-----------|
 | App name | **BundleStack: Quantity Breaks** (must match `shopify.app.toml`) |
-| Tagline | **Quantity breaks, volume discounts & bundles that boost AOV** |
+| Subtitle / app card subtitle (max 62) | **Quantity breaks, bundles & upsells managed with AI (MCP)** |
 | App introduction (max 100) | See 100-character intro below |
 | App details (max 500) | See 500-character details below |
-| Search keywords | `quantity breaks, volume discount, bundle discounts, tiered pricing, buy more save more, bulk discounts, product bundles, bundle builder, bogo, free gifts` |
+| Search terms (max 5) | `quantity breaks`, `product bundles`, `volume discount`, `bundle discounts`, `buy more save more` |
+| Title tag (max 60) | `BundleStack: Quantity Breaks, Bundles, Upsells & AI` |
+| Meta description (max 160) | `Quantity breaks, bundles, BOGO, cart drawer & checkout upsells. AI recommendations, free shipping & funnel analytics. Free plan; Pro $2/month.` |
+| Integrations | `ChatGPT`, `Claude`, `Cursor` |
+| GA4 Measurement ID | `G-NK5FG25CEE` (API secret entered separately in Partners) |
+| Primary category | Marketing and conversion › Upsell and bundles › Upsell and cross-sell |
+| Product bundles tag | Appeal submitted 31 Dec 2026 (max 2 tags per app; review up to 7 days) |
 
 App name changes must be made in both **Partners → Basic app information** and `name` in `shopify.app.toml`, then deployed — Shopify fails a name-mismatch check if they diverge.
 
@@ -31,14 +37,23 @@ Do not paste the long docs draft into App details. It will hit 500/500 and cut o
 
 **App introduction (100 chars):**
 ```
-Quantity breaks, volume discounts & bundle deals. Buy 2 save 10%, Buy 3 save 15%, BOGO & free gifts.
+Quantity breaks, bundles, cart drawer & checkout upsells. AI assistants (MCP) manage offers.
 ```
 
 **App details (under 500 chars):**
 ```
-Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on the product page, then the discount applies at checkout.
+Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% with ribbon badges and Subscribe & Save.
 
-Create an offer for products or collections. From Buy 2, shoppers can mix items from those collections. BOGO, free gifts, mix and match, bundle builders, product bundles, tiered pricing, buy more save more, bulk discounts, upsells, and discount codes are included. Discounts sync automatically. Unlimited offers. Free to install.
+Create BOGO, free gifts, progressive gifts, mix & match, bundle builders, upsells, and coupons. Pro adds a cart drawer, announcement bar, pop-ups, custom CSS/HTML, checkout and thank-you upsells, AI recommendations, add-ons, free shipping, and funnel analytics. Connect AI assistants over MCP. Discounts sync automatically. Free to install.
+```
+
+**Features (5 x 80 chars):**
+```
+Quantity breaks, volume discounts, BOGO, free gifts & tiered pricing
+Mix & match, bundle builders, and frequently bought together upsells
+Cart drawer, announcement bar, pop-ups, custom CSS, HTML & rules
+Checkout & thank-you upsells, AI recommendations, add-ons, free shipping
+Funnel analytics, optimization suggestions, reports & AI assistant (MCP)
 ```
 
 ---

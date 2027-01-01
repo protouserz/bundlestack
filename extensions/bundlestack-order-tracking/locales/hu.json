@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Szállítmány követése",
+    "carrier": "Szállító",
+    "trackingNumber": "Követési szám",
+    "trackPackage": "Csomag követése",
+    "fulfilled": "Teljesítve",
+    "noTracking": "A követési adatok itt jelennek meg, miután a rendelését elküldtük.",
+    "menuAction": "Szállítmány követése",
+    "shippedWith": "Küldte: {{company}}"
+  }
+}

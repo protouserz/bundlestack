@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "物流追蹤",
+    "carrier": "貨運業者",
+    "trackingNumber": "物流單號",
+    "trackPackage": "追蹤包裹",
+    "fulfilled": "已出貨",
+    "noTracking": "訂單出貨後，物流資訊將顯示於此。",
+    "menuAction": "追蹤物流",
+    "shippedWith": "由 {{company}} 出貨"
+  }
+}

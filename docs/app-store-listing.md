@@ -13,31 +13,63 @@ Keep the **app name** as `BundleStack: Quantity Breaks` so it matches `shopify.a
 
 ## Other languages
 
-Shopify auto-translates this English listing into Brazilian Portuguese, Danish, Dutch, French, German, Simplified Chinese, Spanish, and Swedish unless you supply your own copy. Paste the translations in [`app-store-listing-i18n.md`](./app-store-listing-i18n.md) so those pages match **Free + Pro**, then add Italian, Japanese, Korean, and Traditional Chinese.
+The listing is published in **37 languages** — the same locales the app's admin and storefront ship (`app/i18n/*.ts`): English, Arabic, Bulgarian, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Lithuanian, Malay, Norwegian (Bokmål), Polish, Portuguese (Brazil), Portuguese (Portugal), Romanian, Russian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Urdu, and Vietnamese.
 
-Keep the **app name** `BundleStack: Quantity Breaks` in every language.
+Shopify auto-translates the English primary listing into those languages. Curated copy that overrides the top 12 languages (so pricing stays Free + Pro and AI/MCP wording stays consistent) lives in [`app-store-listing-i18n.md`](./app-store-listing-i18n.md) and [`app-store-listing-i18n.json`](./app-store-listing-i18n.json). Keep the **app name** `BundleStack: Quantity Breaks` in every language.
+
+The listing editor only exposes the English primary listing, so the English copy below is the source of truth. Saving it refreshes Shopify's translations.
 
 ## App name (max 30 characters)
 
 BundleStack: Quantity Breaks
 
-## Tagline (Basic app information — not on the listing-content page; keep under 60 chars)
+## Tagline / App card subtitle (max 62 characters in the listing editor)
 
-Quantity breaks, volume discounts & bundles that boost AOV
+Quantity breaks, bundles & upsells managed with AI (MCP)
+
+(Basic app information tagline: `Quantity breaks, volume discounts & bundles that boost AOV` — keep in sync if edited there.)
 
 ## App introduction (max 100 characters)
 
-Quantity breaks, bundles, mix & match, BOGO, free gifts, ribbon badges & Subscribe & Save.
+Quantity breaks, bundles, cart drawer & checkout upsells. AI assistants (MCP) manage offers.
 
 ## App details (max 500 characters) — paragraphs only, NO bullet lists
 
-Quantity breaks and volume discounts that grow order value. Buy 2 save 10% or Buy 3 save 15%, plus Most Popular, Best Seller, or Trending ribbon badges. Enable Subscribe & Save for recurring deliveries.
+Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% with ribbon badges and Subscribe & Save.
 
-Offer products or collections: BOGO, free gifts, progressive gifts, mix & match, bundle builders, upsells, and coupons. Style with row or wrap layouts, custom brand colors, and photo tags. See results with offer reporting and A/B testing. Discounts sync automatically. Free to install.
+Create BOGO, free gifts, progressive gifts, mix & match, bundle builders, upsells, and coupons. Pro adds a cart drawer, announcement bar, pop-ups, custom CSS/HTML, checkout and thank-you upsells, AI recommendations, add-ons, free shipping, and funnel analytics. Connect AI assistants over MCP. Discounts sync automatically. Free to install.
 
-## Search keywords
+## App category & categories
 
-quantity breaks, volume discount, bundle discounts, tiered pricing, buy more save more, bulk discounts, product bundles, bundle builder, bogo, free gifts, progressive gifts, subscribe and save
+- **Primary category:** Marketing and conversion › Upsell and bundles › Upsell and cross-sell
+- **Product bundles slot:** Shopify allows up to 2 category tags per app. A **Taxonomy Appeal** was submitted (31 Dec 2026) to add **Product bundles** as the second tag alongside Upsell and cross-sell (submitting an appeal pauses any Category Ads; review takes up to 7 days).
+- **App category details (selected):**
+  - Offers and recommendations: AI recommendations, Bundles, Free gifts, Free shipping, Frequently bought together, Gift wrap, Priority processing, Product add-ons, Product recommendations, Quantity breaks, Shipping protection, Subscription upgrade, Tiered discounts, Volume discounts, Warranties
+  - Customization: Announcement bar, Cart drawer, Cart upsell, Checkout upsell, Custom CSS, Custom HTML, Custom rules, Multi-currency, Multi-language, One-click add-ons, Pop-ups, Product page upsell, Progress bar, Sticky cart, Thank you page upsell
+  - Analytics: A/B testing, Click-through rates, Conversion rates, Funnel performance, Optimization suggestions, Recommendation performance
+- **Integrations:** ChatGPT, Claude, Cursor
+
+## App discovery content
+
+- **App card subtitle (max 62):** Quantity breaks, bundles & upsells managed with AI (MCP)
+- **Title tag (max 60):** BundleStack: Quantity Breaks, Bundles, Upsells & AI
+- **Meta description (max 160):** Quantity breaks, bundles, BOGO, cart drawer & checkout upsells. AI recommendations, free shipping & funnel analytics. Free plan; Pro $2/month.
+
+## Search terms (max 5 terms, 20 characters each on the listing form)
+
+quantity breaks, product bundles, volume discount, bundle discounts, buy more save more
+
+(Broader keyword bank for web/SEO copy: bulk discounts, bundle builder, bogo, free gifts, progressive gifts, subscribe and save, tiered pricing.)
+
+## Tracking (Google Analytics 4)
+
+Configured under **Distribution → App Store listing → Tracking information → Google analytics code**:
+
+- **Measurement ID:** `G-NK5FG25CEE`
+- **API Secret:** stored in Partners (Measurement Protocol secret named `BundleStack App Store listing`, created in the GA4 stream settings; do not commit the secret)
+- **GA4 account/property/stream:** Account `J & I Technology Solutions` → Property `BundleStack` → Web stream `BundleStack App Store` (`https://bundlestack.jitechnologysolutions.com`, stream ID 16666189549).
+
+The Measurement ID tracks App Store listing page views. Adding the Measurement Protocol API secret enables Shopify to send app-install conversion events too. Replace the secret in Partners if it is ever rotated.
 
 ## Support
 
@@ -68,24 +100,28 @@ Checkout coupons, sync & store health
 
 ### Pro — $2 / month
 
-**Short description:** Email customer support and AI assistants (MCP)
+**Short description:** Storefront customization, checkout upsells, analytics, email support, and AI assistants (MCP)
 
 **Features (max 8, 40 characters each):**
 ```
 Everything in Free
+Cart drawer, announcement bar & pop-ups
+Custom CSS, HTML & custom rules
+Checkout & thank-you page upsells
+AI recs, add-ons & free shipping
+Funnel & recommendation analytics
 Connect AI assistants (MCP)
 Email customer support
-Help with offer setup questions
 ```
 
 ## Feature list (max 5, 80 characters each)
 
 ```
-Quantity breaks, volume discounts, and tiered pricing
-Ribbon badges, BOGO, free gifts, and progressive gifts
-Subscribe & Save recurring deliveries with extra discounts
-Mix and match, bundle builder, upsells, and coupons
-Offer reporting, A/B testing, layouts, and store health
+Quantity breaks, volume discounts, BOGO, free gifts & tiered pricing
+Mix & match, bundle builders, and frequently bought together upsells
+Cart drawer, announcement bar, pop-ups, custom CSS, HTML & rules
+Checkout & thank-you upsells, AI recommendations, add-ons, free shipping
+Funnel analytics, optimization suggestions, reports & AI assistant (MCP)
 ```
 
 ## Screenshot captions
@@ -130,11 +166,11 @@ Note: Shopify media rules forbid star ratings, review counts, or testimonial quo
 
 ## Feature video
 
-Promotional listing video (1600×900, ~2:14): `docs/app-store/bundlestack-listing-promo.mp4`
+Promotional listing video (1600×900, ~3:28): `docs/app-store/bundlestack-listing-promo.mp4`
 
 Hosted copy: https://bundlestack.jitechnologysolutions.com/bundlestack-listing.mp4
 
-The video is narration-only with a natural Microsoft neural female voice (Ava), timed to the product walkthrough: quantity breaks and mix-and-match on the product page, ribbon badges, Subscribe & Save and progressive gifts, layouts and brand colors, the full offer suite and no-code builder, cart upsells, built-in reporting and A/B testing, checkout discounts and demo coupon codes, and the free plan with $2 Pro email support. Shopify’s listing Video field requires a YouTube URL. Upload the file as unlisted, then paste that URL with thumbnail `docs/app-store/screenshots/listing-video-thumb-1600x900.png`.
+The video is narration-only with a natural Microsoft neural female voice (Ava), timed to the product walkthrough: quantity breaks and mix-and-match on the product page, ribbon badges, Subscribe & Save and progressive gifts, layouts and brand colors, the full offer suite and no-code builder, cart upsells, Pro storefront customization (announcement bar, pop-ups, sticky cart, cart drawer, custom CSS/HTML and rules), AI recommendations, product add-ons and free shipping, funnel and recommendation analytics with optimization tips, checkout discounts and demo coupon codes, and the Free vs $2/month Pro pricing comparison. Shopify’s listing Video field requires a YouTube URL. Upload the file as unlisted, then paste that URL with thumbnail `docs/app-store/screenshots/listing-video-thumb-1600x900.png`.
 
 ## Demo screencast script (~3 min)
 

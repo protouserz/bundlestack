@@ -40,6 +40,10 @@ type FunctionConfig = {
   recommendedProductIds?: string[];
   requireAll?: boolean;
   subscriptionDiscount?: number;
+  placement?: string;
+  mode?: string;
+  addonType?: string;
+  headline?: string;
   milestones?: Array<{
     threshold?: number;
     minSubtotal?: number;
@@ -633,6 +637,76 @@ function runFbt(
   );
 }
 
+function runAiRecommendation(
+  config: FunctionConfig,
+  lines: MatchingLine[],
+  m: CheckoutMessages,
+): CartLinesDiscountsGenerateRunResult {
+  const discountValue = Number(config.discountValue) || 0;
+  if (discountValue <= 0) return { operations: [] };
+  const anchors = config.anchorProductIds?.length
+    ? config.anchorProductIds
+    : config.productIds ?? [];
+  const recommended = config.recommendedProductIds ?? [];
+  if (anchors.length === 0 || recommended.length === 0) {
+    return { operations: [] };
+  }
+  const anchorLines = linesForProducts(lines, anchors, false);
+  const recommendedLines = linesForProducts(lines, recommended, false);
+  if (anchorLines.length === 0 || recommendedLines.length === 0) {
+    return { operations: [] };
+  }
+  if (config.requireAll) {
+    for (const id of recommended) {
+      if (!recommendedLines.some((line) => line.productId === id)) {
+        return { operations: [] };
+      }
+    }
+  }
+  const map = new Map<string, number>();
+  markAllUnits(map, recommendedLines);
+  const discountType = config.discountType || "percentage";
+  const pct = Math.min(50, Math.max(0, discountValue));
+  return addLineDiscount(
+    interpolate(discountType === "fixed" ? m.fbtAmount : m.fbtPct, {
+      value: discountType === "percentage" ? pct : discountValue,
+    }),
+    map,
+    discountType === "fixed"
+      ? { fixedAmount: { amount: String(discountValue) } }
+      : { percentage: { value: pct } },
+  );
+}
+
+function runAddOn(
+  config: FunctionConfig,
+  lines: MatchingLine[],
+  m: CheckoutMessages,
+): CartLinesDiscountsGenerateRunResult {
+  const discountValue = Number(config.discountValue) || 0;
+  if (discountValue <= 0) return { operations: [] };
+  const addonIds = config.productIds ?? [];
+  if (addonIds.length === 0) return { operations: [] };
+  const addonLines = linesForProducts(lines, addonIds, false);
+  if (addonLines.length === 0) return { operations: [] };
+  const addonSet = new Set(addonIds);
+  const hasMainLine = lines.some((line) => !addonSet.has(line.productId));
+  if (!hasMainLine) return { operations: [] };
+  const map = new Map<string, number>();
+  markAllUnits(map, addonLines);
+  const discountType = config.discountType || "percentage";
+  const pct = Math.min(50, Math.max(0, discountValue));
+  return addLineDiscount(
+    interpolate(discountType === "fixed" ? m.fbtAmount : m.fbtPct, {
+      value: discountType === "percentage" ? pct : discountValue,
+    }),
+    map,
+    discountType === "fixed"
+      ? { fixedAmount: { amount: String(discountValue) } }
+      : { percentage: { value: pct } },
+  );
+}
+
 export function cartLinesDiscountsGenerateRun(
   input: CartInput,
 ): CartLinesDiscountsGenerateRunResult {
@@ -666,6 +740,15 @@ export function cartLinesDiscountsGenerateRun(
   }
   if (type === "fbt") {
     return runFbt(config ?? {}, catalogLines, m);
+  }
+  if (type === "ai_recommendation") {
+    return runAiRecommendation(config ?? {}, catalogLines, m);
+  }
+  if (type === "add_on") {
+    return runAddOn(config ?? {}, catalogLines, m);
+  }
+  if (type === "free_shipping") {
+    return { operations: [] };
   }
 
   const productIds = config?.productIds ?? [];

@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Sendungsverfolgung",
+    "carrier": "Versanddienstleister",
+    "trackingNumber": "Sendungsnummer",
+    "trackPackage": "Paket verfolgen",
+    "fulfilled": "Versendet",
+    "noTracking": "Die Sendungsverfolgung erscheint hier, sobald Ihre Bestellung versendet wurde.",
+    "menuAction": "Sendung verfolgen",
+    "shippedWith": "Versendet mit {{company}}"
+  }
+}

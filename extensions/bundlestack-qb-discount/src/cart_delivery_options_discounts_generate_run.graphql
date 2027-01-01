@@ -1,10 +1,33 @@
 query DeliveryInput {
   cart {
+    lines {
+      quantity
+      cost {
+        amountPerQuantity {
+          amount
+        }
+      }
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          id
+          product {
+            id
+          }
+        }
+      }
+    }
     deliveryGroups {
       id
+      deliveryOptions {
+        handle
+      }
     }
   }
   discount {
     discountClasses
+    metafield(namespace: "$app:bundlestack-qb-discount", key: "function-configuration") {
+      jsonValue
+    }
   }
 }

@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Miktar indirimleri ve toplu indirimler",
-    "description": "BundleStack Shopify'e miktar indirimleri, BOGO, bedava hediyeler, mix & match ve Subscribe & Save ekler. Şeritler, kademeli hediyeler, özel düzenler. Ücretsiz."
+    "description": "Temel teklifler, paketler, sepet çekmecesi, sepet/ödeme yükseltmeleri, Shopify için AI önerileri ve satış hunisi analitiği. Ücretsiz; Pro 2$/ay."
   },
   "hero": {
     "titleBefore": "Tekli siparişleri ",
     "titleHighlight": "daha büyük sepetlere dönüştürün",
-    "text": "Miktar indirimleri, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucu ve sepet satışları Ücretsiz planında — 2 alana %10 tasarruf edin, 3 alana %15 tasarruf edin — bir ürün sayfası widget'ı, fotoğraf etiketleri ve otomatik Shopify indirim senkronizasyonu ile. Pro, e-posta desteği için ayda 2 ABD dolarıdır.",
+    "text": "Temel teklifler, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucu ve Ücretsiz planındaki sepet yükseltmeleri — 2 al %10, 3 al %15 — ürün sayfası widget’ı, fotoğraf etiketleri ve otomatik Shopify indirim senkronizasyonu ile. Pro, duyuru çubuğu, sepet çekmecesi, açılır pencereler, yapışkan sepet, özel CSS, HTML ve kurallar, ödeme ve teşekkür sayfası yükseltmeleri, AI önerileri, ürün eklentileri, ücretsiz kargo ve satış hunisi analitiği için ayda 2$'dır.",
     "imageAlt": "2 Satın Al ve 3 Satın Al miktar indirimleri katmanı ve karıştır ve eşleştir seçici içeren ürün sayfası",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Büyümek için ihtiyacınız olan her şey AOV",
-    "subheading": "BundleStack, miktar indirimleri, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucu ve sık birlikte alınanlar'yi Ücretsiz planında tutar. Pro, e-posta desteği için ayda 2 ABD dolarıdır.",
+    "subheading": "BundleStack, temel teklifler, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucu ve sık birlikte alınanlar'ü Ücretsiz planında tutar. Pro, duyuru çubukları, sepet çekmecesi, açılır pencereler, özel CSS ve HTML, özel kurallar, ödeme ve teşekkür sayfası yükseltmeleri, AI önerileri, eklentiler, ücretsiz kargo ve satış hunisi analitiği için ayda 2$'dır.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widget, düzenler ve fotoğraf etiketleri",
-        "text": "BundleStack bloğunu ürün sayfasına bırakın. Alışveriş yapanlar tek tıklamayla bir seviye seçer. Yığılmış, sıralı veya sarma düzenlerini seçin, teklifleri kendi marka renklerinizle şekillendirin ve koleksiyon ve ürün fotoğraflarında teklif etiketlerini gösterin."
+        "title": "Duyuru çubuğu, sepet çekmecesi ve özel vitrin",
+        "text": "Ürün sayfasına BundleStack bloğunu bırakın ve tüm yolculuğu özelleştirin — ilerleme ölçerleri olan kapatılabilir duyuru çubukları, kayan sepet çekmecesi, açılır pencereler, sabit sepet, özel CSS, HTML, özel kurallar ve çoklu para birimi, çoklu dil metinleri."
       },
       {
         "icon": "🛒",
-        "title": "Karıştırın, eşleştirin, inşaatçılar ve ek satışlar yapın",
-        "text": "BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucu, sık birlikte alınanlar ve kuponlar, Ücretsiz planında kalır. Alışveriş yapanlar eşleşen ek satışı ürün sayfasından veya sepetten ekleyebilir."
+        "title": "Ödeme sırasında ek satışlar, AI önerileri ve satış hunisi analitiği",
+        "text": "Ana teklifler arasında karıştır ve eşleştir, paket oluşturucu, sık birlikte alınanlar ve kuponlar bulunmaktadır. Pro, ödeme ve teşekkür sayfası ek satışları, AI önerileri, ürün eklentileri, ücretsiz kargo teklifleri ve huniler ile öneri analitiği ve optimizasyon önerileri ekler."
       }
     ],
     "shots": [
       {
-        "alt": "Mağaza durumunu ve canlı teklif önizlemesini içeren BundleStack kontrol paneli",
-        "caption": "Kontrol paneli, mağaza durumu ve teklif önizlemesi"
+        "alt": "BundleStack Analitik paneli, huni adımlarını, öneri atıflarını ve optimizasyon önerilerini gösterir",
+        "caption": "Huni ve öneri analitiği ile optimizasyon ipuçları"
       },
       {
-        "alt": "Koleksiyon hedefleme ve düzen seçeneklerini içeren teklif listesi",
-        "caption": "Koleksiyon hedefleme ve düzen seçenekleri"
+        "alt": "BundleStack Mağaza ön yüzü özelleştirme ayarları ile duyuru çubuğu, özel CSS ve HTML ve sepet çekmece seçenekleri",
+        "caption": "Mağaza ön yüzü özelleştirme: duyuru çubuğu, sepet çekmece ve ödeme yükseltmeleri"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Yeni: rozetler, abonelikler ve kademeli hediyeler",
-    "subheading": "Ürün sayfalarını şerit rozetler, Abone ol ve kazan ve ücretsiz hediye kilometre taşlarıyla dönüşüm motoruna dönüştürün — hepsi BundleStack içinde yapılandırılır ve ödeme sayfasında otomatik indirim uygulanır.",
+    "subheading": "BundleStack Pro'de tüm satın alma yolculuğunu özelleştirin — ilerleme göstergeli, kapatılabilir duyuru çubukları, açılır pencereler, yapışkan sepet, kaydırmalı sepet çekmecesi, özel CSS, HTML ve kurallar, ödeme ve teşekkür sayfası ekleri, yapay zeka önerileri, ücretsiz kargo ve satış hunisi raporlaması.",
     "items": [
       {
         "icon": "🔥",
-        "title": "En popüler, En Çok Satan ve Trend rozetleri",
-        "text": "Müşterilerin en iyi teklifinizi bir bakışta görmesi için her adet kademesine veya kampanya kartına şerit rozet ekleyin."
+        "title": "Duyuru çubuğu, açılır pencereler ve yapışkan sepet",
+        "text": "Harcanan tutar veya miktar ilerlemesini gösteren kapatılabilir bir duyuru çubuğu, zamanlı açılır pencereler, yapışkan bir sepet düğmesi ve sayfaları, ürünleri ve sepetleri hedefleyen özel kurallar gösterin. Her dil için çeviriler ekleyin."
       },
       {
         "icon": "🔁",
-        "title": "Abone ol ve kazan",
-        "text": "Müşteriler sıklık seçiciyle tekrarlayan teslimatları seçsin ve adet indirimlerine ek abonelik indirimi kazansın."
+        "title": "Yükseltmeli kaydırmalı sepet çekmecesi",
+        "text": "Alışveriş sepeti sayfasını, sık birlikte alınanlar upsell'i, ücretsiz kargo ilerlemesini gösteren ve müşteriler sepete eklediğinde otomatik açılan bir kayan çekmece ile değiştirin."
       },
       {
-        "icon": "🎁",
-        "title": "Kademeli hediyeler",
-        "text": "Her harcama eşiğinde ücretsiz bir hediye açın. Hediyeler sepete otomatik eklenir ve ödeme sayfasında 0 $ olur."
+        "icon": "💳",
+        "title": "Ödeme ve teşekkür sayfası ek satışları",
+        "text": "Ödeme sırasında ve teşekkür sayfasında tek tıkla ürün eklentileri ve ek satışlar sunun — hediye paketi, öncelikli işlem, kargo koruması, garantiler ve abonelik yükseltmeleri."
+      },
+      {
+        "icon": "🎨",
+        "title": "Özel CSS, HTML ve çoklu para birimi",
+        "text": "Özel CSS ve HTML'yi güvenli olmayan işaretlemeler otomatik olarak temizlenmiş şekilde ekleyin, fiyatları müşterinin aktif para birimine göre formatlayın ve mağaza yazılarını dil bazında özelleştirin."
+      },
+      {
+        "icon": "🤖",
+        "title": "Yapay zekâ önerileri, eklentiler ve ücretsiz kargo",
+        "text": "Ürün sayfalarında, sepet ve ödeme sayfalarında yapay zekâ önerilerini ve ürün eklentilerini gösterin ve harcama veya miktar seviyesinde ücretsiz kargo açın."
+      },
+      {
+        "icon": "📊",
+        "title": "Huni ve öneri analitiği",
+        "text": "Gösterimler, tıklamalar, sepete eklemeler, ödemeler ve kullanım verilerini takip edin; teklif türüne göre öneri kaynaklarını gözden geçirin ve otomatik optimizasyon önerileri alın."
       }
     ],
-    "figureAlt": "En popüler şerit rozeti, Abone ol ve kazan seçeneği ve kademeli hediye kilometre taşlarıyla ürün sayfası"
+    "figureAlt": "BundleStack Pro mağaza ön yüzü ayarları ile duyuru çubuğu, özel CSS ve HTML, alışveriş sepeti çekmecesi ve satış hunisi analitiği"
   },
   "pricing": {
     "heading": "Fiyatlandırma",
-    "subheading": "Free tarihinde başlayın. E-posta desteği ve yapay zeka asistanları (MCP) için Pro sürümüne yükseltin.",
+    "subheading": "Ücretsiz planıyla başlayın. Mağaza ön yüzü özelleştirmesi, ödeme yükseltmeleri, yapay zeka önerileri, ürün eklentileri, ücretsiz kargo, satış hunisi analitiği, e-posta desteği ve yapay zeka asistanları (MCP) için Pro planına yükseltin.",
     "forever": "sonsuza kadar",
     "month": "ay",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Tüm Free özelliklerini koruyun ve e-posta desteği ve yapay zeka asistanları (MCP) ekleyin.",
+        "blurb": "Tüm Ücretsiz özelliklerini koruyun ve mağaza ön yüzü özelleştirmesi, ödeme yükseltmeleri, yapay zeka önerileri, ürün eklentileri, ücretsiz kargo, satış hunisi analitiği, e-posta desteği ve yapay zeka asistanları (MCP) ekleyin.",
         "features": [
           "Ücretsiz'deki her şey",
-          "Yapay zeka asistanlarını bağlayın (MCP)",
-          "E-posta müşteri desteği",
-          "Teklif kurulumu sorularıyla ilgili yardım"
+          "Duyuru çubuğu, açılır pencereler, sabit sepet ve alışveriş sepeti çekmecesi",
+          "Ödeme ve teşekkür sayfası ek satışları",
+          "Özel CSS, HTML, özel kurallar ve çoklu para birimi",
+          "Çok dilli mağaza ön yüzü içeriği",
+          "Yapay zeka önerileri, ürün eklentileri ve ücretsiz kargo",
+          "Satış hunisi analitiği, atıf ve optimizasyon ipuçları",
+          "E-posta desteği ve yapay zeka asistanları (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Diğer uygulamalarla karşılaştırmamız",
-    "subheading": "Bundler, Pumper ve Kaching ana adet indirimi uygulamalarıdır; Bold ve Rebuy ise daha geniş mağazacılığı kapsar. Bazı sınırsız planlar gelire göre değişir veya her ay daha fazla ücret alınır. BundleStack, temel teklif türlerinin yanı sıra temel raporlama ve A/B testini ücretsiz tutuyor; Pro planı yalnızca e-posta desteği için ayda 2 ABD dolarıdır.",
+    "subheading": "Bundler, Pumper ve Kaching temel teklifler'ı yönetirken, Bold ve Rebuy daha geniş çaplı ürün satışı kapsamaktadır. Bazıları ücretsiz planları gelirle sınırlandırır veya her ay daha fazla ücret talep eder. BundleStack temel teklif türlerini — artı temel raporlama ve A/B testi — ücretsiz tutarken, Pro duyuru çubukları, sepet çekmecesi, özel CSS ve HTML, ödeme aşaması satış artırma, yapay zeka önerileri, eklentiler, ücretsiz kargo ve satış hunisi analitiği için aylık 2$'dır.",
     "columns": {
       "whatYouGet": "Ne elde edeceksin",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Tipik fiyat",
-        "us": "Ücretsiz plan; Profesyonel plan 2$/ay",
+        "us": "Ücretsiz temel teklifleri sonsuza kadar sunar; Pro mağaza önü, ödeme ve analitik için ayda 2$",
         "specialists": "Bundler: Ücretsiz plan (Premium $9,99/ay, Executive $19,99/ay); Pumper: 300 ABD Dolarına kadar ek gelir sağlayan ücretsiz plan, ayda 9,99 ABD Doları ile 49,99 ABD Doları arasında ödenir; Kaching: 14,99 ABD Doları – 59,99 ABD Doları/ay",
         "suites": "Bold Bundles: özel fiyatlandırma, genellikle ayda 29–129 ABD doları; tam AOV süitin maliyeti daha fazla"
       },
       {
         "label": "Ücretsiz plan ve gelir sınırları",
-        "us": "Ücretsiz olarak gelir sınırı olmayan temel teklifler",
+        "us": "Ücretsiz planında gelir sınırı olmadan temel teklifler; Pro sabit ayda 2$",
         "specialists": "Bundler'nin ücretsiz planında gelir sınırı yoktur; Pumper'nin ücretsiz planı 300 ABD Doları ile sınırlıdır; Kaching'nin yayındaki mağazalar için ücretsiz planı yok",
         "suites": "Genellikle deneme veya yalnızca ücretli"
       },
@@ -200,8 +219,8 @@
         "suites": "Evet, diğer promosyon türlerinin yanı sıra"
       },
       {
-        "label": "Ürün sayfası ve sepette ek satışlar",
-        "us": "Ücretsiz olarak dahil",
+        "label": "Ürün sayfası, sepet ve ödeme aşaması satış artırma",
+        "us": "Ücretsiz planında ürün sayfası ve sepet satış artırmaları; Pro planında sepet çekmecesi, ödeme ve teşekkür satış artırmaları",
         "specialists": "Bundler'in ücretsiz planında ürün sayfasında ek satışlar var; Pumper ve Kaching genellikle ek satışları ücretli planlarla sınırlandırır",
         "suites": "Genellikle amiral gemisi özelliği"
       },
@@ -218,10 +237,22 @@
         "suites": "Genellikle dahil"
       },
       {
-        "label": "Raporlama ve A/B testi",
-        "us": "Ücretsiz olarak sunulanlar: teklif görüntülemeleri, tıklamalar, sepete eklemeler, kullanımlar ve seviye A/B testleri",
+        "label": "Raporlama, A/B testi ve satış hunisi analitiği",
+        "us": "Ücretsiz planına dahil: görüntüleme, tıklamalar, sepete eklemeler, kullanım, ve A/B testleri. Pro ise hunu analitiği, öneri atıfları ve optimizasyon önerileri ekler.",
         "specialists": "Kaching, A/B testini içerir; Bundler analizi Executive tarihinde (ayda 19,99 ABD doları); diğerleri değişir",
         "suites": "Genellikle analitik, daha yüksek planlarda A/B testiyle"
+      },
+      {
+        "label": "Mağaza ön yüzü özelleştirmesi",
+        "us": "Duyuru çubuğu, açılır pencereler, sabit sepet, sepet çekmecesi, özel CSS & HTML, ve Pro üzerinde özel kurallar",
+        "specialists": "Değişken; genellikle üst planlarla sınırlı veya kilitli",
+        "suites": "Genellikle üst düzey AOV paketlerinin bir parçası"
+      },
+      {
+        "label": "Yapay zekâ önerileri, eklentiler ve ücretsiz kargo",
+        "us": "AI önerileri, ürün eklentileri ve ücretsiz kargo teklifleri Pro üzerinde",
+        "specialists": "Miktar indirimi uygulamalarına nadiren dahil",
+        "suites": "Genellikle daha geniş AOV paketlerinin bir parçası"
       },
       {
         "label": "Ödeme indirimleri",
@@ -243,7 +274,7 @@
       },
       {
         "label": "E-posta desteği",
-        "us": "Profesyonel plan (2$/ay)",
+        "us": "Pro (ayda $2); vitrin özelleştirmesi, ödeme ek satışları, AI önerileri, eklentiler, ücretsiz kargo, huni analitiği ve AI asistanları (MCP) ile",
         "specialists": "Genellikle ödenir; Bundler desteği e-posta tabanlıdır",
         "suites": "Genellikle daha yüksek seviyeler"
       },
@@ -259,7 +290,7 @@
     "winsTitle": "BundleStack nerede kazanır",
     "wins": [
       "Adet araları, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucular, sepette ek satışlar ve kuponlar için gelir sınırı olmayan ücretsiz plan.",
-      "Pro, e-posta desteği için ayda 2 ABD dolarıdır; Bundler Premium (9,99 ABD doları), Pumper (9,99–49,99 ABD doları) ve Kaching (14,99–59,99 ABD doları) tutarından düşüktür.",
+      "Pro, mağaza ön yüzü özelleştirmesi, ödeme sırasında ek satışlar, yapay zeka önerileri, ürün eklentileri, ücretsiz kargo, satış hunisi analitiği, e-posta desteği ve yapay zeka asistanları (MCP) için ayda 2$'dır — Bundler Premium (9,99$), Pumper (9,99–49,99$) ve Kaching (14,99–59,99$)'dan daha düşüktür.",
       "Teklif düzeyinde raporlama ve temel A/B testleri Ücretsiz'e dahildir, daha yüksek bir düzeyin arkasında kilitlenmez.",
       "İndirimler, alışveriş yapanların girmesi gereken bir kod değil, bir Shopify Function aracılığıyla ödeme sırasında otomatik olarak uygulanır.",
       "Yönetici küçük kalır: ürünleri seçin, katmanları ayarlayın, yayına geçin ve kaldırma, BundleStack oluşturulan indirimleri kaldırır."

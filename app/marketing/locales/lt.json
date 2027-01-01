@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Kiekio nuolaidos ir apimties nuolaidos",
-    "description": "BundleStack prideda kiekio nuolaidas, BOGO, nemokamas dovanas, mix & match ir Subscribe & Save į Shopify. Juostos, laipsniškos dovanos, savi maketai. Nemokama."
+    "description": "Pagrindiniai pasiūlymai, paketai, krepšelio stalčius, upsell krepšelyje/atsiskaityme, DI ir piltuvo analizė Shopify. Nemokama; Pro 2 USD/mėn."
   },
   "hero": {
     "titleBefore": "Paverskite pavienius užsakymus į ",
     "titleHighlight": "didesnius krepšelius",
-    "text": "Kiekio nuolaidos, BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas ir krepšelis papildomai parduodami pagal Nemokama planą – pirkite 2 sutaupykite 10%, pirkite 3 sutaupykite 15% su produkto puslapio valdikliu, nuotraukų žymomis ir automatiniu Shopify nuolaidų sinchronizavimu. Pro kainuoja 2 USD per mėnesį už pagalba el. paštu.",
+    "text": "Pagrindiniai pasiūlymai, BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas ir krepšelio papildomos pardavimų galimybės Nemokama plane — Pirk 2, sutaupyk 10%, Pirk 3, sutaupyk 15% — su produkto puslapio valdikliu, nuotraukų žymomis ir automatiniu Shopify nuolaidų sinchronizavimu. Pro kainuoja 2 USD/mėn. už pranešimų juostą, krepšelio stalčių, iššokančiuosius langus, lipnų krepšelį, pasirinktinį CSS, HTML ir taisykles, atsiskaitymo ir padėkos puslapio papildomas pardavimų galimybes, DI rekomendacijas, produkto priedus, nemokamą pristatymą ir piltuvo analizę.",
     "imageAlt": "Produkto puslapis su „Pirkti 2“ ir „Pirkti 3“ Kiekio nuolaidos lygiais ir derinimo ir derinimo rinkikliu",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Viskas, ko reikia augimui AOV",
-    "subheading": "BundleStack išlaiko kiekio nuolaidos, BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas ir dažnai perkami kartu pagal Nemokama planą. Pro kainuoja 2 USD per mėnesį už pagalba el. paštu.",
+    "subheading": "BundleStack palaiko pagrindiniai pasiūlymai, BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas ir dažnai perkami kartu Nemokama plane. Pro kainuoja 2 USD/mėn. už pranešimų juostas, krepšelio stalčių, iššokančiuosius langus, pasirinktinį CSS ir HTML, pasirinktines taisykles, atsiskaitymo ir padėkos puslapio papildomas pardavimų galimybes, DI rekomendacijas, priedus, nemokamą pristatymą ir piltuvo analizę.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Valdiklis, maketai ir nuotraukų žymos",
-        "text": "Produkto puslapyje numeskite bloką BundleStack. Pirkėjai vienu paspaudimu pasirenka pakopą. Pasirinkite sukrautus, eilučių arba apvijimo išdėstymus, stilizuokite pasiūlymus savo prekės ženklo spalvomis ir rodykite pasiūlymų žymas kolekcijų ir produktų nuotraukose."
+        "title": "Pranešimų juosta, krepšelio skydelis ir pasirinktinė parduotuvės išvaizda",
+        "text": "Į produktų puslapį įdėkite BundleStack bloką ir pritaikykite visą pirkimo kelionę — uždaromas pranešimų juostas su pažangos matuokliais, skaidomieji krepšelio skydeliai, iššokantys langai, lipnus krepšelis, pasirinktiniai CSS, HTML, pasirinktinės taisyklės ir daugiavaliutės, daugialypės kalbos kopijos."
       },
       {
         "icon": "🛒",
-        "title": "Maišykite, derinkite, statykite ir parduodate",
-        "text": "BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinio kūrėjas, dažnai perkami kartu ir kuponai lieka Nemokama plane. Pirkėjai gali pridėti atitinkamą papildomą pardavimą iš produkto puslapio arba krepšelio."
+        "title": "Pirkinių proceso papildymai, AI rekomendacijos ir piltuvo analizė",
+        "text": "Pagrindiniai pasiūlymai apima maišykite ir derinkite, rinkinio kūrėjas, dažnai perkami kartu ir nuolaidų kuponus. Pro prideda pirkinių proceso ir padėkos puslapio papildymus, AI rekomendacijas, produktų priedus, nemokamo pristatymo pasiūlymus ir piltuvo bei rekomendacijų analizę su optimizavimo pasiūlymais."
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack informacijos suvestinė su parduotuvės būsena ir tiesiogine pasiūlymo peržiūra",
-        "caption": "Prietaisų skydelis, parduotuvės būklė ir pasiūlymo peržiūra"
+        "alt": "BundleStack Analitikos prietaisų skydelis, rodantis piltuvo žingsnius, rekomendacijų priskyrimą ir optimizavimo pasiūlymus",
+        "caption": "Piltuvo ir rekomendacijų analizė su optimizavimo patarimais"
       },
       {
-        "alt": "Pasiūlymų sąrašas su taikymo pagal kolekciją ir išdėstymo parinktimis",
-        "caption": "Taikymo pagal kolekciją ir išdėstymo parinktys"
+        "alt": "BundleStack Parduotuvių pritaikymo nustatymai su pranešimų juosta, pasirinktiniais CSS ir HTML bei krepšelio stalčių parinktimis",
+        "caption": "Parduotuvių pritaikymas: pranešimų juosta, krepšelio stalčius ir užsakymų papildiniai"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Naujiena: ženkleliai, prenumeratos ir laipsniškos dovanos",
-    "subheading": "Paverskite produkto puslapius konversijos varikliu su kaspinų ženkleliais, Prenumeruokite ir taupykite bei nemokamų dovanų etapais — viskas sukonfigūruota BundleStack ir nuolaida taikoma automatiškai atsiskaitant.",
+    "subheading": "Pritaikykite visą pirkimo kelionę BundleStack Pro — atmetamas pranešimų juostas su pažangos matuokliais, iššokančius langus, lipnų krepšelį, stumdomą krepšelio stalčių, pasirinktinį CSS, HTML ir taisykles, užsakymo ir padėkos puslapio papildinius, AI rekomendacijas, nemokamą pristatymą ir pardavimų kanalų ataskaitas.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Ženkleliai Populiariausia, Geriausiai parduodama ir Populiaru",
-        "text": "Pridėkite kaspinų ženklelius prie bet kurio kiekio lygio ar akcijos kortelės, kad pirkėjai iškart matytų geriausią pasiūlymą."
+        "title": "Pranešimų juosta, iššokantys langai ir lipnus krepšelis",
+        "text": "Rodykite atmetamą pranešimų juostą su išlaidų ar kiekių pažangos rodikliu, laiko iššokančius langus, lipnį krepšelio mygtuką ir pasirinktines taisykles, nukreiptas į puslapius, produktus ir krepšelius. Pridėkite vertimus kiekvienai kalbos versijai."
       },
       {
         "icon": "🔁",
-        "title": "Prenumeruokite ir taupykite",
-        "text": "Pirkėjai renkasi pasikartojančius pristatymus su dažnio parinkikliu ir papildoma prenumeratos nuolaida virš kiekio nuolaidų."
+        "title": "Stumdomas krepšelio stalčius su papildomais pasiūlymais",
+        "text": "Pakeiskite pirkinių krepšelio puslapį į slankiojančią stalčiuko skydelio versiją, kuri rodytų dažnai perkami kartu pardavimus papildomai, nemokamo pristatymo eigą ir automatiškai atsidarytų, kai pirkėjai įdeda prekes į krepšelį."
       },
       {
-        "icon": "🎁",
-        "title": "Laipsniškos dovanos",
-        "text": "Atrakinkite nemokamą dovaną prie kiekvienos išlaidų ribos. Dovanos automatiškai pridedamos į krepšelį ir atsiskaitant tampa $0."
+        "icon": "💳",
+        "title": "Papildomi pardavimai atsiskaityme ir padėkos puslapyje",
+        "text": "Siūlykite produktų priedus ir papildomus pardavimus vienu paspaudimu atsiskaitymo metu ir padėkos puslapyje — dovanų pakavimas, prioritetinis apdorojimas, pristatymo apsauga, garantijos ir prenumeratos atnaujinimas."
+      },
+      {
+        "icon": "🎨",
+        "title": "Individualizuoti CSS, HTML ir kelių valiutų",
+        "text": "Įterpkite individualius CSS ir HTML su automatiškai pašalintu nesaugiu žymėjimu, formatuokite kainas pagal aktyvią pirkėjo valiutą ir pritaikykite parduotuvės tekstus pagal kalbą."
+      },
+      {
+        "icon": "🤖",
+        "title": "AI rekomendacijos, priedai ir nemokamas pristatymas",
+        "text": "Rodykite AI rekomendacijas ir produktų priedus produktų puslapiuose, krepšelyje ir atsiskaitymo metu, ir atrakinkite nemokamą pristatymą atlikus tam tikrą pirkimo sumą ar kiekį."
+      },
+      {
+        "icon": "📊",
+        "title": "Funnel ir rekomendacijų analizė",
+        "text": "Sekite parodymus, paspaudimus, pridėjimus į krepšelį, atsiskaitymus ir panaudojimus; peržiūrėkite rekomendacijų priskyrimą pagal pasiūlymo tipą ir gaukite automatines optimizavimo rekomendacijas."
       }
     ],
-    "figureAlt": "Produkto puslapis su kaspino ženkleliu Populiariausia, parinktimi Prenumeruokite ir taupykite bei laipsniškų dovanų etapais"
+    "figureAlt": "BundleStack Pro parduotuvės nustatymai su pranešimų juosta, pasirinktiniais CSS ir HTML, krepšelio stalčiumi ir piltuvo analitika"
   },
   "pricing": {
     "heading": "Kainodara",
-    "subheading": "Pradėkite Free. Naujovinkite į Pro, kad gautumėte palaikymą el. paštu ir AI padėjėjus (MCP).",
+    "subheading": "Pradėkite nuo Nemokama plano. Atnaujinkite į Pro, kad gautumėte parduotuvės pritaikymą, išankstinius pardavimus kasoje, AI rekomendacijas, produktų priedus, nemokamą pristatymą, piltuvo analitiką, el. pašto pagalbą ir AI asistentus (MCP).",
     "forever": "amžinai",
     "month": "mėnuo",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Išsaugokite kiekvieną Free funkciją ir pridėkite palaikymą el. paštu bei AI padėjėjus (MCP).",
+        "blurb": "Išlaikykite visas Nemokama funkcijas ir pridėkite parduotuvės pritaikymą, išankstinius pardavimus kasoje, AI rekomendacijas, produktų priedus, nemokamą pristatymą, piltuvo analitiką, el. pašto pagalbą ir AI asistentus (MCP).",
         "features": [
           "Viskas iš Nemokamo",
-          "Prijunkite AI padėjėjus (MCP)",
-          "Klientų pagalba el. paštu",
-          "Pagalba su pasiūlymo nustatymo klausimais"
+          "Pranešimų juosta, iššokantys langai, lipnus krepšelis ir krepšelio stalčius",
+          "Papildomi pardavimai atsiskaityme ir padėkos puslapyje",
+          "Pasirinktiniai CSS, HTML, pasirinktinės taisyklės ir kelių valiutų palaikymas",
+          "Daugiakalbės parduotuvės turinys",
+          "AI rekomendacijos, produktų priedai ir nemokamas pristatymas",
+          "Piltuvo analitika, priskyrimas ir optimizavimo patarimai",
+          "El. pašto pagalba ir AI asistentai (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Kaip mes palyginame su kitomis programomis",
-    "subheading": "Bundler, Pumper ir Kaching yra pagrindinės nuolaidų programos, o Bold ir Rebuy apima platesnę prekybą. Kai kurie nemokami planai riboja pajamas arba apmokestinami daugiau kiekvieną mėnesį. BundleStack išlaiko savo pagrindinių pasiūlymų tipus, įskaitant pagrindines ataskaitas ir A/B testavimą, nemokamus, o „Pro“ planas kainuoja 2 USD per mėnesį tik palaikymui el. paštu.",
+    "subheading": "Bundler, Pumper ir Kaching vadovauja pagrindiniai pasiūlymai, o Bold ir Rebuy apima platesnę prekių asortimento valdymą. Kai kurios nemokamos planų versijos yra ribojamos pagal pajamas arba ima didesnį mokestį kiekvieną mėnesį. BundleStack išlaiko savo pagrindinius pasiūlymų tipus — be to, siūlo pagrindinę ataskaitų teikimą ir A/B testavimą nemokamai, o Pro kainuoja 2 USD/mėn už pranešimų juostas, krepšelio skydelius, pasirinktines CSS ir HTML, atsiskaitymo pirkinių pasiūlymus, dirbtinio intelekto rekomendacijas, papildinius, nemokamą pristatymą ir konversijų analizę.",
     "columns": {
       "whatYouGet": "Ką gauni",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Tipinė kaina",
-        "us": "Nemokamas planas; Pro planas 2 USD per mėnesį",
+        "us": "Nemokama pagrindiniai pasiūlymai visam laikui; Pro 2 USD/mėn už parduotuvės išdėstymą, atsiskaitymą ir analizę",
         "specialists": "Bundler: nemokamas planas (Premium 9,99 USD per mėnesį, Executive 19,99 USD per mėnesį); Pumper: nemokamas planas iki 300 USD papildomų pajamų, mokama 9,99–49,99 USD per mėnesį; Kaching: 14,99–59,99 USD per mėnesį",
         "suites": "Bold Bundles: pritaikyta kaina, dažnai 29–129 USD per mėnesį; pilni AOV apartamentai kainuoja daugiau"
       },
       {
         "label": "Nemokamas planas ir pajamų ribos",
-        "us": "Pagrindiniai pasiūlymai nemokamai be pajamų ribos",
+        "us": "Pagrindiniai pasiūlymai pagal Nemokama planą be pajamų ribos; Pro fiksuotas 2 USD/mėn",
         "specialists": "Bundler nemokamas planas neturi pajamų ribos; Pumper nemokamas planas yra 300 USD; Kaching neturi nemokamo plano tiesioginėms parduotuvėms",
         "suites": "Paprastai tik bandomasis arba mokamas"
       },
@@ -200,8 +219,8 @@
         "suites": "Taip, kartu su kitais reklamos tipais"
       },
       {
-        "label": "Prekių puslapių ir krepšelio papildymas",
-        "us": "Įtraukta nemokamai",
+        "label": "Produktų puslapių, krepšelio ir atsiskaitymo pirkinių pasiūlymai",
+        "us": "Produktų puslapių ir krepšelio pirkinių pasiūlymai pagal Nemokama planą; krepšelio skydelis, atsiskaitymo ir padėkos pirkinių pasiūlymai pagal Pro",
         "specialists": "Bundler nemokamame plane yra produktų puslapių padidinimas; Pumper ir Kaching dažnai riboja papildomą pardavimą pagal mokamus planus",
         "suites": "Paprastai pavyzdinė funkcija"
       },
@@ -218,10 +237,22 @@
         "suites": "Paprastai įtraukiama"
       },
       {
-        "label": "Ataskaitų teikimas ir A/B testavimas",
-        "us": "Įtraukta į nemokamai: pasiūlymų peržiūros, paspaudimai, įtraukimas į krepšelį, išpirkimas ir A/B pakopos testai",
+        "label": "Ataskaitų teikimas, A/B testavimas ir konversijų analizė",
+        "us": "Įtraukta į Nemokama planą: pasiūlymų peržiūros, paspaudimai, pridėjimai į krepšelį, išpirkimai ir A/B testavimas pagal lygį. Pro prideda piltuvo analizę, rekomendacijų atribuciją ir optimizavimo pasiūlymus.",
         "specialists": "Kaching apima A/B testavimą; Bundler analytics yra Executive (19,99 USD per mėnesį); kiti skiriasi",
         "suites": "Paprastai analizė, naudojant A/B aukštesnius planus"
+      },
+      {
+        "label": "Parduotuvės išdėstymo pritaikymas",
+        "us": "Pranešimų juosta, iššokantys langai, lipnusis krepšelis, krepšelio stalčius, pasirinktiniai CSS ir HTML, bei pasirinktinės taisyklės Pro",
+        "specialists": "Kinta; dažnai ribojama arba prieinama tik aukštesniems planams",
+        "suites": "Paprastai dalis aukštesnio lygio AOV rinkinių"
+      },
+      {
+        "label": "AI rekomendacijos, priedai ir nemokamas pristatymas",
+        "us": "DI rekomendacijos, produktų priedai ir nemokamas pristatymas Pro",
+        "specialists": "Retai įtraukiama į kiekybinių nuolaidų programas",
+        "suites": "Dažnai dalis platesnių AOV rinkinių"
       },
       {
         "label": "Patikrinimo nuolaidos",
@@ -243,7 +274,7 @@
       },
       {
         "label": "Pagalba el. paštu",
-        "us": "Pro planas (2 USD per mėnesį)",
+        "us": "Pro ($2/mėn.) su vitrinos pritaikymu, papildomais pardavimais atsiskaityme, DI rekomendacijomis, priedais, nemokamu pristatymu, piltuvo analize ir DI asistentais (MCP)",
         "specialists": "Paprastai mokama; Bundler palaikymas teikiamas el. paštu",
         "suites": "Paprastai aukštesnės pakopos"
       },
@@ -259,7 +290,7 @@
     "winsTitle": "Kur BundleStack laimi",
     "wins": [
       "Nemokamas planas be pajamų ribos, skirtos kiekio pertraukoms, BOGO, nemokamoms dovanoms, derinimui, rinkinių kūrėjams, krepšelių papildymui ir kuponams.",
-      "Pro palaikymas el. paštu kainuoja 2 USD per mėnesį – mažesnė nei Bundler Premium (9,99 USD), Pumper (9,99–49,99 USD) ir Kaching (14,99–59,99 USD).",
+      "Pro kainuoja 2 USD/mėn. už parduotuvės pritaikymą, išpardavimų pasiūlymus atsiskaitymo metu, AI rekomendacijas, produktų priedus, nemokamą pristatymą, piltuvo analizę, el. pašto pagalbą ir AI asistentus (MCP) — tai mažiau nei Bundler Premium (9,99 USD), Pumper (9,99–49,99 USD) ir Kaching (14,99–59,99 USD).",
       "Pasiūlymo lygio ataskaitų teikimas ir pagrindinis A/B testavimas įtrauktas į nemokamą, o ne už aukštesnės pakopos.",
       "Nuolaidos taikomos automatiškai atsiskaitant per Shopify Function, o ne pirkėjai turi įvesti kodą.",
       "Administratorius lieka mažas: pasirinkite produktus, nustatykite pakopas, paskelbkite – o pašalinimas pašalina sukurtas nuolaidas BundleStack."

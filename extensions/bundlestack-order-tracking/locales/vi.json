@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Theo dõi vận chuyển",
+    "carrier": "Đơn vị vận chuyển",
+    "trackingNumber": "Mã vận đơn",
+    "trackPackage": "Theo dõi kiện hàng",
+    "fulfilled": "Đã xử lý",
+    "noTracking": "Thông tin theo dõi sẽ hiển thị ở đây khi đơn hàng của bạn được gửi đi.",
+    "menuAction": "Theo dõi vận chuyển",
+    "shippedWith": "Gửi qua {{company}}"
+  }
+}

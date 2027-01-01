@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Rabaty ilościowe i rabaty ilościowe",
-    "description": "BundleStack dodaje rabaty ilościowe, BOGO, darmowe prezenty, mix & match i Subscribe & Save do Shopify. Wstążki, prezenty progowe, własne układy. Za darmo."
+    "description": "Podstawowe oferty, pakiety, wysuwany koszyk, upsell w koszyku/zamówieniu, AI i analiza lejka dla Shopify. Bezpłatny; Pro 2 USD/miesiąc."
   },
   "hero": {
     "titleBefore": "Zamień pojedyncze zamówienia w ",
     "titleHighlight": "większe koszyki",
-    "text": "Rabaty ilościowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i sprzedaż dodatkowa koszyka w planie Bezpłatny — Kup 2 oszczędzaj 10%, kup 3 oszczędzaj 15% — z widżetem na stronie produktu, tagami zdjęć i automatyczną synchronizacją rabatów Shopify. Pro to 2 USD miesięcznie za wsparcie e-mail.",
+    "text": "Oferty podstawowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i upselle w koszyku w planie Bezpłatny — Kup 2, oszczędź 10%, Kup 3, oszczędź 15% — z widgetem na stronie produktu, tagami zdjęć i automatyczną synchronizacją rabatów Shopify. Pro kosztuje 2 USD/miesiąc za pasek ogłoszeń, wysuwany koszyk, wyskakujące okienka, przyklejony koszyk, niestandardowe CSS, HTML i reguły, upselle w kasie i na stronie podziękowania, rekomendacje AI, dodatki do produktów, darmową wysyłkę oraz analitykę lejkową.",
     "imageAlt": "Strona produktu z poziomami Kup 2 i Kup 3 rabaty ilościowe oraz selektorem łączenia i dopasowywania",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Wszystko, czego potrzebujesz do rozwoju AOV",
-    "subheading": "BundleStack trzyma rabaty ilościowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i często kupowane razem w abonamencie Bezpłatny. Pro to 2 USD miesięcznie za wsparcie e-mail.",
+    "subheading": "BundleStack utrzymuje oferty podstawowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i często kupowane razem w planie Bezpłatny. Pro kosztuje 2 USD/miesiąc za paski ogłoszeń, wysuwany koszyk, wyskakujące okienka, niestandardowe CSS i HTML, niestandardowe reguły, upselle w kasie i na stronie podziękowania, rekomendacje AI, dodatki, darmową wysyłkę i analitykę lejkową.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widżety, układy i znaczniki zdjęć",
-        "text": "Upuść blok BundleStack na stronie produktu. Kupujący wybierają poziom jednym kliknięciem. Wybieraj układy piętrowe, rzędowe lub zawijane, stylizuj oferty za pomocą kolorów własnej marki i pokazuj znaczniki ofert na zdjęciach kolekcji i produktów."
+        "title": "Pasek ogłoszeń, wysuwana szuflada koszyka i niestandardowy sklep",
+        "text": "Przeciągnij blok BundleStack na stronę produktu i dostosuj całą ścieżkę — zamykalne paski ogłoszeń z miernikami postępu, wysuwana szuflada koszyka, wyskakujące okienka, przyklejony koszyk, niestandardowe CSS, HTML, niestandardowe zasady oraz wielowalutowa i wielojęzyczna treść."
       },
       {
         "icon": "🛒",
-        "title": "Mieszaj, dopasowuj, buduj i sprzedawaj",
-        "text": "BOGO, prezenty, mieszaj i łącz, kreator zestawów, często kupowane razem i kupony pozostają w planie Bezpłatny. Kupujący mogą dodać pasującą ofertę dodatkową ze strony produktu lub koszyka."
+        "title": "Upselle w kasie, rekomendacje AI i analityka lejkowa",
+        "text": "Główne oferty obejmują mieszaj i łącz, kreator zestawów, często kupowane razem i kupony. Pro dodaje upselle na stronie kasy i podziękowaniach, rekomendacje AI, dodatki do produktów, oferty darmowej wysyłki oraz analitykę lejkową i rekomendacji z sugestiami optymalizacji."
       }
     ],
     "shots": [
       {
-        "alt": "Panel BundleStack ze stanem sklepu i podglądem oferty na żywo",
-        "caption": "Panel, stan sklepu i podgląd oferty"
+        "alt": "Panel analityczny BundleStack pokazujący kroki leja sprzedażowego, przypisywanie rekomendacji i sugestie optymalizacji",
+        "caption": "Analityka lejkowa i rekomendacji z poradami dotyczącymi optymalizacji"
       },
       {
-        "alt": "Lista ofert z opcjami kierowania kolekcji i układu",
-        "caption": "Opcje kierowania kolekcji i układu"
+        "alt": "Ustawienia personalizacji sklepu z paskiem ogłoszeń, niestandardowym CSS i HTML oraz opcjami koszyka przesuwanego",
+        "caption": "Personalizacja sklepu: pasek ogłoszeń, koszyk przesuwany i dodatkowe oferty przy kasie"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Nowość: plakietki, subskrypcje i stopniowe prezenty",
-    "subheading": "Zamień strony produktów w silnik konwersji dzięki wstążkowym plakietkom, Subskrybuj i oszczędzaj oraz progrom darmowych prezentów — wszystko skonfigurowane w BundleStack i automatycznie rabatowane przy kasie.",
+    "subheading": "Dostosuj całą ścieżkę zakupową w BundleStack Pro — paski ogłoszeń, które można zamknąć, z miernikami postępu, wyskakujące okienka, przyklejany koszyk, przesuwany koszyk, niestandardowy CSS, HTML i zasady, dodatki na stronę kasy i stronę podziękowania, rekomendacje AI, darmowa wysyłka i raportowanie lejków.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Plakietki Najpopularniejsze, Bestseller i Na czasie",
-        "text": "Dodaj wstążkowe plakietki do dowolnego progu ilościowego lub karty promocji, aby klienci od razu widzieli najlepszą ofertę."
+        "title": "Pasek ogłoszeń, wyskakujące okienka i przyklejany koszyk",
+        "text": "Pokaż pasek ogłoszeń, który można zamknąć, z miernikiem wydatków lub ilości, czasowe wyskakujące okienka, przyklejany przycisk koszyka i niestandardowe zasady, które obejmują strony, produkty i koszyki. Dodaj tłumaczenia dla każdego regionu."
       },
       {
         "icon": "🔁",
-        "title": "Subskrybuj i oszczędzaj",
-        "text": "Pozwól klientom wybrać cykliczne dostawy z wyborem częstotliwości i dodatkowym rabatem subskrypcji naliczanym na rabaty ilościowe."
+        "title": "Przesuwany koszyk z dodatkowymi ofertami",
+        "text": "Zastąp stronę koszyka wysuwanym panelem, który pokazuje często kupowane razem ofert dodatkowych, postęp w darmowej wysyłce i otwiera się automatycznie, gdy klienci dodają produkty do koszyka."
       },
       {
-        "icon": "🎁",
-        "title": "Stopniowe prezenty",
-        "text": "Odblokuj darmowy prezent na każdym progu wydatków. Prezenty trafiają automatycznie do koszyka i są zerowane przy kasie."
+        "icon": "💳",
+        "title": "Upselle na stronie kasy i podziękowania",
+        "text": "Oferuj dodatki i upselle produktów jednym kliknięciem przy kasie i na stronie podziękowania — pakowanie na prezent, priorytetowa realizacja, ochrona wysyłki, gwarancje i ulepszenia subskrypcji."
+      },
+      {
+        "icon": "🎨",
+        "title": "Niestandardowe CSS, HTML i wielowalutowość",
+        "text": "Wstrzykuj niestandardowe CSS i HTML z automatycznie usuniętym niebezpiecznym kodem, formatuj ceny w aktywnej walucie klienta i dostosowuj teksty w sklepie w zależności od języka."
+      },
+      {
+        "icon": "🤖",
+        "title": "Rekomendacje AI, dodatki i darmowa wysyłka",
+        "text": "Pokaż rekomendacje AI oraz dodatki do produktów na stronach produktów, w koszyku i przy finalizacji zamówienia, oraz odblokuj darmową wysyłkę po osiągnięciu określonej wartości lub ilości zakupu."
+      },
+      {
+        "icon": "📊",
+        "title": "Analiza lejka i rekomendacji",
+        "text": "Śledź wyświetlenia, kliknięcia, dodania do koszyka, finalizacje zamówień i realizacje; analizuj przypisanie rekomendacji według rodzaju oferty i otrzymuj automatyczne sugestie optymalizacji."
       }
     ],
-    "figureAlt": "Strona produktu z wstążkową plakietką Najpopularniejsze, opcją Subskrybuj i oszczędzaj oraz progami stopniowych prezentów"
+    "figureAlt": "BundleStack Pro ustawień witryny z paskiem ogłoszeń, niestandardowym CSS i HTML, szufladą koszyka oraz analizą lejka"
   },
   "pricing": {
     "heading": "Wycena",
-    "subheading": "Zacznij od Free. Przejdź na Pro, aby uzyskać pomoc e-mailową i asystentów AI (MCP).",
+    "subheading": "Rozpocznij od planu Bezpłatny. Uaktualnij do Pro, aby uzyskać dostosowanie witryny, upselle przy kasie, rekomendacje AI, dodatki do produktów, darmową wysyłkę, analizę lejka, wsparcie e-mailowe i asystentów AI (MCP).",
     "forever": "na zawsze",
     "month": "miesiąc",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Zachowaj wszystkie funkcje Free i dodaj obsługę poczty e-mail oraz asystentów AI (MCP).",
+        "blurb": "Zachowaj każdą funkcję Bezpłatny i dodaj dostosowanie witryny, upselle przy kasie, rekomendacje AI, dodatki do produktów, darmową wysyłkę, analizę lejka, wsparcie e-mailowe i asystentów AI (MCP).",
         "features": [
           "Wszystko z planu bezpłatnego",
-          "Połącz asystentów AI (MCP)",
-          "Obsługa klienta e-mail",
-          "Pomoc w przypadku pytań dotyczących konfiguracji oferty"
+          "Pasek ogłoszeń, wyskakujące okienka, przyklejony koszyk i szuflada koszyka",
+          "Upselle na stronie kasy i podziękowania",
+          "Niestandardowy CSS, HTML, niestandardowe reguły i wielowalutowość",
+          "Treści witryny w wielu językach",
+          "Rekomendacje AI, dodatki do produktów i darmowa wysyłka",
+          "Analiza lejka, atrybucja i wskazówki optymalizacyjne",
+          "Wsparcie e-mailowe i asystenci AI (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Porównanie z innymi aplikacjami",
-    "subheading": "Bundler, Pumper i Kaching to główne aplikacje oferujące rabaty ilościowe, natomiast Bold i Rebuy obejmują szerszą ofertę handlową. Niektóre plany bez limitów według przychodów lub pobierają więcej co miesiąc. BundleStack oferuje podstawowe typy ofert – plus podstawowe raporty i A/B testowanie – bezpłatnie, a plan Pro kosztuje 2 USD miesięcznie i obejmuje wyłącznie pomoc przez e-mail.",
+    "subheading": "Bundler, Pumper i Kaching prowadzą oferty podstawowe, podczas gdy Bold i Rebuy obejmują szerszy zakres merchandisingu. Niektóre plany darmowe mają ograniczenia przychodu lub pobierają wyższą opłatę miesięczną. BundleStack utrzymuje swoje podstawowe typy ofert — plus podstawowe raportowanie i testy A/B — za darmo, z Pro w cenie 2 USD/miesiąc za paski ogłoszeń, wysuwany koszyk, niestandardowe CSS i HTML, upsell w kasie, rekomendacje AI, dodatki, darmową wysyłkę oraz analitykę lejkową.",
     "columns": {
       "whatYouGet": "Co dostajesz",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Typowa cena",
-        "us": "Bezpłatny plan; Plan Pro 2 USD miesięcznie",
+        "us": "Podstawowe oferty Bezpłatny na zawsze; Pro 2 USD/miesiąc za witrynę sklepową, kasę i analitykę",
         "specialists": "Bundler: abonament bezpłatny (Premium 9,99 USD/miesiąc, Executive 19,99 USD/miesiąc); Pumper: bezpłatny plan zapewniający do 300 USD dodatkowych przychodów, płatny 9,99–49,99 USD miesięcznie; Kaching: 14,99–59,99 USD miesięcznie",
         "suites": "Bold Bundles: ceny niestandardowe, często 29–129 USD miesięcznie; pełne AOV apartamenty kosztują więcej"
       },
       {
         "label": "Bezpłatny plan i limity przychodów",
-        "us": "Oferty podstawowe w wersji bezpłatnej, bez limitu przychodów",
+        "us": "Podstawowe oferty w planie Bezpłatny bez ograniczenia przychodu; Pro stała opłata 2 USD/miesiąc",
         "specialists": "Bezpłatny plan Bundler nie ma ograniczenia przychodów; Bezpłatny plan Pumper jest ograniczony do 300 USD; Kaching nie ma bezpłatnego planu dla działających sklepów",
         "suites": "Zwykle tylko wersja próbna lub płatna"
       },
@@ -200,8 +219,8 @@
         "suites": "Tak, wraz z innymi rodzajami promocji"
       },
       {
-        "label": "Dosprzedaż na stronie produktu i w koszyku",
-        "us": "Zawarte w cenie bezpłatnej",
+        "label": "Upsell na stronie produktu, w koszyku i przy kasie",
+        "us": "Upsell na stronie produktu i w koszyku w planie Bezpłatny; wysuwany koszyk, upsell przy kasie i na stronie podziękowania w Pro",
         "specialists": "Bezpłatny plan Bundler obejmuje sprzedaż dodatkową na stronie produktu; Pumper i Kaching często ograniczają sprzedaż dodatkową do planów płatnych",
         "suites": "Zwykle flagowa funkcja"
       },
@@ -218,10 +237,22 @@
         "suites": "Zwykle uwzględnione"
       },
       {
-        "label": "Raportowanie i A/B testowanie",
-        "us": "W cenie bezpłatnej: wyświetlenia ofert, kliknięcia, dodania do koszyka, wykorzystanie i testy poziomu A/B",
+        "label": "Raportowanie, testy A/B i analityka lejkowa",
+        "us": "Włączone w planie Bezpłatny: wyświetlenia ofert, kliknięcia, dodania do koszyka, realizacje i testy A/B poziomu. Pro dodaje analitykę lejkową, przypisywanie rekomendacji i sugestie optymalizacji.",
         "specialists": "Kaching obejmuje A/B testowanie; Analityka Bundler jest dostępna w Executive (19,99 USD/mies.); inne są różne",
         "suites": "Zwykle analizy, z testowaniem A/B na wyższych planach"
+      },
+      {
+        "label": "Dostosowywanie sklepu",
+        "us": "Belka ogłoszeń, wyskakujące okienka, przyklejony koszyk, szuflada koszyka, niestandardowe CSS i HTML, oraz niestandardowe zasady w Pro",
+        "specialists": "Różni się; często ograniczone lub dostępne tylko w wyższych planach",
+        "suites": "Zazwyczaj część wyższych pakietów AOV"
+      },
+      {
+        "label": "Rekomendacje AI, dodatki i darmowa wysyłka",
+        "us": "Rekomendacje AI, dodatki do produktów i oferty darmowej wysyłki w Pro",
+        "specialists": "Rzadko dostępne w aplikacjach zniżek ilościowych",
+        "suites": "Często część szerszych pakietów AOV"
       },
       {
         "label": "Rabaty kasowe",
@@ -243,7 +274,7 @@
       },
       {
         "label": "Wsparcie e-mailowe",
-        "us": "Plan Pro (2 USD/miesiąc)",
+        "us": "Pro (2 $/mies.) z dostosowaniem witryny, upsellami przy kasie, rekomendacjami AI, dodatkami do produktów, darmową wysyłką, analityką lejka i asystentami AI (MCP)",
         "specialists": "Zwykle płatne; Pomoc techniczna Bundler odbywa się za pośrednictwem poczty e-mail",
         "suites": "Zwykle wyższe poziomy"
       },
@@ -259,7 +290,7 @@
     "winsTitle": "Gdzie BundleStack wygrywa",
     "wins": [
       "Bezpłatny plan bez limitu przychodów obejmujący przerwy ilościowe, BOGO, bezpłatne prezenty, mix & match, narzędzia do tworzenia pakietów, dodatkową sprzedaż koszyków i kupony.",
-      "Usługa Pro kosztuje 2 USD miesięcznie za pomoc przez e-mail — mniej niż Bundler Premium (9,99 USD), Pumper (9,99–49,99 USD) i Kaching (14,99–59,99 USD).",
+      "Pro kosztuje 2 USD/miesiąc za dostosowanie witryny, ulepszenia w kasie, rekomendacje AI, dodatki do produktów, darmową wysyłkę, analitykę lejkową, wsparcie e-mailowe i asystentów AI (MCP) — mniej niż Bundler Premium (9,99 USD), Pumper (9,99–49,99 USD) i Kaching (14,99–59,99 USD).",
       "Raportowanie na poziomie oferty i podstawowe A/B testy są dostępne w wersji bezpłatnej i nie są zablokowane na wyższym poziomie.",
       "Rabaty naliczają się automatycznie przy kasie za pomocą Shopify Function, a kupujący nie muszą wprowadzać kodu.",
       "Administrator pozostaje niewielki: wybieraj produkty, ustalaj poziomy, uruchamiaj — a odinstalowanie usuwa utworzone rabaty BundleStack."

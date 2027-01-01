@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Količinski popusti in stopenjske cene",
-    "description": "BundleStack doda količinske popuste, BOGO, brezplačna darila, mix & match, Subscribe & Save v Shopify. Trakovi, stopenjska darila, svoje postavitve. Brezplačno."
+    "description": "Osnovne ponudbe, paketi, predal vozička, nadgradnje vozička/plačila, AI priporočila in analitika prodajnega lijaka za Shopify. Brezplačno; Pro 2 $/mesec."
   },
   "hero": {
     "titleBefore": "Spremenite posamezna naročila v ",
     "titleHighlight": "večje vozičke",
-    "text": "Količinski popusti, BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalnik paketov in dražja košarica v načrtu Brezplačno — Kupite 2 prihranite 10 %, Kupite 3 prihranite 15 % — s pripomočkom na strani izdelka, oznakami fotografij in samodejno sinhronizacijo popustov Shopify. Pro je 2 USD/mesec za podpora po e-pošti.",
+    "text": "Osnovne ponudbe, BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalnik paketov in nadgradnje vozička na načrtu Brezplačno — Kupi 2 in prihrani 10 %, Kupi 3 in prihrani 15 % — z widgetom na strani izdelka, oznakami za fotografije in samodejno sinhronizacijo Shopify popustov. Pro stane 2 $/mesec za obvestilno vrstico, predal vozička, pojavna okna, lepljivi voziček, prilagojene CSS, HTML in pravila, nadgradnje na strani plačila in zahvale, AI priporočila, dodatki k izdelkom, brezplačno pošiljanje in analitiko prodajnega lijaka.",
     "imageAlt": "Stran izdelka s stopnjama Nakup 2 in Nakup 3 količinski popusti ter izbirnikom za mešanje in ujemanje",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Vse, kar potrebujete za rast AOV",
-    "subheading": "BundleStack ohranja količinski popusti, BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalnik paketov in pogosto kupljeno skupaj v načrtu Brezplačno. Pro je 2 USD/mesec za podpora po e-pošti.",
+    "subheading": "BundleStack obdrži osnovne ponudbe, BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalnik paketov in pogosto kupljeno skupaj na načrtu Brezplačno. Pro stane 2 $/mesec za obvestilne vrstice, predal vozička, pojavna okna, prilagojene CSS in HTML, prilagojena pravila, nadgradnje na strani plačila in zahvale, AI priporočila, dodatke, brezplačno pošiljanje in analitiko prodajnega lijaka.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Gradnik, postavitve in oznake fotografij",
-        "text": "Spustite blok BundleStack na stran izdelka. Kupci izberejo stopnjo z enim klikom. Izberite zložene, vrstne ali zavite postavitve, stilizirajte ponudbe z lastnimi barvami blagovne znamke in prikažite oznake ponudb na zbirkah in fotografijah izdelkov."
+        "title": "Oznaka za obvestila, predal za košarico in po meri izdelana trgovina",
+        "text": "Povlecite blok BundleStack na stran s produktom in prilagodite celotno potovanje — obvestilne vrstice, ki jih je mogoče zapreti, z merilniki napredka, drsni predal za košarico, pojavna okna, lepljiva košarica, prilagojeni CSS, HTML, prilagojena pravila in večvalutno, večjezično besedilo."
       },
       {
         "icon": "🛒",
-        "title": "Mešajte, ujemajte, gradite in nadprodajte",
-        "text": "BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalnik paketov, pogosto kupljeno skupaj in kuponi ostanejo v paketu Brezplačno. Kupci lahko dodajo ustrezno dražjo prodajo s strani izdelka ali iz vozička."
+        "title": "Prodajni dodatki pri blagajni, priporočila z AI in analitika ponora",
+        "text": "Glodne ponudbe vključujejo mešaj in kombiniraj, sestavljalnik paketov, pogosto kupljeno skupaj in kupone. Pro dodaja dodatke pri blagajni in strani zahvale, priporočila z AI, dodatke k izdelkom, ponudbe brezplačne dostave ter analitiko ponora in priporočil s predlogi za optimizacijo."
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack nadzorna plošča s stanjem trgovine in predogledom ponudbe v živo",
-        "caption": "Nadzorna plošča, stanje trgovine in predogled ponudbe"
+        "alt": "Nadzorna plošča BundleStack s prikazom korakov ponora, pripadnosti priporočil in predlogi za optimizacijo",
+        "caption": "Analitika ponora in priporočil s predlogi za optimizacijo"
       },
       {
-        "alt": "Seznam ponudb s ciljanjem na zbiranje in možnostmi postavitve",
-        "caption": "Možnosti ciljanja in postavitve zbirke"
+        "alt": "BundleStack Nastavitve prilagajanja trgovine z obvestilno vrstico, po meri CSS in HTML, ter možnostmi predala košarice",
+        "caption": "Prilagajanje trgovine: obvestilna vrstica, predal košarice in dodatki pri blagajni"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Novo: oznake, naročnine in postopna darila",
-    "subheading": "Spremenite strani izdelkov v motor konverzije s trakastimi oznakami, Naročite se in prihranite ter mejniki brezplačnih daril — vse nastavite v BundleStack in popust se samodejno uporabi pri plačilu.",
+    "subheading": "Prilagodite celotno nakupovalno pot v BundleStack Pro — obvestilne vrstice, ki jih je mogoče zapreti, z merilniki napredka, pojavna okna, lepljiva košarica, drsni predal košarice, po meri CSS, HTML in pravila, dodatki pri blagajni in strani zahvale, priporočila AI, brezplačna dostava in poročanje o prodajnem lijaku.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Oznake Najbolj priljubljeno, Bestseller in V trendu",
-        "text": "Dodajte trakaste oznake katerikoli količinski stopnji ali kartici promocije, da kupci takoj vidijo najboljšo ponudbo."
+        "title": "Obvestilna vrstica, pojavna okna in lepljiva košarica",
+        "text": "Prikažite obvestilno vrstico, ki jo je mogoče zapreti, z napredkom porabe ali količine, časovno omejena pojavna okna, gumb za lepljivo košarico in pravila po meri, ki ciljajo strani, izdelke in košarice. Dodajte prevode za vsak jezik."
       },
       {
         "icon": "🔁",
-        "title": "Naročite se in prihranite",
-        "text": "Kupci izberejo ponavljajoče se dostave z izbirnikom pogostosti in dodatnim popustom naročnine na količinske popuste."
+        "title": "Drsni predal košarice z dodatnimi prodajami",
+        "text": "Zamenjajte stran košarice s plavajočo prednjo stranjo, ki prikazuje pogosto kupljeno skupaj dodatnih prodaj, napredek brezplačne dostave in se samodejno odpre, ko kupci dodajo izdelek v košarico."
       },
       {
-        "icon": "🎁",
-        "title": "Postopna darila",
-        "text": "Odklenite brezplačno darilo ob vsakem pragu porabe. Darila se samodejno dodajo v košarico in so pri plačilu $0."
+        "icon": "💳",
+        "title": "Nadprodaje pri zaključku nakupa in na strani zahvale",
+        "text": "Ponudite dodatke k izdelkom in nadprodaje z enim klikom ob zaključku nakupa in na strani zahvale — darilno pakiranje, prednostna obdelava, zaščita pošiljanja, garancije in nadgradnja naročnine."
+      },
+      {
+        "icon": "🎨",
+        "title": "Prilagojeni CSS, HTML in večvalutni",
+        "text": "Vnesite prilagojeni CSS in HTML z odstranjenim nevarnim označevanjem, oblikujte cene v aktivni valuti kupca in prilagodite besedilo trgovine glede na jezik."
+      },
+      {
+        "icon": "🤖",
+        "title": "AI priporočila, dodatki in brezplačna dostava",
+        "text": "Prikazujte AI priporočila in dodatke za izdelke na straneh izdelkov, v košarici in pri blagajni ter odklenite brezplačno dostavo ob določenem znesku ali količini."
+      },
+      {
+        "icon": "📊",
+        "title": "Analitika prodajnih poti in priporočil",
+        "text": "Spremljajte prikaze, klike, dodajanja v košarico, zaključek nakupov in unovčitve; preglejte pripis priporočil po vrsti ponudbe in pridobite samodejne predloge za optimizacijo."
       }
     ],
-    "figureAlt": "Stran izdelka s trakasto oznako Najbolj priljubljeno, možnostjo Naročite se in prihranite ter mejniki postopnih daril"
+    "figureAlt": "BundleStack Pro nastavitev trgovine z obvestilno vrstico, prilagojenim CSS in HTML, predalom vozička in analitiko lijaka"
   },
   "pricing": {
     "heading": "Cene",
-    "subheading": "Začni na Free. Nadgradite na Pro za e-poštno podporo in pomočnike AI (MCP).",
+    "subheading": "Začni s paketom Brezplačno. Nadgradi na Pro za prilagajanje trgovine, dodatke pri zaključku nakupa, priporočila AI, dodatke k izdelkom, brezplačno pošiljanje, analitiko lijaka, podporo prek e-pošte in pomočnike AI (MCP).",
     "forever": "za vedno",
     "month": "mesec",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Ohranite vsako Free funkcijo in dodajte e-poštno podporo in pomočnike AI (MCP).",
+        "blurb": "Ohrani vse funkcije Brezplačno in dodaj prilagajanje trgovine, dodatke pri zaključku nakupa, priporočila AI, dodatke k izdelkom, brezplačno pošiljanje, analitiko lijaka, podporo prek e-pošte in pomočnike AI (MCP).",
         "features": [
           "Vse iz Brezplačnega",
-          "Povežite pomočnike AI (MCP)",
-          "Podpora strankam po e-pošti",
-          "Pomoč pri vprašanjih glede nastavitve ponudbe"
+          "Obvestilna vrstica, pojavna okna, lepljiv voziček in predal vozička",
+          "Nadprodaje pri zaključku nakupa in na strani zahvale",
+          "Prilagojen CSS, HTML, prilagojena pravila in več valut",
+          "Vsebina spletne trgovine v več jezikih",
+          "Priporočila AI, dodatki k izdelkom in brezplačna dostava",
+          "Analitika lijaka, atribucija in nasveti za optimizacijo",
+          "Podpora prek e-pošte in pomočniki AI (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Kako se primerjamo z drugimi aplikacijami",
-    "subheading": "Bundler, Pumper in Kaching so glavne aplikacije za količinske popuste, medtem ko Bold in Rebuy pokrivata širše trženje. Nekateri omejijo brezplačne načrte glede na prihodek ali pa vsak mesec zaračunajo več. BundleStack ohranja svoje osnovne vrste ponudb — plus osnovno poročanje in A/B testiranje — brezplačno, z načrtom Pro za 2 USD/mesec samo za podporo po e-pošti.",
+    "subheading": "Bundler, Pumper in Kaching vodita osnovne ponudbe, medtem ko Bold in Rebuy pokrivata širše področje trgovinskih storitev. Nekateri omejijo brezplačne pakete glede na prihodke ali zaračunavajo več vsak mesec. BundleStack ohranja svoje osnovne vrste ponudb — plus osnovno poročanje in A/B testiranje — brezplačno, medtem ko Pro stane 2 $/mesec za obvestilne vrstice, predal vozička, prilagojene CSS in HTML, dodatke pri nakupu, AI priporočila, dodatke, brezplačno dostavo in analitiko prodajnega lijaka.",
     "columns": {
       "whatYouGet": "Kar dobiš",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Tipična cena",
-        "us": "Brezplačni načrt; Pro načrt 2 $/mesec",
+        "us": "Brezplačno osnovne ponudbe za vedno; Pro 2 $/mesec za trgovino, zaključek nakupa in analitiko",
         "specialists": "Bundler: brezplačen paket (Premium 9,99 USD/mesec, Executive 19,99 USD/mesec); Pumper: Brezplačni načrt do 300 USD dodanega prihodka, plačilo 9,99 USD–49,99 USD/mesec; Kaching: 14,99 USD–59,99 USD/mesec",
         "suites": "Bold Bundles: cene po meri, pogosto 29–129 USD/mesec; polni AOV paketi stanejo več"
       },
       {
         "label": "Brezplačni načrt in omejitve prihodkov",
-        "us": "Osnovne brezplačne ponudbe brez omejitve prihodkov",
+        "us": "Osnovne ponudbe v paketu Brezplačno brez omejitve prihodkov; Pro stane fiksno 2 $/mesec",
         "specialists": "Brezplačni načrt Bundler nima omejitve prihodkov; Brezplačni paket Pumper je omejen na 300 USD; Kaching nima brezplačnega paketa za trgovine v živo",
         "suites": "Običajno poskusno ali samo plačano"
       },
@@ -200,8 +219,8 @@
         "suites": "Da, poleg drugih vrst promocij"
       },
       {
-        "label": "Nadprodaje na strani izdelka in v košarici",
-        "us": "Vključeno v brezplačno",
+        "label": "Prodajne dodatke na strani izdelka, vozičku in pri zaključku nakupa",
+        "us": "Prodajni dodatki na strani izdelka in vozičku v paketu Brezplačno; predal vozička, dodatki pri zaključku nakupa in zahvalne ponudbe v paketu Pro",
         "specialists": "Brezplačni načrt Bundler ima dodatne prodaje na strani izdelkov; Pumper in Kaching pogosto omejujejo dražje na plačljive pakete",
         "suites": "Običajno vodilna funkcija"
       },
@@ -218,10 +237,22 @@
         "suites": "Običajno vključeno"
       },
       {
-        "label": "Poročanje in A/B testiranje",
-        "us": "Vključeno brezplačno: ponudba ogledov, klikov, dodajanja v vozičke, odkupov in preizkusov stopnje A/B",
+        "label": "Poročanje, A/B testiranje in analitika prodajnega lijaka",
+        "us": "Vključeno v načrt Brezplačno: ponudba ogledov, klikov, dodajanja v košarico, unovčevanja in A/B testov stopenj. Pro dodaja analitiko lijaka, atribucijo priporočil in predloge za optimizacijo.",
         "specialists": "Kaching vključuje A/B testiranje; Bundler analitika je na Executive (19,99 USD/mesec); drugi se razlikujejo",
         "suites": "Običajno analitika, s A/B testiranjem na višjih načrtih"
+      },
+      {
+        "label": "Prilagoditev trgovine",
+        "us": "Oznaka najave, pojavna okna, lepljiva košarica, predal košarice, po meri CSS in HTML, ter po meri določena pravila na Pro",
+        "specialists": "Različno; pogosto omejeno ali zaklenjeno za višje pakete",
+        "suites": "Običajno del višjerazrednih AOV paketov"
+      },
+      {
+        "label": "AI priporočila, dodatki in brezplačna dostava",
+        "us": "AI priporočila, dodatki k izdelkom in ponudbe brezplačne dostave na Pro",
+        "specialists": "Redko vključeno v aplikacije za količinske popuste",
+        "suites": "Pogosto del širših AOV paketov"
       },
       {
         "label": "Popusti na blagajni",
@@ -243,7 +274,7 @@
       },
       {
         "label": "Podpora po e-pošti",
-        "us": "Načrt Pro (2 USD/mesec)",
+        "us": "Pro (2 $/mesec) s prilagajanjem izložbe, nadprodajami pri zaključku nakupa, priporočili AI, dodatki, brezplačnim pošiljanjem, analitiko prodajnega lijaka in pomočniki AI (MCP)",
         "specialists": "Običajno plačano; Podpora za Bundler temelji na e-pošti",
         "suites": "Običajno višje stopnje"
       },
@@ -259,7 +290,7 @@
     "winsTitle": "Kjer zmaga BundleStack",
     "wins": [
       "Brezplačen načrt brez omejitve prihodkov za količinske odmore, BOGO, brezplačna darila, mešanje in povezovanje, graditelje svežnjev, dražje v vozičku in kupone.",
-      "Pro je 2 USD/mesec za podporo po e-pošti – nižje od Bundler Premium (9,99 USD), Pumper (9,99 USD–49,99 USD) in Kaching (14,99 USD–59,99 USD).",
+      "Pro stane 2 $/mesec za prilagajanje trgovine, dodatke pri zaključku nakupa, AI priporočila, dodatke k izdelkom, brezplačno dostavo, analitiko prodajnega lijaka, e-poštno podporo in AI asistente (MCP) — manj kot Bundler Premium (9,99 $), Pumper (9,99–49,99 $) in Kaching (14,99–59,99 $).",
       "Poročanje na ravni ponudbe in osnovno A/B testiranje sta vključena v brezplačno storitev, nista zaklenjena za višjo stopnjo.",
       "Popusti veljajo samodejno na blagajni prek Shopify Function in ne kode, ki jo morajo vnesti kupci.",
       "Skrbnik ostaja majhen: izberite izdelke, nastavite stopnje, objavite — in odstranitev odstrani popuste BundleStack ustvarjene."

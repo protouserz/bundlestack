@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack : Remises par quantité et remises sur volume",
-    "description": "BundleStack ajoute remises par quantité, BOGO, cadeaux offerts, mix & match et Subscribe & Save à Shopify. Rubans, cadeaux progressifs, mises en page. Gratuit."
+    "description": "Offres de base, forfaits, tiroir de panier, upsells panier/caisse, IA et analyse d'entonnoir pour Shopify. Gratuit ; Pro 2 $/mois."
   },
   "hero": {
     "titleBefore": "Transformez des commandes uniques en ",
     "titleHighlight": "paniers plus volumineux",
-    "text": "Remises par quantité, BOGO, cadeaux, mix and match, créateur de lots et ventes incitatives de panier avec le forfait Gratuit : achetez-en 2 économisez 10 %, achetez-en 3 économisez 15 % – avec un widget de page produit, des balises photo et une synchronisation automatique des remises Shopify. Pro coûte 2 $/mois pour assistance par e-mail.",
+    "text": "Offres de base, BOGO, cadeaux, mix and match, créateur de lots et ventes incitatives de panier avec le forfait Gratuit : achetez-en 2 économisez 10 %, achetez-en 3 économisez 15 % – avec un widget de page produit, des balises photo et une synchronisation automatique des remises Shopify. Pro coûte 2 $/mois pour la barre d'annonce, le tiroir de panier, les fenêtres contextuelles, le panier collant, les CSS, HTML et les règles personnalisés, les ventes incitatives des pages de paiement et de remerciement, les recommandations d'IA, les modules complémentaires de produits, la livraison gratuite et l'analyse de l'entonnoir.",
     "imageAlt": "Page produit avec les niveaux Acheter 2 et Acheter 3 remises par quantité et un sélecteur de mix-and-match",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Tout ce dont vous avez besoin pour grandir AOV",
-    "subheading": "BundleStack conserve remises par quantité, BOGO, cadeaux, mix and match, créateur de lots et souvent achetés ensemble sur le forfait Gratuit. Pro coûte 2 $/mois pour assistance par e-mail.",
+    "subheading": "BundleStack conserve offres de base, BOGO, cadeaux, mix and match, créateur de lots et souvent achetés ensemble sur le forfait Gratuit. Pro coûte 2 $/mois pour les barres d'annonces, le tiroir de panier, les fenêtres contextuelles, les CSS et HTML personnalisés, les règles personnalisées, les ventes incitatives et de remerciement, les recommandations d'IA, les modules complémentaires, la livraison gratuite et l'analyse de l'entonnoir.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widget, mises en page et balises photo",
-        "text": "Déposez le bloc BundleStack sur la page du produit. Les acheteurs choisissent un niveau en un clic. Choisissez des mises en page empilées, en rangées ou enveloppantes, stylisez les offres avec les couleurs de votre propre marque et affichez les étiquettes d'offre sur les photos de collection et de produits."
+        "title": "Barre d'annonce, tiroir de chariot et vitrine personnalisée",
+        "text": "Déposez le bloc BundleStack sur la page du produit et personnalisez l'ensemble du parcours : barres d'annonces pouvant être ignorées avec indicateurs de progression, tiroir de panier coulissant, fenêtres contextuelles, panier collant, CSS personnalisé, HTML, règles personnalisées et copie multidevises et multilingue."
       },
       {
         "icon": "🛒",
-        "title": "Mélangez, associez, constructeurs et ventes incitatives",
-        "text": "BOGO, cadeaux, mix and match, créateur de lots, souvent achetés ensemble et les coupons restent sur le forfait Gratuit. Les acheteurs peuvent ajouter la vente incitative correspondante à partir de la page produit ou du panier."
+        "title": "Ventes additionnelles à la caisse, recommandations IA et analyse de l'entonnoir",
+        "text": "Les offres principales incluent mix and match, créateur de lots, souvent achetés ensemble, et les coupons. Pro ajoute les ventes additionnelles sur les pages de paiement et de remerciement, les recommandations IA, les options d'ajout de produits, les offres de livraison gratuite, ainsi que l'analyse de l'entonnoir et des recommandations avec suggestions d'optimisation."
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack tableau de bord avec l'état du magasin et un aperçu de l'offre en direct",
-        "caption": "Tableau de bord, état du magasin et aperçu de l'offre"
+        "alt": "Tableau de bord BundleStack montrant les étapes de l'entonnoir, l'attribution des recommandations et les suggestions d'optimisation",
+        "caption": "Analyse de l'entonnoir et des recommandations avec conseils d'optimisation"
       },
       {
-        "alt": "Liste d'offres avec options de ciblage de collection et de mise en page",
-        "caption": "Options de ciblage et de mise en page des collections"
+        "alt": "Paramètres de personnalisation de la vitrine BundleStack avec barre d'annonce, CSS et HTML personnalisés, et options de tiroir de panier",
+        "caption": "Personnalisation de la vitrine : barre d'annonce, tiroir de panier et ventes additionnelles à la caisse"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Nouveau : badges, abonnements et cadeaux progressifs",
-    "subheading": "Transformez vos pages produit en moteur de conversion avec des badges rubans, Abonnez-vous et économisez et des paliers de cadeaux gratuits — tout se configure dans BundleStack et s’applique automatiquement au paiement.",
+    "subheading": "Personnalisez tout le parcours d'achat dans BundleStack Pro — barres d'annonces désactivables avec jauges de progression, pop-ups, panier fixe, tiroir de panier coulissant, CSS, HTML et règles personnalisées, compléments pour la page de paiement et de remerciement, recommandations IA, livraison gratuite, et rapports d'entonnoir.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Badges Le plus populaire, Best-seller et Tendance",
-        "text": "Ajoutez des badges rubans à chaque palier de quantité ou carte de promotion pour mettre votre meilleure offre en avant."
+        "title": "Barre d'annonces, pop-ups et panier fixe",
+        "text": "Affichez une barre d'annonces désactivable avec progression en fonction des dépenses ou de la quantité, pop-ups temporisés, un bouton de panier fixe, et des règles personnalisées ciblant les pages, produits et paniers. Ajoutez des traductions pour chaque locale."
       },
       {
         "icon": "🔁",
-        "title": "Abonnez-vous et économisez",
-        "text": "Laissez les acheteurs choisir des livraisons récurrentes avec un sélecteur de fréquence et une remise d’abonnement cumulée aux paliers de quantité."
+        "title": "Tiroir de panier coulissant avec ventes incitatives",
+        "text": "Remplacez la page du panier par un tiroir coulissant qui affiche souvent achetés ensemble ventes incitatives, progression vers la livraison gratuite, et s'ouvre automatiquement lorsque les acheteurs ajoutent un produit au panier."
       },
       {
-        "icon": "🎁",
-        "title": "Cadeaux progressifs",
-        "text": "Débloquez un cadeau gratuit à chaque palier de dépense. Les cadeaux s’ajoutent au panier et passent à 0 $ au paiement."
+        "icon": "💳",
+        "title": "Ventes incitatives au paiement et à la page de remerciement",
+        "text": "Proposez des options et ventes incitatives de produits en un clic pendant le paiement et sur la page de remerciement — emballage cadeau, traitement prioritaire, protection d’expédition, garanties et mises à niveau d’abonnement."
+      },
+      {
+        "icon": "🎨",
+        "title": "CSS, HTML personnalisés & multi-devises",
+        "text": "Injectez des CSS et HTML personnalisés avec suppression automatique du balisage non sécurisé, formatez les prix dans la devise active de l'acheteur et adaptez le texte de la vitrine par langue."
+      },
+      {
+        "icon": "🤖",
+        "title": "Recommandations IA, compléments et livraison gratuite",
+        "text": "Affichez les recommandations IA et les compléments de produits sur les pages produits, le panier et le paiement, et débloquez la livraison gratuite en fonction d'un seuil de dépense ou de quantité."
+      },
+      {
+        "icon": "📊",
+        "title": "Analyses du tunnel et des recommandations",
+        "text": "Suivez les impressions, les clics, les ajouts au panier, les passages à la caisse et les utilisations ; examinez l'attribution des recommandations par type d'offre et obtenez des suggestions d'optimisation automatisées."
       }
     ],
-    "figureAlt": "Page produit avec badge ruban Le plus populaire, option Abonnez-vous et économisez et paliers de cadeaux progressifs"
+    "figureAlt": "Paramètres de la vitrine BundleStack Pro avec barre d'annonce, CSS et HTML personnalisés, tiroir de panier et analyses du tunnel"
   },
   "pricing": {
     "heading": "Tarifs",
-    "subheading": "Commencez le Free. Passez à Pro pour bénéficier de l'assistance par e-mail et des assistants IA (MCP).",
+    "subheading": "Commencez avec le plan Gratuit. Passez au Pro pour la personnalisation de la vitrine, les ventes additionnelles lors du passage en caisse, les recommandations AI, les options de produits supplémentaires, la livraison gratuite, l'analyse des entonnoirs, le support par e-mail et les assistants AI (MCP).",
     "forever": "pour toujours",
     "month": "mois",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Conservez toutes les fonctionnalités Free et ajoutez une assistance par e-mail et des assistants IA (MCP).",
+        "blurb": "Conservez toutes les fonctionnalités Gratuit et ajoutez la personnalisation de la vitrine, les ventes additionnelles lors du passage en caisse, les recommandations AI, les options de produits supplémentaires, la livraison gratuite, l'analyse des entonnoirs, le support par e-mail et les assistants AI (MCP).",
         "features": [
           "Tout ce qui est inclus dans Gratuit",
-          "Connecter les assistants IA (MCP)",
-          "Assistance client par e-mail",
-          "Aide pour les questions de configuration de l'offre"
+          "Barre d'annonce, pop-ups, panier collant et tiroir de panier",
+          "Ventes incitatives au paiement et à la page de remerciement",
+          "CSS, HTML personnalisés, règles personnalisées et multicurrency",
+          "Contenu de vitrine multilingue",
+          "Recommandations AI, options de produits supplémentaires et livraison gratuite",
+          "Analyse des entonnoirs, attribution et conseils d'optimisation",
+          "Support par e-mail et assistants AI (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Comment nous nous comparons à d'autres applications",
-    "subheading": "Bundler, Pumper et Kaching sont les principales applications de remise sur quantité, tandis que Bold et Rebuy couvrent un merchandising plus large. Certains forfaits gratuits plafonnent en fonction des revenus ou facturent davantage chaque mois. BundleStack conserve ses types d'offres de base, ainsi que les rapports de base et les tests A/B, gratuitement, avec le forfait Pro à 2 $/mois uniquement pour l'assistance par e-mail.",
+    "subheading": "Bundler, Pumper, et Kaching dirigent offres de base, tandis que Bold et Rebuy couvrent un merchandising plus large. Certains plafonnent les plans gratuits en fonction des revenus ou facturent plus chaque mois. BundleStack conserve ses principaux types d'offres — plus la création de rapports de base et les tests A/B — gratuits, avec Pro à 2 $/mois pour les barres d'annonce, le tiroir de panier, les CSS et HTML personnalisés, les ventes additionnelles lors du paiement, les recommandations AI, les modules complémentaires, la livraison gratuite et l'analyse des entonnoirs.",
     "columns": {
       "whatYouGet": "Ce que vous obtenez",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Prix ​​typique",
-        "us": "Forfait gratuit ; Forfait Pro 2$/mois",
+        "us": "Les offres principales de Gratuit sont permanentes ; Pro à 2 $/mois pour la vitrine, le paiement et les analyses",
         "specialists": "Bundler : forfait gratuit (Premium 9,99 $/mois, Executive 19,99 $/mois) ; Pumper : forfait gratuit jusqu'à 300 $ de revenus supplémentaires, payé entre 9,99 $ et 49,99 $/mois ; Kaching : 14,99 $ à 59,99 $/mois",
         "suites": "Bold Bundles : tarification personnalisée, souvent entre 29 $ et 129 $/mois ; les suites complètes AOV coûtent plus cher"
       },
       {
         "label": "Forfait gratuit et plafonds de revenus",
-        "us": "Offres de base gratuites sans plafond de revenus",
+        "us": "Offres principales du plan Gratuit sans plafond de revenus ; Pro est à 2 $/mois forfaitaire",
         "specialists": "Le forfait gratuit de Bundler n'a pas de plafond de revenus ; Le forfait gratuit de Pumper est plafonné à 300 $ ; Kaching n'a pas de forfait gratuit pour les magasins en direct",
         "suites": "Généralement à l'essai ou payant uniquement"
       },
@@ -200,8 +219,8 @@
         "suites": "Oui, aux côtés d'autres types de promotions"
       },
       {
-        "label": "Ventes incitatives de page produit et de panier",
-        "us": "Inclus gratuitement",
+        "label": "Ventes additionnelles sur la page produit, le panier et le paiement",
+        "us": "Ventes additionnelles sur la page produit et le panier pour le plan Gratuit ; tiroir de panier, ventes additionnelles au paiement et page de remerciement sur Pro",
         "specialists": "Le forfait gratuit de Bundler propose des ventes incitatives sur les pages de produits ; Pumper et Kaching limitent souvent les ventes incitatives aux forfaits payants",
         "suites": "Généralement une fonctionnalité phare"
       },
@@ -218,10 +237,22 @@
         "suites": "Généralement inclus"
       },
       {
-        "label": "Rapports et A/B tests",
-        "us": "Inclus dans Free : offrez des vues, des clics, des ajouts au panier, des échanges et des tests de niveau A/B",
+        "label": "Rapports, tests A/B et analyse des entonnoirs",
+        "us": "Inclus dans le plan Gratuit : offre de vues, clics, ajout au panier, remboursements et tests A/B de niveau. Pro ajoute l'analyse de l'entonnoir, l'attribution des recommandations et les suggestions d'optimisation.",
         "specialists": "Kaching inclut A/B tests ; Bundler analyses sont disponibles sur Executive (19,99 $/mois) ; d'autres varient",
         "suites": "Généralement analytique, avec A/B tests sur les forfaits supérieurs"
+      },
+      {
+        "label": "Personnalisation de la vitrine",
+        "us": "Barre d'annonce, pop-ups, panier fixe, tiroir de panier, CSS & HTML personnalisés, et règles personnalisées sur Pro",
+        "specialists": "Varie ; souvent limité ou verrouillé aux plans supérieurs",
+        "suites": "Généralement inclus dans les suites AOV de niveau supérieur"
+      },
+      {
+        "label": "Recommandations IA, compléments et livraison gratuite",
+        "us": "Recommandations IA, compléments de produits et offres de livraison gratuite sur Pro",
+        "specialists": "Rarement inclus dans les applications de remise pour quantité",
+        "suites": "Souvent partie des suites AOV plus larges"
       },
       {
         "label": "Remises à la caisse",
@@ -243,7 +274,7 @@
       },
       {
         "label": "Assistance par e-mail",
-        "us": "Forfait Pro (2$/mois)",
+        "us": "Pro (2 $/mois) avec personnalisation de la vitrine, ventes incitatives au paiement, recommandations IA, options de produits, livraison gratuite, analyses de l’entonnoir et assistants IA (MCP)",
         "specialists": "Généralement payant ; Bundler l'assistance est basée sur le courrier électronique",
         "suites": "Niveaux généralement plus élevés"
       },
@@ -259,7 +290,7 @@
     "winsTitle": "Où BundleStack gagne",
     "wins": [
       "Forfait gratuit sans plafond de revenus pour les réductions de quantité, BOGO, cadeaux gratuits, mix & match, créateurs de lots, ventes incitatives de panier et coupons.",
-      "Pro coûte 2 $/mois pour l'assistance par e-mail, soit moins que Bundler Premium (9,99 $), Pumper (9,99 $ à 49,99 $) et Kaching (14,99 $ à 59,99 $).",
+      "Pro coûte 2 $/mois pour la personnalisation de la vitrine, les ventes additionnelles à la caisse, les recommandations AI, les options supplémentaires de produit, la livraison gratuite, l'analyse des entonnoirs, le support par e-mail et les assistants AI (MCP) — moins cher que Bundler Premium (9,99 $), Pumper (9,99 $–49,99 $) et Kaching (14,99 $–59,99 $).",
       "Les rapports au niveau de l'offre et les tests de base A/B sont inclus dans Free, et ne sont pas bloqués par un niveau supérieur.",
       "Les réductions s'appliquent automatiquement à la caisse via un Shopify Function, et non un code que les acheteurs doivent saisir.",
       "L'administrateur reste petit : choisissez les produits, définissez les niveaux, lancez le direct – et la désinstallation supprime les remises BundleStack créées."

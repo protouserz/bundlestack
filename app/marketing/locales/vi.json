@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Giảm giá theo số lượng và giá bán theo bậc",
-    "description": "BundleStack thêm giảm giá số lượng, BOGO, quà miễn phí, mix & match và Subscribe & Save vào Shopify. Huy hiệu ruy băng, quà theo bậc, bố cục riêng. Miễn phí."
+    "description": "Ưu đãi cốt lõi, gói sản phẩm, ngăn kéo giỏ hàng, các gợi ý bán thêm trong giỏ hàng/thanh toán, đề xuất AI & phân tích kênh cho Shopify. Miễn phí; Pro 2$/tháng."
   },
   "hero": {
     "titleBefore": "Biến các đơn đặt hàng đơn lẻ thành ",
     "titleHighlight": "giỏ hàng lớn hơn",
-    "text": "Giảm giá theo số lượng, BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo và bán thêm hàng trong gói Miễn phí — Mua 2 tiết kiệm 10%, Mua 3 tiết kiệm 15% — với tiện ích trang sản phẩm, thẻ ảnh và đồng bộ hóa giảm giá Shopify tự động. Pro là $2/tháng cho hỗ trợ email.",
+    "text": "Ưu đãi cốt lõi, BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo, và các gợi ý bán thêm trong giỏ hàng trên gói Miễn phí — Mua 2 giảm 10%, Mua 3 giảm 15% — với widget trên trang sản phẩm, thẻ hình ảnh, và đồng bộ giảm giá Shopify tự động. Pro là 2$/tháng cho thanh thông báo, ngăn kéo giỏ hàng, cửa sổ bật lên, giỏ hàng cố định, CSS tùy chỉnh, HTML và các luật, bán thêm ở trang thanh toán và trang cảm ơn, đề xuất AI, thêm sản phẩm, miễn phí vận chuyển, và phân tích kênh.",
     "imageAlt": "Trang sản phẩm có cấp độ Mua 2 và Mua 3 giảm giá theo số lượng và bộ chọn kết hợp",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Mọi thứ bạn cần để phát triển AOV",
-    "subheading": "BundleStack giữ giảm giá theo số lượng, BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo và thường mua cùng nhau trong gói Miễn phí. Pro là $2/tháng cho hỗ trợ email.",
+    "subheading": "BundleStack giữ ưu đãi cốt lõi, BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo, và thường mua cùng nhau trên gói Miễn phí. Pro là 2$/tháng cho thanh thông báo, ngăn kéo giỏ hàng, cửa sổ bật lên, CSS tùy chỉnh và HTML, luật tùy chỉnh, bán thêm ở trang thanh toán và trang cảm ơn, đề xuất AI, thêm sản phẩm, miễn phí vận chuyển, và phân tích kênh.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Tiện ích, bố cục và thẻ ảnh",
-        "text": "Thả khối BundleStack trên trang sản phẩm. Người mua hàng chọn cấp độ chỉ bằng một cú nhấp chuột. Chọn bố cục xếp chồng, hàng hoặc gói, tạo kiểu ưu đãi với màu sắc thương hiệu của riêng bạn và hiển thị thẻ ưu đãi trên bộ sưu tập và ảnh sản phẩm."
+        "title": "Thanh thông báo, ngăn kéo giỏ hàng & cửa hàng tùy chỉnh",
+        "text": "Thả khối BundleStack trên trang sản phẩm và tùy chỉnh toàn bộ hành trình — thanh thông báo có thể đóng với đồng hồ tiến trình, ngăn kéo giỏ hàng trượt ra, pop-up, giỏ hàng dính, CSS tùy chỉnh, HTML, quy tắc tùy chỉnh, và bản sao đa tiền tệ, đa ngôn ngữ."
       },
       {
         "icon": "🛒",
-        "title": "Trộn, kết hợp, xây dựng và bán thêm",
-        "text": "BOGO, quà tặng, phối hợp sản phẩm, bộ dựng combo, thường mua cùng nhau và phiếu giảm giá vẫn thuộc gói Miễn phí. Người mua hàng có thể thêm sản phẩm bán thêm phù hợp từ trang sản phẩm hoặc giỏ hàng."
+        "title": "Tăng doanh số khi thanh toán, đề xuất AI & phân tích phễu",
+        "text": "Các ưu đãi chính bao gồm phối hợp sản phẩm, bộ dựng combo, thường mua cùng nhau, và phiếu giảm giá. Pro bổ sung các ưu đãi khi thanh toán và trang cảm ơn, đề xuất AI, thêm sản phẩm, ưu đãi miễn phí vận chuyển, và phân tích phễu và đề xuất với các gợi ý tối ưu hóa."
       }
     ],
     "shots": [
       {
-        "alt": "Trang tổng quan BundleStack có tình trạng cửa hàng và bản xem trước ưu đãi trực tiếp",
-        "caption": "Trang tổng quan, tình trạng cửa hàng và bản xem trước ưu đãi"
+        "alt": "Bảng điều khiển phân tích BundleStack hiển thị các bước trong phễu, xác định đóng góp đề xuất, và gợi ý tối ưu hóa",
+        "caption": "Phân tích phễu & đề xuất với mẹo tối ưu hóa"
       },
       {
-        "alt": "Danh sách ưu đãi với các tùy chọn bố cục và nhắm mục tiêu theo bộ sưu tập",
-        "caption": "Tùy chọn nhắm mục tiêu và bố cục bộ sưu tập"
+        "alt": "Cài đặt tùy chỉnh giao diện cửa hàng BundleStack với thanh thông báo, CSS và HTML tùy chỉnh, cùng các tùy chọn ngăn kéo giỏ hàng",
+        "caption": "Tùy chỉnh giao diện cửa hàng: thanh thông báo, ngăn kéo giỏ hàng & bán thêm khi thanh toán"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Mới: nhãn, đăng ký định kỳ và quà tặng lũy tiến",
-    "subheading": "Biến trang sản phẩm thành cỗ máy chuyển đổi với nhãn ruy băng, Đăng ký và tiết kiệm và các mốc quà tặng miễn phí — tất cả cấu hình trong BundleStack và tự động giảm giá khi thanh toán.",
+    "subheading": "Tùy chỉnh toàn bộ hành trình mua hàng trong BundleStack Pro — thanh thông báo có thể đóng với đồng hồ tiến trình, cửa sổ bật lên, giỏ hàng cố định, ngăn kéo giỏ hàng trượt ra, CSS, HTML và các luật tùy chỉnh, các tiện ích bổ sung cho trang thanh toán và cảm ơn, gợi ý AI, giao hàng miễn phí, và báo cáo phễu.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Nhãn Phổ biến nhất, Bán chạy và Xu hướng",
-        "text": "Thêm nhãn ruy băng vào bất kỳ bậc số lượng hoặc thẻ khuyến mãi nào để khách thấy ngay ưu đãi tốt nhất của bạn."
+        "title": "Thanh thông báo, cửa sổ bật lên & giỏ hàng cố định",
+        "text": "Hiển thị thanh thông báo có thể đóng với tiến trình theo chi tiêu hoặc số lượng, cửa sổ bật lên theo thời gian, nút giỏ hàng cố định, và các luật tùy chỉnh nhắm mục tiêu vào trang, sản phẩm và giỏ hàng. Thêm bản dịch cho mọi ngôn ngữ."
       },
       {
         "icon": "🔁",
-        "title": "Đăng ký và tiết kiệm",
-        "text": "Khách chọn giao hàng định kỳ với bộ chọn tần suất và ưu đãi đăng ký thêm cộng dồn trên ưu đãi số lượng."
+        "title": "Ngăn kéo giỏ hàng trượt ra với các đề xuất bán thêm",
+        "text": "Thay thế trang giỏ hàng bằng một ngăn trượt hiển thị thường mua cùng nhau gợi ý bán thêm, tiến trình miễn phí vận chuyển, và tự động mở khi khách hàng thêm vào giỏ."
       },
       {
-        "icon": "🎁",
-        "title": "Quà tặng lũy tiến",
-        "text": "Mở khóa quà tặng miễn phí tại mỗi mốc chi tiêu. Quà được tự động thêm vào giỏ và giảm về $0 khi thanh toán."
+        "icon": "💳",
+        "title": "Bán thêm trên trang thanh toán & cảm ơn",
+        "text": "Cung cấp sản phẩm bổ sung và bán thêm một cú nhấp trong thanh toán và trên trang cảm ơn — gói quà, xử lý ưu tiên, bảo vệ vận chuyển, bảo hành và nâng cấp đăng ký định kỳ."
+      },
+      {
+        "icon": "🎨",
+        "title": "Tùy chỉnh CSS, HTML & đa tiền tệ",
+        "text": "Tiêm CSS và HTML tùy chỉnh với mã không an toàn được loại bỏ tự động, định dạng giá theo tiền tệ đang sử dụng của khách, và tùy chỉnh nội dung cửa hàng theo ngôn ngữ."
+      },
+      {
+        "icon": "🤖",
+        "title": "Gợi ý AI, phụ kiện & miễn phí vận chuyển",
+        "text": "Hiển thị gợi ý AI và phụ kiện sản phẩm trên các trang sản phẩm, giỏ hàng và thanh toán, và mở khóa miễn phí vận chuyển khi đạt ngưỡng chi tiêu hoặc số lượng."
+      },
+      {
+        "icon": "📊",
+        "title": "Phân tích phễu & gợi ý",
+        "text": "Theo dõi lượt hiển thị, nhấp chuột, thêm vào giỏ, thanh toán và sử dụng; xem xét phân bổ gợi ý theo loại ưu đãi và nhận gợi ý tối ưu hóa tự động."
       }
     ],
-    "figureAlt": "Trang sản phẩm với nhãn ruy băng Phổ biến nhất, tùy chọn Đăng ký và tiết kiệm và các mốc quà tặng lũy tiến"
+    "figureAlt": "BundleStack cài đặt cửa hàng với thanh thông báo, CSS và HTML tùy chỉnh, giỏ hàng kéo ra và phân tích kênh bán hàng"
   },
   "pricing": {
     "heading": "Định giá",
-    "subheading": "Bắt đầu vào Free. Nâng cấp lên Pro để được hỗ trợ qua email và trợ lý AI (MCP).",
+    "subheading": "Bắt đầu với gói Miễn phí. Nâng cấp lên Pro để tùy chỉnh cửa hàng, bán chéo khi thanh toán, đề xuất AI, bổ sung sản phẩm, miễn phí vận chuyển, phân tích kênh bán hàng, hỗ trợ email và trợ lý AI (MCP).",
     "forever": "mãi mãi",
     "month": "tháng",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Giữ lại mọi tính năng Free và thêm hỗ trợ qua email và trợ lý AI (MCP).",
+        "blurb": "Giữ mọi tính năng của Miễn phí và thêm tùy chỉnh cửa hàng, bán chéo khi thanh toán, đề xuất AI, bổ sung sản phẩm, miễn phí vận chuyển, phân tích kênh bán hàng, hỗ trợ email và trợ lý AI (MCP).",
         "features": [
           "Mọi thứ trong gói miễn phí",
-          "Kết nối trợ lý AI (MCP)",
-          "Hỗ trợ khách hàng qua email",
-          "Trợ giúp với các câu hỏi về thiết lập phiếu mua hàng"
+          "Thanh thông báo, cửa sổ bật lên, giỏ hàng cố định & giỏ hàng kéo ra",
+          "Bán thêm trên trang thanh toán & cảm ơn",
+          "CSS, HTML tùy chỉnh, quy tắc tùy chỉnh & đa tiền tệ",
+          "Nội dung cửa hàng đa ngôn ngữ",
+          "Đề xuất AI, bổ sung sản phẩm & miễn phí vận chuyển",
+          "Phân tích kênh bán hàng, gán nguồn & mẹo tối ưu hóa",
+          "Hỗ trợ email & trợ lý AI (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Cách chúng tôi so sánh với các ứng dụng khác",
-    "subheading": "Bundler, Pumper và Kaching là các ứng dụng giảm giá theo số lượng chính, trong khi Bold và Rebuy bao gồm hoạt động bán hàng rộng hơn. Một số gói miễn phí giới hạn theo doanh thu hoặc tính phí nhiều hơn mỗi tháng. BundleStack giữ các loại ưu đãi cốt lõi — cộng với báo cáo cơ bản và thử nghiệm A/B — miễn phí, với gói Pro chỉ có giá $2/tháng cho hỗ trợ qua email.",
+    "subheading": "Bundler, Pumper và Kaching dẫn dắt ưu đãi cốt lõi, trong khi Bold và Rebuy bao quát các hoạt động merchandising rộng hơn. Một số hạn chế kế hoạch miễn phí theo doanh thu hoặc tính phí cao hơn mỗi tháng. BundleStack giữ các loại ưu đãi cốt lõi của mình — cộng với báo cáo cơ bản và thử nghiệm A/B — miễn phí, với Pro giá $2/tháng cho thanh thông báo, giỏ hàng kéo ra, CSS và HTML tùy chỉnh, upsell tại thanh toán, gợi ý AI, tiện ích bổ sung, vận chuyển miễn phí và phân tích funnel.",
     "columns": {
       "whatYouGet": "Những gì bạn nhận được",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Giá điển hình",
-        "us": "Gói miễn phí; Gói chuyên nghiệp $2/tháng",
+        "us": "Ưu đãi cốt lõi của Miễn phí mãi mãi; Pro $2/tháng cho cửa hàng, thanh toán & phân tích",
         "specialists": "Bundler: Gói miễn phí (Premium $9,99/tháng, Executive $19,99/tháng); Pumper: Gói miễn phí có thêm doanh thu lên tới $300, được trả $9,99–$49,99/tháng; Kaching: $14,99–$59,99/tháng",
         "suites": "Bold Bundles: giá tùy chỉnh, thường là $29–$129/tháng; bộ AOV đầy đủ có giá cao hơn"
       },
       {
         "label": "Gói miễn phí và giới hạn doanh thu",
-        "us": "Ưu đãi cốt lõi về Miễn phí không có giới hạn doanh thu",
+        "us": "Ưu đãi cốt lõi trên kế hoạch Miễn phí mà không giới hạn doanh thu; Pro là $2/tháng cố định",
         "specialists": "Gói miễn phí của Bundler không có giới hạn doanh thu; Gói miễn phí của Pumper được giới hạn ở mức $300; Kaching không có gói miễn phí dành cho cửa hàng trực tiếp",
         "suites": "Thường chỉ dùng thử hoặc trả phí"
       },
@@ -200,8 +219,8 @@
         "suites": "Có, cùng với các loại hình khuyến mãi khác"
       },
       {
-        "label": "Bán thêm trang sản phẩm và giỏ hàng",
-        "us": "Bao gồm trên miễn phí",
+        "label": "Upsell trên trang sản phẩm, giỏ hàng & thanh toán",
+        "us": "Upsell trên trang sản phẩm và giỏ hàng trên kế hoạch Miễn phí; giỏ hàng kéo ra, upsell thanh toán và cảm ơn trên Pro",
         "specialists": "Gói miễn phí của Bundler có tính năng bán thêm trên trang sản phẩm; Pumper và Kaching thường giới hạn việc bán thêm ở các gói trả phí",
         "suites": "Thường là một tính năng hàng đầu"
       },
@@ -218,10 +237,22 @@
         "suites": "Thường bao gồm"
       },
       {
-        "label": "Báo cáo và kiểm tra A/B",
-        "us": "Được bao gồm trong Miễn phí: cung cấp lượt xem, số lần nhấp, thêm vào giỏ hàng, đổi quà và kiểm tra cấp độ A/B",
+        "label": "Báo cáo, thử nghiệm A/B & phân tích funnel",
+        "us": "Bao gồm trong gói Miễn phí: cung cấp lượt xem, lượt nhấp, thêm vào giỏ hàng, đổi thưởng và thử nghiệm A/B theo cấp độ. Pro bổ sung phân tích phễu, xác định đóng góp đề xuất và gợi ý tối ưu hóa.",
         "specialists": "Kaching bao gồm thử nghiệm A/B; Bundler phân tích có trên Executive ($19,99/tháng); những người khác khác nhau",
         "suites": "Thường là phân tích, với thử nghiệm A/B ở các gói cao hơn"
+      },
+      {
+        "label": "Tùy chỉnh cửa hàng",
+        "us": "Thanh thông báo, cửa sổ bật lên, giỏ hàng cố định, ngăn giỏ hàng, CSS & HTML tùy chỉnh, và các quy tắc tùy chỉnh trên Pro",
+        "specialists": "Thay đổi; thường bị giới hạn hoặc khóa cho các gói cao hơn",
+        "suites": "Thông thường là một phần của bộ AOV cấp cao hơn"
+      },
+      {
+        "label": "Gợi ý AI, phụ kiện & miễn phí vận chuyển",
+        "us": "Đề xuất AI, bổ sung sản phẩm và ưu đãi vận chuyển miễn phí trên Pro",
+        "specialists": "Hiếm khi bao gồm trong các ứng dụng giảm giá theo số lượng",
+        "suites": "Thường là một phần của bộ AOV rộng hơn"
       },
       {
         "label": "Giảm giá thanh toán",
@@ -243,7 +274,7 @@
       },
       {
         "label": "Hỗ trợ qua email",
-        "us": "Gói chuyên nghiệp ($2/tháng)",
+        "us": "Pro ($2/tháng) với tùy chỉnh giao diện cửa hàng, bán thêm khi thanh toán, đề xuất AI, bổ sung, miễn phí vận chuyển, phân tích phễu và trợ lý AI (MCP)",
         "specialists": "Thường được trả tiền; Hỗ trợ Bundler dựa trên email",
         "suites": "Thường cấp cao hơn"
       },
@@ -259,7 +290,7 @@
     "winsTitle": "Nơi BundleStack thắng",
     "wins": [
       "Gói miễn phí không có giới hạn doanh thu khi giảm số lượng, BOGO, quà tặng miễn phí, kết hợp và kết hợp, trình tạo gói, bán thêm giỏ hàng và phiếu giảm giá.",
-      "Gói Pro có giá $2/tháng cho hỗ trợ qua email — thấp hơn Bundler Premium ($9,99), Pumper ($9,99–$49,99) và Kaching ($14,99–$59,99).",
+      "Pro có giá $2/tháng cho việc tùy chỉnh cửa hàng, bán thêm khi thanh toán, đề xuất AI, bổ sung sản phẩm, giao hàng miễn phí, phân tích kênh bán hàng, hỗ trợ email và trợ lý AI (MCP) — thấp hơn so với Bundler Premium ($9.99), Pumper ($9.99–$49.99) và Kaching ($14.99–$59.99).",
       "Báo cáo cấp ưu đãi và thử nghiệm A/B cơ bản được bao gồm trong Miễn phí, không bị giới hạn ở cấp cao hơn.",
       "Giảm giá được áp dụng tự động khi thanh toán thông qua Shopify Function, không phải mã mà người mua hàng phải nhập.",
       "Quản trị viên vẫn ở quy mô nhỏ: chọn sản phẩm, đặt cấp độ, đưa vào hoạt động — và gỡ cài đặt sẽ xóa các khoản giảm giá BundleStack đã tạo."

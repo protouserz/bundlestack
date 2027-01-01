@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Staffelkortingen en volumekortingen",
-    "description": "BundleStack voegt staffelkortingen, BOGO, gratis cadeaus, mix & match en Subscribe & Save toe aan Shopify. Linten, progressieve cadeaus, eigen layouts. Gratis."
+    "description": "Kernaanbiedingen, bundels, winkelwagenlade, winkelwagen/afrekenen upsells, AI-aanbevelingen en trechteranalyse voor Shopify. Gratis; Pro $2/maand."
   },
   "hero": {
     "titleBefore": "Zet afzonderlijke bestellingen om in ",
     "titleHighlight": "grotere winkelwagens",
-    "text": "Staffelkortingen, BOGO, gratis cadeaus, mix & match, bundelbouwer en upsells voor winkelwagentjes met het Gratis-abonnement — Koop er 2 en bespaar 10%, Koop er 3 en bespaar 15% — met een productpaginawidget, fototags en automatische Shopify kortingssynchronisatie. Pro kost $ 2/maand voor e-mailondersteuning.",
+    "text": "Kernaanbiedingen, BOGO, gratis cadeaus, mix & match, bundelbouwer, en winkelwagenupsells op het Gratis-plan — Koop 2 bespaar 10%, Koop 3 bespaar 15% — met een widget op de productpagina, fototags en automatische Shopify-kortingssynchronisatie. Pro is $2/maand voor de aankondigingsbalk, winkelwagenlade, pop-ups, sticky cart, aangepaste CSS, HTML en regels, checkout- en bedankpagina-upsells, AI-aanbevelingen, productaddons, gratis verzending en trechteranalyse.",
     "imageAlt": "Productpagina met Koop 2- en Koop 3-niveaus staffelkortingen en een mix-en-match-kiezer",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Alles wat je nodig hebt om te groeien AOV",
-    "subheading": "BundleStack behoudt staffelkortingen, BOGO, gratis cadeaus, mix & match, bundelbouwer en vaak samen gekocht in het Gratis-abonnement. Pro kost $ 2/maand voor e-mailondersteuning.",
+    "subheading": "BundleStack houdt kernaanbiedingen, BOGO, gratis cadeaus, mix & match, bundelbouwer en vaak samen gekocht op het Gratis-plan. Pro is $2/maand voor aankondigingsbalken, winkelwagenlade, pop-ups, aangepaste CSS en HTML, aangepaste regels, checkout- en bedankpagina-upsells, AI-aanbevelingen, addons, gratis verzending en trechteranalyse.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widget, lay-outs en fototags",
-        "text": "Zet het blok BundleStack neer op de productpagina. Shoppers kiezen met één klik een niveau. Kies gestapelde, rij- of wikkellay-outs, stijl aanbiedingen met uw eigen merkkleuren en toon aanbiedingstags op collectie- en productfoto's."
+        "title": "Aankondigingsbalk, winkelmandlade & aangepaste storefront",
+        "text": "Plaats het BundleStack-blok op de productpagina en pas de hele klantreis aan — wegklikbare aankondigingsbalken met voortgangsmeter, uitschuifbare winkelmandlade, pop-ups, plakkende winkelmand, aangepaste CSS, HTML, aangepaste regels en meervoudige valuta- en meertalige teksten."
       },
       {
         "icon": "🛒",
-        "title": "Mix, match, bouwers en upsells",
-        "text": "BOGO, gratis cadeaus, mix & match, bundelbouwer, vaak samen gekocht en kortingsbonnen blijven geldig in het Gratis-abonnement. Shoppers kunnen de bijpassende upsell toevoegen vanaf de productpagina of het winkelwagentje."
+        "title": "Checkout-upsells, AI-aanbevelingen & trechteranalyse",
+        "text": "Kernaanbiedingen omvatten mix & match, bundelbouwer, vaak samen gekocht en coupons. Pro voegt checkout- en bedankpagina-upsells toe, AI-aanbevelingen, productaddons, gratis verzendaanbiedingen en trechter- en aanbevelingsanalyse met optimalisatiesuggesties."
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack dashboard met winkelstatus en een live aanbiedingsvoorbeeld",
-        "caption": "Dashboard, winkelstatus en aanbiedingsvoorbeeld"
+        "alt": "BundleStack Analytics-dashboard toont trechterstappen, toeschrijving van aanbevelingen en optimalisatiesuggesties",
+        "caption": "Trechter- en aanbevelingsanalyse met optimalisatietips"
       },
       {
-        "alt": "Biedt een lijst met targeting- en lay-outopties voor collecties",
-        "caption": "Targeting- en lay-outopties voor collecties"
+        "alt": "BundleStack Aanpassingsinstellingen voor de winkelpagina met aankondigingsbalk, aangepaste CSS en HTML, en opties voor het winkelwagenpaneel",
+        "caption": "Aanpassing van de winkelpagina: aankondigingsbalk, winkelwagenpaneel & upsells bij afrekenen"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Nieuw: lintlabels, abonnementen en progressieve cadeaus",
-    "subheading": "Maak van productpagina’s een conversiemotor met lintlabels, Abonneer & bespaar en mijlpalen voor gratis cadeaus — allemaal ingesteld in BundleStack en automatisch korting bij het afrekenen.",
+    "subheading": "Pas de hele koopreis aan in BundleStack Pro — wegklikbare aankondigingsbalken met voortgangsbalken, pop-ups, plakkende winkelwagen, een schuifbreed winkelwagenpaneel, aangepaste CSS, HTML en regels, extra’s op de afreken- en bedankpagina, AI-aanbevelingen, gratis verzending en funnel-rapportages.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Lintlabels Meest populair, Bestseller & Trending",
-        "text": "Voeg lintlabels toe aan elke kwantiteitsklasse of promotiekaart zodat shoppers je beste aanbieding direct zien."
+        "title": "Aankondigingsbalk, pop-ups & plakkende winkelwagen",
+        "text": "Toon een wegklikbare aankondigingsbalk met voortgang op basis van besteding of hoeveelheid, getimede pop-ups, een plakkende winkelwagenknop en aangepaste regels die pagina’s, producten en winkelwagens targeten. Voeg vertalingen toe voor elk taalgebied."
       },
       {
         "icon": "🔁",
-        "title": "Abonneer & bespaar",
-        "text": "Laat shoppers kiezen voor terugkerende leveringen met een frequentiekeuze en extra abonnementskorting bovenop kwantiteitskortingen."
+        "title": "Schuifbreed winkelwagenpaneel met upsells",
+        "text": "Vervang de winkelwagenpagina door een uitschuiflade die vaak samen gekocht upsells, de voortgang van gratis verzending toont en automatisch opent wanneer shoppers iets aan de winkelwagen toevoegen."
       },
       {
-        "icon": "🎁",
-        "title": "Progressieve cadeaus",
-        "text": "Ontgrendel bij elke bestedingsdrempel een gratis cadeau. Cadeaus worden automatisch toegevoegd en bij het afrekenen op $0 gezet."
+        "icon": "💳",
+        "title": "Checkout- en bedankpagina-upsells",
+        "text": "Bied productadd-ons en upsells in één klik aan tijdens het afrekenen en op de bedankpagina — cadeauverpakking, prioriteitsverwerking, verzendbescherming, garanties en abonnementsupgrades."
+      },
+      {
+        "icon": "🎨",
+        "title": "Aangepaste CSS, HTML & meerdere valuta",
+        "text": "Injecteer aangepaste CSS en HTML met automatisch gestripte onveilige opmaak, formatteer prijzen in de actieve valuta van de shopper en pas de winkeltekst per taal aan."
+      },
+      {
+        "icon": "🤖",
+        "title": "AI-aanbevelingen, extra's & gratis verzending",
+        "text": "Toon AI-aanbevelingen en productextra's op productpagina's, in de winkelwagen en bij de kassa, en ontgrendel gratis verzending bij een bestedings- of hoeveelheidsdrempel."
+      },
+      {
+        "icon": "📊",
+        "title": "Trechter- & aanbevelingsanalyse",
+        "text": "Volg impressies, klikken, winkelwagen toevoegingen, kassa's en verzilvingen; bekijk de toewijzing van aanbevelingen per offertype en ontvang automatische optimalisatiesuggesties."
       }
     ],
-    "figureAlt": "Productpagina met lintlabel Meest populair, optie Abonneer & bespaar en mijlpalen voor progressieve cadeaus"
+    "figureAlt": "BundleStack Pro winkelinstellingen met aankondigingsbalk, aangepaste CSS en HTML, winkelwagenlade en trechteranalyse"
   },
   "pricing": {
     "heading": "Prijzen",
-    "subheading": "Begin op Free. Upgrade naar Pro voor e-mailondersteuning en AI-assistenten (MCP).",
+    "subheading": "Begin met het Gratis-plan. Upgrade naar Pro voor aanpassing van de winkel, checkout-upsells, AI-aanbevelingen, productaddons, gratis verzending, trechteranalyse, e-mailondersteuning en AI-assistenten (MCP).",
     "forever": "voor altijd",
     "month": "maand",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Behoud elke functie van Free en voeg e-mailondersteuning en AI-assistenten toe (MCP).",
+        "blurb": "Behoud alle Gratis functies en voeg aanpassing van de winkel, checkout-upsells, AI-aanbevelingen, productaddons, gratis verzending, trechteranalyse, e-mailondersteuning en AI-assistenten (MCP) toe.",
         "features": [
           "Alles van Gratis",
-          "Verbind AI-assistenten (MCP)",
-          "Klantenservice per e-mail",
-          "Hulp bij vragen over het instellen van aanbiedingen"
+          "Aankondigingsbalk, pop-ups, kleefwinkelwagen & winkelwagenlade",
+          "Checkout- en bedankpagina-upsells",
+          "Aangepaste CSS, HTML, aangepaste regels & meervoudige valuta",
+          "Winkelinhoud in meerdere talen",
+          "AI-aanbevelingen, productaddons & gratis verzending",
+          "Trechteranalyse, toeschrijving & optimalisatietips",
+          "E-mailondersteuning & AI-assistenten (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Hoe we het vergelijken met andere apps",
-    "subheading": "Bundler, Pumper en Kaching zijn de belangrijkste apps voor kwantumkorting, terwijl Bold en Rebuy bredere merchandising bestrijken. Sommige gratis abonnementen beperken zich op omzet of brengen elke maand meer in rekening. BundleStack houdt de belangrijkste aanbiedingstypen (plus basisrapportage en A/B testen) gratis, terwijl het Pro-abonnement alleen $ 2 per maand kost voor e-mailondersteuning.",
+    "subheading": "Bundler, Pumper, en Kaching leiden kernaanbiedingen, terwijl Bold en Rebuy bredere merchandising dekken. Sommige gratis plannen hebben een omzetlimiet of rekenen elke maand meer. BundleStack houdt zijn kernaanbod — plus basisrapportage en A/B-tests — gratis, met Pro voor $2/maand voor aankondigingsbalken, winkelwagenlade, aangepaste CSS en HTML, checkout-upsells, AI-aanbevelingen, extra functies, gratis verzending en trechteranalyse.",
     "columns": {
       "whatYouGet": "Wat je krijgt",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Typische prijs",
-        "us": "Gratis abonnement; Pro-abonnement $ 2/maand",
+        "us": "Gratis kernaanbiedingen voor altijd; Pro $2/maand voor storefront, checkout & analytics",
         "specialists": "Bundler: gratis abonnement (Premium $9,99/maand, Executive $19,99/maand); Pumper: Gratis abonnement met een extra opbrengst van $ 300, betaald tussen $ 9,99 en $ 49,99 per maand; Kaching: $ 14,99–$ 59,99/maand",
         "suites": "Bold Bundles: aangepaste prijzen, vaak $ 29 - $ 129/maand; volledige AOV suites kosten meer"
       },
       {
         "label": "Gratis abonnement en inkomstenlimieten",
-        "us": "Kernaanbiedingen op Gratis zonder omzetlimiet",
+        "us": "Kernaanbiedingen op het Gratis-plan zonder omzetlimiet; Pro is een vast bedrag van $2/maand",
         "specialists": "Het gratis abonnement van Bundler kent geen opbrengstlimiet; Het gratis abonnement van Pumper is beperkt tot $ 300; Kaching heeft geen gratis abonnement voor live winkels",
         "suites": "Meestal alleen op proef of betaald"
       },
@@ -200,8 +219,8 @@
         "suites": "Ja, naast andere soorten promoties"
       },
       {
-        "label": "Upsells van productpagina's en winkelwagens",
-        "us": "Inbegrepen bij Gratis",
+        "label": "Productpagina-, winkelwagen- & checkout-upsells",
+        "us": "Productpagina- en winkelwagen-upsells op het Gratis-plan; winkelwagenlade, checkout- en bedank-upsells op Pro",
         "specialists": "Het gratis abonnement van Bundler biedt upsells op productpagina's; Pumper en Kaching beperken upsells vaak tot betaalde abonnementen",
         "suites": "Meestal een vlaggenschipfunctie"
       },
@@ -218,10 +237,22 @@
         "suites": "Meestal inbegrepen"
       },
       {
-        "label": "Rapportage en A/B testen",
-        "us": "Inbegrepen bij Gratis: aanbiedingsweergaven, klikken, toevoegen aan winkelwagentjes, inwisselingen en niveaustests van A/B",
+        "label": "Rapportage, A/B-tests & trechteranalyse",
+        "us": "Opgenomen in het Gratis-plan: bied Weergaven, klikken, toevoegingen aan winkelwagentjes, inwisselingen en A/B-tests van niveaus. Pro voegt trechteranalyse, toewijzing van aanbevelingen en optimalisatiesuggesties toe.",
         "specialists": "Kaching omvat A/B testen; Bundler Analytics is beschikbaar op Executive ($ 19,99/maand); anderen variëren",
         "suites": "Meestal analyses, met A/B tests op hogere abonnementen"
+      },
+      {
+        "label": "Winkelinterface-aanpassing",
+        "us": "Aankondigingsbalk, pop-ups, vast winkelwagentje, lade voor winkelwagentje, aangepaste CSS & HTML, en aangepaste regels op Pro",
+        "specialists": "Varieert; vaak beperkt of alleen beschikbaar bij hogere plannen",
+        "suites": "Gewoonlijk onderdeel van hogere AOV-pakketten"
+      },
+      {
+        "label": "AI-aanbevelingen, extra's & gratis verzending",
+        "us": "AI-aanbevelingen, product-add-ons en aanbiedingen voor gratis verzending op Pro",
+        "specialists": "Zelden inbegrepen in apps voor kwantumkorting",
+        "suites": "Vaak onderdeel van bredere AOV-pakketten"
       },
       {
         "label": "Kortingen bij het afrekenen",
@@ -243,7 +274,7 @@
       },
       {
         "label": "E-mailondersteuning",
-        "us": "Pro-abonnement ($2/maand)",
+        "us": "Pro ($2/maand) met storefrontaanpassing, checkout-upsells, AI-aanbevelingen, add-ons, gratis verzending, trechteranalyse en AI-assistenten (MCP)",
         "specialists": "Meestal betaald; Bundler ondersteuning is gebaseerd op e-mail",
         "suites": "Meestal hogere niveaus"
       },
@@ -259,7 +290,7 @@
     "winsTitle": "Waar BundleStack wint",
     "wins": [
       "Gratis abonnement zonder opbrengstlimiet voor hoeveelheidsonderbrekingen, BOGO, gratis geschenken, mixen en matchen, bundelbouwers, upsells voor winkelwagentjes en kortingsbonnen.",
-      "Pro kost $ 2 per maand voor e-mailondersteuning, wat lager is dan Bundler Premium ($9,99), Pumper ($9,99–$49,99) en Kaching ($14,99–$59,99).",
+      "Pro is $2/maand voor het aanpassen van de winkel, checkout-upsells, AI-aanbevelingen, productaddons, gratis verzending, funnelanalyse, e-mailondersteuning en AI-assistenten (MCP) — lager dan Bundler Premium ($9,99), Pumper ($9,99–$49,99) en Kaching ($14,99–$59,99).",
       "Rapportage op aanbiedingsniveau en basistests van A/B zijn inbegrepen bij Free, en zijn niet opgesloten achter een hoger niveau.",
       "Kortingen worden automatisch toegepast bij het afrekenen via een Shopify Function, geen code die kopers hoeven in te voeren.",
       "De beheerder blijft klein: kies producten, stel niveaus in, ga live en verwijder de kortingen die BundleStack zijn gemaakt."

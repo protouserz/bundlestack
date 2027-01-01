@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Sledenje pošiljki",
+    "carrier": "Prevoznik",
+    "trackingNumber": "Številka sledenja",
+    "trackPackage": "Sledi pošiljki",
+    "fulfilled": "Izpolnjeno",
+    "noTracking": "Sledenje se bo prikazalo tukaj, ko bo vaše naročilo odposlano.",
+    "menuAction": "Sledi pošiljki",
+    "shippedWith": "Odposlano s {{company}}"
+  }
+}

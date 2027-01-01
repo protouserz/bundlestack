@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Seguimento do envio",
+    "carrier": "Transportadora",
+    "trackingNumber": "Número de seguimento",
+    "trackPackage": "Seguir encomenda",
+    "fulfilled": "Enviado",
+    "noTracking": "O seguimento aparece aqui assim que a sua encomenda for enviada.",
+    "menuAction": "Seguir envio",
+    "shippedWith": "Enviado com {{company}}"
+  }
+}

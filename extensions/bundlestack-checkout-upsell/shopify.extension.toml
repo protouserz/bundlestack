@@ -1,0 +1,22 @@
+api_version = "2026-07"
+
+[[extensions]]
+name = "BundleStack checkout upsell"
+handle = "bundlestack-checkout-upsell"
+type = "ui_extension"
+uid = "e1b4c6a8-2f7d-4c1e-9a35-7d9b0f3c8e2142a6b7c8d9e0f1a2"
+
+[[extensions.targeting]]
+module = "./src/CheckoutUpsell.jsx"
+target = "purchase.checkout.block.render"
+
+[[extensions.targeting]]
+module = "./src/ThankYouUpsell.jsx"
+target = "purchase.thank-you.block.render"
+
+[[extensions.metafields]]
+namespace = "$app:bundlestack-storefront"
+key = "storefront"
+
+[extensions.capabilities]
+api_access = true

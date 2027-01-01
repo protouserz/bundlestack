@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Lähetyksen seuranta",
+    "carrier": "Kuljettaja",
+    "trackingNumber": "Seurantanumero",
+    "trackPackage": "Seuraa pakettia",
+    "fulfilled": "Toimitettu",
+    "noTracking": "Seuranta näkyy tässä, kun tilauksesi on lähetetty.",
+    "menuAction": "Seuraa lähetystä",
+    "shippedWith": "Lähetetty yrityksen {{company}} kautta"
+  }
+}

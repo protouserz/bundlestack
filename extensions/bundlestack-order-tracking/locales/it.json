@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Monitoraggio spedizione",
+    "carrier": "Corriere",
+    "trackingNumber": "Numero di tracciamento",
+    "trackPackage": "Traccia pacco",
+    "fulfilled": "Spedito",
+    "noTracking": "Il tracciamento apparirà qui quando il tuo ordine verrà spedito.",
+    "menuAction": "Traccia spedizione",
+    "shippedWith": "Spedito con {{company}}"
+  }
+}

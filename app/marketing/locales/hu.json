@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Mennyiségi kedvezmények és mennyiségi kedvezmények",
-    "description": "BundleStack: mennyiségi kedvezmények, BOGO, ajándékok, mix & match, Subscribe & Save a Shopifyon. Szalagok, fokozatos ajándékok, saját elrendezések. Ingyenes."
+    "description": "Alapvető ajánlatok, csomagok, kosárhúzó, kosár/fizetés kiegészítők, AI ajánlások és tölcséranalitika a(z) Shopify számára. Ingyenes; Pro 2$/hó."
   },
   "hero": {
     "titleBefore": "Az egyes rendeléseket ",
     "titleHighlight": "nagyobb kosarakká alakíthatja",
-    "text": "A(z) mennyiségi kedvezmények, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és a kosár további értékesítése a Ingyenes csomagban – 2 vásárlás 10%, 3 vásárlás 15% megtakarítás – termékoldali widgettel, fotócímkékkel és automatikus Shopify kedvezményszinkronizálással. A Pro ára 2 USD/hó a következőért: E-mailes támogatás.",
+    "text": "Alapvető ajánlatok, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és kosár kiegészítők a(z) Ingyenes terven — Vásárolj 2-t, spórolj 10%-ot, Vásárolj 3-at, spórolj 15%-ot — termékoldali widgettel, fénykép címkékkel és automatikus Shopify kedvezmény szinkronizálással. Pro 2$/hó az értesítő sáv, kosárhúzó, felugró ablakok, rögzített kosár, egyedi CSS, HTML és szabályok, fizetés és köszönőoldali kiegészítők, AI ajánlások, termék kiegészítők, ingyenes szállítás és tölcséranalitika számára.",
     "imageAlt": "Termékoldal a 2. vásárlás és 3. vásárlás mennyiségi kedvezmények szinttel és egy mix-és-match választóval",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Minden, ami a növekedéshez kell AOV",
-    "subheading": "BundleStack megtartja a következőket: Mennyiségi kedvezmények, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és gyakran együtt vásárolt a Ingyenes csomagban. A Pro ára 2 USD/hó a következőért: E-mailes támogatás.",
+    "subheading": "BundleStack megtartja a(z) alapvető ajánlatok, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és gyakran együtt vásárolt kezelőfelületet a(z) Ingyenes terven. Pro 2$/hó az értesítő sávokhoz, kosárhúzóhoz, felugró ablakokhoz, egyedi CSS és HTML-hez, egyedi szabályokhoz, fizetés és köszönőoldali kiegészítőkhez, AI ajánlásokhoz, kiegészítőkhoz, ingyenes szállításhoz és tölcséranalitikához.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widget, elrendezések és fotócímkék",
-        "text": "Drop the BundleStack block on the product page. A vásárlók egyetlen kattintással kiválaszthatnak egy szintet. Válasszon halmozott, soros vagy burkolt elrendezéseket, stílusos ajánlatokat készítsen saját márkájának színeivel, és mutasson ajánlatcímkéket a gyűjtemény- és termékfotókon."
+        "title": "Hirdetéstábla, kosárrántó és testreszabott áruházfront",
+        "text": "Helyezze el a BundleStack blokkot a termékoldalon, és testreszabhatja az egész vásárlói utat — elutasítható hirdetéstáblák haladási mutatókkal, felcsúsztatható kosár, felugró ablakok, ragadós kosár, egyedi CSS, HTML, egyedi szabályok, valamint több pénznem és többnyelvű szöveg."
       },
       {
         "icon": "🛒",
-        "title": "Keverés, párosítás, építők és upsells",
-        "text": "A BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő, gyakran együtt vásárolt és a kuponok a Ingyenes csomagban maradnak. A vásárlók hozzáadhatják a megfelelő felárat a termékoldalról vagy a kosárból."
+        "title": "Fizetési oldali upsell-ek, mesterséges intelligencia ajánlások és tölcséranalitika",
+        "text": "Az alapcsomagok közé tartozik a kombináld és párosítsd, csomagkészítő, gyakran együtt vásárolt és kuponok. A Pro hozzáadja a fizetési és köszönőoldali upsell-eket, mesterséges intelligencia ajánlásokat, termékkiegészítőket, ingyenes szállítási ajánlatokat, valamint a tölcsér- és ajánlásanalitikát optimalizálási javaslatokkal."
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack irányítópult az üzlet állapotával és az ajánlat élő előnézetével",
-        "caption": "Irányítópult, üzlet állapota és ajánlat előnézete"
+        "alt": "BundleStack Analitika műszerfal a tölcsérlépések, az ajánlások hozzárendelése és optimalizálási javaslatok megjelenítéséhez",
+        "caption": "Tölcsér- és ajánlásanalitika optimalizálási tippekkel"
       },
       {
-        "alt": "Ajánlatok listája gyűjteménycélzással és elrendezési lehetőségekkel",
-        "caption": "Gyűjteménycélzás és elrendezési lehetőségek"
+        "alt": "BundleStack Áruház megjelenés testreszabási beállításai hirdetősávval, egyedi CSS és HTML, valamint kosárpanel opciókkal",
+        "caption": "Áruház megjelenés testreszabása: hirdetősáv, kosárpanel és fizetés közbeni kiegészítők"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Új: címkék, előfizetések és fokozatos ajándékok",
-    "subheading": "Alakítsa a termékoldalakat konverziós motorrá szalagcímkékkel, Iratkozzon fel és spóroljon funkcióval és ingyenes ajándék mérföldkövekkel — mindent a BundleStackben állít be, a kedvezmények pedig automatikusan érvényesülnek a pénztárnál.",
+    "subheading": "Testreszabhatja az egész vásárlási élményt a BundleStack Pro rendszerében — elhajtható hirdetősávok előrehaladási mérőkkel, felugró ablakok, rögzített kosár, egy csúsztatható kosárpanel, egyedi CSS, HTML és szabályok, fizetési és köszönőoldali kiegészítők, AI ajánlások, ingyenes szállítás, és értékesítési folyamat jelentések.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Legnépszerűbb, Bestseller és Felkapott címkék",
-        "text": "Adjon szalagcímkéket bármelyik mennyiségi lépcsőhöz vagy akciókártyához, hogy a vásárlók első pillantásra lássák a legjobb ajánlatát."
+        "title": "Hirdetősáv, felugró ablakok és rögzített kosár",
+        "text": "Mutasson egy elhajtható hirdetősávot költési vagy mennyiségi előrehaladással, időzített felugró ablakokat, egy rögzített kosár gombot és egyedi szabályokat, amelyek célzott oldalakra, termékekre és kosarakra vonatkoznak. Adjon hozzá fordításokat minden nyelvterület számára."
       },
       {
         "icon": "🔁",
-        "title": "Iratkozzon fel és spóroljon",
-        "text": "A vásárlók gyakoriságválasztóval ismétlődő szállítást választhatnak, és extra előfizetési kedvezményt kapnak a mennyiségi kedvezményekre."
+        "title": "Csúsztatható kosárpanel eladásokkal",
+        "text": "Cserélje le a kosár oldalt egy slide-over fiókra, amely gyakran együtt vásárolt upsell-t, ingyenes szállítási előrehaladást mutat, és automatikusan megnyílik, amikor a vásárlók a kosárba helyeznek valamit."
       },
       {
-        "icon": "🎁",
-        "title": "Fokozatos ajándékok",
-        "text": "Oldjon fel ingyenes ajándékot minden költési küszöbnél. Az ajándékok automatikusan a kosárba kerülnek, és a pénztárnál $0-ra csökkennek."
+        "icon": "💳",
+        "title": "Pénztári és köszönőoldali upsell-ek",
+        "text": "Kínálj egy kattintásos termékkiegészítőket és upsell-eket a pénztárban és a köszönőoldalon — ajándékcsomagolás, prioritásos feldolgozás, szállítási védelem, garanciák és előfizetés-frissítések."
+      },
+      {
+        "icon": "🎨",
+        "title": "Egyedi CSS, HTML és többpénznem",
+        "text": "Adjon hozzá egyedi CSS és HTML tartalmakat, miközben az automatikusan eltávolítja a veszélyes jelöléseket, formázza az árakat a vásárló aktív valutájában, és alakítsa a bolt szöveges tartalmát nyelvenként."
+      },
+      {
+        "icon": "🤖",
+        "title": "AI-ajánlások, kiegészítők és ingyenes szállítás",
+        "text": "Mutassa az AI-ajánlásokat és termékkiegészítőket a termékoldalakon, kosárban és pénztárnál, és oldja fel az ingyenes szállítást vásárlási összeg vagy mennyiségi küszöb elérésénél."
+      },
+      {
+        "icon": "📊",
+        "title": "Funnel és ajánlás analitika",
+        "text": "Kövesse az megjelenítéseket, kattintásokat, kosárba helyezéseket, pénztárakat és beváltásokat; tekintse át az ajánlások hozzárendelését ajánlat típus szerint, és kapjon automatikus optimalizálási javaslatokat."
       }
     ],
-    "figureAlt": "Termékoldal Legnépszerűbb szalagcímkével, Iratkozzon fel és spóroljon opcióval és fokozatos ajándék mérföldkövekkel"
+    "figureAlt": "BundleStack Pro áruházi beállítások bejelentő sávval, egyedi CSS és HTML, kosár-tálca és értékesítési tölcsér elemzés"
   },
   "pricing": {
     "heading": "Árképzés",
-    "subheading": "Kezdje: Free. Frissítsen a(z) Pro verzióra az e-mailes támogatásért és az AI-asszisztensekért (MCP).",
+    "subheading": "Kezdj a Ingyenes csomaggal. Frissíts a Pro csomagra az áruházi testreszabásért, fizetés közbeni kiegészítőkért, AI-ajánlásokért, termék kiegészítőkért, ingyenes szállításért, értékesítési tölcsér elemzésért, email támogatásért és AI asszisztensekért (MCP).",
     "forever": "örökre",
     "month": "hónap",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Tartson meg minden Free funkciót, és adjon hozzá e-mailes támogatást és mesterséges intelligencia asszisztenseket (MCP).",
+        "blurb": "Tarts meg minden Ingyenes funkciót, és adj hozzá áruházi testreszabást, fizetés közbeni kiegészítőket, AI-ajánlásokat, termék kiegészítőket, ingyenes szállítást, értékesítési tölcsér elemzést, email támogatást és AI asszisztenseket (MCP).",
         "features": [
           "Minden, ami az Ingyenesben van",
-          "AI asszisztensek összekapcsolása (MCP)",
-          "E-mailes ügyfélszolgálat",
-          "Segítség az ajánlat beállításával kapcsolatos kérdésekben"
+          "Bejelentő sáv, felugró ablakok, ragadós kosár & kosár-tálca",
+          "Pénztári és köszönőoldali upsell-ek",
+          "Egyedi CSS, HTML, egyedi szabályok & több valutás megoldás",
+          "Többnyelvű áruházi tartalom",
+          "AI-ajánlások, termék kiegészítők & ingyenes szállítás",
+          "Értékesítési tölcsér elemzés, attribúció & optimalizálási tippek",
+          "Email támogatás & AI asszisztensek (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Hogyan viszonyulunk más alkalmazásokhoz",
-    "subheading": "A Bundler, a Pumper és a Kaching a fő mennyiségi kedvezményes alkalmazások, míg a Bold és a Rebuy szélesebb körű értékesítést takar. Egyes díjcsomagokat a bevétel alapján korlátoznak, vagy havonta többet számolnak fel. A BundleStack alapvető ajánlattípusait – valamint az alapszintű jelentéskészítést és a A/B tesztelést – ingyenesen tartja, a Pro csomag havi 2 dollárért csak e-mailes támogatásért.",
+    "subheading": "Bundler, Pumper és Kaching vezetik a alapvető ajánlatok-t, míg Bold és Rebuy szélesebb körű merchandisinget fednek le. Néhányan a bevételben korlátozzák az ingyenes terveket, vagy havonta többet számítanak fel. A BundleStack megtartja alapvető ajánlattípusait — plusz alapjelentéseket és A/B tesztelést — ingyenesen, míg a Pro havonta 2$/hó az értesítési sávok, kosárhúzó, egyedi CSS és HTML, fizetésnél felkiegészítések, AI ajánlások, bővítmények, ingyenes szállítás és tölcsér-analitika tekintetében.",
     "columns": {
       "whatYouGet": "Amit kapsz",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Tipikus ár",
-        "us": "Ingyenes terv; Pro csomag 2 dollár/hó",
+        "us": "Ingyenes alapvető ajánlatai örökre; Pro 2$/hó a webshop, fizetési folyamat és analitika tekintetében",
         "specialists": "Bundler: Ingyenes csomag (Premium 9,99 USD/hó, Executive 19,99 USD/hó); Pumper: Ingyenes csomag 300 USD hozzáadott bevételig, havi 9,99–49,99 USD fizetéssel; Kaching: 14,99 USD–59,99 USD/hó",
         "suites": "Bold Bundles: egyedi árképzés, gyakran 29–129 USD/hó; a teljes AOV lakosztály többe kerül"
       },
       {
         "label": "Ingyenes csomag és bevételi korlátok",
-        "us": "Alapvető ajánlatok ingyenesen, bevételi korlát nélkül",
+        "us": "Alapvető ajánlatok a Ingyenes tervben bevételi korlátozás nélkül; a Pro fix 2$/hó",
         "specialists": "Bundler ingyenes csomagjában nincs bevételi korlát; Pumper ingyenes csomagja 300 USD; Kaching nem rendelkezik ingyenes csomaggal az élő üzletekhez",
         "suites": "Általában próba vagy csak fizetős"
       },
@@ -200,8 +219,8 @@
         "suites": "Igen, más promóciós típusok mellett"
       },
       {
-        "label": "Termékoldalak és kosárfeláruk",
-        "us": "Ingyenesen tartalmazza",
+        "label": "Termékoldali, kosár- és fizetési felkiegészítések",
+        "us": "Termékoldali és kosár felkiegészítések a Ingyenes tervben; kosárhúzó, fizetésnél és köszönőoldali felkiegészítések a Pro tervben",
         "specialists": "Bundler ingyenes csomagjában termékoldali felárak vannak; A Pumper és a Kaching gyakran korlátozza a felárértékesítést a fizetős csomagokra",
         "suites": "Általában zászlóshajó funkció"
       },
@@ -218,10 +237,22 @@
         "suites": "Általában benne van"
       },
       {
-        "label": "Jelentéskészítés és A/B tesztelés",
-        "us": "Tartalmazza az ingyenesen: ajánlatmegtekintések, kattintások, kosárba helyezés, beváltások és A/B. szintű tesztek",
+        "label": "Jelentések, A/B tesztelés és tölcsér-analitika",
+        "us": "A Ingyenes csomagban szerepel: megtekintések, kattintások, kosárba helyezések, beváltások és A/B tesztszintek. A Pro hozzáadja a tölcsér-elemzést, a javaslattételi hozzárendelést és az optimalizációs javaslatokat.",
         "specialists": "Kaching tartalmazza a A/B tesztelését; Bundler analytics: Executive (19,99 USD/hó); mások változnak",
         "suites": "Általában analitika, A/B teszteléssel magasabb terveken"
+      },
+      {
+        "label": "Boltfelület testreszabása",
+        "us": "Hírlevél sáv, felugró ablakok, rögzített kosár, kosár fiók, egyedi CSS és HTML, valamint egyedi szabályok a Pro-n",
+        "specialists": "Változó; gyakran korlátozott vagy csak magasabb csomagokra érhető el",
+        "suites": "Általában a magasabb szintű AOV csomagok része"
+      },
+      {
+        "label": "AI-ajánlások, kiegészítők és ingyenes szállítás",
+        "us": "AI ajánlások, termék kiegészítők és ingyenes szállítási ajánlatok a Pro-n",
+        "specialists": "Ritkán szerepel mennyiségi kedvezmény alkalmazásokban",
+        "suites": "Gyakran a szélesebb AOV csomagok része"
       },
       {
         "label": "Pénztári kedvezmények",
@@ -243,7 +274,7 @@
       },
       {
         "label": "E-mailes támogatás",
-        "us": "Pro csomag (2 USD/hó)",
+        "us": "Pro (2 $/hó) áruház testreszabással, pénztári upsell-ekkel, AI-ajánlásokkal, termékkiegészítőkkel, ingyenes szállítással, tölcsér elemzésekkel és AI asszisztensekkel (MCP)",
         "specialists": "Általában fizetett; A Bundler támogatás e-mail alapú",
         "suites": "Általában magasabb szintek"
       },
@@ -259,7 +290,7 @@
     "winsTitle": "Ahol BundleStack nyer",
     "wins": [
       "Ingyenes csomag bevételi korlát nélkül mennyiségi szünetekre, BOGO, ingyenes ajándékokra, mix & match-re, csomagkészítőkre, kosárfelvásárlásokra és kuponokra.",
-      "A Pro 2 USD/hó az e-mailes támogatásért – alacsonyabb, mint a Bundler Premium (9,99 USD), a Pumper (9,99 USD–49,99 USD) és a Kaching (14,99–59,99 USD).",
+      "Pro havi 2 dollár a bolt testreszabásáért, a fizetés utáni kiegészítőkért, az MI-ajánlásokért, a termékkiegészítőkért, az ingyenes szállításért, a tölcsér-elemzésekért, e-mailes támogatásért és MI-asszisztensekért (MCP) — alacsonyabb, mint a Bundler Premium (9,99 $), Pumper (9,99–49,99 $) és Kaching (14,99–59,99 $).",
       "Az ajánlatszintű jelentéseket és az alapvető A/B tesztelést az ingyenes, nem egy magasabb szint mögé zárják.",
       "A kedvezmények automatikusan érvényesülnek a fizetéskor a Shopify Function segítségével, a vásárlóknak nem kell kódot megadniuk.",
       "Az adminisztrátor kicsi marad: válasszon termékeket, állítson be szinteket, éljen – és az eltávolítás eltávolítja a létrehozott BundleStack kedvezményeket."

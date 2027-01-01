@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "מעקב משלוח",
+    "carrier": "מוביל",
+    "trackingNumber": "מספר מעקב",
+    "trackPackage": "מעקב חבילה",
+    "fulfilled": "סופק",
+    "noTracking": "המעקב יופיע כאן לאחר שההזמנה תישלח.",
+    "menuAction": "מעקב משלוח",
+    "shippedWith": "נשלח עם {{company}}"
+  }
+}

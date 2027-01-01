@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Sledovanie zásielky",
+    "carrier": "Dopravca",
+    "trackingNumber": "Číslo zásielky",
+    "trackPackage": "Sledovať zásielku",
+    "fulfilled": "Vybavené",
+    "noTracking": "Sledovanie sa tu zobrazí, keď bude vaša objednávka odoslaná.",
+    "menuAction": "Sledovať zásielku",
+    "shippedWith": "Odoslané cez {{company}}"
+  }
+}

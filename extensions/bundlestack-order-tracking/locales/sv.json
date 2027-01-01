@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Spårning av försändelse",
+    "carrier": "Transportör",
+    "trackingNumber": "Spårningsnummer",
+    "trackPackage": "Spåra paket",
+    "fulfilled": "Skickad",
+    "noTracking": "Spårning visas här när din beställning har skickats.",
+    "menuAction": "Spåra försändelse",
+    "shippedWith": "Skickad med {{company}}"
+  }
+}

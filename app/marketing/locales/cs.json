@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Množstevní slevy a objemové slevy",
-    "description": "BundleStack přináší množstevní slevy, BOGO, dárky zdarma, mix & match a Subscribe & Save do Shopify. Štítky, postupné dárky, vlastní rozvržení. Zdarma."
+    "description": "Základní nabídky, balíčky, zásuvka košíku, upselly v košíku/na pokladně, doporučení AI a analýza prodejního trychtýře pro Shopify. Zdarma; Pro 2 $/měsíc."
   },
   "hero": {
     "titleBefore": "Proměňte jednotlivé objednávky na ",
     "titleHighlight": "větší košíky",
-    "text": "Množstevní slevy, BOGO, dárky zdarma, mix and match, sestavovač balíčků a další nákupy košíku v plánu Zdarma – Kupte 2 a ušetřete 10 %, Kupte 3 a ušetřete 15 % – s widgetem na stránce produktu, štítky s fotografiemi a automatickou Shopify synchronizací slev. Pro je 2 $ měsíčně za e-mailová podpora.",
+    "text": "Základní nabídky, BOGO, dárky zdarma, mix and match, sestavovač balíčků a navýšení prodeje košíku v plánu Zdarma – Kupte 2 a ušetřete 10 %, Kupte 3 a ušetřete 15 % – s widgetem na stránce produktu, štítky s fotografiemi a automatickou Shopify synchronizací slev. Pro je 2 $ měsíčně za oznamovací lištu, zásuvku košíku, vyskakovací okna, lepící košík, vlastní CSS, HTML a pravidla, další prodej na pokladně a stránce s poděkováním, doporučení AI, doplňky produktů, dopravu zdarma a analýzu cesty.",
     "imageAlt": "Stránka produktu s úrovněmi Koupit 2 a Koupit 3 množstevní slevy a výběrem kombinace",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Vše, co potřebujete k růstu AOV",
-    "subheading": "BundleStack ponechává množstevní slevy, BOGO, dárky zdarma, mix and match, sestavovač balíčků a často kupované spolu v plánu Zdarma. Pro je 2 $ měsíčně za e-mailová podpora.",
+    "subheading": "BundleStack ponechává základní nabídky, BOGO, dárky zdarma, mix and match, sestavovač balíčků a často kupované spolu v plánu Zdarma. Pro je 2 $ měsíčně za oznamovací lišty, zásuvku košíku, vyskakovací okna, vlastní CSS a HTML, vlastní pravidla, placení a děkovné dodatečné prodeje, doporučení AI, doplňky, dopravu zdarma a analýzu cesty.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widget, rozvržení a značky fotografií",
-        "text": "Přetáhněte blok BundleStack na stránku produktu. Nakupující si vyberou úroveň jedním kliknutím. Vyberte si vrstvené, řádkové nebo zalomené rozvržení, upravte nabídky s barvami vlastní značky a ukažte štítky s nabídkou na fotografiích kolekcí a produktů."
+        "title": "Oznamovací lišta, zásuvka košíku a vlastní výloha",
+        "text": "Přetáhněte blok BundleStack na stránku produktu a přizpůsobte si celou cestu – zavíratelné oznamovací pruhy s ukazateli průběhu, vysouvací zásuvka košíku, vyskakovací okna, nalepený košík, vlastní CSS, HTML, vlastní pravidla a vícejazyčná kopie pro více měn."
       },
       {
         "icon": "🛒",
-        "title": "Mix, match, builders, and upsells",
-        "text": "BOGO, dárky zdarma, mix and match, sestavovač balíčků, často kupované spolu a kupony zůstávají v plánu Zdarma. Nakupující mohou přidat odpovídající upsell ze stránky produktu nebo košíku."
+        "title": "Upsells, doporučení AI a analýzy trychtýřů",
+        "text": "Mezi základní nabídky patří mix and match, sestavovač balíčků, často kupované spolu a kupony. Pro přidává dodatečné prodeje na stránce pokladny a s poděkováním, doporučení AI, doplňky produktů, nabídky dopravy zdarma a analýzu cesty a doporučení s návrhy optimalizace."
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack hlavní panel se stavem obchodu a náhledem aktuální nabídky",
-        "caption": "Dashboard, zdraví obchodu a náhled nabídky"
+        "alt": "BundleStack Panel Analytics zobrazující kroky cesty, atribuci doporučení a návrhy optimalizace",
+        "caption": "Analýzy cesty a doporučení s optimalizačními tipy"
       },
       {
-        "alt": "Nabídne seznam s cílením sbírky a možnostmi rozvržení",
-        "caption": "Možnosti cílení a rozvržení sbírky"
+        "alt": "BundleStack Nastavení přizpůsobení výlohy s pruhem oznámení, vlastními CSS a HTML a možnostmi zásuvky košíku",
+        "caption": "Přizpůsobení výlohy: oznamovací lišta, zásuvka košíku a doplňkové prodeje pokladny"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Novinka: štítky, předplatné a postupné dárky",
-    "subheading": "Proměňte produktové stránky v motor konverzí díky stuhovým štítkům, Předplaťte a ušetřete a milníkům dárků zdarma — vše nastavíte v BundleStack a slevy se aplikují automaticky při pokladně.",
+    "subheading": "Přizpůsobte si celou nákupní cestu v BundleStack Pro – zavíratelné oznamovací pruhy s ukazateli průběhu, vyskakovacími okny, nalepeným košíkem, vysouvací zásuvkou košíku, vlastními CSS, HTML a pravidly, doplňky pro pokladnu a stránku s poděkováním, doporučeními AI, dopravou zdarma a přehledy cest.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Štítky Nejoblíbenější, Bestseller a Trendy",
-        "text": "Přidejte stuhové štítky k libovolnému množstevnímu stupni nebo kartě akce, aby zákazníci na první pohled viděli nejlepší nabídku."
+        "title": "Oznamovací lišta, vyskakovací okna a lepící vozík",
+        "text": "Zobrazte zavíratelný oznamovací pruh s průběhem útraty nebo množství, časovanými vyskakovacími okny, nalepovacím tlačítkem košíku a vlastními pravidly, která cílí na stránky, produkty a košíky. Přidejte překlady pro každé národní prostředí."
       },
       {
         "icon": "🔁",
-        "title": "Předplaťte a ušetřete",
-        "text": "Zákazníci zvolí opakované dodávky s výběrem frekvence a s dodatečnou slevou předplatného nad množstevními slevami."
+        "title": "Posuvná zásuvka vozíku s upsells",
+        "text": "Nahraďte stránku košíku vysouvací zásuvkou, která zobrazuje často kupované spolu upsells, průběh bezplatné dopravy a otevře se automaticky, když zákazníci vloží do košíku."
       },
       {
-        "icon": "🎁",
-        "title": "Postupné dárky",
-        "text": "Odemkněte dárky zdarma u každého prahu útraty. Dárky se samy přidají do košíku a při pokladně se sníží na $0."
+        "icon": "💳",
+        "title": "Upselly na pokladně a stránce s poděkováním",
+        "text": "Nabízejte doplňky a upselly produktů jedním kliknutím během pokladny a na stránce s poděkováním — balení dárků, prioritní zpracování, ochrana zásilky, záruky a upgrady předplatného."
+      },
+      {
+        "icon": "🎨",
+        "title": "Vlastní CSS, HTML a více měn",
+        "text": "Vložte vlastní CSS a HTML s automatickým odstraněním nebezpečných značek, formátujte ceny v aktivní měně kupujícího a přizpůsobte výtisk výlohy podle jazyka."
+      },
+      {
+        "icon": "🤖",
+        "title": "Doporučení AI, doplňky a doprava zdarma",
+        "text": "Zobrazujte doporučení AI a doplňky produktů na produktových stránkách, v košíku a pokladně a odemkněte dopravu zdarma při minimální útratě nebo množství."
+      },
+      {
+        "icon": "📊",
+        "title": "Analýzy cesty a doporučení",
+        "text": "Sledujte zobrazení, kliknutí, přidání do košíku, pokladny a uplatnění; zkontrolujte atribuci doporučení podle typu nabídky a získejte automatické optimalizační návrhy."
       }
     ],
-    "figureAlt": "Produktová stránka se stuhovým štítkem Nejoblíbenější, možností Předplaťte a ušetřete a milníky postupných dárků"
+    "figureAlt": "Nastavení výlohy BundleStack Pro s oznamovací lištou, vlastními CSS a HTML, vysouváním košíku a analýzou cesty"
   },
   "pricing": {
     "heading": "Ceny",
-    "subheading": "Začněte dne Free. Upgradujte na Pro a získáte e-mailovou podporu a asistenty AI (MCP).",
+    "subheading": "Začněte s plánem Zdarma. Přejděte na Pro pro přizpůsobení obchodu, upselly při pokladně, doporučení pomocí AI, doplňky produktů, zdarma dopravu, analytiku trychtýře, e-mailovou podporu a AI asistenty (MCP).",
     "forever": "navždy",
     "month": "měsíc",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Zachovat všechny funkce Free a přidat e-mailovou podporu a asistenty AI (MCP).",
+        "blurb": "Udržte všechny funkce Zdarma a přidejte přizpůsobení obchodu, upselly při pokladně, doporučení AI, doplňky k produktům, dopravu zdarma, analytiku trychtýře, e-mailovou podporu a asistenty AI (MCP).",
         "features": [
           "Vše ze Zdarma",
-          "Připojte asistenty AI (MCP)",
-          "E-mailová zákaznická podpora",
-          "Pomoc s otázkami ohledně nastavení nabídky"
+          "Oznamovací lišta, vyskakovací okna, lepící vozík a zásuvka košíku",
+          "Upselly na pokladně a stránce s poděkováním",
+          "Vlastní CSS, HTML, vlastní pravidla a více měn",
+          "Vícejazyčný obsah výkladu",
+          "Doporučení AI, doplňky produktů a doprava zdarma",
+          "Analýzy cesty, atribuce a tipy pro optimalizaci",
+          "E-mailová podpora & asistenti AI (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Jak jsme na tom ve srovnání s jinými aplikacemi",
-    "subheading": "Bundler, Pumper a Kaching jsou hlavní aplikace pro množstevní slevy, zatímco Bold a Rebuy pokrývají širší merchandising. Některé plány zdarma omezují podle tržeb nebo účtují každý měsíc více. BundleStack si ponechává své základní typy nabídek – plus základní přehledy a A/B testování – zdarma, s tarifem Pro za 2 $ měsíčně pouze za e-mailovou podporu.",
+    "subheading": "Bundler, Pumper a Kaching vedou základní nabídky, zatímco Bold a Rebuy pokrývají širší merchandising. Některé plány zdarma omezují podle tržeb nebo účtují každý měsíc více. BundleStack si ponechává své základní typy nabídek – plus základní přehledy a A/B testování – zdarma, s Pro za 2 $ měsíčně za oznamovací lišty, zásuvku košíku, vlastní CSS a HTML, dodatečné prodeje u pokladny, doporučení AI, doplňky, dopravu zdarma a analýzu cesty.",
     "columns": {
       "whatYouGet": "Co získáte",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Obvyklá cena",
-        "us": "Volný plán; Pro plán $ 2/měsíc",
+        "us": "Zdarma základní nabídky navždy; Pro 2 $ měsíčně za výlohu, pokladnu a analýzy",
         "specialists": "Bundler: Bezplatný tarif (Premium 9,99 $ měsíčně, Executive 19,99 $ měsíčně); Pumper: Bezplatný plán až do výše 300 USD přidaných příjmů, placeno 9,99–49,99 USD měsíčně; Kaching: 14,99–59,99 $ měsíčně",
         "suites": "Bold Bundles: vlastní ceny, často 29–129 $ měsíčně; celé AOV apartmá stojí více"
       },
       {
         "label": "Bezplatné tarify a limity příjmů",
-        "us": "Základní nabídky zdarma bez omezení příjmů",
+        "us": "Základní nabídky v plánu Zdarma bez omezení příjmů; Pro je 2 $ měsíčně",
         "specialists": "Bezplatný plán společnosti Bundler nemá žádné omezení příjmů; bezplatný plán společnosti Pumper je omezen na 300 $; Kaching nemá žádný bezplatný tarif pro živé obchody",
         "suites": "Obvykle zkušební nebo pouze placené"
       },
@@ -200,8 +219,8 @@
         "suites": "Ano, vedle jiných typů propagace"
       },
       {
-        "label": "Upsells produktové stránky a košíku",
-        "us": "Zahrnuto na Free",
+        "label": "Upsells produktové stránky, košíku a pokladny",
+        "us": "Upsells stránky produktu a košíku v plánu Zdarma; zásuvka košíku, pokladna a děkovný prodej na Pro",
         "specialists": "Bezplatný plán společnosti Bundler má upsells stránky produktu; Pumper a Kaching často omezují dodatečné prodeje na placené plány",
         "suites": "Obvykle funkce vlajkové lodi"
       },
@@ -218,10 +237,22 @@
         "suites": "Obvykle součástí"
       },
       {
-        "label": "Hlášení a testování A/B",
-        "us": "Zahrnuto na bezplatné: nabídka zobrazení, kliknutí, přidání do košíku, uplatnění a testy úrovně A/B",
+        "label": "Reporting, A/B testování a analytika cesty",
+        "us": "Zahrnuto v plánu Zdarma: zobrazení nabídky, kliknutí, přidání do košíku, uplatnění a testy úrovně A/B. Pro přidává analýzu cesty, atribuci doporučení a návrhy optimalizace.",
         "specialists": "Kaching zahrnuje A/B testování; Bundler analytika je na Executive (19,99 $ měsíčně); ostatní se liší",
         "suites": "Obvykle analytické, s A/B testováním na vyšších plánech"
+      },
+      {
+        "label": "Přizpůsobení výlohy",
+        "us": "Lišta oznámení, vyskakovací okna, pevný košík, zásuvka košíku, vlastní CSS a HTML a vlastní pravidla na Pro",
+        "specialists": "Liší se; často omezený nebo uzamčený na vyšší plány",
+        "suites": "Obvykle součástí AOV apartmá vyšší úrovně"
+      },
+      {
+        "label": "Doporučení AI, doplňky a doprava zdarma",
+        "us": "Doporučení AI, doplňky produktů a nabídky dopravy zdarma na Pro",
+        "specialists": "Zřídka zahrnuto v aplikacích s množstevními slevami",
+        "suites": "Často součástí širších AOV apartmá"
       },
       {
         "label": "Slevy na pokladně",
@@ -243,7 +274,7 @@
       },
       {
         "label": "E-mailová podpora",
-        "us": "Pro tarif (2 $ měsíčně)",
+        "us": "Pro (2 $/měs.) s přizpůsobením výlohy, upselly při pokladně, doporučeními AI, doplňky produktů, dopravou zdarma, analytikou trychtýře a asistenty AI (MCP)",
         "specialists": "Obvykle placené; Podpora Bundler je založena na e-mailu",
         "suites": "Obvykle vyšší úrovně"
       },
@@ -259,7 +290,7 @@
     "winsTitle": "Kde BundleStack vyhrává",
     "wins": [
       "Bezplatný tarif bez omezení tržeb pro množstevní přestávky, BOGO, bezplatné dárky, kombinace, sestavování balíčků, upsells košíku a kupony.",
-      "Pro je 2 $ měsíčně za e-mailovou podporu – méně než Bundler Premium (9,99 $), Pumper (9,99 – 49,99 $) a Kaching (14,99 – 59,99 $).",
+      "Pro stojí 2 $/měsíc za přizpůsobení obchodu, upselly při pokladně, doporučení AI, doplňky k produktům, dopravu zdarma, analytiku trychtýře, e-mailovou podporu a asistenty AI (MCP) — méně než Bundler Premium (9,99 $), Pumper (9,99–49,99 $) a Kaching (14,99–59,99 $).",
       "Přehledy na úrovni nabídky a základní A/B testování jsou zahrnuty ve službě Free, nejsou uzamčeny za vyšší úrovní.",
       "Slevy se uplatňují automaticky při placení prostřednictvím Shopify Function, kupující nemusí zadávat kód.",
       "Administrátor zůstává malý: vybírejte produkty, nastavujte úrovně, pusťte se do provozu – a odinstalace odstraňuje vytvořené slevy BundleStack."

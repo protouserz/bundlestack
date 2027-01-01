@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Rastreamento do envio",
+    "carrier": "Transportadora",
+    "trackingNumber": "Número de rastreamento",
+    "trackPackage": "Rastrear pacote",
+    "fulfilled": "Enviado",
+    "noTracking": "O rastreamento aparecerá aqui assim que seu pedido for enviado.",
+    "menuAction": "Rastrear envio",
+    "shippedWith": "Enviado via {{company}}"
+  }
+}

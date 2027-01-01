@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Reduceri de cantitate și reduceri de volum",
-    "description": "BundleStack adaugă reduceri cantitate, BOGO, cadouri gratuite, mix & match, Subscribe & Save în Shopify. Benzi, cadouri progresive și șabloane proprii. Gratuit."
+    "description": "Oferte de bază, pachete, sertarul coșului, upsell-uri în coș/checkout, recomandări AI și analize de funnel pentru Shopify. Gratuit; Pro 2$/lună."
   },
   "hero": {
     "titleBefore": "Transformați comenzile individuale în cărucioare ",
     "titleHighlight": "mai mari",
-    "text": "Reduceri de cantitate, BOGO, cadouri, mix and match, constructor de pachete și coșul de cumpărături sporesc vânzările în planul Gratuit — Cumpărați 2 economisiți 10%, Cumpărați 3 economisiți 15% — cu un widget pentru pagina de produs, etichete foto și sincronizare automată cu reduceri Shopify. Pro este 2 USD/lună pentru asistență pe e-mail.",
+    "text": "Oferte de bază, BOGO, cadouri, mix and match, constructor de pachete și upsell-uri în coș pe planul Gratuit — Cumpără 2 economisește 10%, Cumpără 3 economisește 15% — cu un widget pe pagina produsului, etichete foto și sincronizare automată a reducerilor Shopify. Pro este 2$/lună pentru bara de anunțuri, sertarul coșului, pop-up-uri, coș fix, CSS personalizat, HTML și reguli, upsell-uri în checkout și pagina de mulțumire, recomandări AI, add-on-uri de produs, livrare gratuită și analize de funnel.",
     "imageAlt": "Pagina de produs cu niveluri Cumpărați 2 și Cumpărați 3 reduceri de cantitate și un selector de combinare",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Tot ce aveți nevoie pentru a crește AOV",
-    "subheading": "BundleStack păstrează reduceri de cantitate, BOGO, cadouri, mix and match, constructor de pachete și cumpărate frecvent împreună în planul Gratuit. Pro este 2 USD/lună pentru asistență pe e-mail.",
+    "subheading": "BundleStack păstrează oferte de bază, BOGO, cadouri, mix and match, constructor de pachete și cumpărate frecvent împreună pe planul Gratuit. Pro este 2$/lună pentru bare de anunțuri, sertar coș, pop-up-uri, CSS și HTML personalizate, reguli personalizate, upsell-uri în checkout și pagina de mulțumire, recomandări AI, add-on-uri, livrare gratuită și analize de funnel.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widget, machete și etichete foto",
-        "text": "Aruncă blocul BundleStack pe pagina produsului. Cumpărătorii aleg un nivel cu un singur clic. Alegeți machete stivuite, rânduite sau înfășurate, stilați ofertele cu propriile culori ale mărcii și afișați etichete de ofertă în fotografiile colecțiilor și ale produselor."
+        "title": "Bara de anunțuri, sertarul coșului și vitrina personalizată",
+        "text": "Plasează blocul BundleStack pe pagina produsului și personalizează întreaga experiență — bare de anunțuri opționale cu contoare de progres, sertar lateral pentru coș, pop-up-uri, coș fix, CSS personalizat, HTML, reguli personalizate și texte în multiple valute și limbi."
       },
       {
         "icon": "🛒",
-        "title": "Amestecați, potriviți, constructori și vânzări suplimentare",
-        "text": "BOGO, cadouri, mix and match, constructor de pachete, cumpărate frecvent împreună și cupoanele rămân pe planul Gratuit. Cumpărătorii pot adăuga vânzările suplimentare potrivite din pagina produsului sau din coș."
+        "title": "Upsell-uri la checkout, recomandări AI și analize de funnel",
+        "text": "Ofertele de bază includ mix and match, constructor de pachete, cumpărate frecvent împreună și cupoane. Pro adaugă upsell-uri la checkout și pe pagina de mulțumire, recomandări AI, suplimente pentru produse, oferte de livrare gratuită și analize de funnel și recomandări cu sugestii de optimizare."
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack tablou de bord cu starea magazinului și o previzualizare live a ofertei",
-        "caption": "Tabloul de bord, starea magazinului și previzualizarea ofertei"
+        "alt": "Tablou de bord BundleStack Analytics care arată pașii funnel-ului, atribuirea recomandărilor și sugestii de optimizare",
+        "caption": "Analize de funnel și recomandări cu sfaturi de optimizare"
       },
       {
-        "alt": "Listă de oferte cu opțiuni de direcționare și de aspect al colecțiilor",
-        "caption": "Opțiuni de direcționare și de aspect al colecțiilor"
+        "alt": "Setările de personalizare a vitrinei BundleStack cu bara de anunțuri, CSS și HTML personalizate și opțiuni pentru sertarul coșului",
+        "caption": "Personalizarea vitrinei: bara de anunțuri, sertarul coșului și oferte suplimentare la finalizare"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Nou: etichete, abonamente și cadouri progresive",
-    "subheading": "Transformați paginile de produs într-un motor de conversie cu etichete panglică, Abonează-te și economisește și praguri de cadouri gratuite — totul configurat în BundleStack și redus automat la finalizarea comenzii.",
+    "subheading": "Personalizează întregul parcurs de cumpărare în BundleStack Pro — bare de anunțuri care pot fi închise, cu contoare de progres, pop-up-uri, coș lipicios, un sertar de coș lateral, CSS, HTML și reguli personalizate, suplimente pentru pagina de finalizare a comenzii și de mulțumire, recomandări AI, transport gratuit și raportarea traficului.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Etichetele Cel mai popular, Bestseller și În tendințe",
-        "text": "Adăugați etichete panglică la orice nivel de cantitate sau card promoțional pentru ca cumpărătorii să vadă imediat cea mai bună ofertă."
+        "title": "Bara de anunțuri, pop-up-uri și coș lipicios",
+        "text": "Afișează o bară de anunțuri care poate fi închisă, cu progres după sumă sau cantitate, pop-up-uri temporizate, un buton de coș lipicios și reguli personalizate care vizează pagini, produse și coșuri. Adaugă traduceri pentru toate limbile locale."
       },
       {
         "icon": "🔁",
-        "title": "Abonează-te și economisește",
-        "text": "Cumpărătorii aleg livrări recurente cu selector de frecvență și o reducere suplimentară de abonament suprapusă reducerilor de cantitate."
+        "title": "Sertar de coș lateral cu oferte suplimentare",
+        "text": "Înlocuiți pagina coșului cu un sertar glisant care arată cumpărate frecvent împreună upsell-uri, progresul pentru livrare gratuită și se deschide automat când cumpărătorii adaugă produse în coș."
       },
       {
-        "icon": "🎁",
-        "title": "Cadouri progresive",
-        "text": "Deblocați un cadou gratuit la fiecare prag de cheltuială. Cadourile se adaugă automat în coș și devin $0 la finalizarea comenzii."
+        "icon": "💳",
+        "title": "Upsell-uri la finalizarea comenzii și pe pagina de mulțumire",
+        "text": "Oferă suplimente și upsell-uri de produs cu un clic în timpul finalizării comenzii și pe pagina de mulțumire — ambalaj cadou, procesare prioritară, protecție livrare, garanții și upgrade-uri de abonament."
+      },
+      {
+        "icon": "🎨",
+        "title": "Personalizat CSS, HTML & multi-valută",
+        "text": "Introduceți CSS și HTML personalizate cu marcaj nesigur eliminat automat, formatați prețurile în moneda activă a cumpărătorului și adaptați textele magazinului pentru fiecare limbă."
+      },
+      {
+        "icon": "🤖",
+        "title": "Recomandări AI, suplimente & livrare gratuită",
+        "text": "Afișați recomandări AI și suplimente de produse pe paginile produselor, în coș și la finalizarea comenzii, și deblocați livrarea gratuită la o valoare sau cantitate stabilită."
+      },
+      {
+        "icon": "📊",
+        "title": "Analiza funnel-ului & recomandărilor",
+        "text": "Urmăriți impresii, clicuri, adăugări în coș, finalizări de comandă și răscumpărări; revizuiți atribuirea recomandărilor în funcție de tipul ofertei și primiți sugestii automate de optimizare."
       }
     ],
-    "figureAlt": "Pagină de produs cu eticheta panglică Cel mai popular, opțiunea Abonează-te și economisește și praguri de cadouri progresive"
+    "figureAlt": "BundleStack Pro setări ale vitrinelor cu bara de anunțuri, CSS și HTML personalizate, coș glisant și analize de funel"
   },
   "pricing": {
     "heading": "Prețuri",
-    "subheading": "Începe pe Free. Faceți upgrade la Pro pentru asistență prin e-mail și asistenți AI (MCP).",
+    "subheading": "Începeți cu planul Gratuit. Actualizați la Pro pentru personalizarea vitrinei, upsell-uri la checkout, recomandări AI, accesorii pentru produse, transport gratuit, analize de funel, suport prin email și asistenți AI (MCP).",
     "forever": "pentru totdeauna",
     "month": "lună",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Păstrați fiecare funcție Free și adăugați asistență prin e-mail și asistenți AI (MCP).",
+        "blurb": "Păstrează toate funcțiile Gratuit și adaugă personalizarea vitrinei, upsell-uri la checkout, recomandări AI, accesorii pentru produse, transport gratuit, analize de funel, suport prin email și asistenți AI (MCP).",
         "features": [
           "Tot ce e în Gratuit",
-          "Conectați asistenții AI (MCP)",
-          "Asistență clienți pe e-mail",
-          "Ajutor la întrebările privind configurarea ofertei"
+          "Bara de anunțuri, pop-up-uri, coș lipicios și coș glisant",
+          "Upsell-uri la finalizarea comenzii și pe pagina de mulțumire",
+          "CSS și HTML personalizate, reguli personalizate și multi-valută",
+          "Conținut al vitrinei în mai multe limbi",
+          "Recomandări AI, accesorii pentru produse și transport gratuit",
+          "Analize de funel, atribuire și sfaturi de optimizare",
+          "Suport prin email și asistenți AI (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Cum ne comparăm cu alte aplicații",
-    "subheading": "Bundler, Pumper și Kaching sunt principalele aplicații cu reduceri de cantitate, în timp ce Bold și Rebuy acoperă comercializarea mai largă. Unele planuri fără plafon în funcție de venit sau percep mai mult în fiecare lună. BundleStack își păstrează tipurile de oferte de bază – plus raportarea de bază și testarea A/B – gratuit, cu planul Pro la 2 USD/lună numai pentru asistență prin e-mail.",
+    "subheading": "Bundler, Pumper și Kaching conduc oferte de bază, în timp ce Bold și Rebuy acoperă merchandisingul mai larg. Unele planuri gratuite au limite de venit sau percep mai mult în fiecare lună. BundleStack păstrează tipurile sale principale de oferte — plus raportare de bază și testare A/B — gratuit, cu Pro la 2$/lună pentru bare de anunțuri, sertar de coș, CSS și HTML personalizate, upsell-uri la checkout, recomandări AI, suplimente, livrare gratuită și analiză a funnel-ului.",
     "columns": {
       "whatYouGet": "Ce primești",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Prețul tipic",
-        "us": "plan gratuit; Plan pro 2 USD/lună",
+        "us": "Ofertele de bază Gratuit pentru totdeauna; Pro 2$/lună pentru vitrină, checkout și analiză",
         "specialists": "Bundler: plan gratuit (Premium 9,99 USD/lună, Executive 19,99 USD/lună); Pumper: plan gratuit de până la 300 USD venit suplimentar, plătit 9,99 USD – 49,99 USD/lună; Kaching: 14,99 USD – 59,99 USD/lună",
         "suites": "Bold Bundles: preț personalizat, adesea 29 USD – 129 USD/lună; apartamentele complete AOV costă mai mult"
       },
       {
         "label": "Plan gratuit și limite de venituri",
-        "us": "Oferte de bază gratuit, fără plafon de venit",
+        "us": "Ofertele principale în planul Gratuit fără limită de venit; Pro este un tarif fix de 2$/lună",
         "specialists": "Planul gratuit al lui Bundler nu are plafon de venit; Planul gratuit al lui Pumper este limitat la 300 USD; Kaching nu are niciun plan gratuit pentru magazinele live",
         "suites": "De obicei, de probă sau doar plătit"
       },
@@ -200,8 +219,8 @@
         "suites": "Da, alături de alte tipuri de promoții"
       },
       {
-        "label": "Vânzări suplimentare din pagina de produs și coș",
-        "us": "Inclus la gratuit",
+        "label": "Upsell-uri pe pagina produsului, în coș și la checkout",
+        "us": "Upsell-uri pe pagina produsului și în coș în planul Gratuit; sertar de coș, upsell-uri la checkout și mulțumire după cumpărare în planul Pro",
         "specialists": "Planul gratuit al lui Bundler are vânzări suplimentare pe pagina de produs; Pumper și Kaching limitează adesea vânzările suplimentare la planuri plătite",
         "suites": "De obicei, o caracteristică emblematică"
       },
@@ -218,10 +237,22 @@
         "suites": "De obicei incluse"
       },
       {
-        "label": "Raportare și A/B testare",
-        "us": "Inclus în gratuit: vizionări oferite, clicuri, adăugare în coșuri, răscumpărări și teste de nivel A/B",
+        "label": "Raportare, testare A/B și analiză a funnel-ului",
+        "us": "Inclus în planul Gratuit: oferă vizualizări, clicuri, adăugări în coș, răscumpărări și teste de tip A/B pentru niveluri. Pro adaugă analiza pâlniei, atribuirea recomandărilor și sugestii de optimizare.",
         "specialists": "Kaching include A/B testarea; Bundler analitice este pe Executive (19,99 USD/lună); altele variază",
         "suites": "De obicei, analize, cu A/B testare pe planuri superioare"
+      },
+      {
+        "label": "Personalizarea vitrinei",
+        "us": "Bara de anunțuri, pop-up-uri, coș fix, sertar de coș, CSS și HTML personalizate și reguli personalizate pe Pro",
+        "specialists": "Variază; adesea limitat sau deblocat doar pentru planurile superioare",
+        "suites": "De obicei face parte din suitele AOV de nivel superior"
+      },
+      {
+        "label": "Recomandări AI, suplimente & livrare gratuită",
+        "us": "Recomandări AI, produse suplimentare și oferte de livrare gratuită pe Pro",
+        "specialists": "Rar incluse în aplicațiile de reduceri cantitative",
+        "suites": "Adesea face parte din suitele AOV mai cuprinzătoare"
       },
       {
         "label": "Reduceri la checkout",
@@ -243,7 +274,7 @@
       },
       {
         "label": "Asistență prin e-mail",
-        "us": "Plan pro (2 USD/lună)",
+        "us": "Pro (2$/lună) cu personalizare a vitrinei, upsell-uri la checkout, recomandări AI, suplimente, livrare gratuită, analize de funnel și asistenți AI (MCP)",
         "specialists": "De obicei plătit; Asistența Bundler se bazează pe e-mail",
         "suites": "De obicei niveluri superioare"
       },
@@ -259,7 +290,7 @@
     "winsTitle": "Unde BundleStack câștigă",
     "wins": [
       "Plan gratuit fără plafon de venit pentru pauze de cantitate, BOGO, cadouri gratuite, combinații, creatori de pachete, vânzări suplimentare de coșuri și cupoane.",
-      "Pro costă 2 USD/lună pentru asistență prin e-mail - mai puțin de Bundler Premium (9,99 USD), Pumper (9,99 USD – 49,99 USD) și Kaching (14,99 USD – 59,99 USD).",
+      "Pro costă 2$/lună pentru personalizarea magazinului, upsell-uri la finalizarea comenzii, recomandări AI, suplimente pentru produse, livrare gratuită, analiză a funnel-ului, suport prin email și asistenți AI (MCP) — mai puțin decât Bundler Premium (9,99$), Pumper (9,99$–49,99$) și Kaching (14,99$–59,99$).",
       "Raportarea la nivel de ofertă și testarea de bază A/B sunt incluse în Free, nu sunt blocate în spatele unui nivel superior.",
       "Reducerile se aplică automat la finalizarea comenzii printr-un Shopify Function, nu un cod pe care cumpărătorii trebuie să îl introducă.",
       "Administratorul rămâne mic: alegeți produse, setați niveluri, lansați live — iar dezinstalarea elimină reducerile BundleStack create."

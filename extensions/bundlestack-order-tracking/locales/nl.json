@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Zending volgen",
+    "carrier": "Vervoerder",
+    "trackingNumber": "Trackingnummer",
+    "trackPackage": "Pakket volgen",
+    "fulfilled": "Verzonden",
+    "noTracking": "Tracking verschijnt hier zodra je bestelling is verzonden.",
+    "menuAction": "Zending volgen",
+    "shippedWith": "Verzonden met {{company}}"
+  }
+}

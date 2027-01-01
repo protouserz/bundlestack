@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Mängdrabatter och volymrabatter",
-    "description": "BundleStack lägger till mängdrabatter, BOGO, gratisgåvor, mix & match och Subscribe & Save i Shopify. Bandmärken, stegvisa gåvor, anpassade layouter. Gratis."
+    "description": "Kärnerbjudanden, paket, kundvagnsutdrag, kundvagns-/kassa-uppsäljningar, AI-rekommendationer och funnel-analys för Shopify. Gratis; Pro 2$/månad."
   },
   "hero": {
     "titleBefore": "Förvandla enstaka beställningar till ",
     "titleHighlight": "större vagnar",
-    "text": "Mängdrabatter, BOGO, gratisgåvor, mix & match, paketbyggare och merförsäljning i kundvagnen på Gratis-planen — Köp 2 spara 10 %, Köp 3 spara 15 % — med en produktsideswidget, fototaggar och automatisk Shopify rabattsynkronisering. Pro är $2/månad för e-postsupport.",
+    "text": "Kärnerbjudanden, BOGO, gratisgåvor, mix & match, paketbyggare och kundvagnsuppsäljningar på Gratis-planen — Köp 2 spara 10%, Köp 3 spara 15% — med en produkt-sidawidget, fototaggar och automatisk Shopify-rabatt-synkronisering. Pro är 2$/månad för meddelandefält, kundvagnsutdrag, popup-fönster, klistrig kundvagn, anpassad CSS, HTML och regler, kassa- och tack-sida-uppsäljningar, AI-rekommendationer, produkt-tillägg, gratis frakt och funnel-analys.",
     "imageAlt": "Produktsida med Köp 2 och Köp 3 mängdrabatter-nivåer och en mix-and-match-väljare",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Allt du behöver för att växa AOV",
-    "subheading": "BundleStack behåller mängdrabatter, BOGO, gratisgåvor, mix & match, paketbyggare och köps ofta tillsammans på Gratis-planen. Pro är $2/månad för e-postsupport.",
+    "subheading": "BundleStack behåller kärnerbjudanden, BOGO, gratisgåvor, mix & match, paketbyggare och köps ofta tillsammans på Gratis-planen. Pro är 2$/månad för meddelandefält, kundvagnsutdrag, popup-fönster, anpassad CSS och HTML, anpassade regler, kassa- och tack-sida-uppsäljningar, AI-rekommendationer, tillägg, gratis frakt och funnel-analys.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widget, layouter och fototaggar",
-        "text": "Släpp BundleStack-blocket på produktsidan. Köpare väljer en nivå med ett klick. Välj staplade layouter, rader eller radbrytande layouter, stil erbjudanden med dina egna varumärkesfärger och visa erbjudandetaggar på samling och produktfoton."
+        "title": "Meddelandefält, kundvagnslåda & anpassad butikssida",
+        "text": "Dra BundleStack-blocket på produktsidan och anpassa hela resan — avvisningsbara meddelandefält med framstegsmätare, skjutfunktion för kundvagn, pop-ups, fast kundvagn, anpassad CSS, HTML, anpassade regler samt multi-valuta och flerspråkig text."
       },
       {
         "icon": "🛒",
-        "title": "Mixa, matcha, byggare och merförsäljning",
-        "text": "BOGO, gratisgåvor, mix & match, paketbyggare, köps ofta tillsammans och kuponger förblir på Gratis-planen. Köpare kan lägga till den matchande merförsäljningen från produktsidan eller varukorgen."
+        "title": "Kassa-upsells, AI-rekommendationer & säljpipelineanalys",
+        "text": "Kärnerbjudanden inkluderar mix & match, paketbyggare, köps ofta tillsammans och kuponger. Pro lägger till kassa- och tack-sida upsells, AI-rekommendationer, produkt-tillägg, erbjudanden om gratis frakt samt analys av försäljningstrattar och rekommendationer med optimeringsförslag."
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack instrumentpanel med butikshälsa och en förhandsvisning av liveerbjudande",
-        "caption": "Instrumentpanel, butikens hälsa och erbjudande förhandsgranskning"
+        "alt": "BundleStack Analysdashboard som visar trappsteg i försäljningstratten, rekommendationsattribuering och optimeringsförslag",
+        "caption": "Analys av försäljningstrattar och rekommendationer med optimeringstips"
       },
       {
-        "alt": "Erbjuder lista med samlingsinriktning och layoutalternativ",
-        "caption": "Samlingsinriktning och layoutalternativ"
+        "alt": "BundleStack Butiksfront-anpassningsinställningar med meddelandefält, anpassad CSS och HTML, samt alternativ för kundvagnslucka",
+        "caption": "Butiksfront-anpassning: meddelandefält, kundvagnslucka och merförsäljning vid kassan"
       }
     ]
   },
@@ -98,7 +98,7 @@
       },
       {
         "color": "#be123c",
-        "title": "Wrap layout",
+        "title": "Radbrytningslayout",
         "text": "Korten flyter om automatiskt på smala skärmar och produktsidor med mindre bredd."
       },
       {
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Nytt: etiketter, prenumerationer och progressiva gåvor",
-    "subheading": "Gör produktsidor till en konverteringsmotor med bandetiketter, Prenumerera & spara och milstolpar för gratis gåvor — allt konfigurerat i BundleStack och rabatteras automatiskt i kassan.",
+    "subheading": "Anpassa hela köpupplevelsen i BundleStack Pro — avvisbara meddelandefält med framstegsindikatorer, popup-fönster, klistrig kundvagn, en skjutbar kundvagnslucka, anpassad CSS, HTML och regler, tillägg på kassan och tack-sidan, AI-rekommendationer, fri frakt och funnel-rapportering.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Etiketterna Mest populär, Bästsäljare & Trendar",
-        "text": "Lägg till bandetiketter på valfritt antalssteg eller kampanjkort så att kunder direkt ser ditt bästa erbjudande."
+        "title": "Meddelandefält, popup-fönster och klistrig kundvagn",
+        "text": "Visa ett avvisbart meddelandefält med framsteg baserat på utgifter eller kvantitet, tidsinställda popup-fönster, en klistrig kundvagnsknapp och anpassade regler som riktar sig mot sidor, produkter och kundvagnar. Lägg till översättningar för varje språkvarietet."
       },
       {
         "icon": "🔁",
-        "title": "Prenumerera & spara",
-        "text": "Låt kunder välja återkommande leveranser med frekvensväljare och extra prenumerationsrabatt ovanpå antalsrabatter."
+        "title": "Skjutbar kundvagnslucka med merförsäljning",
+        "text": "Byt ut kundvagnssidan mot en slide-over-låda som visar köps ofta tillsammans upsells, framsteg för fri frakt och öppnas automatiskt när kunder lägger till i kundvagnen."
       },
       {
-        "icon": "🎁",
-        "title": "Progressiva gåvor",
-        "text": "Lås upp en gratis gåva vid varje spendersteg. Gåvor läggs automatiskt i kundvagnen och sätts till $0 i kassan."
+        "icon": "💳",
+        "title": "Kassa- och tack-sida-uppsäljningar",
+        "text": "Erbjud produkttillägg och uppsäljningar med ett klick i kassan och på tack-sidan — presentinslagning, prioriterad behandling, fraktsskydd, garantier och prenumerationsuppgraderingar."
+      },
+      {
+        "icon": "🎨",
+        "title": "Anpassad CSS, HTML & flera valutor",
+        "text": "Infoga anpassad CSS och HTML med osäker markup automatiskt borttagen, formatera priser i kundens aktiva valuta och anpassa butikstext per språk."
+      },
+      {
+        "icon": "🤖",
+        "title": "AI-rekommendationer, tillägg & fri frakt",
+        "text": "Visa AI-rekommendationer och produkt-tillägg på produktsidor, kundvagn och checkout, och lås upp fri frakt vid en viss köpsumma eller kvantitet."
+      },
+      {
+        "icon": "📊",
+        "title": "Tratt- och rekommendationsanalys",
+        "text": "Spåra visningar, klick, tillägg till kundvagn, checkout och inlösen; granska rekommendationsattribution per erbjudandetyp och få automatiserade optimeringsförslag."
       }
     ],
-    "figureAlt": "Produktsida med bandetiketten Mest populär, Prenumerera & spara och milstolpar för progressiva gåvor"
+    "figureAlt": "BundleStack Pro butiksinställningar med meddelandefält, anpassad CSS och HTML, kundvagnsutdrag och försäljningstrattanalys"
   },
   "pricing": {
     "heading": "Prissättning",
-    "subheading": "Börja på Free. Uppgradera till Pro för e-postsupport och AI-assistenter (MCP).",
+    "subheading": "Börja med Gratis-planen. Uppgradera till Pro för butiksanpassning, checkout-upsells, AI-rekommendationer, produkt-tillägg, fri frakt, försäljningstrattanalys, e-postsupport och AI-assistenter (MCP).",
     "forever": "evigt",
     "month": "månad",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Behåll alla Free-funktioner och lägg till e-postsupport och AI-assistenter (MCP).",
+        "blurb": "Behåll alla Gratis-funktioner och lägg till butiksanpassning, checkout-upsells, AI-rekommendationer, produkt-tillägg, fri frakt, försäljningstrattanalys, e-postsupport och AI-assistenter (MCP).",
         "features": [
           "Allt i Gratis",
-          "Anslut AI-assistenter (MCP)",
-          "E-postkundsupport",
-          "Hjälp med frågor om erbjudanden"
+          "Meddelandefält, pop-ups, fast kundvagn & kundvagnsutdrag",
+          "Kassa- och tack-sida-uppsäljningar",
+          "Anpassad CSS, HTML, anpassade regler & multi-valuta",
+          "Flerspråkigt butiksinnehåll",
+          "AI-rekommendationer, produkt-tillägg & fri frakt",
+          "Försäljningstrattanalys, attribution & optimeringstips",
+          "E-postsupport & AI-assistenter (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Hur vi jämför oss med andra appar",
-    "subheading": "Bundler, Pumper och Kaching är de viktigaste kvantitetsrabattapparna, medan Bold och Rebuy täcker bredare marknadsföring. Vissa täcker gratisplaner efter intäkter eller tar ut mer varje månad. BundleStack behåller sina kärnerbjudanden – plus grundläggande rapportering och A/B-testning – gratis, med Pro-planen för $2/månad endast för e-postsupport.",
+    "subheading": "Bundler, Pumper och Kaching leder kärnerbjudanden, medan Bold och Rebuy täcker bredare merchandising. Vissa gratisplaner begränsar efter intäkter eller tar ut mer varje månad. BundleStack håller sina huvudtyper av erbjudanden — plus grundläggande rapportering och A/B-testning — gratis, med Pro för $2/månad för meddelandefält, kundvagnsutdrag, anpassad CSS och HTML, checkout-upsells, AI-rekommendationer, tillägg, fri frakt och funnel-analys.",
     "columns": {
       "whatYouGet": "Vad du får",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Typiskt pris",
-        "us": "Gratis plan; Pro plan $2/månad",
+        "us": "Gratis grundläggande erbjudanden för alltid; Pro $2/mån för butikssida, checkout & analys",
         "specialists": "Bundler: Gratis plan (Premium 9,99 USD/månad, Executive 19,99 USD/månad); Pumper: Gratis plan upp till 300 USD extra intäkter, betalade 9,99 USD–49,99 USD/månad; Kaching: 14,99 USD–59,99 USD/månad",
         "suites": "Bold Bundles: anpassad prissättning, ofta 29–129 USD/månad; hela AOV sviter kostar mer"
       },
       {
         "label": "Gratis plan och intäktstak",
-        "us": "Kärnerbjudanden på gratis utan intäktstak",
+        "us": "Grundläggande erbjudanden på Gratis-planen utan intäktsgräns; Pro är en fast $2/mån",
         "specialists": "Bundlers kostnadsfria plan har inget intäktstak; Pumpers kostnadsfria plan är begränsad till $300; Kaching har ingen gratis plan för livebutiker",
         "suites": "Vanligtvis prov eller endast betald"
       },
@@ -200,8 +219,8 @@
         "suites": "Ja, tillsammans med andra kampanjtyper"
       },
       {
-        "label": "Merförsäljning av produktsida och kundvagn",
-        "us": "Ingår på Gratis",
+        "label": "Produkt-sida, kundvagn & checkout-upsells",
+        "us": "Produkt-sida och kundvagn-upsells på Gratis-planen; kundvagnsutdrag, checkout och tack-upsells på Pro",
         "specialists": "Bundlers kostnadsfria plan har merförsäljning på produktsidor; Pumper och Kaching begränsar ofta merförsäljning till betalplaner",
         "suites": "Vanligtvis en flaggskeppsfunktion"
       },
@@ -218,10 +237,22 @@
         "suites": "Vanligtvis ingår"
       },
       {
-        "label": "Rapportering och A/B testning",
-        "us": "Inkluderat på Gratis: erbjudandevisningar, klick, tillägg i kundvagnar, inlösen och test på nivå A/B",
+        "label": "Rapportering, A/B-testning & funnel-analys",
+        "us": "Ingår i Gratis-planen: erbjud visningar, klick, tillagda i kundvagnar, inlösen och nivå A/B-tester. Pro lägger till traktanalys, rekommendationsattribution och optimeringsförslag.",
         "specialists": "Kaching inkluderar A/B-testning; Bundler analytics är på Executive (19,99 USD/månad); andra varierar",
         "suites": "Vanligtvis analyser, med A/B testning på högre planer"
+      },
+      {
+        "label": "Butiksfrontanpassning",
+        "us": "Meddelandefält, pop-ups, fast kundvagn, kundvagnslåda, anpassad CSS & HTML, och anpassade regler på Pro",
+        "specialists": "Varierar; ofta begränsat eller låst till högre planer",
+        "suites": "Vanligtvis del av högre nivå AOV-paket"
+      },
+      {
+        "label": "AI-rekommendationer, tillägg & fri frakt",
+        "us": "AI-rekommendationer, produkt-tillägg och erbjudanden om gratis frakt på Pro",
+        "specialists": "Sällan inkluderat i kvantitetsrabattappar",
+        "suites": "Ofta del av bredare AOV-paket"
       },
       {
         "label": "Kassarabatter",
@@ -243,7 +274,7 @@
       },
       {
         "label": "E-postsupport",
-        "us": "Pro-plan ($2/månad)",
+        "us": "Pro ($2/månad) med butiksfrontsanpassning, checkout-upsells, AI-rekommendationer, tillägg, fri frakt, försäljningstrattanalys och AI-assistenter (MCP)",
         "specialists": "Vanligtvis betalas; Bundler-supporten är e-postbaserad",
         "suites": "Vanligtvis högre nivåer"
       },
@@ -259,7 +290,7 @@
     "winsTitle": "Där BundleStack vinner",
     "wins": [
       "Gratis plan utan intäktstak för kvantitetsavbrott, BOGO, gratis presenter, mix & match, paketbyggare, merförsäljning i kundvagn och kuponger.",
-      "Pro är $2/månad för e-postsupport — lägre än Bundler Premium ($9,99), Pumper ($9,99–$49,99) och Kaching ($14,99–$59,99).",
+      "Pro kostar $2/månad för butikssideanpassning, checkout-upsells, AI-rekommendationer, produkt-tillägg, gratis frakt, funnel-analys, e-postsupport och AI-assistenter (MCP) — lägre än Bundler Premium ($9,99), Pumper ($9,99–$49,99) och Kaching ($14,99–$59,99).",
       "Rapportering på erbjudandenivå och grundläggande A/B-testning ingår på Gratis, inte låst bakom en högre nivå.",
       "Rabatter gäller automatiskt i kassan via en Shopify Function, ingen kod som shoppare måste ange.",
       "Administratören förblir liten: välj produkter, ställ in nivåer, sänd live – och avinstallera tar bort rabatter som BundleStack skapats."

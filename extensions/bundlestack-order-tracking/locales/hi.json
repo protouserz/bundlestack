@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "शिपमेंट ट्रैकिंग",
+    "carrier": "कैरियर",
+    "trackingNumber": "ट्रैकिंग नंबर",
+    "trackPackage": "पैकेज ट्रैक करें",
+    "fulfilled": "पूरा हुआ",
+    "noTracking": "आपका ऑर्डर शिप होने पर ट्रैकिंग यहाँ दिखाई देगी।",
+    "menuAction": "शिपमेंट ट्रैक करें",
+    "shippedWith": "{{company}} के साथ शिप किया गया"
+  }
+}

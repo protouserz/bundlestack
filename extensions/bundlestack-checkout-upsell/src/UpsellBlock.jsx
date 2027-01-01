@@ -40,10 +40,14 @@ function formatPrice(value, currency) {
   }
 }
 
-function formatDiscount(item) {
+function formatDiscount(item, currency) {
   const value = Number(item?.discountValue) || 0;
   if (value <= 0) return '';
-  return item.discountType === 'fixed' ? `$${value} off` : `${value}% off`;
+  if (item.discountType === 'fixed') {
+    const amount = formatPrice(value, currency);
+    return amount ? `-${amount}` : '';
+  }
+  return `-${value}%`;
 }
 
 function UpsellBlock({ mode }) {
@@ -60,7 +64,10 @@ function UpsellBlock({ mode }) {
 
   const payload = parsePayload(entries);
   const config = payload?.config?.checkoutUpsell;
-  if (!payload || payload.plan !== 'pro' || !config) {
+  if (!payload || payload.plan !== 'pro' || !config || config.enabled === false) {
+    return null;
+  }
+  if (payload.checkout && payload.checkout.enabled === false) {
     return null;
   }
   if (mode === 'checkout' && config.showInCheckout === false) return null;
@@ -74,14 +81,17 @@ function UpsellBlock({ mode }) {
     if (!detail || !detail.variantId || detail.available === false) return;
     if (seen.has(detail.variantId)) return;
     seen.add(detail.variantId);
+    const discount = formatDiscount(extra, detail.currency);
     items.push({
       key: detail.variantId,
       variantId: detail.variantId,
-      title: detail.title,
       imageUrl: detail.imageUrl,
       price: detail.price,
       currency: detail.currency,
       ...extra,
+      // Never let an absent custom title overwrite the hydrated product title.
+      title: extra?.title || detail.title,
+      discount,
     });
   };
 
@@ -95,7 +105,8 @@ function UpsellBlock({ mode }) {
           kind: 'recommendation',
           description: rec.headline || '',
           badge: rec.badge || '',
-          discount: formatDiscount(rec),
+          discountType: rec.discountType,
+          discountValue: rec.discountValue,
         });
       }
     }
@@ -105,7 +116,8 @@ function UpsellBlock({ mode }) {
         title: addOn.title || undefined,
         description: addOn.description || '',
         badge: addOn.badge || '',
-        discount: formatDiscount(addOn),
+        discountType: addOn.discountType,
+        discountValue: addOn.discountValue,
       });
     }
   } else {
@@ -118,7 +130,8 @@ function UpsellBlock({ mode }) {
         title: addOn.title || undefined,
         description: addOn.description || '',
         badge: addOn.badge || '',
-        discount: formatDiscount(addOn),
+        discountType: addOn.discountType,
+        discountValue: addOn.discountValue,
       });
     }
   }
@@ -164,7 +177,7 @@ function UpsellBlock({ mode }) {
     <s-section heading={heading || undefined}>
       <s-stack direction="block" gap="base">
         {description ? <s-text color="subdued">{description}</s-text> : null}
-        {error ? <s-banner status="critical">{error}</s-banner> : null}
+        {error ? <s-banner tone="critical">{error}</s-banner> : null}
         <s-stack direction="block" gap="small-200">
           {items.map((item) => {
             const added = inCart(item.variantId);
@@ -178,9 +191,11 @@ function UpsellBlock({ mode }) {
               >
                 <s-stack direction="inline" gap="base" alignItems="center">
                   {item.imageUrl ? (
-                    <s-image src={item.imageUrl} alt="" width="56px" />
+                    <s-box inlineSize="56px" borderRadius="base" overflow="hidden">
+                      <s-image src={item.imageUrl} alt="" inlineSize="fill" />
+                    </s-box>
                   ) : null}
-                  <s-stack direction="block" gap="small-200" grow>
+                  <s-stack direction="block" gap="small-200">
                     <s-stack direction="inline" gap="small-200" alignItems="center">
                       <s-text type="strong">{item.title}</s-text>
                       {item.badge ? <s-badge>{item.badge}</s-badge> : null}
@@ -194,10 +209,10 @@ function UpsellBlock({ mode }) {
                     </s-text>
                   </s-stack>
                   <s-button
-                    kind="secondary"
+                    variant="secondary"
                     disabled={added || busy}
                     loading={busy}
-                    onPress={() => addLine(item)}
+                    onClick={() => addLine(item)}
                   >
                     {added ? t('upsell.added') : busy ? t('upsell.adding') : t('upsell.add')}
                   </s-button>

@@ -211,8 +211,8 @@ function promotionAppliesToProduct(
       );
     }
     case "add_on": {
-      if (promotion.productIds.length === 0) return true;
-      return promotion.productIds.includes(productId);
+      // Add-ons are surfaced in the cart drawer and checkout, not on product pages.
+      return false;
     }
     case "free_shipping": {
       return (
@@ -244,6 +244,7 @@ export async function getActiveFbtPromotionsForCart(
   productIds: string[],
 ): Promise<StorefrontPromotion[]> {
   const cartIds = new Set(productIds.map(toProductGid));
+  if (cartIds.size === 0) return [];
   const promotions = await listPromotions(shop);
   return promotions
     .filter((promotion) => {
@@ -253,7 +254,8 @@ export async function getActiveFbtPromotionsForCart(
       }
       if (promotion.promotionType === "ai_recommendation") {
         const rec = promotion.config as AiRecommendationConfig;
-        if (rec.placement === "product") return false;
+        // Checkout placements are rendered by the checkout UI extension instead.
+        if (rec.placement !== "cart") return false;
         const anchors =
           rec.anchorProductIds?.length > 0
             ? rec.anchorProductIds
@@ -695,15 +697,7 @@ function validatePromotionConfig(
       }
       shipping.minQuantity = minQuantity;
     }
-    if (
-      !(Number(shipping.minSubtotal) > 0) &&
-      !(Number(shipping.minQuantity) > 0)
-    ) {
-      throw new Response(
-        "Set a minimum spend or minimum quantity for free shipping",
-        { status: 400 },
-      );
-    }
+    // Leaving both thresholds empty means free shipping on every order.
   }
 }
 

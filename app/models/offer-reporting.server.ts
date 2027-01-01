@@ -309,6 +309,14 @@ export function normalizePromotionEvent(
 
 const PROMOTION_ID_PATTERN = /^[a-zA-Z0-9:_-]{1,140}$/;
 const PROMOTION_TYPE_PATTERN = /^[a-z0-9_:-]{1,60}$/;
+const WIDGET_EVENT_TYPES: Record<string, string> = {
+  "widget:announcement_bar": "announcement_bar",
+  "widget:progress_bar": "progress_bar",
+  "widget:popup": "popup",
+  "widget:sticky_cart": "sticky_cart",
+  "widget:cart_drawer": "cart_drawer",
+  "widget:cart_drawer_upsells": "cart_drawer",
+};
 
 export async function recordPromotionEvent(
   shop: string,
@@ -325,6 +333,18 @@ export async function recordPromotionEvent(
     .toLowerCase();
   if (!PROMOTION_ID_PATTERN.test(promotionId)) return false;
   if (!PROMOTION_TYPE_PATTERN.test(promotionType)) return false;
+  if (!Object.prototype.hasOwnProperty.call(PROMOTION_TYPE_LABELS, promotionType)) {
+    return false;
+  }
+  if (promotionId.startsWith("widget:")) {
+    if (WIDGET_EVENT_TYPES[promotionId] !== promotionType) return false;
+  } else {
+    const promotion = await prisma.promotion.findFirst({
+      where: { id: promotionId, shop },
+      select: { id: true },
+    });
+    if (!promotion) return false;
+  }
   const date = utcDateKey(new Date());
   const revenue = Number(input.revenue);
   const safeRevenue =
@@ -359,7 +379,7 @@ export async function recordPromotionEvent(
 
   await prisma.promotionStat.upsert({
     where: {
-      promotionId_date: { promotionId, date },
+      shop_promotionId_date: { shop, promotionId, date },
     },
     create,
     update,
@@ -596,8 +616,9 @@ export async function getFunnelReport(
       }),
     });
   }
-  rows.sort((a, b) => b.impressions - a.impressions);
-  rows.sort((a, b) => b.revenue - a.revenue);
+  rows.sort(
+    (a, b) => b.revenue - a.revenue || b.impressions - a.impressions,
+  );
 
   const totalsRaw = rows.reduce(
     (sum, row) => ({
@@ -726,14 +747,6 @@ export async function getOptimizationSuggestions(
             ? "analytics.suggestion.actionAddOffer"
             : "analytics.suggestion.actionPromotions",
       });
-    }
-    if (
-      row.redemptions > 0 &&
-      row.conversionRate > 0 &&
-      suggestions.length < 6
-    ) {
-      // tracked below once to avoid duplicate "best offer" cards
-      break;
     }
   }
 

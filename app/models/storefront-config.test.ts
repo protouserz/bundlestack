@@ -56,4 +56,36 @@ describe("storefront config gating", () => {
     expect(gated.customHtml.enabled).toBe(true);
     expect(gated.customCss.enabled).toBe(true);
   });
+
+  it("blocks script URIs, quote injection, and entity-encoded javascript links", () => {
+    const config = sanitizeStorefrontConfig({
+      announcementBar: {
+        linkText: "Shop",
+        linkUrl: 'https://example.com/" onmouseover="alert(1)',
+      },
+      popup: { buttonUrl: 'javascript:alert(1)' },
+      customHtml: {
+        enabled: true,
+        html:
+          '<a href="java&#x73;cript:alert(1)">a</a>' +
+          '<img src=x onerror=alert(1)>' +
+          '<img/src=x/onerror=alert(1)>' +
+          '<style>body{display:none}</style>' +
+          '<base href="https://evil.example/">' +
+          '<a href=https://ok.example/path>ok</a>',
+      },
+      customCss: {
+        enabled: true,
+        css: "body{color:red}</style><script>alert(1)</script>",
+      },
+    });
+    expect(config.announcementBar.linkUrl).toBe("");
+    expect(config.popup.buttonUrl).toBe("/collections/all");
+    expect(config.customHtml.html).not.toContain("script:");
+    expect(config.customHtml.html).not.toMatch(/onerror/i);
+    expect(config.customHtml.html).not.toMatch(/<style/i);
+    expect(config.customHtml.html).not.toMatch(/<base/i);
+    expect(config.customHtml.html).toContain("https://ok.example/path");
+    expect(config.customCss.css).not.toContain("<script");
+  });
 });

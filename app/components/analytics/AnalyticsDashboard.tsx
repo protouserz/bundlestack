@@ -1,8 +1,8 @@
 import type {
   FunnelBreakdownRow,
   FunnelReport,
+  OptimizationSuggestion,
 } from "../../models/offer-reporting.server";
-import type { OptimizationSuggestion } from "../../models/offer-reporting.server";
 import { useI18n } from "../../i18n/I18nProvider";
 import type { MessageKey } from "../../i18n";
 import styles from "./analytics.module.css";
@@ -91,6 +91,7 @@ export function AnalyticsDashboard({
         {funnel.totals.impressions === 0 &&
         funnel.totals.clicks === 0 &&
         funnel.totals.addToCarts === 0 &&
+        funnel.totals.checkouts === 0 &&
         funnel.totals.redemptions === 0 ? (
           <p className={styles.empty}>{t("analytics.funnelEmpty")}</p>
         ) : (

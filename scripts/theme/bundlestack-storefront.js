@@ -16,18 +16,18 @@
   };
 
   function esc(value) {
-    var el = document.createElement("div");
-    el.textContent = value == null ? "" : String(value);
-    return el.innerHTML;
+    return (value == null ? "" : String(value))
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
   }
 
   function money(cents) {
     var value = Number(cents) / 100;
     if (!isFinite(value)) return "";
-    var currency =
-      state.config && state.config.multiCurrency && !state.config.multiCurrency.enabled
-        ? "USD"
-        : (state.cart && state.cart.currency) || "USD";
+    var currency = (state.cart && state.cart.currency) || "USD";
     try {
       return new Intl.NumberFormat(undefined, {
         style: "currency",
@@ -56,9 +56,9 @@
           headers: { "Content-Type": "application/json" },
           body: body,
           keepalive: true,
-        }).catch(function () {});
+        }).catch(function () { /* ignore network errors */ });
       }
-    } catch (e) {}
+    } catch (e) { /* ignore storage errors */ }
   }
 
   var tracked = {};
@@ -106,6 +106,12 @@
     var left = actual.toLowerCase();
     var right = expected.toLowerCase();
     if (rule.operator === "contains") return left.indexOf(right) !== -1;
+    if (rule.condition === "locale" && (rule.operator === "eq" || rule.operator === "neq")) {
+      var equal =
+        left === right ||
+        left.split("-")[0] === right.split("-")[0];
+      return rule.operator === "eq" ? equal : !equal;
+    }
     if (rule.operator === "neq") return left !== right;
     return left === right;
   }
@@ -178,12 +184,10 @@
     box.innerHTML = config.customHtml.html;
     var placement = config.customHtml.placement || "bottom";
     var announcement = document.getElementById("bundlestack-announcement");
-    if (placement === "top") {
-      if (announcement && announcement.parentNode) announcement.parentNode.insertBefore(box, announcement.nextSibling);
-      else document.body.insertBefore(box, document.body.firstChild);
-    } else if (placement === "afterAnnouncement") {
-      if (announcement && announcement.parentNode) announcement.parentNode.insertBefore(box, announcement.nextSibling);
-      else document.body.insertBefore(box, document.body.firstChild);
+    if (placement === "afterAnnouncement" && announcement && announcement.parentNode) {
+      announcement.parentNode.insertBefore(box, announcement.nextSibling);
+    } else if (placement === "top" || placement === "afterAnnouncement") {
+      document.body.insertBefore(box, document.body.firstChild);
     } else {
       document.body.appendChild(box);
     }
@@ -241,7 +245,7 @@
       if (showOn === "all" || showOn === page) {
         var hiddenKey = "bs_announcement_" + btoa(unescape(encodeURIComponent(bar.text))).slice(0, 24);
         var hidden = false;
-        try { if (bar.dismissible && localStorage.getItem(hiddenKey) === "1") hidden = true; } catch (e) {}
+        try { if (bar.dismissible && localStorage.getItem(hiddenKey) === "1") hidden = true; } catch (e) { /* ignore storage errors */ }
         if (!hidden) {
           var el = document.getElementById("bundlestack-announcement");
           if (!el) {
@@ -270,7 +274,7 @@
           var closeBtn = el.querySelector("[data-bs-announcement-close]");
           if (closeBtn) {
             closeBtn.addEventListener("click", function () {
-              try { localStorage.setItem(hiddenKey, "1"); } catch (e) {}
+              try { localStorage.setItem(hiddenKey, "1"); } catch (e) { /* ignore storage errors */ }
               el.style.display = "none";
             });
           }
@@ -312,7 +316,7 @@
     try {
       if (popup.frequency === "session" && sessionStorage.getItem(sessionKey)) return;
       if (popup.frequency === "once" && localStorage.getItem(onceKey)) return;
-    } catch (e) {}
+    } catch (e) { /* ignore storage errors */ }
     var delay = Math.max(0, Number(popup.delaySeconds) || 0) * 1000;
     window.setTimeout(function () {
       if (document.getElementById("bundlestack-popup") || !featureAllowed("popup")) return;
@@ -333,7 +337,7 @@
         try {
           sessionStorage.setItem(sessionKey, "1");
           if (popup.frequency === "once") localStorage.setItem(onceKey, "1");
-        } catch (e) {}
+        } catch (e) { /* ignore storage errors */ }
         overlay.remove();
       }
       overlay.addEventListener("click", function (event) {

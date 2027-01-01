@@ -243,27 +243,74 @@ function color(value: unknown, fallback: string): string {
   return fallback;
 }
 
+function hasControlChars(value: string): boolean {
+  for (let i = 0; i < value.length; i += 1) {
+    if (value.charCodeAt(i) < 0x20) return true;
+  }
+  return false;
+}
+
+function stripControlAndWhitespace(value: string): string {
+  let out = "";
+  for (let i = 0; i < value.length; i += 1) {
+    if (value.charCodeAt(i) > 0x20) out += value[i];
+  }
+  return out;
+}
+
 function safeUrl(value: unknown): string {
   const raw = optionalText(value, 500);
   if (!raw) return "";
+  // Reject quotes/control characters so URLs cannot break out of HTML attributes.
+  if (hasControlChars(raw) || /["'<>]/.test(raw)) return "";
+  if (raw.startsWith("#")) return raw;
   if (raw.startsWith("/") && !raw.startsWith("//")) return raw;
   if (/^(https?:|mailto:|tel:)/i.test(raw)) return raw;
   return "";
 }
 
+function decodeHtmlEntities(value: string): string {
+  const codePoint = (hex: string | undefined, dec: string | undefined) => {
+    const parsed = hex ? parseInt(hex, 16) : parseInt(dec ?? "", 10);
+    return parsed > 0 && parsed <= 0x10ffff ? String.fromCodePoint(parsed) : "";
+  };
+  return value
+    .replace(/&#x([0-9a-f]+);?/gi, (_, hex: string) => codePoint(hex, undefined))
+    .replace(/&#(\d+);?/g, (_, dec: string) => codePoint(undefined, dec))
+    .replace(/&colon;/gi, ":")
+    .replace(/&(tab|newline);/gi, "");
+}
+
+function isSafeHtmlUri(value: string): boolean {
+  // Strip whitespace/control chars the same way browsers do before checking schemes.
+  const normalized = stripControlAndWhitespace(decodeHtmlEntities(value)).toLowerCase();
+  if (!normalized) return true;
+  if (normalized.startsWith("#")) return true;
+  if (normalized.startsWith("/")) return !normalized.startsWith("//");
+  return /^(https?:|mailto:|tel:)/.test(normalized);
+}
+
 function sanitizeHtml(input: string): string {
-  return input
-    .replace(/<\s*(script|iframe|object|embed|link|meta|style)\b[^>]*>[\s\S]*?<\s*\/\s*\1\s*>/gi, "")
-    .replace(/<\s*(script|iframe|object|embed|link|meta)\b[^>]*\/?>/gi, "")
-    .replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "")
-    .replace(/(href|src)\s*=\s*("|')\s*javascript:[^"']*\2/gi, '$1="javascript:void(0)"')
-    .trim()
-    .slice(0, 12000);
+  let html = input
+    .replace(/<\s*(script|iframe|object|embed|link|meta|style|base|svg|math|form)\b[^>]*>[\s\S]*?<\s*\/\s*\1\s*>/gi, "")
+    .replace(/<\s*(script|iframe|object|embed|link|meta|style|base|svg|math|form)\b[^>]*\/?>/gi, "")
+    .replace(/<\s*\/\s*form\s*>/gi, "")
+    // Browsers treat "/" as an attribute separator too (e.g. <img/onerror=...>).
+    .replace(/[\s/]+on[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "")
+    .replace(/[\s/]+srcdoc\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "");
+  html = html.replace(
+    /\s(href|src|xlink:href|action|formaction)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi,
+    (match, attr: string, dq?: string, sq?: string, bare?: string) => {
+      const value = dq ?? sq ?? bare ?? "";
+      return isSafeHtmlUri(value) ? match : ` ${attr}=""`;
+    },
+  );
+  return html.trim().slice(0, 12000);
 }
 
 function sanitizeCss(input: string): string {
   return input
-    .replace(/<\/?style[^>]*>/gi, "")
+    .replace(/<\/?[a-z][^>]*>/gi, "")
     .replace(/@import\b[^;]*;?/gi, "")
     .replace(/expression\s*\(/gi, "")
     .replace(/javascript\s*:/gi, "")

@@ -101,7 +101,7 @@ model PromotionStat {
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
 
-  @@unique([promotionId, date])
+  @@unique([shop, promotionId, date])
   @@index([shop, date])
   @@index([shop, promotionType, date])
 }

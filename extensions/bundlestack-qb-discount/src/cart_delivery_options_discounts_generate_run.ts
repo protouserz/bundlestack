@@ -51,6 +51,10 @@ export function cartDeliveryOptionsDiscountsGenerateRun(
     if (line.merchandise.__typename !== "ProductVariant") return false;
     return allowed.has(line.merchandise.product.id);
   });
+  // When specific products are required, at least one of them must be in the cart.
+  if (allowed && lines.length === 0) {
+    return { operations: [] };
+  }
   const subtotal = lines.reduce(
     (sum, line) =>
       sum +
@@ -70,9 +74,7 @@ export function cartDeliveryOptionsDiscountsGenerateRun(
   if (Number.isFinite(minQuantity) && minQuantity > 0 && quantity < minQuantity) {
     return { operations: [] };
   }
-  if (!(minSubtotal > 0) && !(minQuantity > 0)) {
-    return { operations: [] };
-  }
+  // No thresholds configured means free shipping for every order.
 
   const targets: Array<{ deliveryOption: { handle: string } }> = [];
   for (const group of input.cart.deliveryGroups) {

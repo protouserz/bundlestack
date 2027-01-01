@@ -375,7 +375,7 @@ export function summarizePromotionConfig(
     }
     case "ai_recommendation": {
       const c = config as AiRecommendationConfig;
-      return `${c.recommendedProductIds.length} recommendation(s) · ${c.placement}${c.discountValue > 0 ? ` · ${formatDiscountOff(c.discountType, c.discountValue)}` : ""}`;
+      return `${(c.recommendedProductIds ?? []).length} recommendation(s) · ${c.placement}${c.discountValue > 0 ? ` · ${formatDiscountOff(c.discountType, c.discountValue)}` : ""}`;
     }
     case "add_on": {
       const c = config as AddOnConfig;

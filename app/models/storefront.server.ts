@@ -2,7 +2,6 @@ import type { AdminApiContext } from "@shopify/shopify-app-react-router/server";
 import prisma from "../db.server";
 import { isPaidPlan, type BillingPlan } from "../billing.plans";
 import { getShopBillingPlan } from "./bundle.server";
-import { planAllowsStorefrontCustomization } from "./plan-access.server";
 import {
   gateStorefrontConfigForPlan,
   parseStorefrontConfig,
@@ -37,15 +36,6 @@ export async function saveStorefrontConfig(
     update: { storefrontConfig: JSON.stringify(config) },
   });
   return config;
-}
-
-export async function getStorefrontAdminData(shop: string, billing?: {
-  check: () => Promise<{ appSubscriptions: Array<{ name: string; status: string }> }>;
-}): Promise<{ plan: BillingPlan; allowed: boolean; config: StorefrontConfig }> {
-  const plan = billing ? await getShopBillingPlan(shop) : await getShopBillingPlan(shop);
-  const allowed = planAllowsStorefrontCustomization(plan);
-  const config = await getStorefrontConfig(shop);
-  return { plan, allowed, config };
 }
 
 type StorefrontPromotionRow = {
@@ -106,29 +96,39 @@ export function buildStorefrontMetafieldPayload(
       } catch {
         parsed = {};
       }
-      if (row.promotionType === "add_on") {
+      if (row.promotionType === "add_on" && addOns.length < 12) {
         const cfg = parsed as unknown as AddOnConfig;
-        const productIds = parseJsonArray<string>(row.productIds);
-        addOns.push({
-          id: row.id,
-          title: cfg.headline || row.title,
-          description: cfg.description || "",
-          productId: productIds[0] ?? "",
-          discountType: cfg.discountType === "fixed" ? "fixed" : "percentage",
-          discountValue: Number(cfg.discountValue) || 0,
-          badge: cfg.badge ?? "",
-        });
+        const productIds = parseJsonArray<string>(row.productIds).filter(
+          (id) => typeof id === "string" && id.length > 0,
+        );
+        for (const productId of productIds) {
+          addOns.push({
+            id: row.id,
+            title: cfg.headline || row.title,
+            description: cfg.description || "",
+            productId,
+            discountType: cfg.discountType === "fixed" ? "fixed" : "percentage",
+            discountValue: Number(cfg.discountValue) || 0,
+            badge: cfg.badge ?? "",
+          });
+          if (addOns.length >= 12) break;
+        }
       }
       if (row.promotionType === "ai_recommendation") {
         const cfg = parsed as unknown as AiRecommendationConfig;
+        const recommendedProductIds = Array.isArray(cfg.recommendedProductIds)
+          ? cfg.recommendedProductIds.slice(0, 12)
+          : [];
         recommendations.push({
           id: row.id,
           title: row.title,
           headline: cfg.headline || row.title,
           placement: cfg.placement || "product",
           mode: cfg.mode || "complementary",
-          anchorProductIds: cfg.anchorProductIds ?? [],
-          recommendedProductIds: cfg.recommendedProductIds ?? [],
+          anchorProductIds: Array.isArray(cfg.anchorProductIds)
+            ? cfg.anchorProductIds
+            : [],
+          recommendedProductIds,
           discountType: cfg.discountType === "fixed" ? "fixed" : "percentage",
           discountValue: Number(cfg.discountValue) || 0,
           badge: cfg.badge ?? "",
@@ -194,7 +194,9 @@ export async function syncStorefrontMetafields(
       available: boolean;
     }
   > = {};
-  if (productIds.size > 0) {
+  const ids = [...productIds].slice(0, 200);
+  for (let offset = 0; offset < ids.length; offset += 50) {
+    const batch = ids.slice(offset, offset + 50);
     try {
       const productResponse = await admin.graphql(
         `#graphql
@@ -224,7 +226,7 @@ export async function syncStorefrontMetafields(
             }
           }
         `,
-        { variables: { ids: [...productIds].slice(0, 50) } },
+        { variables: { ids: batch } },
       );
       const productJson = (await productResponse.json()) as {
         data?: {
@@ -263,7 +265,14 @@ export async function syncStorefrontMetafields(
     }
   }
 
-  const enrichedPayload = { ...payload, products: productDetails };
+  // Only send checkout-related data to the shop metafield. Custom CSS/HTML can be
+  // large and is served to the storefront through the app proxy instead.
+  const enrichedPayload = {
+    plan: payload.plan,
+    config: { checkoutUpsell: payload.config.checkoutUpsell },
+    checkout: payload.checkout,
+    products: productDetails,
+  };
 
   const shopResponse = await admin.graphql(`#graphql
     query storefrontShopId {

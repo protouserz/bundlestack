@@ -269,15 +269,7 @@ function validateActivePromotion(promotion: PromotionRecord) {
       break;
     }
     case "free_shipping": {
-      const config = promotion.config as FreeShippingConfig;
-      if (
-        !(Number(config.minSubtotal) > 0) &&
-        !(Number(config.minQuantity) > 0)
-      ) {
-        throw new Error(
-          "Set a minimum spend or minimum quantity for an active free shipping offer",
-        );
-      }
+      // Thresholds are optional; both empty means free shipping on every order.
       break;
     }
     default: {

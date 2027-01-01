@@ -15,8 +15,8 @@
     "description": "मुख्य ऑफ़र, बंडल, कार्ट ड्रावर, कार्ट/चेकआउट अपसेल, AI सुझाव और Shopify के लिए फनल एनालिटिक्स। मुफ़्त; Pro $2/माह।"
   },
   "hero": {
-    "titleBefore": "Turn single orders into ",
-    "titleHighlight": "bigger carts",
+    "titleBefore": "एकल ऑर्डर को ",
+    "titleHighlight": "बड़े कार्ट में बदलें",
     "text": "मुख्य ऑफ़र, BOGO, मुफ़्त उपहार, मिक्स एंड मैच, बंडल बिल्डर, और कार्ट अपसेल मुफ़्त योजना पर — 2 खरीदें 10% बचाएँ, 3 खरीदें 15% बचाएँ — उत्पाद पृष्ठ विजेट, फोटो टैग और स्वचालित Shopify डिस्काउंट सिंक के साथ। Pro घोषणा बार, कार्ट ड्रावर, पॉप-अप, स्टिकी कार्ट, कस्टम CSS, HTML और नियम, चेकआउट और थैंक-यू पेज अपसेल, AI सुझाव, उत्पाद ऐड-ऑन, मुफ्त शिपिंग और फनल एनालिटिक्स के लिए $2/माह है।",
     "imageAlt": "खरीदें 2 और खरीदें 3 मात्रा छूट स्तरों और एक मिक्स-एंड-मैच पिकर के साथ उत्पाद पृष्ठ",
     "stats": [
@@ -125,8 +125,8 @@
       },
       {
         "icon": "💳",
-        "title": "Slide-over cart drawer with upsells",
-        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+        "title": "चेकआउट और थैंक-यू पेज अपसेल",
+        "text": "चेकआउट के अंदर और थैंक-यू पेज पर वन-क्लिक उत्पाद ऐड-ऑन और अपसेल पेश करें — गिफ़्ट रैप, प्राथमिकता प्रोसेसिंग, शिपिंग सुरक्षा, वारंटी और सदस्यता अपग्रेड।"
       },
       {
         "icon": "🎨",
@@ -179,7 +179,7 @@
         "features": [
           "मुफ़्त में सब कुछ",
           "घोषणा बार, पॉप-अप, स्टिकी कार्ट और कार्ट ड्रावर",
-          "Slide-over cart drawer with upsells",
+          "चेकआउट और थैंक-यू पेज अपसेल",
           "कस्टम CSS, HTML, कस्टम नियम और मल्टी-करेंसी",
           "मल्टी-लैंग्वेज स्टोरफ्रंट कंटेंट",
           "एआई सिफारिशें, प्रोडक्ट एड-ऑन और फ्री शिपिंग",
@@ -256,32 +256,32 @@
       },
       {
         "label": "चेकआउट छूट",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
+        "us": "Shopify Function — स्वचालित, किसी कोड की आवश्यकता नहीं",
+        "specialists": "Shopify कुछ योजनाओं पर कार्य; अन्य अभी भी डिस्काउंट कोड पर निर्भर हैं",
         "suites": "आमतौर पर स्वचालित"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
-        "specialists": "Rarely included in quantity-break apps",
+        "label": "उत्पाद-पेज विजेट और बैज",
+        "us": "थीम ब्लॉक, ऐप एंबेड, रिबन बैज और फोटो टैग",
+        "specialists": "आम तौर पर; कम लेआउट और बैज विकल्प",
         "suites": "आमतौर पर, अक्सर अधिक टेम्पलेट्स"
       },
       {
-        "label": "चेकआउट छूट",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
-        "suites": "आमतौर पर स्वचालित"
+        "label": "Shopify POS",
+        "us": "अभी तक नहीं",
+        "specialists": "Bundler और Pumper समर्थन Shopify POS; Kaching भिन्न होता है",
+        "suites": "अक्सर उच्च योजनाओं में शामिल किया जाता है"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "Pro ($2/माह) स्टोरफ्रंट अनुकूलन, चेकआउट अपसेल, एआई सिफारिशें, ऐड-ऑन्स, मुफ्त शिपिंग, फनेल एनालिटिक्स, और एआई असिस्टेंट्स (MCP) के साथ",
-        "specialists": "Rarely included in quantity-break apps",
-        "suites": "आमतौर पर, अक्सर अधिक टेम्पलेट्स"
+        "label": "ई - मेल समर्थन",
+        "us": "Pro ($2/माह) स्टोरफ्रंट अनुकूलन, चेकआउट अपसेल, AI सिफारिशें, ऐड-ऑन, मुफ़्त शिपिंग, फ़नल एनालिटिक्स और AI सहायकों (MCP) के साथ",
+        "specialists": "आमतौर पर भुगतान किया जाता है; Bundler समर्थन ईमेल आधारित है",
+        "suites": "आमतौर पर उच्चतर स्तर"
       },
       {
         "label": "समीक्षाएं और इंस्टॉल",
-        "us": "Shopify Function — स्वचालित, किसी कोड की आवश्यकता नहीं",
-        "specialists": "Shopify कुछ योजनाओं पर कार्य; अन्य अभी भी डिस्काउंट कोड पर निर्भर हैं",
+        "us": "नई सूची - सार्वजनिक समीक्षाएँ अभी भी बढ़ रही हैं",
+        "specialists": "Bundler 4.9★ (2,800+), Pumper 4.9★ (3,700+), Kaching 5.0★ (7,200+)",
         "suites": "अक्सर हजारों समीक्षाएँ"
       }
     ],

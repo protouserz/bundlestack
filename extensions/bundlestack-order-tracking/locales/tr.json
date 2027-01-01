@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Kargo takibi",
+    "carrier": "Taşıyıcı",
+    "trackingNumber": "Takip numarası",
+    "trackPackage": "Paketi takip et",
+    "fulfilled": "Tamamlandı",
+    "noTracking": "Siparişiniz kargoya verildiğinde takip bilgileri burada görünecektir.",
+    "menuAction": "Gönderiyi takip et",
+    "shippedWith": "{{company}} ile gönderildi"
+  }
+}

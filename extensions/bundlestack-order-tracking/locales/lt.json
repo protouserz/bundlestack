@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Siuntos stebėjimas",
+    "carrier": "Vežėjas",
+    "trackingNumber": "Sekimo numeris",
+    "trackPackage": "Stebėti siuntą",
+    "fulfilled": "Įvykdyta",
+    "noTracking": "Siuntos stebėjimas atsiras čia, kai užsakymas bus išsiųstas.",
+    "menuAction": "Stebėti siuntą",
+    "shippedWith": "Išsiųsta per {{company}}"
+  }
+}

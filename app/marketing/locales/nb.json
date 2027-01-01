@@ -98,7 +98,7 @@
       },
       {
         "color": "#be123c",
-        "title": "Wrap layout",
+        "title": "Radbrytningslayout",
         "text": "Kortene flyter automatisk tilbake på smale skjermer og produktsider med mindre bredde."
       },
       {
@@ -125,8 +125,8 @@
       },
       {
         "icon": "💳",
-        "title": "Slide-over cart drawer with upsells",
-        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+        "title": "Upsells i kassen og på takk-siden",
+        "text": "Tilby produkttillegg og upsells med ett klikk i kassen og på takk-siden — gaveinnpakning, prioritert behandling, forsendelsesbeskyttelse, garantier og abonnementsoppgraderinger."
       },
       {
         "icon": "🎨",
@@ -179,7 +179,7 @@
         "features": [
           "Alt i Gratis",
           "Kunngjøringslinje, popup-vinduer, festet handlekurv og handlekurvliste",
-          "Slide-over cart drawer with upsells",
+          "Upsells i kassen og på takk-siden",
           "Tilpasset CSS, HTML, tilpassede regler og multi-valuta",
           "Flerspråklig nettbutikkinnhold",
           "AI-anbefalinger, produkt-tillegg og gratis frakt",
@@ -256,32 +256,32 @@
       },
       {
         "label": "Kasserabatter",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
+        "us": "Shopify Function – automatisk, ingen kode nødvendig",
+        "specialists": "Shopify Funksjoner på enkelte planer; andre er fortsatt avhengige av rabattkoder",
         "suites": "Vanligvis automatisk"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
-        "specialists": "Rarely included in quantity-break apps",
+        "label": "Produktside-widget og merker",
+        "us": "Temablokk, app-innbygging, båndmerker og fotomerker",
+        "specialists": "Vanligvis; færre layout- og merkealternativer",
         "suites": "Vanligvis ofte flere maler"
       },
       {
-        "label": "Kasserabatter",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
-        "suites": "Vanligvis automatisk"
+        "label": "Shopify POS",
+        "us": "Ikke ennå",
+        "specialists": "Bundler og Pumper støtter Shopify POS; Kaching varierer",
+        "suites": "Ofte inkludert på høyere planer"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "Pro ($2/mnd) med butikkfront-tilpasning, utsjekkings-oppgraderinger, AI-anbefalinger, tillegg, gratis frakt, traktanalyse og AI-assistenter (MCP)",
-        "specialists": "Rarely included in quantity-break apps",
-        "suites": "Vanligvis ofte flere maler"
+        "label": "E-poststøtte",
+        "us": "Pro ($2/mnd) med tilpasning av butikkfront, kasse-oppsalg, AI-anbefalinger, tillegg, gratis frakt, traktanalyse og AI-assistenter (MCP)",
+        "specialists": "Vanligvis betalt; Bundler-støtten er e-postbasert",
+        "suites": "Vanligvis høyere nivåer"
       },
       {
         "label": "Anmeldelser og installasjoner",
-        "us": "Shopify Function – automatisk, ingen kode nødvendig",
-        "specialists": "Shopify Funksjoner på enkelte planer; andre er fortsatt avhengige av rabattkoder",
+        "us": "Ny oppføring - offentlige anmeldelser vokser fortsatt",
+        "specialists": "Bundler 4,9★ (2800+), Pumper 4,9★ (3700+), Kaching 5,0★ (7200+)",
         "suites": "Ofte tusenvis av anmeldelser"
       }
     ],

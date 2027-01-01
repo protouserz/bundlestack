@@ -125,8 +125,8 @@
       },
       {
         "icon": "💳",
-        "title": "Slide-over cart drawer with upsells",
-        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+        "title": "Papildomi pardavimai atsiskaityme ir padėkos puslapyje",
+        "text": "Siūlykite produktų priedus ir papildomus pardavimus vienu paspaudimu atsiskaitymo metu ir padėkos puslapyje — dovanų pakavimas, prioritetinis apdorojimas, pristatymo apsauga, garantijos ir prenumeratos atnaujinimas."
       },
       {
         "icon": "🎨",
@@ -179,7 +179,7 @@
         "features": [
           "Viskas iš Nemokamo",
           "Pranešimų juosta, iššokantys langai, lipnus krepšelis ir krepšelio stalčius",
-          "Slide-over cart drawer with upsells",
+          "Papildomi pardavimai atsiskaityme ir padėkos puslapyje",
           "Pasirinktiniai CSS, HTML, pasirinktinės taisyklės ir kelių valiutų palaikymas",
           "Daugiakalbės parduotuvės turinys",
           "AI rekomendacijos, produktų priedai ir nemokamas pristatymas",
@@ -256,32 +256,32 @@
       },
       {
         "label": "Patikrinimo nuolaidos",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
+        "us": "Shopify Function – automatinis, kodo nereikia",
+        "specialists": "Shopify Kai kurių planų funkcijos; kiti vis dar pasikliauja nuolaidų kodais",
         "suites": "Paprastai automatinis"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
-        "specialists": "Rarely included in quantity-break apps",
+        "label": "Produkto puslapio valdiklis ir ženkleliai",
+        "us": "Temų blokas, programos įterpimas, juostelės ženkleliai ir nuotraukų žymos",
+        "specialists": "Paprastai; mažiau išdėstymo ir ženklelio parinkčių",
         "suites": "Paprastai dažnai daugiau šablonų"
       },
       {
-        "label": "Patikrinimo nuolaidos",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
-        "suites": "Paprastai automatinis"
+        "label": "Shopify POS",
+        "us": "Dar ne",
+        "specialists": "Bundler ir Pumper palaiko Shopify POS; Kaching skiriasi",
+        "suites": "Dažnai įtraukiamas į aukštesnius planus"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "Pro (2 $/mėn.) su parduotuvės pritaikymu, atsiskaitymo pirkinių pasiūlymais, DI rekomendacijomis, priedais, nemokamu pristatymu, piltuvo analizės priemonėmis ir DI asistentais (MCP)",
-        "specialists": "Rarely included in quantity-break apps",
-        "suites": "Paprastai dažnai daugiau šablonų"
+        "label": "Pagalba el. paštu",
+        "us": "Pro ($2/mėn.) su vitrinos pritaikymu, papildomais pardavimais atsiskaityme, DI rekomendacijomis, priedais, nemokamu pristatymu, piltuvo analize ir DI asistentais (MCP)",
+        "specialists": "Paprastai mokama; Bundler palaikymas teikiamas el. paštu",
+        "suites": "Paprastai aukštesnės pakopos"
       },
       {
         "label": "Atsiliepimai ir diegimas",
-        "us": "Shopify Function – automatinis, kodo nereikia",
-        "specialists": "Shopify Kai kurių planų funkcijos; kiti vis dar pasikliauja nuolaidų kodais",
+        "us": "Naujas sąrašas – visuomenės atsiliepimai vis dar auga",
+        "specialists": "Bundler 4,9 ★ (2 800 ir daugiau), Pumper 4,9 ★ (3 700 ir daugiau), Kaching 5,0 ★ (7 200 ir daugiau)",
         "suites": "Dažnai tūkstančiai atsiliepimų"
       }
     ],

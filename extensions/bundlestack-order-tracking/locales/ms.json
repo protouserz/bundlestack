@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Penjejakan penghantaran",
+    "carrier": "Kurier",
+    "trackingNumber": "Nombor penjejakan",
+    "trackPackage": "Jejak pakej",
+    "fulfilled": "Dipenuhi",
+    "noTracking": "Penjejakan akan muncul di sini selepas pesanan anda dihantar.",
+    "menuAction": "Jejak penghantaran",
+    "shippedWith": "Dihantar dengan {{company}}"
+  }
+}

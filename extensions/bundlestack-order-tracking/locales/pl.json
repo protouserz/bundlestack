@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Śledzenie przesyłki",
+    "carrier": "Przewoźnik",
+    "trackingNumber": "Numer przesyłki",
+    "trackPackage": "Śledź paczkę",
+    "fulfilled": "Zrealizowane",
+    "noTracking": "Śledzenie pojawi się tutaj po wysłaniu zamówienia.",
+    "menuAction": "Śledź przesyłkę",
+    "shippedWith": "Wysłano przez {{company}}"
+  }
+}

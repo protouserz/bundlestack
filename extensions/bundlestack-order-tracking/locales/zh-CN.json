@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "物流追踪",
+    "carrier": "承运商",
+    "trackingNumber": "物流单号",
+    "trackPackage": "追踪包裹",
+    "fulfilled": "已发货",
+    "noTracking": "订单发货后，物流信息将显示在此处。",
+    "menuAction": "追踪物流",
+    "shippedWith": "由 {{company}} 发货"
+  }
+}

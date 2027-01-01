@@ -125,8 +125,8 @@
       },
       {
         "icon": "💳",
-        "title": "Slide-over cart drawer with upsells",
-        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+        "title": "Checkout- und Dankeschön-Seiten-Upsells",
+        "text": "Bieten Sie Ein-Klick-Produkt-Add-ons und Upsells beim Checkout und auf der Dankeschön-Seite an — Geschenkverpackung, Prioritätsbearbeitung, Versandschutz, Garantien und Abo-Upgrades."
       },
       {
         "icon": "🎨",
@@ -179,7 +179,7 @@
         "features": [
           "Alles aus Kostenlos",
           "Ankündigungsleiste, Pop-ups, fixer Warenkorb & Warenkorb-Schublade",
-          "Slide-over cart drawer with upsells",
+          "Checkout- und Dankeschön-Seiten-Upsells",
           "Benutzerdefinierte CSS, HTML, benutzerdefinierte Regeln & Multi-Währung",
           "Mehrsprachiger Storefront-Inhalt",
           "KI-Empfehlungen, Produktzusätze & kostenfreier Versand",
@@ -256,32 +256,32 @@
       },
       {
         "label": "Rabatte an der Kasse",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
+        "us": "Shopify Function – automatisch, kein Code erforderlich",
+        "specialists": "Shopify Funktioniert bei einigen Plänen; andere verlassen sich immer noch auf Rabattcodes",
         "suites": "Normalerweise automatisch"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
-        "specialists": "Rarely included in quantity-break apps",
+        "label": "Produktseiten-Widget und Abzeichen",
+        "us": "Themenblock, App-Einbettung, Bandabzeichen und Foto-Tags",
+        "specialists": "Normalerweise; weniger Layout- und Abzeichenoptionen",
         "suites": "Normalerweise oft mehr Vorlagen"
       },
       {
-        "label": "Rabatte an der Kasse",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
-        "suites": "Normalerweise automatisch"
+        "label": "Shopify POS",
+        "us": "Noch nicht",
+        "specialists": "Bundler und Pumper unterstützen Shopify POS; Kaching variiert",
+        "suites": "Oft in höheren Plänen enthalten"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "Pro (2 $/Monat) mit Anpassung des Onlineshops, Upsells beim Checkout, KI-Empfehlungen, Add-ons, kostenlosem Versand, Funnel-Analysen und KI-Assistenten (MCP)",
-        "specialists": "Rarely included in quantity-break apps",
-        "suites": "Normalerweise oft mehr Vorlagen"
+        "label": "E-Mail-Support",
+        "us": "Pro ($2/Monat) mit Storefront-Anpassung, Checkout-Upsells, KI-Empfehlungen, Add-ons, kostenlosem Versand, Trichteranalysen und KI-Assistenten (MCP)",
+        "specialists": "Normalerweise bezahlt; Der Bundler-Support erfolgt per E-Mail",
+        "suites": "Normalerweise höhere Stufen"
       },
       {
         "label": "Rezensionen und Installationen",
-        "us": "Shopify Function – automatisch, kein Code erforderlich",
-        "specialists": "Shopify Funktioniert bei einigen Plänen; andere verlassen sich immer noch auf Rabattcodes",
+        "us": "Neuer Eintrag – öffentliche Bewertungen nehmen immer noch zu",
+        "specialists": "Bundler 4,9★ (2.800+), Pumper 4,9★ (3.700+), Kaching 5,0★ (7.200+)",
         "suites": "Oft Tausende von Bewertungen"
       }
     ],

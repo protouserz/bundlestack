@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Sporing av forsendelse",
+    "carrier": "Transportør",
+    "trackingNumber": "Sporingsnummer",
+    "trackPackage": "Spor pakke",
+    "fulfilled": "Sendt",
+    "noTracking": "Sporing vises her når ordren din er sendt.",
+    "menuAction": "Spor forsendelse",
+    "shippedWith": "Sendt med {{company}}"
+  }
+}

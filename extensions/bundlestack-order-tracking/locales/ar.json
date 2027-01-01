@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "تتبع الشحنة",
+    "carrier": "شركة الشحن",
+    "trackingNumber": "رقم التتبع",
+    "trackPackage": "تتبع الطرد",
+    "fulfilled": "تم التنفيذ",
+    "noTracking": "سيظهر التتبع هنا بمجرد شحن طلبك.",
+    "menuAction": "تتبع الشحنة",
+    "shippedWith": "تم الشحن عبر {{company}}"
+  }
+}

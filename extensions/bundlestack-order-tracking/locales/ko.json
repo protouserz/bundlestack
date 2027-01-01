@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "배송 추적",
+    "carrier": "배송업체",
+    "trackingNumber": "운송장 번호",
+    "trackPackage": "배송 조회",
+    "fulfilled": "이행됨",
+    "noTracking": "주문이 발송되면 여기에 추적 정보가 표시됩니다.",
+    "menuAction": "배송 추적",
+    "shippedWith": "{{company}}로 발송"
+  }
+}

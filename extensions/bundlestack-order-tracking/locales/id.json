@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Pelacakan pengiriman",
+    "carrier": "Kurir",
+    "trackingNumber": "Nomor lacak",
+    "trackPackage": "Lacak paket",
+    "fulfilled": "Terpenuhi",
+    "noTracking": "Pelacakan akan muncul di sini setelah pesanan Anda dikirim.",
+    "menuAction": "Lacak pengiriman",
+    "shippedWith": "Dikirim dengan {{company}}"
+  }
+}

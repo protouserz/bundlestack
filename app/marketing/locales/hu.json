@@ -125,8 +125,8 @@
       },
       {
         "icon": "💳",
-        "title": "Slide-over cart drawer with upsells",
-        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+        "title": "Pénztári és köszönőoldali upsell-ek",
+        "text": "Kínálj egy kattintásos termékkiegészítőket és upsell-eket a pénztárban és a köszönőoldalon — ajándékcsomagolás, prioritásos feldolgozás, szállítási védelem, garanciák és előfizetés-frissítések."
       },
       {
         "icon": "🎨",
@@ -179,7 +179,7 @@
         "features": [
           "Minden, ami az Ingyenesben van",
           "Bejelentő sáv, felugró ablakok, ragadós kosár & kosár-tálca",
-          "Slide-over cart drawer with upsells",
+          "Pénztári és köszönőoldali upsell-ek",
           "Egyedi CSS, HTML, egyedi szabályok & több valutás megoldás",
           "Többnyelvű áruházi tartalom",
           "AI-ajánlások, termék kiegészítők & ingyenes szállítás",
@@ -256,32 +256,32 @@
       },
       {
         "label": "Pénztári kedvezmények",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
+        "us": "Shopify Function – automatikus, nincs szükség kódra",
+        "specialists": "Shopify Egyes tervek funkciói; mások továbbra is a kedvezményes kódokra hagyatkoznak",
         "suites": "Általában automatikus"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
-        "specialists": "Rarely included in quantity-break apps",
+        "label": "Termékoldal widget és jelvények",
+        "us": "Témablokk, alkalmazásbeágyazás, szalagjelvények és fotócímkék",
+        "specialists": "Általában; kevesebb elrendezési és jelvényi lehetőség",
         "suites": "Általában gyakran több sablon"
       },
       {
-        "label": "Pénztári kedvezmények",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
-        "suites": "Általában automatikus"
+        "label": "Shopify POS",
+        "us": "Még nem",
+        "specialists": "Bundler és Pumper támogatása Shopify POS; Kaching változó",
+        "suites": "Gyakran szerepel a magasabb tervekben"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "Pro (2$/hó) boltfelület testreszabással, fizetésnél felkínált kiegészítésekkel, AI ajánlásokkal, kiegészítőkkel, ingyenes szállítással, tölcsér-elemzéssel és AI asszisztensekkel (MCP)",
-        "specialists": "Rarely included in quantity-break apps",
-        "suites": "Általában gyakran több sablon"
+        "label": "E-mailes támogatás",
+        "us": "Pro (2 $/hó) áruház testreszabással, pénztári upsell-ekkel, AI-ajánlásokkal, termékkiegészítőkkel, ingyenes szállítással, tölcsér elemzésekkel és AI asszisztensekkel (MCP)",
+        "specialists": "Általában fizetett; A Bundler támogatás e-mail alapú",
+        "suites": "Általában magasabb szintek"
       },
       {
         "label": "Felülvizsgálatok és telepítések",
-        "us": "Shopify Function – automatikus, nincs szükség kódra",
-        "specialists": "Shopify Egyes tervek funkciói; mások továbbra is a kedvezményes kódokra hagyatkoznak",
+        "us": "Új lista – a nyilvános vélemények továbbra is növekszenek",
+        "specialists": "Bundler 4,9★ (2800+), Pumper 4,9★ (3700+), Kaching 5,0★ (7200+)",
         "suites": "Gyakran több ezer vélemény"
       }
     ],

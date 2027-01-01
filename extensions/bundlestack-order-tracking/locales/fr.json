@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Suivi de l’expédition",
+    "carrier": "Transporteur",
+    "trackingNumber": "Numéro de suivi",
+    "trackPackage": "Suivre le colis",
+    "fulfilled": "Expédiée",
+    "noTracking": "Le suivi apparaîtra ici dès que votre commande sera expédiée.",
+    "menuAction": "Suivre l’expédition",
+    "shippedWith": "Expédié par {{company}}"
+  }
+}

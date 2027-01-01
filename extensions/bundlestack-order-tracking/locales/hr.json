@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Praćenje pošiljke",
+    "carrier": "Prijevoznik",
+    "trackingNumber": "Broj za praćenje",
+    "trackPackage": "Prati pošiljku",
+    "fulfilled": "Ispunjeno",
+    "noTracking": "Praćenje će se pojaviti ovdje nakon što se vaša narudžba otpremi.",
+    "menuAction": "Prati pošiljku",
+    "shippedWith": "Otpremljeno s {{company}}"
+  }
+}

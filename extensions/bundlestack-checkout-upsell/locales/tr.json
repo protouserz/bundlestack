@@ -1,0 +1,8 @@
+{
+  "upsell": {
+    "add": "Ekle",
+    "adding": "Ekleniyor…",
+    "added": "Eklendi",
+    "error": "Bu öğe eklenemedi. Lütfen tekrar deneyin."
+  }
+}

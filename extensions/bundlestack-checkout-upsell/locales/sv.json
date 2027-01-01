@@ -1,0 +1,8 @@
+{
+  "upsell": {
+    "add": "Lägg till",
+    "adding": "Lägger till…",
+    "added": "Tillagd",
+    "error": "Det gick inte att lägga till artikeln. Försök igen."
+  }
+}

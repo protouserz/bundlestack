@@ -211,7 +211,9 @@ describe("translate", () => {
   it("translates the full admin catalog in Spanish", () => {
     expect(t("es", "offers.dangerBody")).toMatch(/Elimina esta oferta/);
     expect(t("es", "coupons.create")).toBe("Crear cupón");
-    expect(t("es", "billing.proF1")).toBe("Atención al cliente por correo");
+    expect(t("es", "billing.proF1")).toBe(
+      "Cajón del carrito, barra de anuncios, ventanas emergentes y CSS/HTML personalizados",
+    );
     expect(t("es", "health.syncDiscounts")).toBe("Sincronizar descuentos");
     expect(t("es", "offers.dangerBody")).not.toMatch(/Permanently delete/);
   });

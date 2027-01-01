@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "配送状況の追跡",
+    "carrier": "配送業者",
+    "trackingNumber": "追跡番号",
+    "trackPackage": "荷物を追跡",
+    "fulfilled": "発送済み",
+    "noTracking": "注文が発送されると、ここに追跡情報が表示されます。",
+    "menuAction": "配送を追跡",
+    "shippedWith": "{{company}} で発送"
+  }
+}

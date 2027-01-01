@@ -125,8 +125,8 @@
       },
       {
         "icon": "💳",
-        "title": "Posuvná zásuvka vozíku s upsells",
-        "text": "Nahraďte stránku košíku vysouvací zásuvkou, která zobrazuje často kupované spolu upsells, průběh bezplatné dopravy a otevře se automaticky, když zákazníci vloží do košíku."
+        "title": "Upselly na pokladně a stránce s poděkováním",
+        "text": "Nabízejte doplňky a upselly produktů jedním kliknutím během pokladny a na stránce s poděkováním — balení dárků, prioritní zpracování, ochrana zásilky, záruky a upgrady předplatného."
       },
       {
         "icon": "🎨",
@@ -179,7 +179,7 @@
         "features": [
           "Vše ze Zdarma",
           "Oznamovací lišta, vyskakovací okna, lepící vozík a zásuvka košíku",
-          "Posuvná zásuvka vozíku s upsells",
+          "Upselly na pokladně a stránce s poděkováním",
           "Vlastní CSS, HTML, vlastní pravidla a více měn",
           "Vícejazyčný obsah výkladu",
           "Doporučení AI, doplňky produktů a doprava zdarma",
@@ -256,32 +256,32 @@
       },
       {
         "label": "Slevy na pokladně",
-        "us": "Lišta oznámení, vyskakovací okna, pevný košík, zásuvka košíku, vlastní CSS a HTML a vlastní pravidla na Pro",
-        "specialists": "Liší se; často omezený nebo uzamčený na vyšší plány",
+        "us": "Shopify Function – automaticky, není potřeba žádný kód",
+        "specialists": "Shopify Funkce u některých plánů; ostatní stále spoléhají na slevové kódy",
         "suites": "Obvykle automaticky"
       },
       {
-        "label": "Doporučení AI, doplňky a doprava zdarma",
-        "us": "Doporučení AI, doplňky produktů a nabídky dopravy zdarma na Pro",
-        "specialists": "Zřídka zahrnuto v aplikacích s množstevními slevami",
+        "label": "Widget a odznaky na stránce produktu",
+        "us": "Tématický blok, vložení aplikace, odznaky na pásu karet a značky fotografií",
+        "specialists": "Obvykle; méně možností rozvržení a odznaku",
         "suites": "Obvykle často více šablon"
       },
       {
-        "label": "Slevy na pokladně",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
-        "suites": "Obvykle automaticky"
+        "label": "Shopify POS",
+        "us": "Ještě ne",
+        "specialists": "Bundler a Pumper podporují Shopify POS; Kaching se liší",
+        "suites": "Často součástí vyšších plánů"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "Pro (2 $/měsíc) s přizpůsobením výlohy, zvýšením prodeje při pokladně, doporučeními AI, doplňky, dopravou zdarma, analýzou cesty a asistenty AI (MCP)",
-        "specialists": "Rarely included in quantity-break apps",
-        "suites": "Obvykle často více šablon"
+        "label": "E-mailová podpora",
+        "us": "Pro (2 $/měs.) s přizpůsobením výlohy, upselly při pokladně, doporučeními AI, doplňky produktů, dopravou zdarma, analytikou trychtýře a asistenty AI (MCP)",
+        "specialists": "Obvykle placené; Podpora Bundler je založena na e-mailu",
+        "suites": "Obvykle vyšší úrovně"
       },
       {
         "label": "Recenze a instalace",
-        "us": "Shopify Function – automaticky, není potřeba žádný kód",
-        "specialists": "Shopify Funkce u některých plánů; ostatní stále spoléhají na slevové kódy",
+        "us": "Nový záznam — veřejné hodnocení stále přibývá",
+        "specialists": "Bundler 4,9★ (2 800+), Pumper 4,9★ (3 700+), Kaching 5,0★ (7 200+)",
         "suites": "Často tisíce recenzí"
       }
     ],

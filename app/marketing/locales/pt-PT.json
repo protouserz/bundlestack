@@ -125,8 +125,8 @@
       },
       {
         "icon": "💳",
-        "title": "Slide-over cart drawer with upsells",
-        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+        "title": "Upsells no checkout e na página de agradecimento",
+        "text": "Ofereça complementos e upsells de produto com um clique dentro do checkout e na página de agradecimento — embrulho de presente, processamento prioritário, proteção do envio, garantias e melhorias de subscrição."
       },
       {
         "icon": "🎨",
@@ -179,7 +179,7 @@
         "features": [
           "Tudo o que está no Grátis",
           "Barra de anúncios, pop-ups, carrinho fixo e carrinho deslizante",
-          "Slide-over cart drawer with upsells",
+          "Upsells no checkout e na página de agradecimento",
           "CSS e HTML personalizados, regras personalizadas e multi-moeda",
           "Conteúdo da loja em vários idiomas",
           "Recomendações de IA, add-ons de produto e envio gratuito",
@@ -256,32 +256,32 @@
       },
       {
         "label": "Descontos de finalização de compra",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
+        "us": "Shopify Function — automático, sem necessidade de código",
+        "specialists": "Shopify Funções em alguns planos; outros ainda dependem de códigos de desconto",
         "suites": "Geralmente automático"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
-        "specialists": "Rarely included in quantity-break apps",
+        "label": "Widget e emblemas da página do produto",
+        "us": "Bloco de tema, incorporação de aplicações, emblemas de fita e etiquetas de fotos",
+        "specialists": "Geralmente; menos opções de layout e emblema",
         "suites": "Normalmente, muitas vezes mais modelos"
       },
       {
-        "label": "Descontos de finalização de compra",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
-        "suites": "Geralmente automático"
+        "label": "Shopify POS",
+        "us": "Ainda não",
+        "specialists": "Bundler e Pumper suportam Shopify POS; Kaching varia",
+        "suites": "Frequentemente incluído em planos superiores"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "Pro ($2/mês) com personalização da loja, vendas adicionais no checkout, recomendações de IA, complementos, envio gratuito, análise de funil e assistentes de IA (MCP)",
-        "specialists": "Rarely included in quantity-break apps",
-        "suites": "Normalmente, muitas vezes mais modelos"
+        "label": "Suporte por e-mail",
+        "us": "Pro ($2/mês) com personalização da loja, upsells no checkout, recomendações de IA, complementos, envio gratuito, análise de funil e assistentes de IA (MCP)",
+        "specialists": "Geralmente pago; Bundler suporte é baseado em e-mail",
+        "suites": "Geralmente níveis mais elevados"
       },
       {
         "label": "Avaliações e instalações",
-        "us": "Shopify Function — automático, sem necessidade de código",
-        "specialists": "Shopify Funções em alguns planos; outros ainda dependem de códigos de desconto",
+        "us": "Nova listagem – as avaliações públicas ainda estão a crescer",
+        "specialists": "Bundler 4,9★ (2.800+), Pumper 4,9★ (3.700+), Kaching 5,0★ (7.200+)",
         "suites": "Muitas vezes milhares de comentários"
       }
     ],

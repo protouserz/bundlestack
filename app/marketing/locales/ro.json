@@ -125,8 +125,8 @@
       },
       {
         "icon": "💳",
-        "title": "Slide-over cart drawer with upsells",
-        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+        "title": "Upsell-uri la finalizarea comenzii și pe pagina de mulțumire",
+        "text": "Oferă suplimente și upsell-uri de produs cu un clic în timpul finalizării comenzii și pe pagina de mulțumire — ambalaj cadou, procesare prioritară, protecție livrare, garanții și upgrade-uri de abonament."
       },
       {
         "icon": "🎨",
@@ -179,7 +179,7 @@
         "features": [
           "Tot ce e în Gratuit",
           "Bara de anunțuri, pop-up-uri, coș lipicios și coș glisant",
-          "Slide-over cart drawer with upsells",
+          "Upsell-uri la finalizarea comenzii și pe pagina de mulțumire",
           "CSS și HTML personalizate, reguli personalizate și multi-valută",
           "Conținut al vitrinei în mai multe limbi",
           "Recomandări AI, accesorii pentru produse și transport gratuit",
@@ -256,32 +256,32 @@
       },
       {
         "label": "Reduceri la checkout",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
+        "us": "Shopify Function — automat, nu este nevoie de cod",
+        "specialists": "Shopify Funcții pe unele planuri; alții încă se bazează pe coduri de reducere",
         "suites": "De obicei automat"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
-        "specialists": "Rarely included in quantity-break apps",
+        "label": "Widget și insigne pe pagina de produs",
+        "us": "Bloc tematic, încorporare a aplicației, insigne panglică și etichete foto",
+        "specialists": "De obicei; mai puține opțiuni de aspect și insignă",
         "suites": "De obicei, adesea mai multe șabloane"
       },
       {
-        "label": "Reduceri la checkout",
-        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
-        "specialists": "Varies; often limited or locked to higher plans",
-        "suites": "De obicei automat"
+        "label": "Shopify POS",
+        "us": "Nu încă",
+        "specialists": "Bundler și Pumper acceptă Shopify POS; Kaching variază",
+        "suites": "Adesea incluse în planuri superioare"
       },
       {
-        "label": "AI recommendations, add-ons & free shipping",
-        "us": "Pro (2$/lună) cu personalizarea vitrinei, upsell-uri la finalizarea comenzii, recomandări AI, suplimente, livrare gratuită, analiza pâlniei și asistenți AI (MCP)",
-        "specialists": "Rarely included in quantity-break apps",
-        "suites": "De obicei, adesea mai multe șabloane"
+        "label": "Asistență prin e-mail",
+        "us": "Pro (2$/lună) cu personalizare a vitrinei, upsell-uri la checkout, recomandări AI, suplimente, livrare gratuită, analize de funnel și asistenți AI (MCP)",
+        "specialists": "De obicei plătit; Asistența Bundler se bazează pe e-mail",
+        "suites": "De obicei niveluri superioare"
       },
       {
         "label": "Recenzii și instalări",
-        "us": "Shopify Function — automat, nu este nevoie de cod",
-        "specialists": "Shopify Funcții pe unele planuri; alții încă se bazează pe coduri de reducere",
+        "us": "Listare nouă — recenziile publice sunt în continuare în creștere",
+        "specialists": "Bundler 4,9★ (2.800+), Pumper 4,9★ (3.700+), Kaching 5,0★ (7.200+)",
         "suites": "Adesea mii de recenzii"
       }
     ],

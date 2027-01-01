@@ -1,0 +1,12 @@
+{
+  "orderTracking": {
+    "title": "Urmărirea expedierii",
+    "carrier": "Curier",
+    "trackingNumber": "Număr de urmărire",
+    "trackPackage": "Urmărește pachetul",
+    "fulfilled": "Expediat",
+    "noTracking": "Urmărirea va apărea aici după ce comanda este expediată.",
+    "menuAction": "Urmărește expedierea",
+    "shippedWith": "Expediat cu {{company}}"
+  }
+}

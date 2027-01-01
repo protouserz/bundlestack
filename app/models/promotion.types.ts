@@ -5,6 +5,9 @@ export const PROMOTION_TYPES = [
   "mix_match",
   "bundle_builder",
   "fbt",
+  "ai_recommendation",
+  "add_on",
+  "free_shipping",
 ] as const;
 
 export type PromotionType = (typeof PROMOTION_TYPES)[number];
@@ -83,6 +86,45 @@ export type FbtConfig = {
   badge?: string;
 };
 
+export type AiRecommendationMode = "complementary" | "fbt" | "trending";
+export type RecommendationPlacement = "product" | "cart" | "checkout";
+
+export type AiRecommendationConfig = {
+  headline: string;
+  placement: RecommendationPlacement;
+  mode: AiRecommendationMode;
+  anchorProductIds: string[];
+  recommendedProductIds: string[];
+  discountType: Exclude<DiscountValueType, "free">;
+  discountValue: number;
+  requireAll: boolean;
+  maxRecommendations: number;
+  badge?: string;
+};
+
+export type AddOnType =
+  | "gift_wrap"
+  | "priority_processing"
+  | "shipping_protection"
+  | "warranty"
+  | "subscription_upgrade";
+
+export type AddOnConfig = {
+  addonType: AddOnType;
+  headline: string;
+  description: string;
+  discountType: Exclude<DiscountValueType, "free">;
+  discountValue: number;
+  badge?: string;
+};
+
+export type FreeShippingConfig = {
+  minSubtotal: number | null;
+  minQuantity: number | null;
+  headline: string;
+  badge?: string;
+};
+
 export type PromotionConfigMap = {
   bogo: BogoConfig;
   free_gift: FreeGiftConfig;
@@ -90,6 +132,9 @@ export type PromotionConfigMap = {
   mix_match: MixMatchConfig;
   bundle_builder: BundleBuilderConfig;
   fbt: FbtConfig;
+  ai_recommendation: AiRecommendationConfig;
+  add_on: AddOnConfig;
+  free_shipping: FreeShippingConfig;
 };
 
 export type PromotionRecord = {
@@ -148,6 +193,27 @@ export const PROMOTION_TYPE_META: Record<
     shortLabel: "FBT",
     description: "Upsells that discount complementary items on the product page and in the cart.",
     href: "/app/promotions/fbt",
+  },
+  ai_recommendation: {
+    label: "AI recommendations",
+    shortLabel: "AI recs",
+    description:
+      "Smart product recommendations that suggest complementary items on product, cart, and checkout surfaces with an optional bundle discount.",
+    href: "/app/promotions/ai-recommendations",
+  },
+  add_on: {
+    label: "Product add-ons",
+    shortLabel: "Add-ons",
+    description:
+      "One-click add-ons like gift wrap, priority processing, shipping protection, warranties, and subscription upgrades.",
+    href: "/app/promotions/add-ons",
+  },
+  free_shipping: {
+    label: "Free shipping",
+    shortLabel: "Shipping",
+    description:
+      "Unlock free shipping when the cart reaches a spend or quantity threshold.",
+    href: "/app/promotions/free-shipping",
   },
 };
 
@@ -229,6 +295,32 @@ export function defaultConfigForType(type: PromotionType): PromotionConfigMap[Pr
         requireAll: true,
         headline: "Frequently bought together",
       };
+    case "ai_recommendation":
+      return {
+        headline: "Recommended for you",
+        placement: "product",
+        mode: "complementary",
+        anchorProductIds: [],
+        recommendedProductIds: [],
+        discountType: "percentage",
+        discountValue: 10,
+        requireAll: false,
+        maxRecommendations: 4,
+      };
+    case "add_on":
+      return {
+        addonType: "gift_wrap",
+        headline: "Gift wrap",
+        description: "Add gift wrapping at checkout.",
+        discountType: "percentage",
+        discountValue: 0,
+      };
+    case "free_shipping":
+      return {
+        minSubtotal: 50,
+        minQuantity: null,
+        headline: "Free shipping unlocked",
+      };
   }
 }
 
@@ -280,6 +372,25 @@ export function summarizePromotionConfig(
     case "fbt": {
       const c = config as FbtConfig;
       return `${c.recommendedProductIds.length} upsell(s) · ${formatDiscountOff(c.discountType, c.discountValue)}`;
+    }
+    case "ai_recommendation": {
+      const c = config as AiRecommendationConfig;
+      return `${c.recommendedProductIds.length} recommendation(s) · ${c.placement}${c.discountValue > 0 ? ` · ${formatDiscountOff(c.discountType, c.discountValue)}` : ""}`;
+    }
+    case "add_on": {
+      const c = config as AddOnConfig;
+      const label = c.addonType.replace(/_/g, " ");
+      return `${label}${c.discountValue > 0 ? ` · ${formatDiscountOff(c.discountType, c.discountValue)}` : ""}`;
+    }
+    case "free_shipping": {
+      const c = config as FreeShippingConfig;
+      if (c.minSubtotal != null && c.minSubtotal > 0) {
+        return `Free shipping over $${c.minSubtotal}`;
+      }
+      if (c.minQuantity != null && c.minQuantity > 0) {
+        return `Free shipping at ${c.minQuantity}+ items`;
+      }
+      return "Free shipping offer";
     }
   }
 }

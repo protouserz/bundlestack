@@ -1,4 +1,5 @@
 import type { ActionFunctionArgs, LoaderFunctionArgs } from "react-router";
+import prisma from "../db.server";
 import { authenticate, unauthenticated } from "../shopify.server";
 import {
   attachCollectionOfferPieces,
@@ -25,8 +26,14 @@ import {
 import { ensureShopDiscountFunctionMetafields } from "../models/discount.server";
 import {
   normalizeOfferEvent,
+  normalizePromotionEvent,
   recordOfferEvent,
+  recordPromotionEvent,
 } from "../models/offer-reporting.server";
+import {
+  buildStorefrontMetafieldPayload,
+  getStorefrontConfig,
+} from "../models/storefront.server";
 
 type AdminClient = {
   graphql: (
@@ -123,6 +130,42 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
       status: 401,
       headers: { "Content-Type": "application/json" },
     });
+  }
+
+  if (url.searchParams.get("storefront") === "1") {
+    try {
+      const [shopPlan, config, promotionRows] = await Promise.all([
+        getShopBillingPlan(shop),
+        getStorefrontConfig(shop),
+        prisma.promotion.findMany({
+          where: { shop, status: "active" },
+          select: {
+            id: true,
+            title: true,
+            promotionType: true,
+            config: true,
+            productIds: true,
+          },
+        }),
+      ]);
+      const payload = buildStorefrontMetafieldPayload(
+        config,
+        shopPlan,
+        promotionRows,
+      );
+      return uncachedJson(
+        JSON.stringify({
+          plan: payload.plan,
+          storefront: payload.config,
+          recommendations: payload.recommendations,
+        }),
+      );
+    } catch {
+      return uncachedJson(
+        JSON.stringify({ error: "storefront_unavailable" }),
+        500,
+      );
+    }
   }
 
   // Lightweight eligibility lookup so the storefront widget can keep its
@@ -359,6 +402,32 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     body = (await request.json()) as Record<string, unknown>;
   } catch {
     return uncachedJson(JSON.stringify({ ok: false, error: "invalid_json" }), 400);
+  }
+
+  if (body.intent === "track_promo") {
+    const promotionId = String(body.promotionId ?? "").trim();
+    const promotionType = String(body.promotionType ?? "storefront").trim();
+    const event = normalizePromotionEvent(body.event);
+    if (!promotionId || !event) {
+      return uncachedJson(
+        JSON.stringify({ ok: false, error: "invalid_event" }),
+        400,
+      );
+    }
+    try {
+      const ok = await recordPromotionEvent(shop, {
+        promotionId,
+        promotionType,
+        event,
+        revenue: typeof body.revenue === "number" ? body.revenue : null,
+      });
+      return uncachedJson(JSON.stringify({ ok }));
+    } catch {
+      return uncachedJson(
+        JSON.stringify({ ok: false, error: "tracking_failed" }),
+        500,
+      );
+    }
   }
 
   if (body.intent !== "track") {

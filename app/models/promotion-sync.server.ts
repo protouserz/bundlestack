@@ -1,9 +1,12 @@
 import type { AdminApiContext } from "@shopify/shopify-app-react-router/server";
 import type {
+  AddOnConfig,
+  AiRecommendationConfig,
   BogoConfig,
   BundleBuilderConfig,
   FbtConfig,
   FreeGiftConfig,
+  FreeShippingConfig,
   MixMatchConfig,
   ProgressiveGiftsConfig,
   PromotionRecord,
@@ -129,6 +132,45 @@ export function metafieldValueForPromotion(promotion: PromotionRecord): string {
         productIds: promotion.productIds,
       });
     }
+    case "ai_recommendation": {
+      const config = promotion.config as AiRecommendationConfig;
+      return JSON.stringify({
+        type: "ai_recommendation",
+        placement: config.placement,
+        mode: config.mode,
+        anchorProductIds:
+          config.anchorProductIds?.length > 0
+            ? config.anchorProductIds
+            : promotion.productIds,
+        recommendedProductIds: config.recommendedProductIds ?? [],
+        discountType: config.discountType,
+        discountValue: config.discountValue,
+        requireAll: config.requireAll,
+        maxRecommendations: config.maxRecommendations,
+        productIds: promotion.productIds,
+      });
+    }
+    case "add_on": {
+      const config = promotion.config as AddOnConfig;
+      return JSON.stringify({
+        type: "add_on",
+        addonType: config.addonType,
+        headline: config.headline,
+        discountType: config.discountType,
+        discountValue: config.discountValue,
+        productIds: promotion.productIds,
+      });
+    }
+    case "free_shipping": {
+      const config = promotion.config as FreeShippingConfig;
+      return JSON.stringify({
+        type: "free_shipping",
+        minSubtotal: config.minSubtotal,
+        minQuantity: config.minQuantity,
+        headline: config.headline,
+        productIds: promotion.productIds,
+      });
+    }
     default: {
       const exhaustive: never = promotion.promotionType;
       throw new Error(`Unsupported promotion type: ${exhaustive}`);
@@ -211,6 +253,33 @@ function validateActivePromotion(promotion: PromotionRecord) {
       }
       break;
     }
+    case "ai_recommendation": {
+      const config = promotion.config as AiRecommendationConfig;
+      if ((config.recommendedProductIds ?? []).length === 0) {
+        throw new Error(
+          "Select at least one recommended product for an active AI recommendation",
+        );
+      }
+      break;
+    }
+    case "add_on": {
+      if (promotion.productIds.length === 0) {
+        throw new Error("Select the add-on product for an active add-on offer");
+      }
+      break;
+    }
+    case "free_shipping": {
+      const config = promotion.config as FreeShippingConfig;
+      if (
+        !(Number(config.minSubtotal) > 0) &&
+        !(Number(config.minQuantity) > 0)
+      ) {
+        throw new Error(
+          "Set a minimum spend or minimum quantity for an active free shipping offer",
+        );
+      }
+      break;
+    }
     default: {
       const exhaustive: never = promotion.promotionType;
       throw new Error(`Unsupported promotion type: ${exhaustive}`);
@@ -226,6 +295,9 @@ function titleFor(promotion: PromotionRecord): string {
     mix_match: "Mix",
     bundle_builder: "Builder",
     fbt: "FBT",
+    ai_recommendation: "AI Recs",
+    add_on: "Add-on",
+    free_shipping: "Shipping",
   };
   return `BundleStack ${labels[promotion.promotionType]} · ${promotion.id} · ${promotion.title}`.slice(
     0,
@@ -238,6 +310,7 @@ async function createAppDiscount(
   promotion: PromotionRecord,
 ): Promise<string> {
   const startsAt = new Date().toISOString();
+  const isShippingOffer = promotion.promotionType === "free_shipping";
 
   const response = await admin.graphql(
     `#graphql
@@ -258,11 +331,12 @@ async function createAppDiscount(
           title: titleFor(promotion),
           functionHandle: FUNCTION_HANDLE,
           startsAt,
-          discountClasses: ["PRODUCT"],
+          discountClasses: [isShippingOffer ? "SHIPPING" : "PRODUCT"],
           combinesWith: {
             orderDiscounts: true,
-            productDiscounts: promotion.promotionType !== "free_gift",
-            shippingDiscounts: true,
+            productDiscounts:
+              promotion.promotionType !== "free_gift" && !isShippingOffer,
+            shippingDiscounts: !isShippingOffer,
           },
           metafields: [
             {
@@ -330,6 +404,12 @@ export async function applyPromotionDiscountSync(
   }
 
   validateActivePromotion(promotion);
+  if (promotion.promotionType === "add_on") {
+    const addon = promotion.config as AddOnConfig;
+    if (!(Number(addon.discountValue) > 0)) {
+      return [];
+    }
+  }
   const discountId = await createAppDiscount(admin, promotion);
   return [discountId];
 }

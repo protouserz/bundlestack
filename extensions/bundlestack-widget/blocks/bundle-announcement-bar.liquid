@@ -1,0 +1,27 @@
+{% comment %}
+  BundleStack announcement bar - optional Theme Editor placement.
+  Appearance is configured in BundleStack admin -> Storefront (Pro plan).
+  The storefront core script renders the bar (with progress bar, countdown
+  thresholds, dismissibility and translations) when enabled.
+{% endcomment %}
+<link rel="stylesheet" href="{{ 'bundlestack-storefront.css' | asset_url }}">
+<script src="{{ 'bundlestack-storefront.js' | asset_url }}" defer></script>
+<script src="{{ 'bundlestack-drawer.js' | asset_url }}" defer></script>
+
+<div
+  id="bundlestack-announcement"
+  class="bundlestack-announcement"
+  role="region"
+  aria-label="Announcement"
+  hidden
+  data-bundlestack-announcement
+></div>
+
+{% schema %}
+{
+  "name": "BundleStack announcement bar",
+  "target": "section",
+  "stylesheet": "bundlestack-storefront.css",
+  "settings": []
+}
+{% endschema %}

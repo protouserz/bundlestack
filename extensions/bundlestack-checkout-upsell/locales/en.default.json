@@ -1,0 +1,8 @@
+{
+  "upsell": {
+    "add": "Add",
+    "adding": "Adding…",
+    "added": "Added",
+    "error": "Could not add this item. Please try again."
+  }
+}

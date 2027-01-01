@@ -56,6 +56,21 @@ const TYPE_COPY: Record<
     desc: "promotions.fbtDesc",
     example: "promotions.fbtExample",
   },
+  ai_recommendation: {
+    label: "promotions.ai_recommendation",
+    desc: "promotions.aiRecommendationDesc",
+    example: "promotions.aiRecommendationExample",
+  },
+  add_on: {
+    label: "promotions.add_on",
+    desc: "promotions.addOnDesc",
+    example: "promotions.addOnExample",
+  },
+  free_shipping: {
+    label: "promotions.free_shipping",
+    desc: "promotions.freeShippingDesc",
+    example: "promotions.freeShippingExample",
+  },
 };
 
 export const loader = async ({ request }: LoaderFunctionArgs) => {

@@ -15,6 +15,7 @@ import {
 } from "../models/promotion.server";
 import { applyPromotionDiscountSync } from "../models/promotion-sync.server";
 import { assertPromotionPlanAccess } from "../models/promotion-access.server";
+import { syncStorefrontMetafieldsForShop } from "../models/storefront.server";
 import { promotionTypeFromSlug } from "../models/promotion-routes";
 import { PROMOTION_TYPE_META } from "../models/promotion.types";
 import { SPage } from "../components/polaris";
@@ -30,6 +31,9 @@ const TYPE_LABEL: Record<PromotionType, MessageKey> = {
   mix_match: "promotions.mix",
   bundle_builder: "promotions.builder",
   fbt: "promotions.fbt",
+  ai_recommendation: "promotions.ai_recommendation",
+  add_on: "promotions.add_on",
+  free_shipping: "promotions.free_shipping",
 };
 
 export const loader = async ({ request, params }: LoaderFunctionArgs) => {
@@ -74,6 +78,11 @@ export const action = async ({ request, params }: ActionFunctionArgs) => {
     const promotion = await createPromotion(session.shop, input);
     const discountIds = await applyPromotionDiscountSync(admin, promotion, []);
     await updatePromotionDiscountIds(session.shop, promotion.id, discountIds);
+    try {
+      await syncStorefrontMetafieldsForShop(admin, session.shop);
+    } catch {
+      // Checkout upsell metafields refresh best-effort.
+    }
     return redirect(PROMOTION_TYPE_META[promotionType].href);
   } catch (error) {
     if (error instanceof Response) {

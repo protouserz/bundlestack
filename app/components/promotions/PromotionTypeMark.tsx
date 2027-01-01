@@ -8,6 +8,9 @@ const TONE: Record<PromotionType, string> = {
   mix_match: styles.toneMix,
   bundle_builder: styles.toneBuilder,
   fbt: styles.toneFbt,
+  ai_recommendation: styles.toneAi,
+  add_on: styles.toneAddon,
+  free_shipping: styles.toneShipping,
 };
 
 export function PromotionTypeMark({ type }: { type: PromotionType }) {
@@ -54,6 +57,25 @@ export function PromotionTypeMark({ type }: { type: PromotionType }) {
             <rect x="3" y="7" width="8" height="10" rx="2" stroke="currentColor" strokeWidth="1.75" />
             <rect x="13" y="7" width="8" height="10" rx="2" stroke="currentColor" strokeWidth="1.75" />
             <path d="M12 12h0.01" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
+          </>
+        ) : null}
+        {type === "ai_recommendation" ? (
+          <>
+            <path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3Z" stroke="currentColor" strokeWidth="1.75" strokeLinejoin="round" />
+            <path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
+          </>
+        ) : null}
+        {type === "add_on" ? (
+          <>
+            <rect x="4" y="8" width="16" height="11" rx="2" stroke="currentColor" strokeWidth="1.75" />
+            <path d="M12 8v11M4 12h16M12 8c-1.5-3-5-2.5-5 0M12 8c1.5-3 5-2.5 5 0" stroke="currentColor" strokeWidth="1.75" />
+          </>
+        ) : null}
+        {type === "free_shipping" ? (
+          <>
+            <path d="M2.5 7h11v8h-11zM13.5 10h4l3 3v2h-7z" stroke="currentColor" strokeWidth="1.75" strokeLinejoin="round" />
+            <circle cx="7" cy="17" r="2" stroke="currentColor" strokeWidth="1.75" />
+            <circle cx="17" cy="17" r="2" stroke="currentColor" strokeWidth="1.75" />
           </>
         ) : null}
       </svg>

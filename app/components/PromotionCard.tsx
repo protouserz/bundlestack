@@ -18,6 +18,9 @@ const TYPE_SHORT: Record<PromotionType, MessageKey> = {
   mix_match: "promotions.mixShort",
   bundle_builder: "promotions.builderShort",
   fbt: "promotions.fbtShort",
+  ai_recommendation: "promotions.aiRecommendationShort",
+  add_on: "promotions.addOnShort",
+  free_shipping: "promotions.freeShippingShort",
 };
 
 type PromotionCardProps = {

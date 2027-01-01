@@ -77,6 +77,8 @@ function AppChrome({ privacyUrl }: { privacyUrl: string }) {
         <a href="/app/offers">{t("nav.offers")}</a>
         <a href="/app/promotions">{t("nav.promotions")}</a>
         <a href="/app/coupons">{t("nav.coupons")}</a>
+        <a href="/app/storefront">{t("nav.storefront")}</a>
+        <a href="/app/analytics">{t("nav.analytics")}</a>
         <a href="/app/connect">{t("nav.connect")}</a>
         <a href="/app/billing">{t("nav.billing")}</a>
         <a href="/app/support">{t("nav.support")}</a>
@@ -88,6 +90,8 @@ function AppChrome({ privacyUrl }: { privacyUrl: string }) {
         <SNavLink href="/app/offers">{t("nav.offers")}</SNavLink>
         <SNavLink href="/app/promotions">{t("nav.promotions")}</SNavLink>
         <SNavLink href="/app/coupons">{t("nav.coupons")}</SNavLink>
+        <SNavLink href="/app/storefront">{t("nav.storefront")}</SNavLink>
+        <SNavLink href="/app/analytics">{t("nav.analytics")}</SNavLink>
         <SNavLink href="/app/connect">{t("nav.connect")}</SNavLink>
         <SNavLink href="/app/billing">{t("nav.billing")}</SNavLink>
         <SNavLink href="/app/support">{t("nav.support")}</SNavLink>

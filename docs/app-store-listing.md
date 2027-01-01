@@ -25,35 +25,35 @@ BundleStack: Quantity Breaks
 
 ## Tagline / App card subtitle (max 62 characters in the listing editor)
 
-Quantity breaks & bundles you can manage with AI (MCP)
+Quantity breaks, bundles & upsells managed with AI (MCP)
 
 (Basic app information tagline: `Quantity breaks, volume discounts & bundles that boost AOV` — keep in sync if edited there.)
 
 ## App introduction (max 100 characters)
 
-Quantity breaks, bundles, BOGO & free gifts. AI assistants via MCP create and manage offers.
+Quantity breaks, bundles, cart drawer & checkout upsells. AI assistants (MCP) manage offers.
 
 ## App details (max 500 characters) — paragraphs only, NO bullet lists
 
-Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on the product page, with ribbon badges and Subscribe & Save.
+Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% with ribbon badges and Subscribe & Save.
 
-Create offers for products or collections: BOGO, free gifts, progressive gifts, mix & match, bundle builders, upsells, and coupons. Connect AI assistants over MCP so Claude, ChatGPT, Cursor, or any MCP client can create and manage offers. Reporting and A/B testing show what works. Discounts sync automatically. Free to install.
+Create BOGO, free gifts, progressive gifts, mix & match, bundle builders, upsells, and coupons. Pro adds a cart drawer, announcement bar, pop-ups, custom CSS/HTML, checkout and thank-you upsells, AI recommendations, add-ons, free shipping, and funnel analytics. Connect AI assistants over MCP. Discounts sync automatically. Free to install.
 
 ## App category & categories
 
 - **Primary category:** Marketing and conversion › Upsell and bundles › Upsell and cross-sell
 - **Product bundles slot:** Shopify allows up to 2 category tags per app. A **Taxonomy Appeal** was submitted (31 Dec 2026) to add **Product bundles** as the second tag alongside Upsell and cross-sell (submitting an appeal pauses any Category Ads; review takes up to 7 days).
 - **App category details (selected):**
-  - Offers and recommendations: Quantity breaks, Volume discounts, Bundles, Tiered discounts
-  - Customization: Cart upsell, Product page upsell, Progress bar
-  - Analytics: A/B testing, Click-through rates, Conversion rates
+  - Offers and recommendations: AI recommendations, Bundles, Free gifts, Free shipping, Frequently bought together, Gift wrap, Priority processing, Product add-ons, Product recommendations, Quantity breaks, Shipping protection, Subscription upgrade, Tiered discounts, Volume discounts, Warranties
+  - Customization: Announcement bar, Cart drawer, Cart upsell, Checkout upsell, Custom CSS, Custom HTML, Custom rules, Multi-currency, Multi-language, One-click add-ons, Pop-ups, Product page upsell, Progress bar, Sticky cart, Thank you page upsell
+  - Analytics: A/B testing, Click-through rates, Conversion rates, Funnel performance, Optimization suggestions, Recommendation performance
 - **Integrations:** ChatGPT, Claude, Cursor
 
 ## App discovery content
 
-- **App card subtitle (max 62):** Quantity breaks & bundles you can manage with AI (MCP)
-- **Title tag (max 60):** BundleStack: Quantity Breaks, Bundles & AI Assistant
-- **Meta description (max 160):** Quantity breaks, product bundles, BOGO, free gifts & Subscribe & Save. Connect AI assistants (MCP) to create and manage Shopify offers. Free plan.
+- **App card subtitle (max 62):** Quantity breaks, bundles & upsells managed with AI (MCP)
+- **Title tag (max 60):** BundleStack: Quantity Breaks, Bundles, Upsells & AI
+- **Meta description (max 160):** Quantity breaks, bundles, BOGO, cart drawer & checkout upsells. AI recommendations, free shipping & funnel analytics. Free plan; Pro $2/month.
 
 ## Search terms (max 5 terms, 20 characters each on the listing form)
 
@@ -100,24 +100,28 @@ Checkout coupons, sync & store health
 
 ### Pro — $2 / month
 
-**Short description:** Email customer support and AI assistants (MCP)
+**Short description:** Storefront customization, checkout upsells, analytics, email support, and AI assistants (MCP)
 
 **Features (max 8, 40 characters each):**
 ```
 Everything in Free
+Cart drawer, announcement bar & pop-ups
+Custom CSS, HTML & custom rules
+Checkout & thank-you page upsells
+AI recs, add-ons & free shipping
+Funnel & recommendation analytics
 Connect AI assistants (MCP)
 Email customer support
-Help with offer setup questions
 ```
 
 ## Feature list (max 5, 80 characters each)
 
 ```
-Quantity breaks, volume discounts, and tiered pricing
-AI assistant & MCP for Claude, ChatGPT, and Cursor
-Bundles, BOGO, free gifts, progressive gifts & badges
-Subscribe & Save plus mix & match & bundle builders
-Cart upsells, coupons, offer reports & A/B testing
+Quantity breaks, volume discounts, BOGO, free gifts & tiered pricing
+Mix & match, bundle builders, and frequently bought together upsells
+Cart drawer, announcement bar, pop-ups, custom CSS, HTML & rules
+Checkout & thank-you upsells, AI recommendations, add-ons, free shipping
+Funnel analytics, optimization suggestions, reports & AI assistant (MCP)
 ```
 
 ## Screenshot captions

@@ -11,7 +11,7 @@ type BillingCheck = {
   }>;
 };
 
-/** All promotion types, including bundle builders, stay on Free. */
+/** Core offer types stay included on Free. */
 export const FREE_PROMOTION_TYPES: readonly PromotionType[] = [
   "bogo",
   "free_gift",
@@ -21,7 +21,17 @@ export const FREE_PROMOTION_TYPES: readonly PromotionType[] = [
   "bundle_builder",
 ];
 
-/** Every promotion type is included on Free; Pro adds email support. */
+/** Advanced recommendation, add-on, and free shipping offers are Pro-only. */
+export const PRO_PROMOTION_TYPES: readonly PromotionType[] = [
+  "ai_recommendation",
+  "add_on",
+  "free_shipping",
+];
+
+export function isProPromotionType(type: PromotionType): boolean {
+  return PRO_PROMOTION_TYPES.includes(type);
+}
+
 export function planIncludesPromotionType(
   plan: BillingPlan,
   type: PromotionType,

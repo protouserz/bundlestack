@@ -27,10 +27,22 @@ export const PLAN_LABELS: Record<BillingPlan, string> = {
 
 export const PLAN_REVENUE_CAPS: Record<BillingPlan, string> = {
   free: "Core offers, performance reports, A/B testing, badges, subscriptions, gifts, and layouts",
-  starter: "Email support and AI assistants (MCP)",
-  scale: "Email support and AI assistants (MCP)",
-  pro: "Email support and AI assistants (MCP)",
+  starter: "Advanced storefront customization, checkout upsells, AI recommendations, add-ons, free shipping, advanced analytics, email support, and AI assistants (MCP)",
+  scale: "Advanced storefront customization, checkout upsells, AI recommendations, add-ons, free shipping, advanced analytics, email support, and AI assistants (MCP)",
+  pro: "Advanced storefront customization, checkout upsells, AI recommendations, add-ons, free shipping, advanced analytics, email support, and AI assistants (MCP)",
 };
+
+// Pro plan capabilities shown on the billing page and enforced in app routes.
+export const PRO_FEATURE_LIST = [
+  "Cart drawer upsells, sticky cart, and custom rules",
+  "Announcement bar with progress bars and pop-ups",
+  "Custom CSS and custom HTML injection",
+  "Checkout and thank-you page upsells",
+  "Multi-currency and multi-language storefront content",
+  "AI product recommendations and product add-ons",
+  "Free shipping offers and tiered/volume offer types",
+  "Funnel performance, recommendation attribution, and optimization suggestions",
+] as const;
 
 export const PLAN_FEATURES: Record<BillingPlan, string[]> = {
   free: [
@@ -52,18 +64,21 @@ export const PLAN_FEATURES: Record<BillingPlan, string[]> = {
     "Connect AI assistants (MCP)",
     "Email customer support",
     "Help with offer setup questions",
+    ...PRO_FEATURE_LIST,
   ],
   scale: [
     "Everything in Free",
     "Connect AI assistants (MCP)",
     "Email customer support",
     "Help with offer setup questions",
+    ...PRO_FEATURE_LIST,
   ],
   pro: [
     "Everything in Free",
     "Connect AI assistants (MCP)",
     "Email customer support",
     "Help with offer setup questions",
+    ...PRO_FEATURE_LIST,
   ],
 };
 

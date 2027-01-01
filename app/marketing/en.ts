@@ -11,19 +11,19 @@ export const en = {
     compare: "Compare",
   },
   meta: {
-    title: "BundleStack: Quantity breaks and volume discounts",
+    title: "BundleStack: Quantity breaks, bundles & upsells",
     description:
-      "BundleStack adds quantity breaks, BOGO, free gifts, mix & match & Subscribe & Save to Shopify. Ribbon badges, progressive gifts, custom layouts. Free plan.",
+      "Quantity breaks, BOGO, cart drawer & checkout upsells for Shopify. AI recommendations, free shipping, announcement bar, funnel analytics. Free; Pro $2/mo.",
   },
   hero: {
     titleBefore: "Turn single orders into ",
     titleHighlight: "bigger carts",
-    text: "Quantity breaks, BOGO, free gifts, mix and match, bundle builders, and cart upsells on Free — Buy 2 save 10%, Buy 3 save 15% — with a product-page widget, photo tags, and automatic Shopify discount sync. Pro is $2/month for email support.",
+    text: "Quantity breaks, BOGO, free gifts, mix and match, bundle builders, and cart upsells on Free — Buy 2 save 10%, Buy 3 save 15% — with a product-page widget, photo tags, and automatic Shopify discount sync. Pro is $2/month for the cart drawer, announcement bar, pop-ups, custom CSS and HTML, checkout and thank-you upsells, AI recommendations, add-ons, free shipping, and funnel analytics.",
     imageAlt:
       "Product page with Buy 2 and Buy 3 quantity-break tiers and a mix-and-match picker",
     stats: [
       { value: "Free", label: "core offers, no cap" },
-      { value: "Pro $2", label: "email support" },
+      { value: "Pro $2", label: "storefront, checkout & analytics" },
       { value: "Unlimited", label: "quantity-break offers" },
     ],
     installTitle: "Install on Shopify",
@@ -49,7 +49,7 @@ export const en = {
   features: {
     heading: "Everything you need to grow AOV",
     subheading:
-      "BundleStack keeps quantity breaks, BOGO, free gifts, mix and match, bundle builders, and frequently bought together on Free. Pro is $2/month for email support.",
+      "BundleStack keeps quantity breaks, BOGO, free gifts, mix and match, bundle builders, and frequently bought together on Free. Pro is $2/month for storefront customization, checkout upsells, AI recommendations, add-ons, free shipping, and funnel analytics.",
     items: [
       {
         icon: "📦",
@@ -58,13 +58,13 @@ export const en = {
       },
       {
         icon: "🎨",
-        title: "Widget, layouts, and photo tags",
-        text: "Drop the BundleStack block on the product page. Shoppers pick a tier in one click. Choose stacked, row, or wrap layouts, style offers with your own brand colors, and show offer tags on collection and product photos.",
+        title: "Widget, announcement bar, and custom CSS",
+        text: "Drop the BundleStack block on the product page and add a dismissible announcement bar, spend progress bar, pop-ups, sticky cart, and custom CSS or HTML. Shoppers pick a tier in one click with stacked, row, or wrap layouts and photo tags.",
       },
       {
         icon: "🛒",
-        title: "Mix, match, builders, and upsells",
-        text: "BOGO, free gifts, mix and match, bundle builders, frequently bought together, and coupons stay on Free. Shoppers can add the matching upsell from the product page or the cart.",
+        title: "Cart drawer, checkout upsells, and AI recommendations",
+        text: "Core offers include mix and match, bundle builders, frequently bought together, and coupons. Pro adds a slide-over cart drawer with upsells, checkout and thank-you page add-ons, AI recommendations, product add-ons, and automatic free shipping.",
       },
     ],
     shots: [
@@ -103,33 +103,33 @@ export const en = {
       "Row, wrap, and custom brand-color widget layouts on Shopify product pages",
   },
   showcase: {
-    heading: "New: ribbon badges, Subscribe & Save, and progressive gifts",
+    heading: "New: announcement bar, cart drawer, checkout upsells, and funnel analytics",
     subheading:
-      "Turn product pages into a conversion engine with Most Popular, Best Seller, and Trending badges, recurring Subscribe & Save deliveries, and tiered free-gift milestones — all configured in BundleStack and discounted automatically at checkout.",
+      "Customize the whole buying journey in BundleStack Pro — dismissible announcement bars with progress meters, slide-over cart drawers, one-click add-ons at checkout and on the thank-you page, AI recommendations, free shipping, custom CSS and HTML, and funnel reporting.",
     items: [
       {
-        icon: "🔥",
-        title: "Most Popular, Best Seller & Trending badges",
-        text: "Add ribbon badges to any quantity tier or promotion card so shoppers spot your hero offer at a glance.",
+        icon: "📣",
+        title: "Announcement bar, pop-ups & cart drawer",
+        text: "Add a dismissible announcement bar with spend or quantity progress, timed pop-ups, a sticky cart button, and a slide-over cart drawer with frequently bought together upsells and automatic open-on-add.",
       },
       {
-        icon: "🔁",
-        title: "Subscribe & Save",
-        text: "Let shoppers opt into recurring deliveries with a frequency selector and an extra subscription discount stacked on quantity tiers.",
+        icon: "🛒",
+        title: "Checkout & thank-you page upsells",
+        text: "Offer one-click product add-ons and upsells inside checkout and on the thank-you page — gift wrap, priority processing, shipping protection, warranties, and subscription upgrades.",
       },
       {
-        icon: "🎁",
-        title: "Progressive gifts",
-        text: "Unlock a free gift at each spend milestone. Gifts add themselves to the cart and are discounted to free at checkout.",
+        icon: "📊",
+        title: "AI recommendations & funnel analytics",
+        text: "Show AI recommendations and product add-ons across product, cart, and checkout, unlock free shipping at a spend threshold, and track impressions, clicks, add-to-carts, checkouts, and redemptions with optimization suggestions.",
       },
     ],
     figureAlt:
-      "Product page with Most Popular ribbon badge, Subscribe & Save option, and progressive gift milestones",
+      "Storefront with announcement bar, cart drawer upsell, and checkout upsell options",
   },
   pricing: {
     heading: "Pricing",
     subheading:
-      "Start on Free. Upgrade to Pro for email support and AI assistants (MCP).",
+      "Start on Free. Upgrade to Pro for storefront customization, checkout upsells, AI recommendations, advanced analytics, email support, and AI assistants (MCP).",
     forever: "forever",
     month: "month",
     plans: [
@@ -157,12 +157,12 @@ export const en = {
         name: "Pro",
         price: "$2",
         blurb:
-          "Keep every Free feature and add email support and AI assistants (MCP).",
+          "Keep every Free feature and add storefront customization, checkout upsells, AI recommendations, funnel analytics, email support, and AI assistants (MCP).",
         features: [
           "Everything in Free",
-          "Connect AI assistants (MCP)",
-          "Email customer support",
-          "Help with offer setup questions",
+          "Cart drawer, announcement bar, pop-ups, custom CSS & HTML",
+          "Checkout upsells, AI recommendations, add-ons & free shipping",
+          "Funnel analytics, optimization tips, email support & AI (MCP)",
         ],
       },
     ],
@@ -170,7 +170,7 @@ export const en = {
   },
   compare: {
     "heading": "How we compare to other apps",
-    "subheading": "Bundler, Pumper, and Kaching lead quantity breaks, while Bold and Rebuy cover broader merchandising. Some cap free plans by revenue or charge more each month. BundleStack keeps its core offer types — plus basic reporting and A/B testing — free, with Pro at $2/month only for email support.",
+    "subheading": "Bundler, Pumper, and Kaching lead quantity breaks, while Bold and Rebuy cover broader merchandising. Some cap free plans by revenue or charge more each month. BundleStack keeps its core offer types — plus basic reporting and A/B testing — free, with Pro at $2/month for storefront customization, checkout upsells, AI recommendations, free shipping, and funnel analytics.",
     "columns": {
       "whatYouGet": "What you get",
       "bundleStack": "BundleStack",
@@ -198,7 +198,7 @@ export const en = {
       },
       {
         "label": "Product-page and cart upsells",
-        "us": "Included on Free",
+        "us": "Product-page upsells on Free; cart drawer, checkout, and thank-you upsells on Pro",
         "specialists": "Bundler Free has product-page upsells; Pumper and Kaching often gate upsells to paid plans",
         "suites": "Usually a flagship feature"
       },
@@ -216,7 +216,7 @@ export const en = {
       },
       {
         "label": "Reporting & A/B testing",
-        "us": "Included on Free: offer views, clicks, add-to-carts, redemptions, and tier A/B tests",
+        "us": "Included on Free: offer views, clicks, add-to-carts, redemptions, and tier A/B tests. Pro adds funnel and recommendation analytics with optimization suggestions.",
         "specialists": "Kaching includes A/B testing; Bundler analytics is on Executive ($19.99/mo); others vary",
         "suites": "Usually analytics, with A/B testing on higher plans"
       },
@@ -238,9 +238,10 @@ export const en = {
         "specialists": "Bundler and Pumper support Shopify POS; Kaching varies",
         "suites": "Often included on higher plans"
       },
+
       {
         "label": "Email support",
-        "us": "Pro ($2/mo)",
+        "us": "Pro ($2/mo) with storefront customization, checkout upsells, AI recommendations, free shipping, and funnel analytics",
         "specialists": "Usually paid; Bundler support is email based",
         "suites": "Usually higher tiers"
       },
@@ -256,15 +257,15 @@ export const en = {
     "winsTitle": "Where BundleStack wins",
     "wins": [
       "Free plan with no revenue cap for quantity breaks, BOGO, free gifts, mix & match, bundle builders, cart upsells, and coupons.",
-      "Pro is $2/month for email support — lower than Bundler Premium ($9.99), Pumper ($9.99–$49.99), and Kaching ($14.99–$59.99).",
-      "Offer-level reporting and basic A/B testing are included on Free, not locked behind a higher tier.",
+      "Pro is $2/month for storefront customization, checkout upsells, AI recommendations, free shipping, funnel analytics, and email support — lower than Bundler Premium ($9.99), Pumper ($9.99–$49.99), and Kaching ($14.99–$59.99).",
+      "Offer-level reporting and basic A/B testing are included on Free, with funnel and recommendation analytics on Pro.",
       "Discounts apply automatically at checkout through a Shopify Function, not a code shoppers have to enter.",
       "Admin stays small: pick products, set tiers, go live — and uninstall removes discounts BundleStack created."
     ],
     "consTitle": "Where others are stronger",
     "cons": [
       "The listing is new, so public reviews and install counts are still catching up with Bundler, Pumper, Kaching, Bold, and Rebuy.",
-      "BundleStack focuses on quantity breaks, bundles, and promotions. It does not yet offer Shopify POS, advanced analytics, or email-flow / merchandising-suite features."
+      "BundleStack focuses on quantity breaks, bundles, upsells, and promotions. It does not yet offer Shopify POS or email-flow / merchandising-suite features."
     ]
   },
   steps: {
@@ -285,7 +286,7 @@ export const en = {
     ],
   },
   footer: {
-    line: "**BundleStack** · Quantity breaks, BOGO, free gifts, and upsells for Shopify · Free to start, Pro $2/month",
+    line: "**BundleStack** · Quantity breaks, bundles, upsells, and analytics for Shopify · Free to start, Pro $2/month",
     appStore: "Shopify App Store",
     privacy: "Privacy Policy",
     support: "Support",
@@ -296,7 +297,7 @@ export const en = {
     privacy: "Privacy",
     support: "Support",
     home: "Home",
-    footerLine: "**BundleStack** · Quantity breaks for Shopify",
+    footerLine: "**BundleStack** · Quantity breaks and upsells for Shopify",
   },
   support: {
     metaTitle: "Support · BundleStack",
@@ -330,8 +331,8 @@ export const en = {
     storeHeading: "Data we store",
     storeBullets: [
       "Shop domain and OAuth session tokens (required to operate the app)",
-      "Offer configuration (titles, product IDs, discount tiers, status)",
-      "Discount redemption counts from synced Shopify automatic discounts",
+      "Offer configuration (titles, product IDs, discount tiers, status) and Pro storefront customization settings",
+      "Discount redemption counts from synced Shopify automatic discounts and aggregate storefront event counts (impressions, clicks, add-to-carts, checkouts)",
       "Shopify discount IDs created by the app",
       "MCP connection tokens, hashed, so a merchant can let an AI assistant manage offers for that shop",
     ],

@@ -199,12 +199,15 @@ export async function syncStorefrontMetafields(
       const productResponse = await admin.graphql(
         `#graphql
           query storefrontProducts($ids: [ID!]!) {
+            shop {
+              currencyCode
+            }
             nodes(ids: $ids) {
               ... on Product {
                 id
                 title
                 featuredMedia {
-                  preview {
+                  ... on MediaImage {
                     image {
                       url
                     }
@@ -214,10 +217,7 @@ export async function syncStorefrontMetafields(
                   nodes {
                     id
                     availableForSale
-                    price {
-                      amount
-                      currencyCode
-                    }
+                    price
                   }
                 }
               }
@@ -228,20 +228,22 @@ export async function syncStorefrontMetafields(
       );
       const productJson = (await productResponse.json()) as {
         data?: {
+          shop?: { currencyCode?: string };
           nodes?: Array<{
             id?: string;
             title?: string;
-            featuredMedia?: { preview?: { image?: { url?: string } } };
+            featuredMedia?: { image?: { url?: string } };
             variants?: {
               nodes?: Array<{
                 id?: string;
                 availableForSale?: boolean;
-                price?: { amount?: string; currencyCode?: string };
+                price?: string | number;
               }>;
             };
           } | null>;
         };
       };
+      const currency = productJson.data?.shop?.currencyCode ?? "USD";
       for (const node of productJson.data?.nodes ?? []) {
         if (!node?.id) continue;
         const variant = node.variants?.nodes?.[0];
@@ -249,10 +251,10 @@ export async function syncStorefrontMetafields(
         productDetails[node.id] = {
           id: node.id,
           title: node.title ?? node.id,
-          imageUrl: node.featuredMedia?.preview?.image?.url ?? "",
+          imageUrl: node.featuredMedia?.image?.url ?? "",
           variantId: variant.id,
-          price: Number(variant.price?.amount) || 0,
-          currency: variant.price?.currencyCode ?? "USD",
+          price: Number(variant.price) || 0,
+          currency,
           available: variant.availableForSale !== false,
         };
       }

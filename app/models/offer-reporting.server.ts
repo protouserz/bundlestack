@@ -605,7 +605,7 @@ export async function getFunnelReport(
       clicks: sum.clicks + row.clicks,
       addToCarts: sum.addToCarts + row.addToCarts,
       checkouts: sum.checkouts + row.checkouts,
-      redemptions: sum.redemptions,
+      redemptions: sum.redemptions + row.redemptions,
       revenue: sum.revenue + row.revenue,
     }),
     { impressions: 0, clicks: 0, addToCarts: 0, checkouts: 0, redemptions: 0, revenue: 0 },

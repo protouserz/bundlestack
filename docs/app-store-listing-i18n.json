@@ -1,8 +1,11 @@
 {
   "limits": {
-    "tagline": 60,
+    "subtitle": 62,
     "intro": 100,
     "details": 500,
+    "features": 80,
+    "titleTag": 60,
+    "metaDescription": 160,
     "displayName": 18,
     "feature": 40
   },
@@ -11,313 +14,433 @@
       "code": "fr",
       "name": "French",
       "shopifyLabel": "French",
-      "tagline": "Paliers de quantité et remises volume pour booster le AOV",
-      "intro": "Paliers de quantité et remises volume pour le panier. 2 achetés −10 %, 3 achetés −15 %, et plus",
-      "details": "BundleStack pose des paliers de quantité et des remises volume sur vos produits. Achetez 2, économisez 10 %. Achetez 3, économisez 15 %. Le widget s'affiche sur la page produit.\n\nCréez une offre pour des produits ou des collections. Dès 2 articles, l'acheteur peut mélanger ces articles. Les remises se synchronisent. La désinstallation les retire. Offres illimitées. Installation gratuite.",
-      "keywords": "paliers de quantité, remise volume, remises volume, réduction quantité, acheter plus économiser plus, prix dégressifs, AOV, vente additionnelle, remise en volume, palier quantité",
+      "tagline": "Paliers de quantité et packs gérables avec l'IA (MCP)",
+      "intro": "Paliers de quantité, packs, BOGO et cadeaux. Les assistants IA via MCP créent et gèrent les offres.",
+      "details": "BundleStack pose des paliers de quantité et des remises volume sur vos produits. Achetez 2, économisez 10 %. Achetez 3, économisez 15 %. Widget sur la page produit avec badges et Subscribe & Save.\n\nCréez des offres pour produits ou collections : BOGO, cadeaux gratuits et progressifs, mix and match, packs à composer, upsells et coupons. Connectez des assistants IA via MCP : Claude, ChatGPT, Cursor ou tout client MCP peut créer et gérer vos offres. Rapports A/B et sync auto. Installation gratuite.",
+      "keywords": "paliers de quantité, packs de produits, remise volume, remises volume, acheter plus économiser plus, prix dégressifs, assistant IA, MCP",
       "freeName": "Gratuit",
       "freeFeatures": [
-        "Paliers, BOGO et cadeaux",
+        "Paliers, remises volume et BOGO",
         "Mix and match avec sélecteur",
-        "Upsells page produit et panier",
-        "Codes promo au paiement",
-        "Widget sur la page produit",
-        "Sync auto des remises Shopify",
-        "Sélecteur produits, sans IDs",
-        "Suivi santé de la boutique"
+        "Packs à composer et upsells panier",
+        "Badges, Subscribe & Save",
+        "Cadeaux gratuits progressifs",
+        "Layouts, couleurs et tags photo",
+        "Rapports d'offres et tests A/B",
+        "Coupons, sync et santé boutique"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "Tout du plan Gratuit",
-        "Packs à composer",
-        "Assistance client par e-mail"
-      ]
+        "Connecter des assistants IA (MCP)",
+        "Assistance client par e-mail",
+        "Aide pour configurer vos offres"
+      ],
+      "features": [
+        "Paliers de quantité, remises volume et prix dégressifs",
+        "Assistant IA et MCP pour Claude, ChatGPT et Cursor",
+        "Packs, BOGO, cadeaux gratuits et progressifs, badges",
+        "Subscribe & Save, mix and match et packs à composer",
+        "Upsells panier, coupons, rapports et tests A/B"
+      ],
+      "titleTag": "BundleStack : paliers, packs et assistant IA",
+      "metaDescription": "Paliers de quantité, packs de produits, BOGO, cadeaux et Subscribe & Save. Connectez des assistants IA (MCP) pour gérer vos offres. Plan gratuit."
     },
     {
       "code": "de",
       "name": "German",
       "shopifyLabel": "German",
-      "tagline": "Mengenstaffeln und Volumenrabatte, die den AOV steigern",
-      "intro": "Mengenstaffeln und Volumenrabatte für mehr Bestellwert. 2 kaufen −10 %, 3 kaufen −15 % und mehr",
-      "details": "BundleStack setzt Mengenstaffeln und Volumenrabatte auf Ihre Produkte. 2 kaufen, 10 % sparen. 3 kaufen, 15 % sparen. Das Widget erscheint auf der Produktseite.\n\nLegen Sie ein Angebot für Produkte oder Kollektionen an. Ab 2 Stück können Käufer diese Artikel mischen. Rabatte synchronisieren automatisch und werden bei der Deinstallation entfernt. Unbegrenzte Angebote. Kostenlos installierbar.",
-      "keywords": "Mengenstaffel, Mengenrabatt, Volumenrabatt, Staffelpreis, mehr kaufen mehr sparen, gestaffelte Preise, AOV, Upsell, Mengenrabatte, Staffelrabatt",
+      "tagline": "Mengenstaffeln & Bundles mit KI (MCP) verwalten",
+      "intro": "Mengenstaffeln, Bundles, BOGO & Geschenke. KI-Assistenten via MCP erstellen und verwalten Angebote.",
+      "details": "BundleStack setzt Mengenstaffeln und Volumenrabatte auf Ihre Produkte. 2 kaufen, 10 % sparen. 3 kaufen, 15 % sparen. Widget auf der Produktseite mit Badges und Subscribe & Save.\n\nErstellen Sie Angebote für Produkte oder Kollektionen: BOGO, kostenlose und progressive Geschenke, Mix & Match, Bundle-Builder, Upsells und Coupons. Verbinden Sie KI-Assistenten per MCP, damit Claude, ChatGPT, Cursor oder jeder MCP-Client Angebote erstellen und verwalten. A/B-Tests und Auto-Sync. Kostenlos installieren.",
+      "keywords": "mengenstaffel, produktbundles, volumenrabatt, staffelpreis, mehr kaufen mehr sparen, ki assistent, MCP",
       "freeName": "Kostenlos",
       "freeFeatures": [
-        "Mengenstaffel, BOGO und Geschenke",
-        "Mix and Match mit Auswahl",
-        "Upsells auf Seite und im Warenkorb",
-        "Rabattcodes an der Kasse",
-        "Widget auf der Produktseite",
-        "Auto-Sync der Shopify-Rabatte",
-        "Produktauswahl ohne IDs",
-        "Store-Gesundheitsmonitor"
+        "Mengenstaffel, Volumenrabatte & BOGO",
+        "Mix & Match mit Stückauswahl",
+        "Bundle-Builder & Warenkorb-Upsells",
+        "Badges, Subscribe & Save",
+        "Progressive Gratisgeschenke",
+        "Layouts, Farben & Foto-Tags",
+        "Angebotsberichte & A/B-Tests",
+        "Coupons, Sync & Store-Health"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "Alles aus Kostenlos",
-        "Bundle-Builder",
-        "E-Mail-Kundensupport"
-      ]
+        "KI-Assistenten verbinden (MCP)",
+        "E-Mail-Kundensupport",
+        "Hilfe bei der Angebotseinrichtung"
+      ],
+      "features": [
+        "Mengenstaffeln, Volumenrabatte und Staffelpreise",
+        "KI-Assistent & MCP für Claude, ChatGPT und Cursor",
+        "Bundles, BOGO, Geschenke, progressive Geschenke & Badges",
+        "Subscribe & Save, Mix & Match und Bundle-Builder",
+        "Warenkorb-Upsells, Coupons, Berichte & A/B-Tests"
+      ],
+      "titleTag": "BundleStack: Mengenstaffeln, Bundles & KI",
+      "metaDescription": "Mengenstaffeln, Produktbundles, BOGO, Geschenke & Subscribe & Save. KI-Assistenten (MCP) für Shopify-Angebote verbinden. Kostenloser Plan."
     },
     {
       "code": "es",
       "name": "Spanish",
       "shopifyLabel": "Spanish",
-      "tagline": "Saltos de cantidad y descuentos volumen que suben el AOV",
-      "intro": "Saltos de cantidad y descuentos por volumen. Compra 2 ahorra 10 %, compra 3 ahorra 15 % y más",
-      "details": "BundleStack pone tramos de cantidad y descuentos por volumen en tus productos. Compra 2, ahorra 10 %. Compra 3, ahorra 15 %. El widget aparece en la ficha de producto.\n\nCrea una oferta para productos o colecciones. Desde Compra 2, el comprador puede mezclar esos artículos. Los descuentos se sincronizan y se quitan al desinstalar. Ofertas ilimitadas. Instalación gratuita.",
-      "keywords": "saltos de cantidad, descuento por volumen, descuentos por volumen, descuento por cantidad, compra más ahorra más, precios por tramos, AOV, upsell, descuento cantidad, oferta por volumen",
+      "tagline": "Tramos de cantidad y packs gestionables con IA (MCP)",
+      "intro": "Tramos de cantidad, packs, BOGO y regalos. Los asistentes IA vía MCP crean y gestionan ofertas.",
+      "details": "BundleStack aplica tramos de cantidad y descuentos por volumen en tus productos. Compra 2, ahorra 10 %. Compra 3, ahorra 15 %. Widget en ficha de producto con badges y Subscribe & Save.\n\nCrea ofertas para productos o colecciones: BOGO, regalos gratis y progresivos, mix and match, constructores de packs, upsells y cupones. Conecta asistentes IA por MCP para que Claude, ChatGPT, Cursor o cualquier cliente MCP creen y gestionen ofertas. Tests A/B y sincronización automática. Instalación gratuita.",
+      "keywords": "tramos de cantidad, packs de productos, descuento por volumen, compra más ahorra más, asistente IA, MCP, upsell",
       "freeName": "Gratis",
       "freeFeatures": [
-        "Saltos, BOGO y regalos",
+        "Tramos, descuentos por volumen y BOGO",
         "Mix and match con selector",
-        "Upsells en ficha y en el carrito",
-        "Códigos de descuento",
-        "Widget en ficha de producto",
-        "Sync auto descuentos Shopify",
-        "Selector de productos sin IDs",
-        "Monitor de salud de la tienda"
+        "Constructores de packs y upsells",
+        "Badges, Subscribe & Save",
+        "Regalos gratis progresivos",
+        "Diseños, colores y etiquetas foto",
+        "Informes y tests A/B",
+        "Cupones, sync y salud de la tienda"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "Todo lo del plan Gratis",
-        "Packs armables",
-        "Atención al cliente por email"
-      ]
+        "Conectar asistentes IA (MCP)",
+        "Atención al cliente por email",
+        "Ayuda para configurar ofertas"
+      ],
+      "features": [
+        "Tramos de cantidad, descuentos por volumen y precios por niveles",
+        "Asistente IA y MCP para Claude, ChatGPT y Cursor",
+        "Packs, BOGO, regalos gratis y progresivos, badges",
+        "Subscribe & Save, mix and match y constructores de packs",
+        "Upsells en carrito, cupones, informes y tests A/B"
+      ],
+      "titleTag": "BundleStack: tramos, packs y asistente IA",
+      "metaDescription": "Tramos de cantidad, packs de productos, BOGO, regalos y Subscribe & Save. Conecta asistentes IA (MCP) para gestionar ofertas. Plan gratis."
     },
     {
       "code": "pt-BR",
       "name": "Brazilian Portuguese",
       "shopifyLabel": "Portuguese (Brazil)",
-      "tagline": "Faixas de quantidade e descontos por volume que sobem o AOV",
-      "intro": "Faixas de quantidade e descontos por volume. Leve 2 economize 10 %, leve 3 economize 15 % e mais",
-      "details": "O BundleStack aplica faixas de quantidade e descontos por volume nos seus produtos. Leve 2, economize 10 %. Leve 3, economize 15 %. O widget aparece na página do produto.\n\nCrie uma oferta para produtos ou coleções. A partir de Leve 2, o cliente pode misturar esses itens. Os descontos sincronizam e são removidos na desinstalação. Ofertas ilimitadas. Instalação grátis.",
-      "keywords": "faixas de quantidade, desconto por volume, descontos por volume, desconto progressivo, compre mais pague menos, preço por quantidade, AOV, upsell, desconto em quantidade, oferta por volume",
+      "tagline": "Faixas de quantidade e kits gerenciáveis com IA (MCP)",
+      "intro": "Faixas de quantidade, kits, BOGO e brindes. Assistentes de IA via MCP criam e gerenciam ofertas.",
+      "details": "O BundleStack aplica faixas de quantidade e descontos por volume nos seus produtos. Leve 2, economize 10 %. Leve 3, economize 15 %. Widget na página do produto com badges e Subscribe & Save.\n\nCrie ofertas para produtos ou coleções: BOGO, brindes grátis e progressivos, mix and match, montagem de kits, upsells e cupons. Conecte assistentes de IA via MCP para que Claude, ChatGPT, Cursor ou qualquer cliente MCP criem e gerenciem ofertas. Testes A/B e sincronização automática. Instalação grátis.",
+      "keywords": "faixas de quantidade, kits de produtos, desconto por volume, compre mais pague menos, assistente de IA, MCP, upsell",
       "freeName": "Grátis",
       "freeFeatures": [
-        "Faixas, BOGO e brindes",
+        "Faixas, descontos por volume e BOGO",
         "Mix and match com seletor",
-        "Upsells na página e no carrinho",
-        "Códigos de desconto no checkout",
-        "Widget na página do produto",
-        "Sync automático com a Shopify",
-        "Seletor de produtos sem IDs",
-        "Monitor de saúde da loja"
+        "Montagem de kits e upsells no carrinho",
+        "Badges, Subscribe & Save",
+        "Brindes grátis progressivos",
+        "Layouts, cores e tags com foto",
+        "Relatórios e testes A/B",
+        "Cupons, sync e saúde da loja"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "Tudo do plano Grátis",
-        "Montagem de kits",
-        "Atendimento por e-mail"
-      ]
+        "Conectar assistentes de IA (MCP)",
+        "Atendimento por e-mail",
+        "Ajuda para configurar ofertas"
+      ],
+      "features": [
+        "Faixas de quantidade, descontos por volume e preços progressivos",
+        "Assistente de IA e MCP para Claude, ChatGPT e Cursor",
+        "Kits, BOGO, brindes grátis e progressivos, badges",
+        "Subscribe & Save, mix and match e montagem de kits",
+        "Upsells no carrinho, cupons, relatórios e testes A/B"
+      ],
+      "titleTag": "BundleStack: faixas, kits e assistente de IA",
+      "metaDescription": "Faixas de quantidade, kits de produtos, BOGO, brindes e Subscribe & Save. Conecte assistentes de IA (MCP) para gerenciar ofertas. Plano grátis."
     },
     {
       "code": "nl",
       "name": "Dutch",
       "shopifyLabel": "Dutch",
-      "tagline": "Staffelkortingen en volumerabatten die de AOV verhogen",
-      "intro": "Staffelkortingen en volumerabatten voor hogere orderwaarde. Koop 2 −10 %, koop 3 −15 % en meer",
-      "details": "BundleStack zet staffelkortingen en volumerabatten op je producten. Koop 2, bespaar 10 %. Koop 3, bespaar 15 %. De widget staat op de productpagina.\n\nMaak een aanbieding voor producten of collecties. Vanaf Koop 2 kan de koper die artikelen mixen. Kortingen synchroniseren en verdwijnen bij verwijderen. Onbeperkte aanbiedingen. Gratis te installeren.",
-      "keywords": "staffelkorting, volumerabat, hoeveelheidskorting, bundelkorting, meer kopen meer besparen, staffelprijs, AOV, upsell, bulk korting, quantity break",
+      "tagline": "Staffelkortingen en bundels beheren met AI (MCP)",
+      "intro": "Staffelkortingen, bundels, BOGO en cadeaus. AI-assistenten via MCP maken en beheren aanbiedingen.",
+      "details": "BundleStack zet staffelkortingen en volumerabatten op je producten. Koop 2, bespaar 10 %. Koop 3, bespaar 15 %. Widget op de productpagina met badges en Subscribe & Save.\n\nMaak aanbiedingen voor producten of collecties: BOGO, gratis en progressieve cadeaus, mix and match, bundelbouwers, upsells en kortingscodes. Verbind AI-assistenten via MCP zodat Claude, ChatGPT, Cursor of elke MCP-client aanbiedingen beheren. A/B-tests en automatische sync. Gratis te installeren.",
+      "keywords": "staffelkorting, productbundels, volumerabat, hoeveelheidskorting, meer kopen meer besparen, AI-assistent, MCP, upsell",
       "freeName": "Gratis",
       "freeFeatures": [
-        "Staffel, BOGO en cadeaus",
+        "Staffels, volumerabatten en BOGO",
         "Mix and match met kiezer",
-        "Upsells op pagina en in winkelwagen",
-        "Kortingscodes bij checkout",
-        "Widget op de productpagina",
-        "Auto-sync van Shopify-kortingen",
-        "Productkiezer zonder IDs",
-        "Winkelgezondheidsmonitor"
+        "Bundelbouwers en winkelwagen-upsells",
+        "Badges, Subscribe & Save",
+        "Progressieve gratis cadeaus",
+        "Layouts, kleuren en foto-tags",
+        "Aanbiedingsrapporten en A/B-tests",
+        "Coupons, sync en winkelgezondheid"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "Alles uit Gratis",
-        "Bundelbouwers",
-        "Klantensupport via e-mail"
-      ]
+        "AI-assistenten verbinden (MCP)",
+        "Klantensupport via e-mail",
+        "Hulp bij het instellen van aanbiedingen"
+      ],
+      "features": [
+        "Staffelkortingen, volumerabatten en getrapte prijzen",
+        "AI-assistent en MCP voor Claude, ChatGPT en Cursor",
+        "Bundels, BOGO, gratis en progressieve cadeaus, badges",
+        "Subscribe & Save, mix and match en bundelbouwers",
+        "Winkelwagen-upsells, coupons, rapporten en A/B-tests"
+      ],
+      "titleTag": "BundleStack: staffels, bundels en AI-assistent",
+      "metaDescription": "Staffelkortingen, productbundels, BOGO, cadeaus en Subscribe & Save. Verbind AI-assistenten (MCP) om Shopify-aanbiedingen te beheren. Gratis plan."
     },
     {
       "code": "da",
       "name": "Danish",
       "shopifyLabel": "Danish",
-      "tagline": "Mængderabatter og volumenrabatter der øger AOV",
-      "intro": "Mængderabatter og volumenrabatter der øger ordreværdien. Køb 2 spar 10 %, køb 3 spar 15 % og mere",
-      "details": "BundleStack sætter mængderabatter og volumenrabatter på dine produkter. Køb 2, spar 10 %. Køb 3, spar 15 %. Widgeten vises på produktsiden.\n\nOpret et tilbud til produkter eller kollektioner. Fra Køb 2 kan kunden blande disse varer. Rabatter synkroniseres og fjernes ved afinstallation. Ubegrænsede tilbud. Gratis at installere.",
-      "keywords": "mængderabat, volumenrabat, mængderabatter, bundlerabat, køb mere spar mere, trinvis pris, AOV, upsell, mængderabat, quantity break",
+      "tagline": "Mængderabatter og bundler du styrer med AI (MCP)",
+      "intro": "Mængderabatter, bundler, BOGO og gaver. AI-assistenter via MCP opretter og styrer tilbud.",
+      "details": "BundleStack sætter mængderabatter og volumenrabatter på dine produkter. Køb 2, spar 10 %. Køb 3, spar 15 %. Widget på produktsiden med badges og Subscribe & Save.\n\nOpret tilbud til produkter eller kollektioner: BOGO, gratis og progressive gaver, mix and match, bundle-byggere, upsells og kuponer. Forbind AI-assistenter via MCP, så Claude, ChatGPT, Cursor eller enhver MCP-klient kan styre tilbud. A/B-tests og auto-sync. Gratis at installere.",
+      "keywords": "mængderabat, produktbundler, volumenrabat, køb mere spar mere, AI-assistent, MCP, upsell",
       "freeName": "Gratis",
       "freeFeatures": [
-        "Mængderabat, BOGO og gaver",
+        "Mængderabatter, volumenrabatter og BOGO",
         "Mix and match med vælger",
-        "Upsells på side og i kurven",
-        "Rabatkoder ved checkout",
-        "Widget på produktsiden",
-        "Automatisk Shopify-rabatsync",
-        "Produktvælger uden ID'er",
-        "Butiks-sundhedsmonitor"
+        "Bundle-byggere og kurv-upsells",
+        "Badges, Subscribe & Save",
+        "Progressive gratis gaver",
+        "Layouts, farver og foto-tags",
+        "Tilbudsrapporter og A/B-tests",
+        "Kuponer, sync og butikssundhed"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "Alt fra Gratis",
-        "Bundle-byggere",
-        "Kundesupport via e-mail"
-      ]
+        "Forbind AI-assistenter (MCP)",
+        "Kundesupport via e-mail",
+        "Hjælp til opsætning af tilbud"
+      ],
+      "features": [
+        "Mængderabatter, volumenrabatter og trinpriser",
+        "AI-assistent og MCP til Claude, ChatGPT og Cursor",
+        "Bundler, BOGO, gratis og progressive gaver, badges",
+        "Subscribe & Save, mix and match og bundle-byggere",
+        "Kurv-upsells, kuponer, rapporter og A/B-tests"
+      ],
+      "titleTag": "BundleStack: mængderabatter, bundler og AI",
+      "metaDescription": "Mængderabatter, produktbundler, BOGO, gaver og Subscribe & Save. Forbind AI-assistenter (MCP) til at styre Shopify-tilbud. Gratis plan."
     },
     {
       "code": "sv",
       "name": "Swedish",
       "shopifyLabel": "Swedish",
-      "tagline": "Mängdrabatter och volymrabatter som höjer AOV",
-      "intro": "Mängdrabatter och volymrabatter som höjer ordervärdet. Köp 2 spara 10 %, köp 3 spara 15 % och mer",
-      "details": "BundleStack sätter mängdrabatter och volymrabatter på dina produkter. Köp 2, spara 10 %. Köp 3, spara 15 %. Widgeten visas på produktsidan.\n\nSkapa ett erbjudande för produkter eller kollektioner. Från Köp 2 kan kunden blanda dessa varor. Rabatter synkas och tas bort vid avinstallation. Obegränsade erbjudanden. Gratis att installera.",
-      "keywords": "mängdrabatt, volymrabatt, mängdrabatter, bundlerabatt, köp mer spara mer, trappstegspris, AOV, merförsäljning, volymrabatt, quantity break",
+      "tagline": "Mängdrabatter och paket du styr med AI (MCP)",
+      "intro": "Mängdrabatter, paket, BOGO och gåvor. AI-assistenter via MCP skapar och hanterar erbjudanden.",
+      "details": "BundleStack sätter mängdrabatter och volymrabatter på dina produkter. Köp 2, spara 10 %. Köp 3, spar 15 %. Widget på produktsidan med badges och Subscribe & Save.\n\nSkapa erbjudanden för produkter eller kollektioner: BOGO, gratis och progressiva gåvor, mix and match, paketbyggare, upsells och kuponger. Koppla AI-assistenter via MCP så att Claude, ChatGPT, Cursor eller valfri MCP-klient kan hantera erbjudanden. A/B-tester och auto-sync. Gratis att installera.",
+      "keywords": "mängdrabatt, produktpaket, volymrabatt, köp mer spara mer, AI-assistent, MCP, upsell",
       "freeName": "Gratis",
       "freeFeatures": [
-        "Mängdrabatt, BOGO och gåvor",
+        "Mängdrabatter, volymrabatter och BOGO",
         "Mix and match med väljare",
-        "Merförsäljning på sida och i korg",
-        "Rabattkoder i kassan",
-        "Widget på produktsidan",
-        "Automatisk Shopify-rabatt-sync",
-        "Produktväljare utan ID:n",
-        "Butikshälsomonitor"
+        "Paketbyggare och korg-upsells",
+        "Badges, Subscribe & Save",
+        "Progressiva gratisgåvor",
+        "Layouter, färger och fototaggar",
+        "Erbjudanderapporter och A/B-tester",
+        "Kuponger, sync och butikshälsa"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "Allt i Gratis",
-        "Paketbyggare",
-        "Kundsupport via e-post"
-      ]
+        "Anslut AI-assistenter (MCP)",
+        "Kundsupport via e-post",
+        "Hjälp med att ställa in erbjudanden"
+      ],
+      "features": [
+        "Mängdrabatter, volymrabatter och trappstegspriser",
+        "AI-assistent och MCP för Claude, ChatGPT och Cursor",
+        "Paket, BOGO, gratis och progressiva gåvor, badges",
+        "Subscribe & Save, mix and match och paketbyggare",
+        "Korg-upsells, kuponger, rapporter och A/B-tester"
+      ],
+      "titleTag": "BundleStack: mängdrabatter, paket och AI",
+      "metaDescription": "Mängdrabatter, produktpaket, BOGO, gåvor och Subscribe & Save. Koppla AI-assistenter (MCP) för att hantera Shopify-erbjudanden. Gratis plan."
     },
     {
       "code": "zh-CN",
       "name": "Simplified Chinese",
       "shopifyLabel": "Chinese (Simplified)",
-      "tagline": "数量阶梯与满量折扣，提升客单价（AOV）",
-      "intro": "数量阶梯与满量折扣，提升订单金额。买2件减10%，买3件减15%，还可设更多档位",
-      "details": "BundleStack 在商品上设置数量阶梯和满量折扣。买2件省10%，买3件省15%。商品页会显示优惠组件。\n\n可为商品或商品系列创建优惠。选择买2件或以上后，顾客可以混搭这些商品。折扣会同步到 Shopify，卸载时移除。不限优惠数量。可免费安装。",
-      "keywords": "数量折扣, 满量折扣, 阶梯价, 买多省多, 批发折扣, 客单价, AOV, 加购, 数量阶梯, 满减",
+      "tagline": "数量阶梯与组合，用 AI（MCP）轻松管理",
+      "intro": "数量阶梯、组合、买赠与赠品。AI 助手通过 MCP 创建并管理优惠。",
+      "details": "BundleStack 在商品上设置数量阶梯和满量折扣。买2件省10%，买3件省15%。商品页显示优惠组件、徽章和 Subscribe & Save。\n\n可为商品或商品系列创建优惠：BOGO、免费赠品、阶梯赠品、混搭组合、组合搭建器、加购推荐和优惠券。通过 MCP 连接 AI 助手，Claude、ChatGPT、Cursor 或任意 MCP 客户端都能创建和管理优惠。包含数据报告与 A/B 测试。折扣自动同步。可免费安装。",
+      "keywords": "数量折扣, 商品组合, 满量折扣, 阶梯价, 买多省多, AI 助手, MCP, 加购",
       "freeName": "免费",
       "freeFeatures": [
-        "数量阶梯、买赠与赠品",
+        "数量阶梯、满量折扣与 BOGO",
         "混搭组合与件数选择",
-        "商品页和购物车加购推荐",
-        "结账优惠码",
-        "商品页主题组件",
-        "自动同步 Shopify 折扣",
-        "商品选择器无需填 ID",
-        "店铺健康检查"
+        "组合搭建器与购物车加购",
+        "徽章、Subscribe & Save",
+        "阶梯免费赠品",
+        "布局、颜色与图片标签",
+        "优惠报告与 A/B 测试",
+        "优惠券、同步与店铺健康"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "包含免费版全部功能",
-        "组合搭建",
-        "电子邮件客户支持"
-      ]
+        "连接 AI 助手（MCP）",
+        "电子邮件客户支持",
+        "优惠设置协助"
+      ],
+      "features": [
+        "数量阶梯、满量折扣与阶梯定价",
+        "面向 Claude、ChatGPT 和 Cursor 的 AI 助手与 MCP",
+        "组合、BOGO、免费与阶梯赠品、徽章",
+        "Subscribe & Save、混搭组合与组合搭建器",
+        "购物车加购、优惠券、报告与 A/B 测试"
+      ],
+      "titleTag": "BundleStack：数量阶梯、组合与 AI 助手",
+      "metaDescription": "数量阶梯、商品组合、BOGO、赠品与 Subscribe & Save。连接 AI 助手（MCP）管理 Shopify 优惠。免费方案。"
     },
     {
       "code": "it",
       "name": "Italian",
       "shopifyLabel": "Italian",
-      "tagline": "Sconti quantità e volume per aumentare l'AOV",
-      "intro": "Sconti per quantità e volume che aumentano l'ordine. Compra 2 −10 %, compra 3 −15 % e altro",
-      "details": "BundleStack applica sconti per quantità e volume sui tuoi prodotti. Compra 2, risparmia 10 %. Compra 3, risparmia 15 %. Il widget compare nella scheda prodotto.\n\nCrea un'offerta per prodotti o collezioni. Da Compra 2, il cliente può combinare quegli articoli. Gli sconti si sincronizzano e vengono rimossi alla disinstallazione. Offerte illimitate. Installazione gratuita.",
-      "keywords": "sconti quantità, sconto volume, sconti volume, sconto a scaglioni, compra di più risparmia di più, prezzi a scaglioni, AOV, upsell, sconto quantità, quantity break",
+      "tagline": "Sconti quantità e bundle gestibili con AI (MCP)",
+      "intro": "Sconti quantità, bundle, BOGO e omaggi. Gli assistenti AI via MCP creano e gestiscono offerte.",
+      "details": "BundleStack applica sconti per quantità e volume sui tuoi prodotti. Compra 2, risparmia 10 %. Compra 3, risparmia 15 %. Widget nella scheda prodotto con badge e Subscribe & Save.\n\nCrea offerte per prodotti o collezioni: BOGO, omaggi gratuiti e progressivi, mix and match, bundle builder, upsell e coupon. Collega assistenti AI via MCP così Claude, ChatGPT, Cursor o qualsiasi client MCP possono gestire offerte. Test A/B e sync automatica. Installazione gratuita.",
+      "keywords": "sconti quantità, bundle di prodotti, sconto volume, compra di più risparmia di più, assistente AI, MCP, upsell",
       "freeName": "Gratis",
       "freeFeatures": [
-        "Quantità, BOGO e omaggi",
+        "Sconti quantità, volume e BOGO",
         "Mix and match con selettore",
-        "Upsell su scheda e nel carrello",
-        "Codici sconto al checkout",
-        "Widget sulla scheda prodotto",
-        "Sync auto sconti Shopify",
-        "Selettore prodotti senza ID",
-        "Monitor salute del negozio"
+        "Bundle builder e upsell nel carrello",
+        "Badge, Subscribe & Save",
+        "Omaggi gratuiti progressivi",
+        "Layout, colori e tag foto",
+        "Report offerte e test A/B",
+        "Coupon, sync e salute del negozio"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "Tutto del piano Gratis",
-        "Bundle builder",
-        "Assistenza clienti via email"
-      ]
+        "Collega assistenti AI (MCP)",
+        "Assistenza clienti via email",
+        "Aiuto per configurare le offerte"
+      ],
+      "features": [
+        "Sconti quantità, sconti volume e prezzi a scaglioni",
+        "Assistente AI e MCP per Claude, ChatGPT e Cursor",
+        "Bundle, BOGO, omaggi gratuiti e progressivi, badge",
+        "Subscribe & Save, mix and match e bundle builder",
+        "Upsell nel carrello, coupon, report e test A/B"
+      ],
+      "titleTag": "BundleStack: sconti quantità, bundle e AI",
+      "metaDescription": "Sconti quantità, bundle di prodotti, BOGO, omaggi e Subscribe & Save. Collega assistenti AI (MCP) per gestire le offerte. Piano gratuito."
     },
     {
       "code": "ja",
       "name": "Japanese",
       "shopifyLabel": "Japanese",
-      "tagline": "数量割引とボリュームディスカウントでAOVを伸ばす",
-      "intro": "数量割引とボリュームディスカウントで注文単価を伸ばします。2点10%オフ、3点15%オフなど",
-      "details": "BundleStackは商品に数量割引とボリュームディスカウントを設定します。2点購入で10%オフ、3点で15%オフ。ウィジェットは商品ページに表示されます。\n\n商品またはコレクション向けにオファーを作成できます。2点以上を選ぶと、それらの商品を組み合わせられます。割引は同期され、アンインストール時に削除されます。オファー数は無制限。無料でインストールできます。",
-      "keywords": "数量割引, ボリュームディスカウント, まとめ買い割引, 段階価格, 多く買うほどお得, AOV, アップセル, 数量ブレイク, まとめ買い, ボリューム割引",
+      "tagline": "数量割引とバンドルをAI（MCP）で管理",
+      "intro": "数量割引、バンドル、BOGO、ギフト。AIアシスタントがMCPでオファーを作成・管理。",
+      "details": "BundleStackは商品に数量割引とボリュームディスカウントを設定します。2点購入で10%オフ、3点で15%オフ。商品ページにバッジとSubscribe & Save付きのウィジェットを表示します。\n\n商品またはコレクション向けにBOGO、無料ギフト、プログレッシブギフト、ミックス＆マッチ、バンドルビルダー、アップセル、クーポンを作成できます。MCPでAIアシスタントを接続すれば、Claude、ChatGPT、Cursor、その他MCPクライアントからオファーを作成・管理できます。レポートとA/Bテスト付き。割引は自動同期。無料でインストール。",
+      "keywords": "数量割引, 商品バンドル, ボリュームディスカウント, まとめ買い割引, AIアシスタント, MCP, アップセル",
       "freeName": "無料",
       "freeFeatures": [
-        "数量割引、BOGO、ギフト",
+        "数量割引、ボリューム割引、BOGO",
         "ミックス＆マッチと個数選択",
-        "商品ページとカートのアップセル",
-        "チェックアウト割引コード",
-        "商品ページのウィジェット",
-        "Shopify割引の自動同期",
-        "商品ピッカー（ID不要）",
-        "ストア健全性モニター"
+        "バンドルビルダーとカートアップセル",
+        "バッジ、Subscribe & Save",
+        "プログレッシブ無料ギフト",
+        "レイアウト、カラー、写真タグ",
+        "オファーレポートとA/Bテスト",
+        "クーポン、同期、ストア健全性"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "無料プランの全機能",
-        "バンドル作成",
-        "メールのカスタマーサポート"
-      ]
+        "AIアシスタントを接続（MCP）",
+        "メールのカスタマーサポート",
+        "オファー設定のサポート"
+      ],
+      "features": [
+        "数量割引、ボリュームディスカウント、段階価格",
+        "Claude、ChatGPT、Cursor対応のAIアシスタントとMCP",
+        "バンドル、BOGO、無料・プログレッシブギフト、バッジ",
+        "Subscribe & Save、ミックス＆マッチ、バンドルビルダー",
+        "カートアップセル、クーポン、レポート、A/Bテスト"
+      ],
+      "titleTag": "BundleStack：数量割引、バンドル、AIアシスタント",
+      "metaDescription": "数量割引、商品バンドル、BOGO、ギフト、Subscribe & Save。AIアシスタント（MCP）を接続してShopifyのオファーを管理。無料プラン。"
     },
     {
       "code": "ko",
       "name": "Korean",
       "shopifyLabel": "Korean",
-      "tagline": "수량 할인·볼륨 할인으로 AOV를 높입니다",
-      "intro": "수량 할인과 볼륨 할인으로 주문 금액을 높입니다. 2개 10% 할인, 3개 15% 할인 등",
-      "details": "BundleStack은 상품에 수량 할인과 볼륨 할인을 적용합니다. 2개 구매 시 10% 할인, 3개 구매 시 15% 할인. 위젯은 상품 페이지에 표시됩니다.\n\n상품 또는 컬렉션용 오퍼를 만들 수 있습니다. 2개 이상 구매를 선택하면 해당 상품을 조합할 수 있습니다. 할인은 동기화되며 앱 삭제 시 제거됩니다. 오퍼 수 제한 없음. 무료로 설치할 수 있습니다.",
-      "keywords": "수량 할인, 볼륨 할인, 대량 할인, 단계 가격, 많이 살수록 할인, AOV, 업셀, 수량 브레이크, 묶음 할인, 볼륨 디스카운트",
+      "tagline": "수량 할인과 번들을 AI(MCP)로 관리하세요",
+      "intro": "수량 할인, 번들, BOGO, 사은품. AI 도우미가 MCP로 오퍼를 만들고 관리합니다.",
+      "details": "BundleStack은 상품에 수량 할인과 볼륨 할인을 적용합니다. 2개 구매 시 10% 할인, 3개 구매 시 15% 할인. 배지와 Subscribe & Save가 포함된 위젯이 상품 페이지에 표시됩니다.\n\n상품 또는 컬렉션용 오퍼를 만드세요. BOGO, 무료 사은품, 단계별 사은품, 믹스 앤 매치, 번들 빌더, 업셀, 쿠폰을 제공합니다. MCP로 AI 도우미를 연결하면 Claude, ChatGPT, Cursor 또는 모든 MCP 클라이언트가 오퍼를 만들고 관리할 수 있습니다. 리포트와 A/B 테스트 포함. 할인 자동 동기화. 무료로 설치하세요.",
+      "keywords": "수량 할인, 상품 번들, 볼륨 할인, 많이 살수록 할인, AI 도우미, MCP, 업셀",
       "freeName": "무료",
       "freeFeatures": [
-        "수량 할인, BOGO, 사은품",
+        "수량 할인, 볼륨 할인, BOGO",
         "믹스 앤 매치와 수량 선택",
-        "상품 페이지와 장바구니 업셀",
-        "결제 할인 코드",
-        "상품 페이지 위젯",
-        "Shopify 할인 자동 동기화",
-        "상품 선택기, ID 불필요",
-        "스토어 상태 모니터"
+        "번들 빌더와 장바구니 업셀",
+        "배지, Subscribe & Save",
+        "단계별 무료 사은품",
+        "레이아웃, 색상, 사진 태그",
+        "오퍼 리포트와 A/B 테스트",
+        "쿠폰, 동기화, 스토어 상태"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "무료 플랜의 모든 기능",
-        "번들 빌더",
-        "이메일 고객 지원"
-      ]
+        "AI 도우미 연결(MCP)",
+        "이메일 고객 지원",
+        "오퍼 설정 도움"
+      ],
+      "features": [
+        "수량 할인, 볼륨 할인, 단계별 가격",
+        "Claude, ChatGPT, Cursor용 AI 도우미와 MCP",
+        "번들, BOGO, 무료·단계별 사은품, 배지",
+        "Subscribe & Save, 믹스 앤 매치, 번들 빌더",
+        "장바구니 업셀, 쿠폰, 리포트, A/B 테스트"
+      ],
+      "titleTag": "BundleStack: 수량 할인, 번들, AI 도우미",
+      "metaDescription": "수량 할인, 상품 번들, BOGO, 사은품, Subscribe & Save. AI 도우미(MCP)를 연결해 Shopify 오퍼를 관리하세요. 무료 플랜."
     },
     {
       "code": "zh-TW",
       "name": "Traditional Chinese",
       "shopifyLabel": "Chinese (Traditional)",
-      "tagline": "數量階梯與滿量折扣，提升客單價（AOV）",
-      "intro": "數量階梯與滿量折扣，提升訂單金額。買2件減10%，買3件減15%，還可設更多檔位",
-      "details": "BundleStack 在商品上設定數量階梯和滿量折扣。買2件省10%，買3件省15%。商品頁會顯示優惠元件。\n\n可為商品或商品系列建立優惠。選擇買2件或以上後，顧客可以混搭這些商品。折扣會同步到 Shopify，解除安裝時移除。不限優惠數量。可免費安裝。",
-      "keywords": "數量折扣, 滿量折扣, 階梯價, 買多省多, 批發折扣, 客單價, AOV, 加購, 數量階梯, 滿減",
+      "tagline": "數量階梯與組合，用 AI（MCP）輕鬆管理",
+      "intro": "數量階梯、組合、買贈與贈品。AI 助手透過 MCP 建立並管理優惠。",
+      "details": "BundleStack 在商品上設定數量階梯和滿量折扣。買2件省10%，買3件省15%。商品頁顯示優惠元件、徽章和 Subscribe & Save。\n\n可為商品或商品系列建立優惠：BOGO、免費贈品、階梯贈品、混搭組合、組合建立器、加購推薦和優惠券。透過 MCP 連接 AI 助手，Claude、ChatGPT、Cursor 或任何 MCP 用戶端都能建立和管理優惠。包含資料報告與 A/B 測試。折扣自動同步。可免費安裝。",
+      "keywords": "數量折扣, 商品組合, 滿量折扣, 階梯價, 買多省多, AI 助手, MCP, 加購",
       "freeName": "免費",
       "freeFeatures": [
-        "數量階梯、買贈與贈品",
+        "數量階梯、滿量折扣與 BOGO",
         "混搭組合與件數選擇",
-        "商品頁和購物車加購推薦",
-        "結帳優惠碼",
-        "商品頁主題元件",
-        "自動同步 Shopify 折扣",
-        "商品選擇器無需填 ID",
-        "店鋪健康檢查"
+        "組合建立器與購物車加購",
+        "徽章、Subscribe & Save",
+        "階梯免費贈品",
+        "版面、顏色與圖片標籤",
+        "優惠報告與 A/B 測試",
+        "優惠券、同步與店鋪健康"
       ],
       "supportName": "Pro",
       "supportFeatures": [
         "包含免費版全部功能",
-        "組合建立",
-        "電子郵件客戶支援"
-      ]
+        "連接 AI 助手（MCP）",
+        "電子郵件客戶支援",
+        "優惠設定協助"
+      ],
+      "features": [
+        "數量階梯、滿量折扣與階梯定價",
+        "適用 Claude、ChatGPT 與 Cursor 的 AI 助手與 MCP",
+        "組合、BOGO、免費與階梯贈品、徽章",
+        "Subscribe & Save、混搭組合與組合建立器",
+        "購物車加購、優惠券、報告與 A/B 測試"
+      ],
+      "titleTag": "BundleStack：數量階梯、組合與 AI 助手",
+      "metaDescription": "數量階梯、商品組合、BOGO、贈品與 Subscribe & Save。連接 AI 助手（MCP）管理 Shopify 優惠。免費方案。"
     }
   ]
 }

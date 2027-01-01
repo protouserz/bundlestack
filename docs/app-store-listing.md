@@ -13,31 +13,63 @@ Keep the **app name** as `BundleStack: Quantity Breaks` so it matches `shopify.a
 
 ## Other languages
 
-Shopify auto-translates this English listing into Brazilian Portuguese, Danish, Dutch, French, German, Simplified Chinese, Spanish, and Swedish unless you supply your own copy. Paste the translations in [`app-store-listing-i18n.md`](./app-store-listing-i18n.md) so those pages match **Free + Pro**, then add Italian, Japanese, Korean, and Traditional Chinese.
+The listing is published in **37 languages** — the same locales the app's admin and storefront ship (`app/i18n/*.ts`): English, Arabic, Bulgarian, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Lithuanian, Malay, Norwegian (Bokmål), Polish, Portuguese (Brazil), Portuguese (Portugal), Romanian, Russian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Urdu, and Vietnamese.
 
-Keep the **app name** `BundleStack: Quantity Breaks` in every language.
+Shopify auto-translates the English primary listing into those languages. Curated copy that overrides the top 12 languages (so pricing stays Free + Pro and AI/MCP wording stays consistent) lives in [`app-store-listing-i18n.md`](./app-store-listing-i18n.md) and [`app-store-listing-i18n.json`](./app-store-listing-i18n.json). Keep the **app name** `BundleStack: Quantity Breaks` in every language.
+
+The listing editor only exposes the English primary listing, so the English copy below is the source of truth. Saving it refreshes Shopify's translations.
 
 ## App name (max 30 characters)
 
 BundleStack: Quantity Breaks
 
-## Tagline (Basic app information — not on the listing-content page; keep under 60 chars)
+## Tagline / App card subtitle (max 62 characters in the listing editor)
 
-Quantity breaks, volume discounts & bundles that boost AOV
+Quantity breaks & bundles you can manage with AI (MCP)
+
+(Basic app information tagline: `Quantity breaks, volume discounts & bundles that boost AOV` — keep in sync if edited there.)
 
 ## App introduction (max 100 characters)
 
-Quantity breaks, bundles, mix & match, BOGO, free gifts, ribbon badges & Subscribe & Save.
+Quantity breaks, bundles, BOGO & free gifts. AI assistants via MCP create and manage offers.
 
 ## App details (max 500 characters) — paragraphs only, NO bullet lists
 
-Quantity breaks and volume discounts that grow order value. Buy 2 save 10% or Buy 3 save 15%, plus Most Popular, Best Seller, or Trending ribbon badges. Enable Subscribe & Save for recurring deliveries.
+Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% on the product page, with ribbon badges and Subscribe & Save.
 
-Offer products or collections: BOGO, free gifts, progressive gifts, mix & match, bundle builders, upsells, and coupons. Style with row or wrap layouts, custom brand colors, and photo tags. See results with offer reporting and A/B testing. Discounts sync automatically. Free to install.
+Create offers for products or collections: BOGO, free gifts, progressive gifts, mix & match, bundle builders, upsells, and coupons. Connect AI assistants over MCP so Claude, ChatGPT, Cursor, or any MCP client can create and manage offers. Reporting and A/B testing show what works. Discounts sync automatically. Free to install.
 
-## Search keywords
+## App category & categories
 
-quantity breaks, volume discount, bundle discounts, tiered pricing, buy more save more, bulk discounts, product bundles, bundle builder, bogo, free gifts, progressive gifts, subscribe and save
+- **Primary category:** Marketing and conversion › Upsell and bundles › Upsell and cross-sell
+- **Product bundles slot:** Shopify allows up to 2 category tags per app. A **Taxonomy Appeal** was submitted (31 Dec 2026) to add **Product bundles** as the second tag alongside Upsell and cross-sell (submitting an appeal pauses any Category Ads; review takes up to 7 days).
+- **App category details (selected):**
+  - Offers and recommendations: Quantity breaks, Volume discounts, Bundles, Tiered discounts
+  - Customization: Cart upsell, Product page upsell, Progress bar
+  - Analytics: A/B testing, Click-through rates, Conversion rates
+- **Integrations:** ChatGPT, Claude, Cursor
+
+## App discovery content
+
+- **App card subtitle (max 62):** Quantity breaks & bundles you can manage with AI (MCP)
+- **Title tag (max 60):** BundleStack: Quantity Breaks, Bundles & AI Assistant
+- **Meta description (max 160):** Quantity breaks, product bundles, BOGO, free gifts & Subscribe & Save. Connect AI assistants (MCP) to create and manage Shopify offers. Free plan.
+
+## Search terms (max 5 terms, 20 characters each on the listing form)
+
+quantity breaks, product bundles, volume discount, bundle discounts, buy more save more
+
+(Broader keyword bank for web/SEO copy: bulk discounts, bundle builder, bogo, free gifts, progressive gifts, subscribe and save, tiered pricing.)
+
+## Tracking (Google Analytics 4)
+
+Configured under **Distribution → App Store listing → Tracking information → Google analytics code**:
+
+- **Measurement ID:** `G-NK5FG25CEE`
+- **API Secret:** stored in Partners (Measurement Protocol secret named `BundleStack App Store listing`, created in the GA4 stream settings; do not commit the secret)
+- **GA4 account/property/stream:** Account `J & I Technology Solutions` → Property `BundleStack` → Web stream `BundleStack App Store` (`https://bundlestack.jitechnologysolutions.com`, stream ID 16666189549).
+
+The Measurement ID tracks App Store listing page views. Adding the Measurement Protocol API secret enables Shopify to send app-install conversion events too. Replace the secret in Partners if it is ever rotated.
 
 ## Support
 
@@ -82,10 +114,10 @@ Help with offer setup questions
 
 ```
 Quantity breaks, volume discounts, and tiered pricing
-Ribbon badges, BOGO, free gifts, and progressive gifts
-Subscribe & Save recurring deliveries with extra discounts
-Mix and match, bundle builder, upsells, and coupons
-Offer reporting, A/B testing, layouts, and store health
+AI assistant & MCP for Claude, ChatGPT, and Cursor
+Bundles, BOGO, free gifts, progressive gifts & badges
+Subscribe & Save plus mix & match & bundle builders
+Cart upsells, coupons, offer reports & A/B testing
 ```
 
 ## Screenshot captions

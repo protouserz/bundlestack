@@ -179,11 +179,14 @@ Note: Shopify media rules forbid star ratings, review counts, or testimonial quo
 
 ## Feature video
 
-Promotional listing video (1600×900, ~3:42): `docs/app-store/bundlestack-listing-promo.mp4`
+Promotional video (1600×900, ~3:43): `docs/app-store/bundlestack-listing-promo.mp4`
 
+YouTube (public): https://youtu.be/4wbbf711Ehc
 Hosted copy: https://bundlestack.jitechnologysolutions.com/bundlestack-listing.mp4
 
-The video is narration-only with a natural Microsoft neural female voice (Ava), timed to the product walkthrough: quantity breaks and mix-and-match on the product page, ribbon badges, Subscribe & Save and progressive gifts, layouts and brand colors, the full offer suite and no-code builder, cart upsells, Pro storefront customization (announcement bar, pop-ups, sticky cart, cart drawer, custom CSS/HTML and rules), AI recommendations, product add-ons and free shipping, funnel and recommendation analytics with optimization tips, checkout discounts and demo coupon codes, and the Free vs $4.99/month Pro and $14.99/month Scale pricing comparison. Shopify’s listing Video field requires a YouTube URL. Upload the file as unlisted, then paste that URL with thumbnail `docs/app-store/screenshots/listing-video-thumb-1600x900.png`.
+The video is narration-only with a natural Microsoft neural female voice (Ava), timed to the product walkthrough: quantity breaks and mix-and-match on the product page, ribbon badges, Subscribe & Save and progressive gifts, layouts and brand colors, the full offer suite and no-code builder, cart upsells, Pro storefront customization (announcement bar, pop-ups, sticky cart, cart drawer, custom CSS/HTML and rules), AI recommendations, product add-ons and free shipping, funnel and recommendation analytics with optimization tips, checkout discounts and demo coupon codes, and the Free vs $4.99/month Pro ($49/year) and $14.99/month Scale ($149/year) pricing comparison.
+
+YouTube Studio requires a one-time channel verification before description links become clickable and a custom thumbnail can be uploaded. Shopify’s listing Video field requires a YouTube URL and a video no longer than 3 minutes, so use a trimmed cut before switching Feature media from Image to Video.
 
 ## Demo screencast script (~3 min)
 

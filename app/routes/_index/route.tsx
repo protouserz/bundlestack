@@ -245,10 +245,10 @@ export default function App() {
               title={copy.demo.heading}
               aria-label={copy.demo.heading}
             >
-              <source src="/bundlestack-listing.mp4?v=20270101b" type="video/mp4" />
+              <source src="/bundlestack-listing.mp4?v=20270101c" type="video/mp4" />
               <track
                 kind="captions"
-                src="/bundlestack-listing.vtt?v=20270101b"
+                src="/bundlestack-listing.vtt?v=20270101c"
                 srcLang="en"
                 label="English"
                 default

@@ -3,7 +3,6 @@ import {
   PLAN_LABELS,
   PLAN_PRICES,
   getPlanPrice,
-  isPaidPlan,
   normalizeBillingPlan,
   SUPPORT_PLAN,
   type BillingPlan,

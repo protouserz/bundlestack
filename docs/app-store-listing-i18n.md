@@ -1,6 +1,6 @@
 # App Store listing — other languages
 
-Shopify auto-translates the English primary listing into **37 languages** (the same locales the app ships in `app/i18n/*.ts`). Use this file to override the top translated pages so pricing stays Free + Pro, the AI/MCP summary stays consistent, and the curated copy below can be pasted into the Partner listing editor as languages are updated.
+Shopify auto-translates the English primary listing into **37 languages** (the same locales the app ships in `app/i18n/*.ts`). Use this file to override the top translated pages so pricing stays Free + Pro + Scale, the AI/MCP summary stays consistent, and the curated copy below can be pasted into the Partner listing editor as languages are updated.
 
 Paste in **Partners → Apps → BundleStack → Distribution → App Store listing → Edit** (the listing editor currently exposes the English primary listing; adding a language on the primary listing triggers Shopify's translation refresh).
 
@@ -11,22 +11,6 @@ Paste in **Partners → Apps → BundleStack → Distribution → App Store list
 5. Save. Repeat for each language below.
 
 Do not change the English app name. Listing translations cannot be pushed from git — they only go live from Partners.
-
-## Limits
-
-| Field | Max |
-|-------|-----|
-| App name | 30 |
-| Display name (plan) | 18 |
-| Feature line (pricing) | 40 |
-| App card subtitle | 62 |
-| App introduction | 100 |
-| App details | 500 |
-| Feature list item | 80 |
-| Title tag | 60 |
-| Meta description | 160 |
-
-English source: [`app-store-listing.md`](./app-store-listing.md).
 
 ## French (fr)
 
@@ -41,15 +25,13 @@ Paliers de quantité et packs gérables avec l'IA (MCP)
 ### App introduction
 
 ```
-Paliers de quantité, packs, BOGO et cadeaux. Les assistants IA via MCP créent et gèrent les offres.
+Paliers de quantité, packs, BOGO et cadeaux. Pro 4,99 $/mois, Scale 14,99 $/mois.
 ```
 
 ### App details
 
 ```
-BundleStack pose des paliers de quantité et des remises volume sur vos produits. Achetez 2, économisez 10 %. Achetez 3, économisez 15 %. Widget sur la page produit avec badges et Subscribe & Save.
-
-Créez des offres pour produits ou collections : BOGO, cadeaux gratuits et progressifs, mix and match, packs à composer, upsells et coupons. Connectez des assistants IA via MCP : Claude, ChatGPT, Cursor ou tout client MCP peut créer et gérer vos offres. Rapports A/B et sync auto. Installation gratuite.
+Gratuit comprend les offres de base, les rapports et les tests A/B. Pro débloque les ventes incitatives du tiroir de panier, les ventes incitatives au paiement, les barres d’annonces, le CSS/HTML personnalisé, les pop-ups, les règles personnalisées, les recommandations IA, les options de produits, la livraison gratuite, les analyses de l’entonnoir, l’assistance par e-mail et l’accès à l’assistant IA (MCP) pour 4.99 $/mois, facturé via Shopify sur un cycle de 30 jours. Annulez à tout moment.
 ```
 
 ### Features
@@ -89,16 +71,34 @@ Rapports d'offres et tests A/B
 Coupons, sync et santé boutique
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
-Tout du plan Gratuit
-Connecter des assistants IA (MCP)
-Assistance client par e-mail
-Aide pour configurer vos offres
+Tout ce qui est dans Gratuit
+Tiroir du panier et barre d’annonce
+Pop-ups et CSS/HTML personnalisé
+Upsells caisse & page merci
+IA, add-ons & livraison offerte
+Analytique des funnels
+Assistants IA (MCP)
+Support e-mail & règles perso
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+Tout le contenu de Pro
+500k vues/mois
+25k appels MCP/mois
+Historique analytique de 365 jours
+Support prioritaire (24h)
+Volume élevé & multi-boutique
 ```
 
 ## German (de)
@@ -114,15 +114,13 @@ Mengenstaffeln & Bundles mit KI (MCP) verwalten
 ### App introduction
 
 ```
-Mengenstaffeln, Bundles, BOGO & Geschenke. KI-Assistenten via MCP erstellen und verwalten Angebote.
+Mengenstaffeln, Bundles, BOGO & Geschenke. Pro 4,99 $/Monat, Scale 14,99 $/Monat.
 ```
 
 ### App details
 
 ```
-BundleStack setzt Mengenstaffeln und Volumenrabatte auf Ihre Produkte. 2 kaufen, 10 % sparen. 3 kaufen, 15 % sparen. Widget auf der Produktseite mit Badges und Subscribe & Save.
-
-Erstellen Sie Angebote für Produkte oder Kollektionen: BOGO, kostenlose und progressive Geschenke, Mix & Match, Bundle-Builder, Upsells und Coupons. Verbinden Sie KI-Assistenten per MCP, damit Claude, ChatGPT, Cursor oder jeder MCP-Client Angebote erstellen und verwalten. A/B-Tests und Auto-Sync. Kostenlos installieren.
+Kostenlos umfasst Kernangebote, Berichte und A/B-Tests. Pro schaltet Warenkorbschublade-Upsells, Checkout-Upsells, Ankündigungsleisten, benutzerdefiniertes CSS/HTML, Pop-ups, benutzerdefinierte Regeln, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, Trichteranalysen, E-Mail-Support und den Zugang zu KI-Assistenten (MCP) für 4.99 $/Monat frei – abgerechnet über Shopify in einem 30-Tage-Zyklus. Jederzeit kündbar.
 ```
 
 ### Features
@@ -162,16 +160,34 @@ Angebotsberichte & A/B-Tests
 Coupons, Sync & Store-Health
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
 Alles aus Kostenlos
-KI-Assistenten verbinden (MCP)
-E-Mail-Kundensupport
-Hilfe bei der Angebotseinrichtung
+Warenkorbschublade & Ankündigungsleiste
+Pop-ups & benutzerdefiniertes CSS/HTML
+Checkout & Dankeschön-Upsells
+KI-Empfehlungen, Add-ons, Gratisversand
+Funnel-Analysen
+KI-Assistenten (MCP)
+E-Mail-Support & eigene Regeln
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+Alles aus Pro
+500.000 Aufrufe/Monat
+25.000 MCP-Aufrufe/Monat
+365 Tage Analysedaten
+Prioritätsunterstützung (24h)
+Hoher Umfang & mehrere Shops
 ```
 
 ## Spanish (es)
@@ -187,15 +203,13 @@ Tramos de cantidad y packs gestionables con IA (MCP)
 ### App introduction
 
 ```
-Tramos de cantidad, packs, BOGO y regalos. Los asistentes IA vía MCP crean y gestionan ofertas.
+Tramos de cantidad, packs, BOGO y regalos. Pro $4.99/mes, Scale $14.99/mes.
 ```
 
 ### App details
 
 ```
-BundleStack aplica tramos de cantidad y descuentos por volumen en tus productos. Compra 2, ahorra 10 %. Compra 3, ahorra 15 %. Widget en ficha de producto con badges y Subscribe & Save.
-
-Crea ofertas para productos o colecciones: BOGO, regalos gratis y progresivos, mix and match, constructores de packs, upsells y cupones. Conecta asistentes IA por MCP para que Claude, ChatGPT, Cursor o cualquier cliente MCP creen y gestionen ofertas. Tests A/B y sincronización automática. Instalación gratuita.
+Gratis incluye ofertas principales, informes y pruebas A/B. Pro desbloquea upsells en el cajón del carrito, upsells en el pago, barras de anuncios, CSS/HTML personalizados, ventanas emergentes, reglas personalizadas, recomendaciones de IA, complementos de producto, envío gratis, analíticas del embudo, soporte por correo electrónico y acceso a asistentes de IA (MCP) por $4.99/mes, facturado a través de Shopify en un ciclo de 30 días. Cancela cuando quieras.
 ```
 
 ### Features
@@ -235,16 +249,34 @@ Informes y tests A/B
 Cupones, sync y salud de la tienda
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
-Todo lo del plan Gratis
-Conectar asistentes IA (MCP)
-Atención al cliente por email
-Ayuda para configurar ofertas
+Todo lo de Gratis
+Cajón de carrito y barra de anuncios
+Pop-ups y CSS/HTML personalizados
+Upsells en pago y página de gracias
+IA, complementos y envío gratis
+Analítica de embudos
+Asistentes de IA (MCP)
+Soporte email y reglas propias
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+Todo lo de Pro
+500k vistas/mes
+25k llamadas MCP/mes
+Historial de análisis de 365 días
+Soporte prioritario (24h)
+Alto volumen y múltiples tiendas
 ```
 
 ## Brazilian Portuguese (pt-BR)
@@ -260,15 +292,13 @@ Faixas de quantidade e kits gerenciáveis com IA (MCP)
 ### App introduction
 
 ```
-Faixas de quantidade, kits, BOGO e brindes. Assistentes de IA via MCP criam e gerenciam ofertas.
+Faixas de quantidade, kits, BOGO e brindes. Pro $4,99/mês, Scale $14,99/mês.
 ```
 
 ### App details
 
 ```
-O BundleStack aplica faixas de quantidade e descontos por volume nos seus produtos. Leve 2, economize 10 %. Leve 3, economize 15 %. Widget na página do produto com badges e Subscribe & Save.
-
-Crie ofertas para produtos ou coleções: BOGO, brindes grátis e progressivos, mix and match, montagem de kits, upsells e cupons. Conecte assistentes de IA via MCP para que Claude, ChatGPT, Cursor ou qualquer cliente MCP criem e gerenciem ofertas. Testes A/B e sincronização automática. Instalação grátis.
+Grátis inclui ofertas principais, relatórios e testes A/B. Pro desbloqueia upsells na gaveta do carrinho, upsells no checkout, barras de anúncios, CSS/HTML personalizados, pop-ups, regras personalizadas, recomendações de IA, complementos de produto, frete grátis, análises de funil, suporte por e-mail e acesso a assistentes de IA (MCP) por $4.99/mês, cobrado via Shopify em um ciclo de 30 dias. Cancele quando quiser.
 ```
 
 ### Features
@@ -308,16 +338,34 @@ Relatórios e testes A/B
 Cupons, sync e saúde da loja
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
-Tudo do plano Grátis
-Conectar assistentes de IA (MCP)
-Atendimento por e-mail
-Ajuda para configurar ofertas
+Tudo do Grátis
+Gaveta do carrinho e barra de anúncios
+Pop-ups e CSS/HTML personalizado
+Upsells no checkout e pós-compra
+IA, complementos e frete grátis
+Análise de funil
+Assistentes de IA (MCP)
+Suporte por e-mail e regras
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+Tudo do Pro
+500 mil visualizações/mês
+25 mil chamadas MCP/mês
+Histórico de análises de 365 dias
+Suporte prioritário (24h)
+Alto volume e multi-loja
 ```
 
 ## Dutch (nl)
@@ -333,15 +381,13 @@ Staffelkortingen en bundels beheren met AI (MCP)
 ### App introduction
 
 ```
-Staffelkortingen, bundels, BOGO en cadeaus. AI-assistenten via MCP maken en beheren aanbiedingen.
+Kwantumkortingen, bundels en upsells. Pro $4,99/maand, Scale $14,99/maand, 14 dagen proefperiode.
 ```
 
 ### App details
 
 ```
-BundleStack zet staffelkortingen en volumerabatten op je producten. Koop 2, bespaar 10 %. Koop 3, bespaar 15 %. Widget op de productpagina met badges en Subscribe & Save.
-
-Maak aanbiedingen voor producten of collecties: BOGO, gratis en progressieve cadeaus, mix and match, bundelbouwers, upsells en kortingscodes. Verbind AI-assistenten via MCP zodat Claude, ChatGPT, Cursor of elke MCP-client aanbiedingen beheren. A/B-tests en automatische sync. Gratis te installeren.
+Gratis omvat kernaanbiedingen, rapportage en A/B-tests. Pro ontgrendelt winkelwagenlade-upsells, checkout-upsells, aankondigingsbalken, aangepaste CSS/HTML, pop-ups, aangepaste regels, AI-aanbevelingen, productaddons, gratis verzending, trechteranalyse, e-mailondersteuning en toegang tot AI-assistenten (MCP) voor $4.99/maand, gefactureerd via Shopify in een cyclus van 30 dagen. Altijd opzegbaar.
 ```
 
 ### Features
@@ -381,16 +427,34 @@ Aanbiedingsrapporten en A/B-tests
 Coupons, sync en winkelgezondheid
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
-Alles uit Gratis
-AI-assistenten verbinden (MCP)
-Klantensupport via e-mail
-Hulp bij het instellen van aanbiedingen
+Alles van Gratis
+Winkelwagenlade & aankondigingsbalk
+Pop-ups & aangepaste CSS/HTML
+Afrekenen & bedank-upsells
+AI, extra's & gratis verzending
+Funnelanalyse
+AI-assistenten (MCP)
+E-mailondersteuning & eigen regels
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+Alles uit Pro
+500k weergaven/maand
+25k MCP-oproepen/maand
+365 dagen analyseggeschiedenis
+Prioriteitsondersteuning (24u)
+Hoge volume & meerdere winkels
 ```
 
 ## Danish (da)
@@ -406,15 +470,13 @@ Mængderabatter og bundler du styrer med AI (MCP)
 ### App introduction
 
 ```
-Mængderabatter, bundler, BOGO og gaver. AI-assistenter via MCP opretter og styrer tilbud.
+Mængderabatter, pakker og mer-salg. Pro $4,99/md., Scale $14,99/md., 14-dages prøveperiode.
 ```
 
 ### App details
 
 ```
-BundleStack sætter mængderabatter og volumenrabatter på dine produkter. Køb 2, spar 10 %. Køb 3, spar 15 %. Widget på produktsiden med badges og Subscribe & Save.
-
-Opret tilbud til produkter eller kollektioner: BOGO, gratis og progressive gaver, mix and match, bundle-byggere, upsells og kuponer. Forbind AI-assistenter via MCP, så Claude, ChatGPT, Cursor eller enhver MCP-klient kan styre tilbud. A/B-tests og auto-sync. Gratis at installere.
+Gratis inkluderer kernetilbud, rapportering og A/B-test. Pro låser op for vognskuffe-upsells, checkout-upsells, annoncebjælker, tilpasset CSS/HTML, pop-ups, tilpassede regler, AI-anbefalinger, produkttilføjelser, gratis fragt, tragtanalyse, e-mail-support og adgang til AI-assistenter (MCP) for $4.99/måned, faktureret via Shopify i en 30-dages cyklus. Annuller når som helst.
 ```
 
 ### Features
@@ -454,16 +516,34 @@ Tilbudsrapporter og A/B-tests
 Kuponer, sync og butikssundhed
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
-Alt fra Gratis
-Forbind AI-assistenter (MCP)
-Kundesupport via e-mail
-Hjælp til opsætning af tilbud
+Alt i Gratis
+Indkøbskurvskuffe og meddelelseslinje
+Pop-ups og tilpasset CSS/HTML
+Kassen og tak-for-købet upsells
+AI-anbefalinger, tilføjelser & fri fragt
+Tragtanalyse
+AI-assistenter (MCP)
+E-mail support & egne regler
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+Alt i Pro
+500k visninger/måned
+25k MCP-opkald/måned
+365 dages analysehistorik
+Prioriteret support (24 t)
+Højt volumen & flere butikker
 ```
 
 ## Swedish (sv)
@@ -479,15 +559,13 @@ Mängdrabatter och paket du styr med AI (MCP)
 ### App introduction
 
 ```
-Mängdrabatter, paket, BOGO och gåvor. AI-assistenter via MCP skapar och hanterar erbjudanden.
+Kvantitetsrabatter, paket och merförsäljning. Pro $4,99/mån, Scale $14,99/mån, 14-dagars provperiod.
 ```
 
 ### App details
 
 ```
-BundleStack sätter mängdrabatter och volymrabatter på dina produkter. Köp 2, spara 10 %. Köp 3, spar 15 %. Widget på produktsidan med badges och Subscribe & Save.
-
-Skapa erbjudanden för produkter eller kollektioner: BOGO, gratis och progressiva gåvor, mix and match, paketbyggare, upsells och kuponger. Koppla AI-assistenter via MCP så att Claude, ChatGPT, Cursor eller valfri MCP-klient kan hantera erbjudanden. A/B-tester och auto-sync. Gratis att installera.
+Gratis inkluderar kärnerbjudanden, rapportering och A/B-testning. Pro låser upp kundvagnsutdrags-uppsäljningar, kassa-upsells, meddelandefält, anpassad CSS/HTML, pop-ups, anpassade regler, AI-rekommendationer, produkttillägg, fri frakt, försäljningstrattanalys, e-postsupport och åtkomst till AI-assistenter (MCP) för $4.99/månad, fakturerad via Shopify på en 30-dagarscykel. Avbryt när som helst.
 ```
 
 ### Features
@@ -527,16 +605,34 @@ Erbjudanderapporter och A/B-tester
 Kuponger, sync och butikshälsa
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
 Allt i Gratis
-Anslut AI-assistenter (MCP)
-Kundsupport via e-post
-Hjälp med att ställa in erbjudanden
+Kundvagnslåda och meddelandefält
+Pop-ups och anpassad CSS/HTML
+Kassan och tack-säljkampanjer
+AI, tillägg & fri frakt
+Funnel-analys
+AI-assistenter (MCP)
+E-postsupport och anpassade regler
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+Allt i Pro
+500 000 visningar/månad
+25 000 MCP-anrop/månad
+365 dagars analysdata
+Prioriterat stöd (24h)
+Hög volym & flera butiker
 ```
 
 ## Simplified Chinese (zh-CN)
@@ -552,15 +648,13 @@ Partners label: **Chinese (Simplified)**. Overrides Shopify auto-translation.
 ### App introduction
 
 ```
-数量阶梯、组合、买赠与赠品。AI 助手通过 MCP 创建并管理优惠。
+数量折扣、捆绑与追加销售。Pro $4.99/月，Scale $14.99/月，14天免费试用。
 ```
 
 ### App details
 
 ```
-BundleStack 在商品上设置数量阶梯和满量折扣。买2件省10%，买3件省15%。商品页显示优惠组件、徽章和 Subscribe & Save。
-
-可为商品或商品系列创建优惠：BOGO、免费赠品、阶梯赠品、混搭组合、组合搭建器、加购推荐和优惠券。通过 MCP 连接 AI 助手，Claude、ChatGPT、Cursor 或任意 MCP 客户端都能创建和管理优惠。包含数据报告与 A/B 测试。折扣自动同步。可免费安装。
+免费版包含核心优惠、报告和 A/B 测试。Pro 以每月 $4.99 解锁购物车抽屉增销、结账增销、公告栏、自定义 CSS/HTML、弹出窗口、自定义规则、AI 推荐、产品附加项、免运费、漏斗分析、邮件支持及 AI 助手访问权限（MCP），通过 Shopify 按 30 天周期计费。可随时取消。
 ```
 
 ### Features
@@ -600,21 +694,39 @@ Subscribe & Save、混搭组合与组合搭建器
 优惠券、同步与店铺健康
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
 包含免费版全部功能
-连接 AI 助手（MCP）
-电子邮件客户支持
-优惠设置协助
+购物车抽屉和公告栏
+弹出窗口和自定义 CSS/HTML
+结账和感谢页追加销售
+AI 推荐、附加功能和免费配送
+漏斗分析
+AI 助手（MCP）
+电子邮件支持和自定义规则
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+包含 Pro 的全部功能
+每月 50 万次观看
+每月 2.5 万次 MCP 调用
+365 天分析历史
+优先支持（24 小时）
+高流量和多店铺
 ```
 
 ## Italian (it)
 
-Partners label: **Italian**.
+Partners label: **Italian**. Overrides Shopify auto-translation.
 
 ### App card subtitle (Tagline)
 
@@ -625,15 +737,13 @@ Sconti quantità e bundle gestibili con AI (MCP)
 ### App introduction
 
 ```
-Sconti quantità, bundle, BOGO e omaggi. Gli assistenti AI via MCP creano e gestiscono offerte.
+Sconti per quantità, pacchetti e upsell. Pro $4,99/mese, Scale $14,99/mese, prova di 14 giorni.
 ```
 
 ### App details
 
 ```
-BundleStack applica sconti per quantità e volume sui tuoi prodotti. Compra 2, risparmia 10 %. Compra 3, risparmia 15 %. Widget nella scheda prodotto con badge e Subscribe & Save.
-
-Crea offerte per prodotti o collezioni: BOGO, omaggi gratuiti e progressivi, mix and match, bundle builder, upsell e coupon. Collega assistenti AI via MCP così Claude, ChatGPT, Cursor o qualsiasi client MCP possono gestire offerte. Test A/B e sync automatica. Installazione gratuita.
+Gratis include offerte principali, reportistica e test A/B. Pro sblocca upsell nel cassetto del carrello, upsell al pagamento, barre degli annunci, CSS/HTML personalizzati, pop-up, regole personalizzate, raccomandazioni AI, componenti aggiuntivi del prodotto, spedizione gratuita, analisi del funnel, supporto via email e accesso agli assistenti AI (MCP) per $4.99/mese, fatturato tramite Shopify con un ciclo di 30 giorni. Annulla in qualsiasi momento.
 ```
 
 ### Features
@@ -673,21 +783,39 @@ Report offerte e test A/B
 Coupon, sync e salute del negozio
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
-Tutto del piano Gratis
-Collega assistenti AI (MCP)
-Assistenza clienti via email
-Aiuto per configurare le offerte
+Tutto di Gratis
+Carrello e barra degli annunci
+Popup e CSS/HTML personalizzati
+Upsell checkout e pagina grazie
+IA, add-on e spedizione gratuita
+Analisi del funnel
+Assistenti AI (MCP)
+Supporto email e regole personalizzate
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+Tutto di Pro
+500k visualizzazioni/mese
+25k chiamate MCP/mese
+Storico analitico di 365 giorni
+Supporto prioritario (24h)
+Alto volume e multi-negozio
 ```
 
 ## Japanese (ja)
 
-Partners label: **Japanese**.
+Partners label: **Japanese**. Overrides Shopify auto-translation.
 
 ### App card subtitle (Tagline)
 
@@ -698,15 +826,13 @@ Partners label: **Japanese**.
 ### App introduction
 
 ```
-数量割引、バンドル、BOGO、ギフト。AIアシスタントがMCPでオファーを作成・管理。
+数量割引、バンドル＆アップセル。Pro $4.99/月、Scale $14.99/月、14日間の無料体験。
 ```
 
 ### App details
 
 ```
-BundleStackは商品に数量割引とボリュームディスカウントを設定します。2点購入で10%オフ、3点で15%オフ。商品ページにバッジとSubscribe & Save付きのウィジェットを表示します。
-
-商品またはコレクション向けにBOGO、無料ギフト、プログレッシブギフト、ミックス＆マッチ、バンドルビルダー、アップセル、クーポンを作成できます。MCPでAIアシスタントを接続すれば、Claude、ChatGPT、Cursor、その他MCPクライアントからオファーを作成・管理できます。レポートとA/Bテスト付き。割引は自動同期。無料でインストール。
+無料プランにはコアオファー、レポート、A/B テストが含まれます。Pro ではカートドロワーのアップセル、チェックアウトアップセル、アナウンスメントバー、カスタム CSS/HTML、ポップアップ、カスタムルール、AI レコメンデーション、商品アドオン、送料無料、ファネル分析、メールサポート、AI アシスタントアクセス（MCP）が月額 $4.99 で利用でき、Shopify を通じて 30 日サイクルで請求されます。いつでもキャンセルできます。
 ```
 
 ### Features
@@ -746,21 +872,39 @@ Subscribe & Save、ミックス＆マッチ、バンドルビルダー
 クーポン、同期、ストア健全性
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
-無料プランの全機能
-AIアシスタントを接続（MCP）
-メールのカスタマーサポート
-オファー設定のサポート
+無料プランのすべて
+カートドロワーとアナウンスバー
+ポップアップとカスタムCSS/HTML
+チェックアウトとサンキューアップセル
+AI推奨、アドオン、無料配送
+ファネル分析
+AIアシスタント（MCP）
+メールサポートとカスタムルール
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+Proのすべて
+月間50万ビュー
+月間25,000件のMCPコール
+365日分の分析履歴
+優先サポート（24時間）
+大量・複数ストア対応
 ```
 
 ## Korean (ko)
 
-Partners label: **Korean**.
+Partners label: **Korean**. Overrides Shopify auto-translation.
 
 ### App card subtitle (Tagline)
 
@@ -771,15 +915,13 @@ Partners label: **Korean**.
 ### App introduction
 
 ```
-수량 할인, 번들, BOGO, 사은품. AI 도우미가 MCP로 오퍼를 만들고 관리합니다.
+수량 할인, 번들 및 업셀. Pro $4.99/월, Scale $14.99/월, 14일 무료 체험.
 ```
 
 ### App details
 
 ```
-BundleStack은 상품에 수량 할인과 볼륨 할인을 적용합니다. 2개 구매 시 10% 할인, 3개 구매 시 15% 할인. 배지와 Subscribe & Save가 포함된 위젯이 상품 페이지에 표시됩니다.
-
-상품 또는 컬렉션용 오퍼를 만드세요. BOGO, 무료 사은품, 단계별 사은품, 믹스 앤 매치, 번들 빌더, 업셀, 쿠폰을 제공합니다. MCP로 AI 도우미를 연결하면 Claude, ChatGPT, Cursor 또는 모든 MCP 클라이언트가 오퍼를 만들고 관리할 수 있습니다. 리포트와 A/B 테스트 포함. 할인 자동 동기화. 무료로 설치하세요.
+무료에는 핵심 오퍼, 보고, A/B 테스트가 포함됩니다. Pro는 장바구니 드로어 업셀, 체크아웃 업셀, 공지 바, 맞춤 CSS/HTML, 팝업, 맞춤 규칙, AI 추천, 제품 추가 옵션, 무료 배송, 퍼널 분석, 이메일 지원, AI 어시스턴트 액세스(MCP)를 월 $4.99에 제공하며 Shopify를 통해 30일 주기로 청구됩니다. 언제든지 취소할 수 있습니다.
 ```
 
 ### Features
@@ -819,21 +961,39 @@ Subscribe & Save, 믹스 앤 매치, 번들 빌더
 쿠폰, 동기화, 스토어 상태
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
 무료 플랜의 모든 기능
-AI 도우미 연결(MCP)
-이메일 고객 지원
-오퍼 설정 도움
+장바구니 서랍 및 공지 바
+팝업 및 맞춤 CSS/HTML
+결제 및 감사 페이지 업셀
+AI 추천, 추가 기능 및 무료 배송
+펀넬 분석
+AI 어시스턴트 (MCP)
+이메일 지원 및 맞춤 규칙
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+Pro의 모든 기능
+월 50만 뷰
+월 2만 5천 MCP 호출
+365일 분석 기록
+우선 지원 (24시간)
+대용량 및 다중 매장
 ```
 
 ## Traditional Chinese (zh-TW)
 
-Partners label: **Chinese (Traditional)**.
+Partners label: **Chinese (Traditional)**. Overrides Shopify auto-translation.
 
 ### App card subtitle (Tagline)
 
@@ -844,15 +1004,13 @@ Partners label: **Chinese (Traditional)**.
 ### App introduction
 
 ```
-數量階梯、組合、買贈與贈品。AI 助手透過 MCP 建立並管理優惠。
+數量折扣、套裝與加購。Pro $4.99/月，Scale $14.99/月，14 天免費試用。
 ```
 
 ### App details
 
 ```
-BundleStack 在商品上設定數量階梯和滿量折扣。買2件省10%，買3件省15%。商品頁顯示優惠元件、徽章和 Subscribe & Save。
-
-可為商品或商品系列建立優惠：BOGO、免費贈品、階梯贈品、混搭組合、組合建立器、加購推薦和優惠券。透過 MCP 連接 AI 助手，Claude、ChatGPT、Cursor 或任何 MCP 用戶端都能建立和管理優惠。包含資料報告與 A/B 測試。折扣自動同步。可免費安裝。
+免費版包含核心優惠、報告和 A/B 測試。Pro 以每月 $4.99 解鎖購物車抽屜加購、結帳加購、公告欄、自訂 CSS/HTML、彈出視窗、自訂規則、AI 推薦、產品附加項、免運費、漏斗分析、電子郵件支援及 AI 助理存取權限（MCP），透過 Shopify 以 30 天週期計費。可隨時取消。
 ```
 
 ### Features
@@ -892,14 +1050,32 @@ Subscribe & Save、混搭組合與組合建立器
 優惠券、同步與店鋪健康
 ```
 
-### Pricing — Pro ($2 / month)
+### Pricing — Pro ($4.99 / month or $49 / year, 14-day free trial)
 
 **Display name:** `Pro`
 
 **Features:**
 ```
 包含免費版全部功能
-連接 AI 助手（MCP）
-電子郵件客戶支援
-優惠設定協助
+購物車抽屜和公告欄
+彈出窗口及自訂 CSS/HTML
+結帳及感謝頁面加購
+AI 推薦、附加功能及免運
+銷售漏斗分析
+AI 助手 (MCP)
+電子郵件支援及自訂規則
+```
+
+### Pricing — Scale ($14.99 / month or $149 / year, 14-day free trial)
+
+**Display name:** `Scale`
+
+**Features:**
+```
+包含 Pro 的全部功能
+每月 50 萬次瀏覽
+每月 2.5 萬次 MCP 呼叫
+365 天分析歷史
+優先支援（24 小時）
+高流量與多商店
 ```

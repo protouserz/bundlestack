@@ -38,7 +38,7 @@ describe("localized structured data", () => {
     expect(video["@id"]).toBe(
       "https://bundlestack.jitechnologysolutions.com/#demo-video",
     );
-    expect(schema.offers.map((offer) => offer.price)).toEqual(["0", "2"]);
+    expect(schema.offers.map((offer) => offer.price)).toEqual(["0", "4.99", "14.99"]);
     expect(schema.offers.every((offer) => offer.priceCurrency === "USD")).toBe(
       true,
     );
@@ -125,7 +125,7 @@ describe("localized structured data", () => {
       expect(app.subjectOf, locale).toEqual({ "@id": video["@id"] });
       expect(video.inLanguage, locale).toBe(locale);
       expect(video.name.trim().length, locale).toBeGreaterThan(0);
-      expect(app.offers.map((o) => o.price), locale).toEqual(["0", "2"]);
+      expect(app.offers.map((o) => o.price), locale).toEqual(["0", "4.99", "14.99"]);
       expect(app.featureList.every((f) => f.trim().length > 0), locale).toBe(
         true,
       );

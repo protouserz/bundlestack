@@ -4,6 +4,7 @@ import {
   resolveBillingPlan,
   resolveCurrentBillingPlan,
   resolvePendingBillingPlan,
+  resolvePendingBillingPeriod,
 } from "./bundle.server";
 
 describe("resolveBillingPlan", () => {
@@ -12,15 +13,25 @@ describe("resolveBillingPlan", () => {
     expect(resolveBillingPlan(["Some other app plan"])).toBe("free");
   });
 
-  it("maps active Shopify subscription names to Support", () => {
-    expect(resolveBillingPlan([SHOPIFY_BILLING_PLANS.SUPPORT])).toBe("starter");
-    expect(resolveBillingPlan([SHOPIFY_BILLING_PLANS.STARTER])).toBe("starter");
-    expect(resolveBillingPlan([SHOPIFY_BILLING_PLANS.SCALE])).toBe("starter");
-    expect(resolveBillingPlan([SHOPIFY_BILLING_PLANS.PRO])).toBe("starter");
+  it("maps active Shopify subscription names to tiers", () => {
+    expect(resolveBillingPlan([SHOPIFY_BILLING_PLANS.SUPPORT])).toBe("pro");
+    expect(resolveBillingPlan([SHOPIFY_BILLING_PLANS.STARTER])).toBe("pro");
+    expect(resolveBillingPlan([SHOPIFY_BILLING_PLANS.PRO])).toBe("pro");
+    expect(resolveBillingPlan([SHOPIFY_BILLING_PLANS.PRO_ANNUAL])).toBe("pro");
+    expect(resolveBillingPlan([SHOPIFY_BILLING_PLANS.SCALE])).toBe("scale");
+    expect(resolveBillingPlan([SHOPIFY_BILLING_PLANS.SCALE_ANNUAL])).toBe(
+      "scale",
+    );
   });
 
-  it("treats any paid subscription as Support", () => {
-    expect(resolveBillingPlan(["Starter", "Growth"])).toBe("starter");
+  it("picks the highest active tier when multiple subscriptions exist", () => {
+    expect(
+      resolveBillingPlan([
+        SHOPIFY_BILLING_PLANS.PRO,
+        SHOPIFY_BILLING_PLANS.SCALE,
+      ]),
+    ).toBe("scale");
+    expect(resolveBillingPlan(["Starter", "Growth"])).toBe("scale");
   });
 });
 
@@ -33,7 +44,7 @@ describe("resolveCurrentBillingPlan", () => {
         chargeId: "123",
         storedPlan: "free",
       }),
-    ).toBe("starter");
+    ).toBe("pro");
   });
 
   it("does not upgrade from plan_handle or charge_id alone", () => {
@@ -75,8 +86,21 @@ describe("resolvePendingBillingPlan", () => {
     expect(resolvePendingBillingPlan("invalid")).toBeNull();
   });
 
-  it("returns paid tiers when pending", () => {
-    expect(resolvePendingBillingPlan("starter")).toBe("starter");
+  it("returns paid tiers when pending and normalizes legacy starter", () => {
+    expect(resolvePendingBillingPlan("starter")).toBe("pro");
     expect(resolvePendingBillingPlan("pro")).toBe("pro");
+    expect(resolvePendingBillingPlan("scale")).toBe("scale");
+    expect(resolvePendingBillingPlan("pro:annual")).toBe("pro");
+    expect(resolvePendingBillingPlan("scale:annual")).toBe("scale");
+  });
+});
+
+describe("resolvePendingBillingPeriod", () => {
+  it("reads the period suffix from pending billing values", () => {
+    expect(resolvePendingBillingPeriod("pro:annual")).toBe("annual");
+    expect(resolvePendingBillingPeriod("scale:annual")).toBe("annual");
+    expect(resolvePendingBillingPeriod("pro")).toBe("monthly");
+    expect(resolvePendingBillingPeriod("scale")).toBe("monthly");
+    expect(resolvePendingBillingPeriod("")).toBe("monthly");
   });
 });

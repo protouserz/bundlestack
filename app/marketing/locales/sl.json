@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Količinski popusti in stopenjske cene",
-    "description": "Osnovne ponudbe, paketi, predal vozička, nadgradnje vozička/plačila, AI priporočila in analitika prodajnega lijaka za Shopify. Brezplačno; Pro 2 $/mesec."
+    "description": "Osnovne ponudbe, paketi, predal vozička, nadgradnje vozička/plačila, AI priporočila in analitika prodajnega lijaka za Shopify. Brezplačno; Pro 4.99 $/mesec."
   },
   "hero": {
     "titleBefore": "Spremenite posamezna naročila v ",
     "titleHighlight": "večje vozičke",
-    "text": "Osnovne ponudbe, BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalnik paketov in nadgradnje vozička na načrtu Brezplačno — Kupi 2 in prihrani 10 %, Kupi 3 in prihrani 15 % — z widgetom na strani izdelka, oznakami za fotografije in samodejno sinhronizacijo Shopify popustov. Pro stane 2 $/mesec za obvestilno vrstico, predal vozička, pojavna okna, lepljivi voziček, prilagojene CSS, HTML in pravila, nadgradnje na strani plačila in zahvale, AI priporočila, dodatki k izdelkom, brezplačno pošiljanje in analitiko prodajnega lijaka.",
+    "text": "Osnovne ponudbe, BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalnik paketov in nadgradnje vozička na načrtu Brezplačno — Kupi 2 in prihrani 10 %, Kupi 3 in prihrani 15 % — z widgetom na strani izdelka, oznakami za fotografije in samodejno sinhronizacijo Shopify popustov. Pro stane 4.99 $/mesec za obvestilno vrstico, predal vozička, pojavna okna, lepljivi voziček, prilagojene CSS, HTML in pravila, nadgradnje na strani plačila in zahvale, AI priporočila, dodatki k izdelkom, brezplačno pošiljanje in analitiko prodajnega lijaka.",
     "imageAlt": "Stran izdelka s stopnjama Nakup 2 in Nakup 3 količinski popusti ter izbirnikom za mešanje in ujemanje",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "osnovne ponudbe, brez omejitve"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "Podpora po e-pošti"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Vse, kar potrebujete za rast AOV",
-    "subheading": "BundleStack obdrži osnovne ponudbe, BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalnik paketov in pogosto kupljeno skupaj na načrtu Brezplačno. Pro stane 2 $/mesec za obvestilne vrstice, predal vozička, pojavna okna, prilagojene CSS in HTML, prilagojena pravila, nadgradnje na strani plačila in zahvale, AI priporočila, dodatke, brezplačno pošiljanje in analitiko prodajnega lijaka.",
+    "subheading": "BundleStack obdrži osnovne ponudbe, BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalnik paketov in pogosto kupljeno skupaj na načrtu Brezplačno. Pro stane 4.99 $/mesec za obvestilne vrstice, predal vozička, pojavna okna, prilagojene CSS in HTML, prilagojena pravila, nadgradnje na strani plačila in zahvale, AI priporočila, dodatke, brezplačno pošiljanje in analitiko prodajnega lijaka.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Cene",
-    "subheading": "Začni s paketom Brezplačno. Nadgradi na Pro za prilagajanje trgovine, dodatke pri zaključku nakupa, priporočila AI, dodatke k izdelkom, brezplačno pošiljanje, analitiko lijaka, podporo prek e-pošte in pomočnike AI (MCP).",
+    "subheading": "Začni s paketom Brezplačno. Nadgradi na Pro za prilagajanje trgovine, dodatke pri zaključku nakupa, priporočila AI, dodatke k izdelkom, brezplačno pošiljanje, analitiko lijaka, podporo prek e-pošte in pomočnike AI (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "za vedno",
     "month": "mesec",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Ohrani vse funkcije Brezplačno in dodaj prilagajanje trgovine, dodatke pri zaključku nakupa, priporočila AI, dodatke k izdelkom, brezplačno pošiljanje, analitiko lijaka, podporo prek e-pošte in pomočnike AI (MCP).",
+        "price": "$4.99",
+        "blurb": "Ohrani vse funkcije Brezplačno in dodaj prilagajanje trgovine, dodatke pri zaključku nakupa, priporočila AI, dodatke k izdelkom, brezplačno pošiljanje, analitiko lijaka, podporo prek e-pošte in pomočnike AI (MCP). $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Vse iz Brezplačnega",
           "Obvestilna vrstica, pojavna okna, lepljiv voziček in predal vozička",
@@ -184,7 +184,21 @@
           "Vsebina spletne trgovine v več jezikih",
           "Priporočila AI, dodatki k izdelkom in brezplačna dostava",
           "Analitika lijaka, atribucija in nasveti za optimizacijo",
-          "Podpora prek e-pošte in pomočniki AI (MCP)"
+          "Podpora prek e-pošte in pomočniki AI (MCP)",
+          "Do 100 tis. ogledov in 5 tis. klicev MCP/mesec"
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Omejitve za velik obseg, 365-dnevna analitika in prednostna podpora $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Vse iz Pro",
+          "Do 500 tis. ogledov in 25 tis. klicev MCP/mesec",
+          "Zgodovina analitike za 365 dni",
+          "Prednostna e-poštna podpora (odgovor v 24 urah)",
+          "Za trgovine z velikim obsegom in ekipe z več trgovinami"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Kako se primerjamo z drugimi aplikacijami",
-    "subheading": "Bundler, Pumper in Kaching vodita osnovne ponudbe, medtem ko Bold in Rebuy pokrivata širše področje trgovinskih storitev. Nekateri omejijo brezplačne pakete glede na prihodke ali zaračunavajo več vsak mesec. BundleStack ohranja svoje osnovne vrste ponudb — plus osnovno poročanje in A/B testiranje — brezplačno, medtem ko Pro stane 2 $/mesec za obvestilne vrstice, predal vozička, prilagojene CSS in HTML, dodatke pri nakupu, AI priporočila, dodatke, brezplačno dostavo in analitiko prodajnega lijaka.",
+    "subheading": "Bundler, Pumper in Kaching vodita osnovne ponudbe, medtem ko Bold in Rebuy pokrivata širše področje trgovinskih storitev. Nekateri omejijo brezplačne pakete glede na prihodke ali zaračunavajo več vsak mesec. BundleStack ohranja svoje osnovne vrste ponudb — plus osnovno poročanje in A/B testiranje — brezplačno, medtem ko Pro stane 4.99 $/mesec za obvestilne vrstice, predal vozička, prilagojene CSS in HTML, dodatke pri nakupu, AI priporočila, dodatke, brezplačno dostavo in analitiko prodajnega lijaka. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Kar dobiš",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Tipična cena",
-        "us": "Brezplačno osnovne ponudbe za vedno; Pro 2 $/mesec za trgovino, zaključek nakupa in analitiko",
+        "us": "Brezplačno osnovne ponudbe za vedno; Pro 4.99 $/mesec za trgovino, zaključek nakupa in analitiko · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: brezplačen paket (Premium 9,99 USD/mesec, Executive 19,99 USD/mesec); Pumper: Brezplačni načrt do 300 USD dodanega prihodka, plačilo 9,99 USD–49,99 USD/mesec; Kaching: 14,99 USD–59,99 USD/mesec",
         "suites": "Bold Bundles: cene po meri, pogosto 29–129 USD/mesec; polni AOV paketi stanejo več"
       },
       {
         "label": "Brezplačni načrt in omejitve prihodkov",
-        "us": "Osnovne ponudbe v paketu Brezplačno brez omejitve prihodkov; Pro stane fiksno 2 $/mesec",
+        "us": "Osnovne ponudbe v paketu Brezplačno brez omejitve prihodkov; Pro stane fiksno 4.99 $/mesec · Scale $14.99/mo ($149/yr)",
         "specialists": "Brezplačni načrt Bundler nima omejitve prihodkov; Brezplačni paket Pumper je omejen na 300 USD; Kaching nima brezplačnega paketa za trgovine v živo",
         "suites": "Običajno poskusno ali samo plačano"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "Podpora po e-pošti",
-        "us": "Pro (2 $/mesec) s prilagajanjem izložbe, nadprodajami pri zaključku nakupa, priporočili AI, dodatki, brezplačnim pošiljanjem, analitiko prodajnega lijaka in pomočniki AI (MCP)",
+        "us": "Podpora po e-pošti, pomočniki AI (MCP) in preklic kadar koli · Prednostna e-poštna podpora (odgovor v 24 urah)",
         "specialists": "Običajno plačano; Podpora za Bundler temelji na e-pošti",
         "suites": "Običajno višje stopnje"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Kjer zmaga BundleStack",
     "wins": [
       "Brezplačen načrt brez omejitve prihodkov za količinske odmore, BOGO, brezplačna darila, mešanje in povezovanje, graditelje svežnjev, dražje v vozičku in kupone.",
-      "Pro stane 2 $/mesec za prilagajanje trgovine, dodatke pri zaključku nakupa, AI priporočila, dodatke k izdelkom, brezplačno dostavo, analitiko prodajnega lijaka, e-poštno podporo in AI asistente (MCP) — manj kot Bundler Premium (9,99 $), Pumper (9,99–49,99 $) in Kaching (14,99–59,99 $).",
+      "Pro stane 4.99 $/mesec za prilagajanje trgovine, dodatke pri zaključku nakupa, AI priporočila, dodatke k izdelkom, brezplačno dostavo, analitiko prodajnega lijaka, e-poštno podporo in AI asistente (MCP) — manj kot Bundler Premium (9,99 $), Pumper (9,99–49,99 $) in Kaching (14,99–59,99 $). Scale: $14.99/mo ($149/yr) — Omejitve za velik obseg, 365-dnevna analitika in prednostna podpora.",
       "Poročanje na ravni ponudbe in osnovno A/B testiranje sta vključena v brezplačno storitev, nista zaklenjena za višjo stopnjo.",
       "Popusti veljajo samodejno na blagajni prek Shopify Function in ne kode, ki jo morajo vnesti kupci.",
       "Skrbnik ostaja majhen: izberite izdelke, nastavite stopnje, objavite — in odstranitev odstrani popuste BundleStack ustvarjene."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Količinski popusti, BOGO, brezplačna darila in dodatne prodaje za Shopify · Začnite brezplačno, Pro 2 $/mesec",
+    "line": "**BundleStack** · Količinski popusti, BOGO, brezplačna darila in dodatne prodaje za Shopify · Začnite brezplačno, Pro 4.99 $/mesec · Scale $14.99/mo",
     "appStore": "Shopify App Store",
     "privacy": "Politika zasebnosti",
     "support": "Podpora"

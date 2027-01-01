@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack : Remises par quantité et remises sur volume",
-    "description": "Offres de base, forfaits, tiroir de panier, upsells panier/caisse, IA et analyse d'entonnoir pour Shopify. Gratuit ; Pro 2 $/mois."
+    "description": "Offres de base, forfaits, tiroir de panier, upsells panier/caisse, IA et analyse d'entonnoir pour Shopify. Gratuit ; Pro 4.99 $/mois."
   },
   "hero": {
     "titleBefore": "Transformez des commandes uniques en ",
     "titleHighlight": "paniers plus volumineux",
-    "text": "Offres de base, BOGO, cadeaux, mix and match, créateur de lots et ventes incitatives de panier avec le forfait Gratuit : achetez-en 2 économisez 10 %, achetez-en 3 économisez 15 % – avec un widget de page produit, des balises photo et une synchronisation automatique des remises Shopify. Pro coûte 2 $/mois pour la barre d'annonce, le tiroir de panier, les fenêtres contextuelles, le panier collant, les CSS, HTML et les règles personnalisés, les ventes incitatives des pages de paiement et de remerciement, les recommandations d'IA, les modules complémentaires de produits, la livraison gratuite et l'analyse de l'entonnoir.",
+    "text": "Offres de base, BOGO, cadeaux, mix and match, créateur de lots et ventes incitatives de panier avec le forfait Gratuit : achetez-en 2 économisez 10 %, achetez-en 3 économisez 15 % – avec un widget de page produit, des balises photo et une synchronisation automatique des remises Shopify. Pro coûte 4.99 $/mois pour la barre d'annonce, le tiroir de panier, les fenêtres contextuelles, le panier collant, les CSS, HTML et les règles personnalisés, les ventes incitatives des pages de paiement et de remerciement, les recommandations d'IA, les modules complémentaires de produits, la livraison gratuite et l'analyse de l'entonnoir.",
     "imageAlt": "Page produit avec les niveaux Acheter 2 et Acheter 3 remises par quantité et un sélecteur de mix-and-match",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "offres de base, pas de plafond"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "Assistance par e-mail"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Tout ce dont vous avez besoin pour grandir AOV",
-    "subheading": "BundleStack conserve offres de base, BOGO, cadeaux, mix and match, créateur de lots et souvent achetés ensemble sur le forfait Gratuit. Pro coûte 2 $/mois pour les barres d'annonces, le tiroir de panier, les fenêtres contextuelles, les CSS et HTML personnalisés, les règles personnalisées, les ventes incitatives et de remerciement, les recommandations d'IA, les modules complémentaires, la livraison gratuite et l'analyse de l'entonnoir.",
+    "subheading": "BundleStack conserve offres de base, BOGO, cadeaux, mix and match, créateur de lots et souvent achetés ensemble sur le forfait Gratuit. Pro coûte 4.99 $/mois pour les barres d'annonces, le tiroir de panier, les fenêtres contextuelles, les CSS et HTML personnalisés, les règles personnalisées, les ventes incitatives et de remerciement, les recommandations d'IA, les modules complémentaires, la livraison gratuite et l'analyse de l'entonnoir.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Tarifs",
-    "subheading": "Commencez avec le plan Gratuit. Passez au Pro pour la personnalisation de la vitrine, les ventes additionnelles lors du passage en caisse, les recommandations AI, les options de produits supplémentaires, la livraison gratuite, l'analyse des entonnoirs, le support par e-mail et les assistants AI (MCP).",
+    "subheading": "Commencez avec le plan Gratuit. Passez au Pro pour la personnalisation de la vitrine, les ventes additionnelles lors du passage en caisse, les recommandations AI, les options de produits supplémentaires, la livraison gratuite, l'analyse des entonnoirs, le support par e-mail et les assistants AI (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "pour toujours",
     "month": "mois",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Conservez toutes les fonctionnalités Gratuit et ajoutez la personnalisation de la vitrine, les ventes additionnelles lors du passage en caisse, les recommandations AI, les options de produits supplémentaires, la livraison gratuite, l'analyse des entonnoirs, le support par e-mail et les assistants AI (MCP).",
+        "price": "$4.99",
+        "blurb": "Conservez toutes les fonctionnalités Gratuit et ajoutez la personnalisation de la vitrine, les ventes additionnelles lors du passage en caisse, les recommandations AI, les options de produits supplémentaires, la livraison gratuite, l'analyse des entonnoirs, le support par e-mail et les assistants AI (MCP). $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Tout ce qui est inclus dans Gratuit",
           "Barre d'annonce, pop-ups, panier collant et tiroir de panier",
@@ -184,7 +184,21 @@
           "Contenu de vitrine multilingue",
           "Recommandations AI, options de produits supplémentaires et livraison gratuite",
           "Analyse des entonnoirs, attribution et conseils d'optimisation",
-          "Support par e-mail et assistants AI (MCP)"
+          "Support par e-mail et assistants AI (MCP)",
+          "Jusqu’à 100 k vues et 5 k appels MCP/mois"
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Limites haut volume, analyses sur 365 jours et support prioritaire $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Tout le contenu de Pro",
+          "Jusqu’à 500 k vues et 25 k appels MCP/mois",
+          "Historique des analyses sur 365 jours",
+          "Support e-mail prioritaire (réponse sous 24 h)",
+          "Conçu pour les boutiques à fort volume et les équipes multi-boutiques"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Comment nous nous comparons à d'autres applications",
-    "subheading": "Bundler, Pumper, et Kaching dirigent offres de base, tandis que Bold et Rebuy couvrent un merchandising plus large. Certains plafonnent les plans gratuits en fonction des revenus ou facturent plus chaque mois. BundleStack conserve ses principaux types d'offres — plus la création de rapports de base et les tests A/B — gratuits, avec Pro à 2 $/mois pour les barres d'annonce, le tiroir de panier, les CSS et HTML personnalisés, les ventes additionnelles lors du paiement, les recommandations AI, les modules complémentaires, la livraison gratuite et l'analyse des entonnoirs.",
+    "subheading": "Bundler, Pumper, et Kaching dirigent offres de base, tandis que Bold et Rebuy couvrent un merchandising plus large. Certains plafonnent les plans gratuits en fonction des revenus ou facturent plus chaque mois. BundleStack conserve ses principaux types d'offres — plus la création de rapports de base et les tests A/B — gratuits, avec Pro à 4.99 $/mois pour les barres d'annonce, le tiroir de panier, les CSS et HTML personnalisés, les ventes additionnelles lors du paiement, les recommandations AI, les modules complémentaires, la livraison gratuite et l'analyse des entonnoirs. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Ce que vous obtenez",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Prix ​​typique",
-        "us": "Les offres principales de Gratuit sont permanentes ; Pro à 2 $/mois pour la vitrine, le paiement et les analyses",
+        "us": "Les offres principales de Gratuit sont permanentes ; Pro à 4.99 $/mois pour la vitrine, le paiement et les analyses · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler : forfait gratuit (Premium 9,99 $/mois, Executive 19,99 $/mois) ; Pumper : forfait gratuit jusqu'à 300 $ de revenus supplémentaires, payé entre 9,99 $ et 49,99 $/mois ; Kaching : 14,99 $ à 59,99 $/mois",
         "suites": "Bold Bundles : tarification personnalisée, souvent entre 29 $ et 129 $/mois ; les suites complètes AOV coûtent plus cher"
       },
       {
         "label": "Forfait gratuit et plafonds de revenus",
-        "us": "Offres principales du plan Gratuit sans plafond de revenus ; Pro est à 2 $/mois forfaitaire",
+        "us": "Offres principales du plan Gratuit sans plafond de revenus ; Pro est à 4.99 $/mois forfaitaire · Scale $14.99/mo ($149/yr)",
         "specialists": "Le forfait gratuit de Bundler n'a pas de plafond de revenus ; Le forfait gratuit de Pumper est plafonné à 300 $ ; Kaching n'a pas de forfait gratuit pour les magasins en direct",
         "suites": "Généralement à l'essai ou payant uniquement"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "Assistance par e-mail",
-        "us": "Pro (2 $/mois) avec personnalisation de la vitrine, ventes incitatives au paiement, recommandations IA, options de produits, livraison gratuite, analyses de l’entonnoir et assistants IA (MCP)",
+        "us": "Assistance par e-mail, assistants IA (MCP) et annulation à tout moment · Support e-mail prioritaire (réponse sous 24 h)",
         "specialists": "Généralement payant ; Bundler l'assistance est basée sur le courrier électronique",
         "suites": "Niveaux généralement plus élevés"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Où BundleStack gagne",
     "wins": [
       "Forfait gratuit sans plafond de revenus pour les réductions de quantité, BOGO, cadeaux gratuits, mix & match, créateurs de lots, ventes incitatives de panier et coupons.",
-      "Pro coûte 2 $/mois pour la personnalisation de la vitrine, les ventes additionnelles à la caisse, les recommandations AI, les options supplémentaires de produit, la livraison gratuite, l'analyse des entonnoirs, le support par e-mail et les assistants AI (MCP) — moins cher que Bundler Premium (9,99 $), Pumper (9,99 $–49,99 $) et Kaching (14,99 $–59,99 $).",
+      "Pro coûte 4.99 $/mois pour la personnalisation de la vitrine, les ventes additionnelles à la caisse, les recommandations AI, les options supplémentaires de produit, la livraison gratuite, l'analyse des entonnoirs, le support par e-mail et les assistants AI (MCP) — moins cher que Bundler Premium (9,99 $), Pumper (9,99 $–49,99 $) et Kaching (14,99 $–59,99 $). Scale: $14.99/mo ($149/yr) — Limites haut volume, analyses sur 365 jours et support prioritaire.",
       "Les rapports au niveau de l'offre et les tests de base A/B sont inclus dans Free, et ne sont pas bloqués par un niveau supérieur.",
       "Les réductions s'appliquent automatiquement à la caisse via un Shopify Function, et non un code que les acheteurs doivent saisir.",
       "L'administrateur reste petit : choisissez les produits, définissez les niveaux, lancez le direct – et la désinstallation supprime les remises BundleStack créées."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Remises sur quantité, BOGO, cadeaux gratuits et ventes incitatives pour Shopify · Démarrage gratuit, Pro 2 $/mois",
+    "line": "**BundleStack** · Remises sur quantité, BOGO, cadeaux gratuits et ventes incitatives pour Shopify · Démarrage gratuit, Pro 4.99 $/mois · Scale $14.99/mo",
     "appStore": "Shopify App Store",
     "privacy": "politique de confidentialité",
     "support": "Soutien"

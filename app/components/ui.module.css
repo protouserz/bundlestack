@@ -28,3 +28,26 @@
   display: inline-block;
   text-decoration: none;
 }
+
+.periodToggle {
+  display: inline-flex;
+  border: 1px solid #c9cccf;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.periodButton {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 8px 14px;
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+}
+
+.periodButtonActive {
+  background: #1a1a1a;
+  color: #ffffff;
+  font-weight: 600;
+}

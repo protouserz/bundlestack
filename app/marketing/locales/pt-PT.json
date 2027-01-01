@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Descontos de quantidade e descontos por volume",
-    "description": "Ofertas principais, pacotes, gaveta do carrinho, upsells no carrinho/checkout, recomendações de IA e análise de funil para Shopify. Grátis; Pro 2$/mês."
+    "description": "Ofertas principais, pacotes, gaveta do carrinho, upsells no carrinho/checkout, recomendações de IA e análise de funil para Shopify. Grátis; Pro 4.99 $/mês."
   },
   "hero": {
     "titleBefore": "Transforme encomendas individuais em ",
     "titleHighlight": "carrinhos maiores",
-    "text": "Ofertas principais, BOGO, ofertas, mix and match, construtor de packs e upsells no carrinho no plano Grátis — Compre 2, poupe 10%, Compre 3, poupe 15% — com um widget na página do produto, tags de fotos e sincronização automática de descontos Shopify. Pro custa 2$/mês para a barra de anúncios, gaveta do carrinho, pop-ups, carrinho fixo, CSS personalizado, HTML e regras personalizadas, upsells na página de checkout e de agradecimento, recomendações de IA, complementos de produto, envio gratuito e análise de funil.",
+    "text": "Ofertas principais, BOGO, ofertas, mix and match, construtor de packs e upsells no carrinho no plano Grátis — Compre 2, poupe 10%, Compre 3, poupe 15% — com um widget na página do produto, tags de fotos e sincronização automática de descontos Shopify. Pro custa 4.99 $/mês para a barra de anúncios, gaveta do carrinho, pop-ups, carrinho fixo, CSS personalizado, HTML e regras personalizadas, upsells na página de checkout e de agradecimento, recomendações de IA, complementos de produto, envio gratuito e análise de funil.",
     "imageAlt": "Página do produto com níveis Compre 2 e Compre 3 descontos de quantidade e um seletor de combinação",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "ofertas principais, sem limite"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "Apoio por e-mail"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Tudo o que precisa para crescer AOV",
-    "subheading": "BundleStack mantém ofertas principais, BOGO, ofertas, mix and match, construtor de packs e comprados frequentemente em conjunto no plano Grátis. Pro custa 2$/mês para barras de anúncios, gaveta do carrinho, pop-ups, CSS e HTML personalizados, regras personalizadas, upsells no checkout e na página de agradecimento, recomendações de IA, complementos, envio gratuito e análise de funil.",
+    "subheading": "BundleStack mantém ofertas principais, BOGO, ofertas, mix and match, construtor de packs e comprados frequentemente em conjunto no plano Grátis. Pro custa 4.99 $/mês para barras de anúncios, gaveta do carrinho, pop-ups, CSS e HTML personalizados, regras personalizadas, upsells no checkout e na página de agradecimento, recomendações de IA, complementos, envio gratuito e análise de funil.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Preços",
-    "subheading": "Comece com o plano Grátis. Faça upgrade para Pro para personalização da loja, upsells no checkout, recomendações de IA, add-ons de produto, envio gratuito, análises de funil, suporte por e-mail e assistentes de IA (MCP).",
+    "subheading": "Comece com o plano Grátis. Faça upgrade para Pro para personalização da loja, upsells no checkout, recomendações de IA, add-ons de produto, envio gratuito, análises de funil, suporte por e-mail e assistentes de IA (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "para sempre",
     "month": "mês",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Mantenha todas as funcionalidades do Grátis e adicione personalização da loja, upsells no checkout, recomendações de IA, add-ons de produto, envio gratuito, análises de funil, suporte por e-mail e assistentes de IA (MCP).",
+        "price": "$4.99",
+        "blurb": "Mantenha todas as funcionalidades do Grátis e adicione personalização da loja, upsells no checkout, recomendações de IA, add-ons de produto, envio gratuito, análises de funil, suporte por e-mail e assistentes de IA (MCP). $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Tudo o que está no Grátis",
           "Barra de anúncios, pop-ups, carrinho fixo e carrinho deslizante",
@@ -184,7 +184,21 @@
           "Conteúdo da loja em vários idiomas",
           "Recomendações de IA, add-ons de produto e envio gratuito",
           "Análises de funil, atribuição e dicas de optimização",
-          "Suporte por e-mail e assistentes de IA (MCP)"
+          "Suporte por e-mail e assistentes de IA (MCP)",
+          "Até 100 mil visualizações e 5 mil chamadas MCP/mês"
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Limites de alto volume, análises de 365 dias e suporte prioritário $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Tudo do Pro",
+          "Até 500 mil visualizações e 25 mil chamadas MCP/mês",
+          "Histórico de análises de 365 dias",
+          "Suporte por e-mail prioritário (resposta em 24 h)",
+          "Feito para lojas de alto volume e equipas com várias lojas"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Como nos comparamos com outras aplicações",
-    "subheading": "Bundler, Pumper e Kaching lideram ofertas principais, enquanto Bold e Rebuy abrangem merchandising mais amplo. Alguns limitam planos gratuitos pela receita ou cobram mais por mês. BundleStack mantém os seus tipos principais de oferta — além de relatórios básicos e testes A/B — gratuitos, com Pro a $2/mês para barras de anúncio, gaveta de carrinho, CSS e HTML personalizáveis, upsells no checkout, recomendações de IA, complementos, envio gratuito e análise de funis.",
+    "subheading": "Bundler, Pumper e Kaching lideram ofertas principais, enquanto Bold e Rebuy abrangem merchandising mais amplo. Alguns limitam planos gratuitos pela receita ou cobram mais por mês. BundleStack mantém os seus tipos principais de oferta — além de relatórios básicos e testes A/B — gratuitos, com Pro a $4.99/mês para barras de anúncio, gaveta de carrinho, CSS e HTML personalizáveis, upsells no checkout, recomendações de IA, complementos, envio gratuito e análise de funis. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "O que ganha",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Preço típico",
-        "us": "Grátis ofertas principais para sempre; Pro $2/mês para loja online, checkout e análises",
+        "us": "Grátis ofertas principais para sempre; Pro $4.99/mês para loja online, checkout e análises · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: plano gratuito (Premium 9,99 dólares/mês, Executive 19,99 dólares/mês); Pumper: plano gratuito com receita adicional até 300 dólares, pagamento entre 9,99 e 49,99 dólares/mês; Kaching: 14,99–59,99 dólares/mês",
         "suites": "Bold Bundles: preços personalizados, geralmente entre os 29 e os 129 dólares/mês; AOV suites completas custam mais"
       },
       {
         "label": "Plano gratuito e limites de receita",
-        "us": "Ofertas principais no plano Grátis sem limite de receita; Pro é um valor fixo de $2/mês",
+        "us": "Ofertas principais no plano Grátis sem limite de receita; Pro é um valor fixo de $4.99/mês · Scale $14.99/mo ($149/yr)",
         "specialists": "O plano gratuito de Bundler não tem limite de receitas; O plano gratuito de Pumper está limitado a 300 dólares; Kaching não tem plano gratuito para lojas ativas",
         "suites": "Geralmente apenas teste ou pago"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "Suporte por e-mail",
-        "us": "Pro ($2/mês) com personalização da loja, upsells no checkout, recomendações de IA, complementos, envio gratuito, análise de funil e assistentes de IA (MCP)",
+        "us": "Suporte por e-mail, assistentes de IA (MCP) e cancele quando quiser · Suporte por e-mail prioritário (resposta em 24 h)",
         "specialists": "Geralmente pago; Bundler suporte é baseado em e-mail",
         "suites": "Geralmente níveis mais elevados"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Onde BundleStack vence",
     "wins": [
       "Plano gratuito sem limite de receitas para descontos por quantidade, BOGO, brindes, mix & match, criadores de pacotes, vendas adicionais de carrinho e cupões.",
-      "Pro custa $2/mês para personalização da loja, upsells no checkout, recomendações de IA, complementos de produtos, envio gratuito, análises de funis, suporte por email e assistentes de IA (MCP) — mais baixo do que Bundler Premium ($9,99), Pumper ($9,99–$49,99) e Kaching ($14,99–$59,99).",
+      "Pro custa $4.99/mês para personalização da loja, upsells no checkout, recomendações de IA, complementos de produtos, envio gratuito, análises de funis, suporte por email e assistentes de IA (MCP) — mais baixo do que Bundler Premium ($9,99), Pumper ($9,99–$49,99) e Kaching ($14,99–$59,99). Scale: $14.99/mo ($149/yr) — Limites de alto volume, análises de 365 dias e suporte prioritário.",
       "Os relatórios ao nível da oferta e os testes A/B básicos estão incluídos no Gratuito e não estão bloqueados por um nível superior.",
       "Os descontos são aplicados automaticamente no checkout através de um Shopify Function, e não de um código que os compradores têm de introduzir.",
       "O administrador permanece pequeno: escolha produtos, defina níveis, entre no ar e a desinstalação remove os descontos BundleStack criados."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Descontos por quantidade, BOGO, brindes e vendas adicionais por Shopify · Comece gratuitamente, Pro $2/mês",
+    "line": "**BundleStack** · Descontos por quantidade, BOGO, brindes e vendas adicionais por Shopify · Comece gratuitamente, Pro $4.99/mês · Scale $14.99/mo",
     "appStore": "Shopify Loja de aplicações",
     "privacy": "política de Privacidade",
     "support": "Apoio"

@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Diskaun kuantiti dan diskaun volum",
-    "description": "Tawaran teras, pakej, laci troli, upsell troli/checkout, cadangan AI & analitik corong untuk Shopify. Percuma; Pro $2/bulan."
+    "description": "Tawaran teras, pakej, laci troli, upsell troli/checkout, cadangan AI & analitik corong untuk Shopify. Percuma; Pro $4.99/bulan."
   },
   "hero": {
     "titleBefore": "Tukar pesanan tunggal kepada ",
     "titleHighlight": "troli yang lebih besar",
-    "text": "Tawaran teras, BOGO, hadiah percuma, campur & padan, pembina himpunan, dan upsell troli pada pelan Percuma — Beli 2 jimat 10%, Beli 3 jimat 15% — dengan widget halaman produk, tag foto, dan penyelarasan diskaun Shopify automatik. Pro ialah $2/bulan untuk bar pengumuman, laci troli, pop-up, troli melekit, CSS tersuai, HTML dan peraturan, upsell di halaman checkout dan terima kasih, cadangan AI, tambah produk, penghantaran percuma, dan analitik corong.",
+    "text": "Tawaran teras, BOGO, hadiah percuma, campur & padan, pembina himpunan, dan upsell troli pada pelan Percuma — Beli 2 jimat 10%, Beli 3 jimat 15% — dengan widget halaman produk, tag foto, dan penyelarasan diskaun Shopify automatik. Pro ialah $4.99/bulan untuk bar pengumuman, laci troli, pop-up, troli melekit, CSS tersuai, HTML dan peraturan, upsell di halaman checkout dan terima kasih, cadangan AI, tambah produk, penghantaran percuma, dan analitik corong.",
     "imageAlt": "Halaman produk dengan Beli 2 dan Beli 3 diskaun kuantiti peringkat dan pemilih campuran dan padan",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "tawaran teras, tiada had"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "Sokongan e-mel"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Semua yang anda perlukan untuk mengembangkan AOV",
-    "subheading": "BundleStack mengekalkan tawaran teras, BOGO, hadiah percuma, campur & padan, pembina himpunan, dan kerap dibeli bersama pada pelan Percuma. Pro ialah $2/bulan untuk bar pengumuman, laci troli, pop-up, CSS dan HTML tersuai, peraturan tersuai, upsell checkout dan terima kasih, cadangan AI, tambah produk, penghantaran percuma, dan analitik corong.",
+    "subheading": "BundleStack mengekalkan tawaran teras, BOGO, hadiah percuma, campur & padan, pembina himpunan, dan kerap dibeli bersama pada pelan Percuma. Pro ialah $4.99/bulan untuk bar pengumuman, laci troli, pop-up, CSS dan HTML tersuai, peraturan tersuai, upsell checkout dan terima kasih, cadangan AI, tambah produk, penghantaran percuma, dan analitik corong.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "penentuan harga",
-    "subheading": "Mula dengan pelan Percuma. Tingkatkan ke Pro untuk penyesuaian kedai, jualan tambahan semasa daftar keluar, cadangan AI, tambah produk, penghantaran percuma, analitik corong, sokongan e-mel, dan pembantu AI (MCP).",
+    "subheading": "Mula dengan pelan Percuma. Tingkatkan ke Pro untuk penyesuaian kedai, jualan tambahan semasa daftar keluar, cadangan AI, tambah produk, penghantaran percuma, analitik corong, sokongan e-mel, dan pembantu AI (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "selama-lamanya",
     "month": "bulan",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Kekalkan semua ciri Percuma dan tambah penyesuaian kedai, jualan tambahan semasa daftar keluar, cadangan AI, tambah produk, penghantaran percuma, analitik corong, sokongan e-mel, dan pembantu AI (MCP).",
+        "price": "$4.99",
+        "blurb": "Kekalkan semua ciri Percuma dan tambah penyesuaian kedai, jualan tambahan semasa daftar keluar, cadangan AI, tambah produk, penghantaran percuma, analitik corong, sokongan e-mel, dan pembantu AI (MCP). $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Semua dalam Percuma",
           "Bar pengumuman, pop-up, troli melekit & laci troli",
@@ -184,7 +184,21 @@
           "Kandungan kedai berbilang bahasa",
           "Cadangan AI, tambah produk & penghantaran percuma",
           "Analitik corong, atribusi & tips pengoptimuman",
-          "Sokongan e-mel & pembantu AI (MCP)"
+          "Sokongan e-mel & pembantu AI (MCP)",
+          "Sehingga 100k paparan kedai & 5k panggilan MCP/bulan"
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Had volum tinggi, analitik 365 hari & sokongan keutamaan $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Semua dalam Pro",
+          "Sehingga 500k paparan kedai & 25k panggilan MCP/bulan",
+          "Sejarah analitik 365 hari",
+          "Sokongan e-mel keutamaan (balasan dalam 24 jam)",
+          "Dibina untuk kedai berjumlah tinggi & pasukan berbilang kedai"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Bagaimana kita membandingkan dengan apl lain",
-    "subheading": "Bundler, Pumper, dan Kaching memimpin tawaran teras, manakala Bold dan Rebuy merangkumi peruncitan yang lebih luas. Sesetengah pelan percuma mempunyai had mengikut hasil atau mengenakan lebih bayaran setiap bulan. BundleStack mengekalkan jenis tawaran utama — ditambah laporan asas dan ujian A/B — secara percuma, dengan Pro pada $2/bulan untuk bar pengumuman, laci troli, CSS dan HTML tersuai, naik jualan semasa checkout, cadangan AI, add-on, penghantaran percuma, dan analitik corong.",
+    "subheading": "Bundler, Pumper, dan Kaching memimpin tawaran teras, manakala Bold dan Rebuy merangkumi peruncitan yang lebih luas. Sesetengah pelan percuma mempunyai had mengikut hasil atau mengenakan lebih bayaran setiap bulan. BundleStack mengekalkan jenis tawaran utama — ditambah laporan asas dan ujian A/B — secara percuma, dengan Pro pada $4.99/bulan untuk bar pengumuman, laci troli, CSS dan HTML tersuai, naik jualan semasa checkout, cadangan AI, add-on, penghantaran percuma, dan analitik corong. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Apa yang anda dapat",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Harga biasa",
-        "us": "Tawaran utama Percuma selama-lamanya; Pro $2/bulan untuk kedai, checkout & analitik",
+        "us": "Tawaran utama Percuma selama-lamanya; Pro $4.99/bulan untuk kedai, checkout & analitik · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: Pelan percuma (Premium $9.99/bulan, Executive $19.99/bulan); Pumper: Pelan percuma sehingga $300 hasil tambahan, dibayar $9.99–$49.99/bulan; Kaching: $14.99–$59.99/bulan",
         "suites": "Bold Bundles: harga tersuai, selalunya $29–$129/bulan; AOV suite penuh lebih mahal"
       },
       {
         "label": "Pelan percuma dan had hasil",
-        "us": "Tawaran utama pada pelan Percuma tanpa had hasil; Pro adalah $2/bulan tetap",
+        "us": "Tawaran utama pada pelan Percuma tanpa had hasil; Pro adalah $4.99/bulan tetap · Scale $14.99/mo ($149/yr)",
         "specialists": "Pelan percuma Bundler tidak mempunyai had hasil; Pelan percuma Pumper dihadkan pada $300; Kaching tidak mempunyai rancangan percuma untuk kedai langsung",
         "suites": "Biasanya percubaan atau berbayar sahaja"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "Sokongan e-mel",
-        "us": "Pro ($2/bln) dengan penyesuaian kedai, upsell daftar keluar, cadangan AI, tambahan, penghantaran percuma, analitik corong dan pembantu AI (MCP)",
+        "us": "Sokongan e-mel, pembantu AI (MCP) & batal bila-bila masa · Sokongan e-mel keutamaan (balasan dalam 24 jam)",
         "specialists": "Biasanya dibayar; Bundler sokongan adalah berasaskan e-mel",
         "suites": "Biasanya peringkat yang lebih tinggi"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Di mana BundleStack menang",
     "wins": [
       "Pelan percuma tanpa had hasil untuk pecahan kuantiti, BOGO, hadiah percuma, adunan & padanan, pembina himpunan, jual beli troli dan kupon.",
-      "Pro adalah $2/bulan untuk penyesuaian kedai, penjualan tambahan semasa pembayaran, cadangan AI, tambahan produk, penghantaran percuma, analitik corong, sokongan e-mel, dan pembantu AI (MCP) — lebih rendah daripada Bundler Premium ($9.99), Pumper ($9.99–$49.99), dan Kaching ($14.99–$59.99).",
+      "Pro adalah $4.99/bulan untuk penyesuaian kedai, penjualan tambahan semasa pembayaran, cadangan AI, tambahan produk, penghantaran percuma, analitik corong, sokongan e-mel, dan pembantu AI (MCP) — lebih rendah daripada Bundler Premium ($9.99), Pumper ($9.99–$49.99), dan Kaching ($14.99–$59.99). Scale: $14.99/mo ($149/yr) — Had volum tinggi, analitik 365 hari & sokongan keutamaan.",
       "Pelaporan peringkat tawaran dan ujian A/B asas disertakan pada Percuma, tidak terkunci di belakang peringkat yang lebih tinggi.",
       "Diskaun dikenakan secara automatik semasa pembayaran melalui Shopify Function, bukan kod yang perlu dimasukkan oleh pembeli.",
       "Pentadbir kekal kecil: pilih produk, tetapkan peringkat, buat siaran langsung — dan nyahpasang mengalih keluar diskaun BundleStack yang dibuat."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Diskaun kuantiti, BOGO, hadiah percuma dan jualan tinggi untuk Shopify · Mulakan percuma, Pro $2/bulan",
+    "line": "**BundleStack** · Diskaun kuantiti, BOGO, hadiah percuma dan jualan tinggi untuk Shopify · Mulakan percuma, Pro $4.99/bulan · Scale $14.99/mo",
     "appStore": "Shopify App Store",
     "privacy": "Dasar Privasi",
     "support": "Sokongan"

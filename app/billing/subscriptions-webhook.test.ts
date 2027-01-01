@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { resolvePlanFromSubscriptionWebhook } from "../routes/webhooks.app.subscriptions_update";
 
 describe("resolvePlanFromSubscriptionWebhook", () => {
-  it("maps active Growth subscriptions to Support", () => {
+  it("maps active Growth subscriptions to Scale", () => {
     expect(
       resolvePlanFromSubscriptionWebhook({
         app_subscription: {
@@ -10,7 +10,26 @@ describe("resolvePlanFromSubscriptionWebhook", () => {
           status: "ACTIVE",
         },
       }),
-    ).toBe("starter");
+    ).toBe("scale");
+  });
+
+  it("maps active Pro and legacy Starter subscriptions to Pro", () => {
+    expect(
+      resolvePlanFromSubscriptionWebhook({
+        app_subscription: {
+          name: "BundleStack Pro",
+          status: "ACTIVE",
+        },
+      }),
+    ).toBe("pro");
+    expect(
+      resolvePlanFromSubscriptionWebhook({
+        app_subscription: {
+          name: "BundleStack Pro Annual",
+          status: "ACTIVE",
+        },
+      }),
+    ).toBe("pro");
   });
 
   it("maps cancelled subscriptions to free", () => {
@@ -30,6 +49,6 @@ describe("resolvePlanFromSubscriptionWebhook", () => {
         name: "BundleStack Starter",
         status: "ACTIVE",
       }),
-    ).toBe("starter");
+    ).toBe("pro");
   });
 });

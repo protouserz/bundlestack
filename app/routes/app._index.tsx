@@ -13,7 +13,7 @@ import {
 import { useAppBridge } from "@shopify/app-bridge-react";
 import { boundary } from "@shopify/shopify-app-react-router/server";
 import { authenticate } from "../shopify.server";
-import { getBillingSummary, isBillingPlan } from "../billing.server";
+import { getBillingSummary, normalizeBillingPlan } from "../billing.server";
 import { DashboardMetrics } from "../components/dashboard/DashboardMetrics";
 import { OffersTable } from "../components/dashboard/OffersTable";
 import { RevenueChart } from "../components/dashboard/RevenueChart";
@@ -187,9 +187,7 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
   const hasBillingCallback =
     requestUrl.searchParams.has("plan_handle") ||
     requestUrl.searchParams.has("charge_id");
-  const storedPlan = isBillingPlan(settings.billingPlan)
-    ? settings.billingPlan
-    : "free";
+  const storedPlan = normalizeBillingPlan(settings.billingPlan);
   let currentPlan = storedPlan;
 
   if (hasBillingCallback) {

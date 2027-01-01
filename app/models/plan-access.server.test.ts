@@ -7,8 +7,8 @@ describe("planAllowsAovFeatures", () => {
     expect(planAllowsAovFeatures("free")).toBe(false);
   });
 
-  it("unlocks AOV features on every paid tier, including Pro", () => {
-    expect(planAllowsAovFeatures("starter")).toBe(true);
+  it("unlocks AOV features on every paid tier, including Pro and Scale", () => {
+    expect(planAllowsAovFeatures("starter" as never)).toBe(true);
     expect(planAllowsAovFeatures("scale")).toBe(true);
     expect(planAllowsAovFeatures("pro")).toBe(true);
   });
@@ -25,7 +25,7 @@ describe("planIncludesPromotionType", () => {
   it("keeps bundle builders on Free", () => {
     expect(planIncludesPromotionType("free", "bundle_builder")).toBe(true);
     expect(planIncludesPromotionType("pro", "bogo")).toBe(true);
-    expect(planIncludesPromotionType("starter", "bundle_builder")).toBe(true);
+    expect(planIncludesPromotionType("starter" as never, "bundle_builder")).toBe(true);
   });
 });
 
@@ -34,7 +34,7 @@ describe("Pro-only promotion and storefront features", () => {
     expect(planIncludesPromotionType("free", "ai_recommendation")).toBe(false);
     expect(planIncludesPromotionType("free", "add_on")).toBe(false);
     expect(planIncludesPromotionType("free", "free_shipping")).toBe(false);
-    expect(planIncludesPromotionType("starter", "ai_recommendation")).toBe(true);
+    expect(planIncludesPromotionType("starter" as never, "ai_recommendation")).toBe(true);
     expect(planIncludesPromotionType("pro", "add_on")).toBe(true);
     expect(planIncludesPromotionType("pro", "free_shipping")).toBe(true);
   });

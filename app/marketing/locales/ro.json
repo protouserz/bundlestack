@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Reduceri de cantitate și reduceri de volum",
-    "description": "Oferte de bază, pachete, sertarul coșului, upsell-uri în coș/checkout, recomandări AI și analize de funnel pentru Shopify. Gratuit; Pro 2$/lună."
+    "description": "Oferte de bază, pachete, sertarul coșului, upsell-uri în coș/checkout, recomandări AI și analize de funnel pentru Shopify. Gratuit; Pro 4.99 $/lună."
   },
   "hero": {
     "titleBefore": "Transformați comenzile individuale în cărucioare ",
     "titleHighlight": "mai mari",
-    "text": "Oferte de bază, BOGO, cadouri, mix and match, constructor de pachete și upsell-uri în coș pe planul Gratuit — Cumpără 2 economisește 10%, Cumpără 3 economisește 15% — cu un widget pe pagina produsului, etichete foto și sincronizare automată a reducerilor Shopify. Pro este 2$/lună pentru bara de anunțuri, sertarul coșului, pop-up-uri, coș fix, CSS personalizat, HTML și reguli, upsell-uri în checkout și pagina de mulțumire, recomandări AI, add-on-uri de produs, livrare gratuită și analize de funnel.",
+    "text": "Oferte de bază, BOGO, cadouri, mix and match, constructor de pachete și upsell-uri în coș pe planul Gratuit — Cumpără 2 economisește 10%, Cumpără 3 economisește 15% — cu un widget pe pagina produsului, etichete foto și sincronizare automată a reducerilor Shopify. Pro este 4.99 $/lună pentru bara de anunțuri, sertarul coșului, pop-up-uri, coș fix, CSS personalizat, HTML și reguli, upsell-uri în checkout și pagina de mulțumire, recomandări AI, add-on-uri de produs, livrare gratuită și analize de funnel.",
     "imageAlt": "Pagina de produs cu niveluri Cumpărați 2 și Cumpărați 3 reduceri de cantitate și un selector de combinare",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "oferte de bază, fără plafon"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "Asistență pe e-mail"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Tot ce aveți nevoie pentru a crește AOV",
-    "subheading": "BundleStack păstrează oferte de bază, BOGO, cadouri, mix and match, constructor de pachete și cumpărate frecvent împreună pe planul Gratuit. Pro este 2$/lună pentru bare de anunțuri, sertar coș, pop-up-uri, CSS și HTML personalizate, reguli personalizate, upsell-uri în checkout și pagina de mulțumire, recomandări AI, add-on-uri, livrare gratuită și analize de funnel.",
+    "subheading": "BundleStack păstrează oferte de bază, BOGO, cadouri, mix and match, constructor de pachete și cumpărate frecvent împreună pe planul Gratuit. Pro este 4.99 $/lună pentru bare de anunțuri, sertar coș, pop-up-uri, CSS și HTML personalizate, reguli personalizate, upsell-uri în checkout și pagina de mulțumire, recomandări AI, add-on-uri, livrare gratuită și analize de funnel.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Prețuri",
-    "subheading": "Începeți cu planul Gratuit. Actualizați la Pro pentru personalizarea vitrinei, upsell-uri la checkout, recomandări AI, accesorii pentru produse, transport gratuit, analize de funel, suport prin email și asistenți AI (MCP).",
+    "subheading": "Începeți cu planul Gratuit. Actualizați la Pro pentru personalizarea vitrinei, upsell-uri la checkout, recomandări AI, accesorii pentru produse, transport gratuit, analize de funel, suport prin email și asistenți AI (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "pentru totdeauna",
     "month": "lună",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Păstrează toate funcțiile Gratuit și adaugă personalizarea vitrinei, upsell-uri la checkout, recomandări AI, accesorii pentru produse, transport gratuit, analize de funel, suport prin email și asistenți AI (MCP).",
+        "price": "$4.99",
+        "blurb": "Păstrează toate funcțiile Gratuit și adaugă personalizarea vitrinei, upsell-uri la checkout, recomandări AI, accesorii pentru produse, transport gratuit, analize de funel, suport prin email și asistenți AI (MCP). $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Tot ce e în Gratuit",
           "Bara de anunțuri, pop-up-uri, coș lipicios și coș glisant",
@@ -184,7 +184,21 @@
           "Conținut al vitrinei în mai multe limbi",
           "Recomandări AI, accesorii pentru produse și transport gratuit",
           "Analize de funel, atribuire și sfaturi de optimizare",
-          "Suport prin email și asistenți AI (MCP)"
+          "Suport prin email și asistenți AI (MCP)",
+          "Până la 100 de mii de vizualizări și 5 mii de apeluri MCP/lună"
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Limite pentru volum mare, analize pe 365 de zile și suport prioritar $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Tot ce include Pro",
+          "Până la 500 de mii de vizualizări și 25 de mii de apeluri MCP/lună",
+          "Istoric de analize pe 365 de zile",
+          "Suport prioritar prin e-mail (răspuns în 24 de ore)",
+          "Creat pentru magazine cu volum mare și echipe cu mai multe magazine"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Cum ne comparăm cu alte aplicații",
-    "subheading": "Bundler, Pumper și Kaching conduc oferte de bază, în timp ce Bold și Rebuy acoperă merchandisingul mai larg. Unele planuri gratuite au limite de venit sau percep mai mult în fiecare lună. BundleStack păstrează tipurile sale principale de oferte — plus raportare de bază și testare A/B — gratuit, cu Pro la 2$/lună pentru bare de anunțuri, sertar de coș, CSS și HTML personalizate, upsell-uri la checkout, recomandări AI, suplimente, livrare gratuită și analiză a funnel-ului.",
+    "subheading": "Bundler, Pumper și Kaching conduc oferte de bază, în timp ce Bold și Rebuy acoperă merchandisingul mai larg. Unele planuri gratuite au limite de venit sau percep mai mult în fiecare lună. BundleStack păstrează tipurile sale principale de oferte — plus raportare de bază și testare A/B — gratuit, cu Pro la 4.99 $/lună pentru bare de anunțuri, sertar de coș, CSS și HTML personalizate, upsell-uri la checkout, recomandări AI, suplimente, livrare gratuită și analiză a funnel-ului. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Ce primești",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Prețul tipic",
-        "us": "Ofertele de bază Gratuit pentru totdeauna; Pro 2$/lună pentru vitrină, checkout și analiză",
+        "us": "Ofertele de bază Gratuit pentru totdeauna; Pro 4.99 $/lună pentru vitrină, checkout și analiză · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: plan gratuit (Premium 9,99 USD/lună, Executive 19,99 USD/lună); Pumper: plan gratuit de până la 300 USD venit suplimentar, plătit 9,99 USD – 49,99 USD/lună; Kaching: 14,99 USD – 59,99 USD/lună",
         "suites": "Bold Bundles: preț personalizat, adesea 29 USD – 129 USD/lună; apartamentele complete AOV costă mai mult"
       },
       {
         "label": "Plan gratuit și limite de venituri",
-        "us": "Ofertele principale în planul Gratuit fără limită de venit; Pro este un tarif fix de 2$/lună",
+        "us": "Ofertele principale în planul Gratuit fără limită de venit; Pro este un tarif fix de 4.99 $/lună · Scale $14.99/mo ($149/yr)",
         "specialists": "Planul gratuit al lui Bundler nu are plafon de venit; Planul gratuit al lui Pumper este limitat la 300 USD; Kaching nu are niciun plan gratuit pentru magazinele live",
         "suites": "De obicei, de probă sau doar plătit"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "Asistență prin e-mail",
-        "us": "Pro (2$/lună) cu personalizare a vitrinei, upsell-uri la checkout, recomandări AI, suplimente, livrare gratuită, analize de funnel și asistenți AI (MCP)",
+        "us": "Asistență prin e-mail, asistenți AI (MCP) și anulați oricând · Suport prioritar prin e-mail (răspuns în 24 de ore)",
         "specialists": "De obicei plătit; Asistența Bundler se bazează pe e-mail",
         "suites": "De obicei niveluri superioare"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Unde BundleStack câștigă",
     "wins": [
       "Plan gratuit fără plafon de venit pentru pauze de cantitate, BOGO, cadouri gratuite, combinații, creatori de pachete, vânzări suplimentare de coșuri și cupoane.",
-      "Pro costă 2$/lună pentru personalizarea magazinului, upsell-uri la finalizarea comenzii, recomandări AI, suplimente pentru produse, livrare gratuită, analiză a funnel-ului, suport prin email și asistenți AI (MCP) — mai puțin decât Bundler Premium (9,99$), Pumper (9,99$–49,99$) și Kaching (14,99$–59,99$).",
+      "Pro costă 4.99 $/lună pentru personalizarea magazinului, upsell-uri la finalizarea comenzii, recomandări AI, suplimente pentru produse, livrare gratuită, analiză a funnel-ului, suport prin email și asistenți AI (MCP) — mai puțin decât Bundler Premium (9,99$), Pumper (9,99$–49,99$) și Kaching (14,99$–59,99$). Scale: $14.99/mo ($149/yr) — Limite pentru volum mare, analize pe 365 de zile și suport prioritar.",
       "Raportarea la nivel de ofertă și testarea de bază A/B sunt incluse în Free, nu sunt blocate în spatele unui nivel superior.",
       "Reducerile se aplică automat la finalizarea comenzii printr-un Shopify Function, nu un cod pe care cumpărătorii trebuie să îl introducă.",
       "Administratorul rămâne mic: alegeți produse, setați niveluri, lansați live — iar dezinstalarea elimină reducerile BundleStack create."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Reduceri la cantitate, BOGO, cadouri gratuite și vânzări suplimentare pentru Shopify · Începe gratuit, Pro 2 USD/lună",
+    "line": "**BundleStack** · Reduceri la cantitate, BOGO, cadouri gratuite și vânzări suplimentare pentru Shopify · Începe gratuit, Pro 4.99 USD/lună · Scale $14.99/mo",
     "appStore": "Shopify Magazin de aplicații",
     "privacy": "Politica de confidențialitate",
     "support": "Sprijin"

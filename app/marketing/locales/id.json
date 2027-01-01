@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Diskon kuantitas dan diskon volume",
-    "description": "Penawaran inti, paket, laci keranjang, upsell keranjang/checkout, rekomendasi AI & analitik funnel untuk Shopify. Gratis; Pro $2/bulan."
+    "description": "Penawaran inti, paket, laci keranjang, upsell keranjang/checkout, rekomendasi AI & analitik funnel untuk Shopify. Gratis; Pro $4.99/bulan."
   },
   "hero": {
     "titleBefore": "Ubah pesanan tunggal menjadi ",
     "titleHighlight": "keranjang yang lebih besar",
-    "text": "Penawaran inti, BOGO, hadiah gratis, campur & cocokkan, pembuat bundel, dan upsell keranjang pada paket Gratis — Beli 2 hemat 10%, Beli 3 hemat 15% — dengan widget halaman produk, tag foto, dan sinkronisasi diskon Shopify otomatis. Pro $2/bulan untuk bilah pengumuman, laci keranjang, pop-up, keranjang lengket, CSS kustom, HTML kustom dan aturan, upsell halaman checkout dan terima kasih, rekomendasi AI, tambahan produk, pengiriman gratis, dan analitik funnel.",
+    "text": "Penawaran inti, BOGO, hadiah gratis, campur & cocokkan, pembuat bundel, dan upsell keranjang pada paket Gratis — Beli 2 hemat 10%, Beli 3 hemat 15% — dengan widget halaman produk, tag foto, dan sinkronisasi diskon Shopify otomatis. Pro $4.99/bulan untuk bilah pengumuman, laci keranjang, pop-up, keranjang lengket, CSS kustom, HTML kustom dan aturan, upsell halaman checkout dan terima kasih, rekomendasi AI, tambahan produk, pengiriman gratis, dan analitik funnel.",
     "imageAlt": "Halaman produk dengan tingkatan Beli 2 dan Beli 3 diskon kuantitas dan pemilih padu padan",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "penawaran inti, tanpa batas"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "Dukungan email"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Semua yang Anda perlukan untuk berkembang AOV",
-    "subheading": "BundleStack menjaga penawaran inti, BOGO, hadiah gratis, campur & cocokkan, pembuat bundel, dan sering dibeli bersama pada paket Gratis. Pro $2/bulan untuk bilah pengumuman, laci keranjang, pop-up, CSS kustom dan HTML kustom, aturan kustom, upsell checkout dan terima kasih, rekomendasi AI, tambahan produk, pengiriman gratis, dan analitik funnel.",
+    "subheading": "BundleStack menjaga penawaran inti, BOGO, hadiah gratis, campur & cocokkan, pembuat bundel, dan sering dibeli bersama pada paket Gratis. Pro $4.99/bulan untuk bilah pengumuman, laci keranjang, pop-up, CSS kustom dan HTML kustom, aturan kustom, upsell checkout dan terima kasih, rekomendasi AI, tambahan produk, pengiriman gratis, dan analitik funnel.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Harga",
-    "subheading": "Mulai dengan paket Gratis. Tingkatkan ke Pro untuk kustomisasi etalase, upsell checkout, rekomendasi AI, tambahan produk, pengiriman gratis, analitik corong, dukungan email, dan asisten AI (MCP).",
+    "subheading": "Mulai dengan paket Gratis. Tingkatkan ke Pro untuk kustomisasi etalase, upsell checkout, rekomendasi AI, tambahan produk, pengiriman gratis, analitik corong, dukungan email, dan asisten AI (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "selamanya",
     "month": "bulan",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Pertahankan setiap fitur Gratis dan tambahkan kustomisasi etalase, upsell checkout, rekomendasi AI, tambahan produk, pengiriman gratis, analitik corong, dukungan email, dan asisten AI (MCP).",
+        "price": "$4.99",
+        "blurb": "Pertahankan setiap fitur Gratis dan tambahkan kustomisasi etalase, upsell checkout, rekomendasi AI, tambahan produk, pengiriman gratis, analitik corong, dukungan email, dan asisten AI (MCP). $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Semua yang ada di Gratis",
           "Bilah pengumuman, pop-up, keranjang lengket & laci keranjang",
@@ -184,7 +184,21 @@
           "Konten etalase multi-bahasa",
           "Rekomendasi AI, tambahan produk & pengiriman gratis",
           "Analitik corong, atribusi & tips optimasi",
-          "Dukungan email & asisten AI (MCP)"
+          "Dukungan email & asisten AI (MCP)",
+          "Hingga 100 rb tampilan etalase & 5 rb panggilan MCP/bulan"
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Batas volume tinggi, analitik 365 hari & dukungan prioritas $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Semua di Pro",
+          "Hingga 500 rb tampilan etalase & 25 rb panggilan MCP/bulan",
+          "Riwayat analitik 365 hari",
+          "Dukungan email prioritas (respons dalam 24 jam)",
+          "Dibuat untuk toko bervolume tinggi & tim multi-toko"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Bagaimana kami membandingkannya dengan aplikasi lain",
-    "subheading": "Bundler, Pumper, dan Kaching memimpin penawaran inti, sementara Bold dan Rebuy mencakup merchandising yang lebih luas. Beberapa membatasi rencana gratis berdasarkan pendapatan atau mengenakan biaya lebih setiap bulan. BundleStack mempertahankan tipe penawaran inti — ditambah pelaporan dasar dan pengujian A/B — gratis, dengan Pro seharga $2/bulan untuk bilah pengumuman, laci keranjang, CSS dan HTML kustom, upsell saat checkout, rekomendasi AI, tambahan, pengiriman gratis, dan analitik funnel.",
+    "subheading": "Bundler, Pumper, dan Kaching memimpin penawaran inti, sementara Bold dan Rebuy mencakup merchandising yang lebih luas. Beberapa membatasi rencana gratis berdasarkan pendapatan atau mengenakan biaya lebih setiap bulan. BundleStack mempertahankan tipe penawaran inti — ditambah pelaporan dasar dan pengujian A/B — gratis, dengan Pro seharga $4.99/bulan untuk bilah pengumuman, laci keranjang, CSS dan HTML kustom, upsell saat checkout, rekomendasi AI, tambahan, pengiriman gratis, dan analitik funnel. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Apa yang Anda dapatkan",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Harga khas",
-        "us": "Penawaran inti Gratis selamanya; Pro $2/bulan untuk storefront, checkout & analitik",
+        "us": "Penawaran inti Gratis selamanya; Pro $4.99/bulan untuk storefront, checkout & analitik · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: Paket gratis (Premium $9,99/bulan, Executive $19,99/bulan); Pumper: Paket gratis hingga $300 pendapatan tambahan, dibayar $9,99–$49,99/bulan; Kaching: $14,99–$59,99/bulan",
         "suites": "Bold Bundles: harga khusus, seringkali $29–$129/bulan; AOV suite lengkap harganya lebih mahal"
       },
       {
         "label": "Paket gratis dan batas pendapatan",
-        "us": "Penawaran inti pada rencana Gratis tanpa batasan pendapatan; Pro adalah $2/bulan tetap",
+        "us": "Penawaran inti pada rencana Gratis tanpa batasan pendapatan; Pro adalah $4.99/bulan tetap · Scale $14.99/mo ($149/yr)",
         "specialists": "Paket gratis Bundler tidak memiliki batasan pendapatan; Paket gratis Pumper dibatasi hingga $300; Kaching tidak memiliki paket gratis untuk toko langsung",
         "suites": "Biasanya trial atau berbayar saja"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "Dukungan email",
-        "us": "Pro ($2/bln) dengan kustomisasi etalase, upsell checkout, rekomendasi AI, tambahan, pengiriman gratis, analitik funnel, dan asisten AI (MCP)",
+        "us": "Dukungan email, asisten AI (MCP) & batalkan kapan saja · Dukungan email prioritas (respons dalam 24 jam)",
         "specialists": "Biasanya berbayar; Bundler dukungan berbasis email",
         "suites": "Biasanya tingkatannya lebih tinggi"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Dimana BundleStack menang",
     "wins": [
       "Paket gratis tanpa batas pendapatan untuk jeda kuantitas, BOGO, hadiah gratis, padu padan, pembuat bundel, peningkatan penjualan keranjang, dan kupon.",
-      "Pro adalah $2/bulan untuk kustomisasi etalase, upsell saat checkout, rekomendasi AI, tambahan produk, pengiriman gratis, analitik funnel, dukungan email, dan asisten AI (MCP) — lebih rendah daripada Bundler Premium ($9,99), Pumper ($9,99–$49,99), dan Kaching ($14,99–$59,99).",
+      "Pro adalah $4.99/bulan untuk kustomisasi etalase, upsell saat checkout, rekomendasi AI, tambahan produk, pengiriman gratis, analitik funnel, dukungan email, dan asisten AI (MCP) — lebih rendah daripada Bundler Premium ($9,99), Pumper ($9,99–$49,99), dan Kaching ($14,99–$59,99). Scale: $14.99/mo ($149/yr) — Batas volume tinggi, analitik 365 hari & dukungan prioritas.",
       "Pelaporan tingkat penawaran dan pengujian A/B dasar disertakan di Gratis, tidak dikunci di tingkat yang lebih tinggi.",
       "Diskon berlaku otomatis saat checkout melalui Shopify Function, bukan kode yang harus dimasukkan pembeli.",
       "Admin tetap kecil: pilih produk, tetapkan tingkatan, tayangkan — dan hapus instalan, hapus diskon yang dibuat."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Diskon kuantitas, BOGO, hadiah gratis, dan peningkatan penjualan untuk Shopify · Mulai gratis, Pro $2/bulan",
+    "line": "**BundleStack** · Diskon kuantitas, BOGO, hadiah gratis, dan peningkatan penjualan untuk Shopify · Mulai gratis, Pro $4.99/bulan · Scale $14.99/mo",
     "appStore": "Shopify Toko Aplikasi",
     "privacy": "Kebijakan Privasi",
     "support": "Mendukung"

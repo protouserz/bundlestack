@@ -12,7 +12,7 @@
   },
   "meta": {
     "title": "BundleStack: Määräalennukset ja määräalennukset",
-    "description": "Ydintarjoukset, paketit, ostoskorin laatikko, ostoskori-/kassa myyntitarjoukset, tekoälysuositukset ja putkianalytiikka kohteelle Shopify. Ilmainen; Pro 2 $/kk."
+    "description": "Ydintarjoukset, paketit, ostoskorin laatikko, ostoskori-/kassamyynti, tekoälysuositukset ja putkianalytiikka Shopifylle. Ilmainen; Pro $4.99/kk."
   },
   "hero": {
     "titleBefore": "Muuta yksittäiset tilaukset ",
@@ -25,7 +25,7 @@
         "label": "perustarjoukset, ei ylärajaa"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "Sähköpostituki"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Kaikki mitä tarvitset kasvuun AOV",
-    "subheading": "BundleStack säilyttää ydintarjoukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja ja usein yhdessä ostetut Ilmainen-suunnitelmassa. Pro on 2 $/kk ilmoituspalkkeja, ostoskorin laatikkoa, ponnahdusikkunoita, mukautettua CSS ja HTML, mukautettuja sääntöjä, kassasivun ja kiitossivun lisämyyntiä, tekoälysuosituksia, lisäosia, ilmaista toimitusta ja putkianalytiikkaa varten.",
+    "subheading": "BundleStack säilyttää ydintarjoukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja ja usein yhdessä ostetut Ilmainen-suunnitelmassa. Pro on 4.99 $/kk ilmoituspalkkeja, ostoskorin laatikkoa, ponnahdusikkunoita, mukautettua CSS ja HTML, mukautettuja sääntöjä, kassasivun ja kiitossivun lisämyyntiä, tekoälysuosituksia, lisäosia, ilmaista toimitusta ja putkianalytiikkaa varten.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Hinnoittelu",
-    "subheading": "Aloita Ilmainen-suunnitelmasta. Päivitä Pro-suunnitelmaan myymälän mukauttamista, kassalla tapahtuvia lisämyyntejä, tekoälysuosituksia, tuotelisäosia, ilmaista toimitusta, myymäläanalytiikkaa, sähköpostitukea ja tekoälyavustajia (MCP}) varten.",
+    "subheading": "Aloita Ilmainen-suunnitelmasta. Päivitä Pro-suunnitelmaan myymälän mukauttamista, kassalla tapahtuvia lisämyyntejä, tekoälysuosituksia, tuotelisäosia, ilmaista toimitusta, myymäläanalytiikkaa, sähköpostitukea ja tekoälyavustajia (MCP) varten. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "ikuisesti",
     "month": "kuukausi",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Pidä kaikki Ilmainen-ominaisuudet ja lisää myymälän mukauttaminen, kassalla tapahtuvat lisämyynnit, tekoälysuositukset, tuotelisäosat, ilmainen toimitus, myymäläanalytiikka, sähköpostituki ja tekoälyavustajat (MCP).",
+        "price": "$4.99",
+        "blurb": "Pidä kaikki Ilmainen-ominaisuudet ja lisää myymälän mukauttaminen, kassalla tapahtuvat lisämyynnit, tekoälysuositukset, tuotelisäosat, ilmainen toimitus, myymäläanalytiikka, sähköpostituki ja tekoälyavustajat (MCP). $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Kaikki ilmaisesta",
           "Ilmoituspalkki, ponnahdusikkunat, kiinteä ostoskori & ostoskoriluukku",
@@ -184,7 +184,21 @@
           "Monikielinen myymäläsisältö",
           "Tekoälysuositukset, tuotelisäosat & ilmainen toimitus",
           "Myymäläanalytiikka, attribuutio & optimointivinkit",
-          "Sähköpostituki & tekoälyavustajat (MCP)"
+          "Sähköpostituki & tekoälyavustajat (MCP)",
+          "Enintään 100 t. näyttökertaa ja 5 t. MCP-kutsua/kk"
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Suuren volyymin rajat, 365 päivän analytiikka ja prioriteettituki $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Kaikki Pron ominaisuudet",
+          "Enintään 500 t. näyttökertaa ja 25 t. MCP-kutsua/kk",
+          "365 päivän analytiikkahistoria",
+          "Prioriteettisähköpostituki (vastaus 24 tunnissa)",
+          "Suurivolyymisille kaupoille ja monikauppatiimeille"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Miten vertaamme muihin sovelluksiin",
-    "subheading": "Bundler, Pumper ja Kaching johtavat ydintarjoukset:a, kun taas Bold ja Rebuy kattavat laajemman myynninedistämisen. Jotkut rajoittavat ilmaiset suunnitelmat tulon perusteella tai veloittavat enemmän kuukaudessa. BundleStack pitää ydintarjouksensa — plus perusraportointi ja A/B-testaus — ilmaisina, ja Pro maksaa 2 $/kk ilmoituspalkkien, ostoskorin, mukautetun CSS ja HTML, kassan lisämyyntien, tekoälysuositusten, lisäosien, ilmaisen toimituksen ja myyntiputki-analytiikan vuoksi.",
+    "subheading": "Bundler, Pumper ja Kaching johtavat ydintarjoukset:a, kun taas Bold ja Rebuy kattavat laajemman myynninedistämisen. Jotkut rajoittavat ilmaiset suunnitelmat tulon perusteella tai veloittavat enemmän kuukaudessa. BundleStack pitää ydintarjouksensa — plus perusraportointi ja A/B-testaus — ilmaisina, ja Pro maksaa 4.99 $/kk ilmoituspalkkien, ostoskorin, mukautetun CSS ja HTML, kassan lisämyyntien, tekoälysuositusten, lisäosien, ilmaisen toimituksen ja myyntiputki-analytiikan vuoksi. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Mitä saat",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Tyypillinen hinta",
-        "us": "Ilmainen ydintarjoukset ikuisesti; Pro 2 $/kk myymälälle, kassalle ja analytiikalle",
+        "us": "Ilmainen ydintarjoukset ikuisesti; Pro 4.99 $/kk myymälälle, kassalle ja analytiikalle · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: Ilmainen sopimus (Premium 9,99 $/kk, Executive 19,99 $/kk); Pumper: Ilmainen suunnitelma jopa 300 $ lisätuloon asti, maksetaan 9,99 $–49,99 $/kk; Kaching: 14,99–59,99 $/kk",
         "suites": "Bold Bundles: mukautettu hinnoittelu, usein 29–129 $/kk; täysi AOV sviitti maksaa enemmän"
       },
       {
         "label": "Ilmainen suunnitelma ja tulorajat",
-        "us": "Ydintarjoukset Ilmainen-suunnitelmassa ilman tulorajoitusta; Pro on kiinteä 2 $/kk",
+        "us": "Ydintarjoukset Ilmainen-suunnitelmassa ilman tulorajoitusta; Pro on kiinteä 4.99 $/kk · Scale $14.99/mo ($149/yr)",
         "specialists": "Käyttäjän Bundler ilmaisessa paketissa ei ole tulorajaa; Käyttäjän Pumper ilmainen paketti on rajoitettu 300 dollariin; Kaching:lla ei ole ilmaista sopimusta live-myymälöille",
         "suites": "Yleensä vain kokeiluversio tai maksullinen"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "Sähköpostituki",
-        "us": "Pro (2 $/kk) myymälän mukauttaminen, kassan lisämyynnit, AI-suositukset, lisäosat, ilmainen toimitus, myyntiputkianalytiikka ja AI-avustajat (MCP)",
+        "us": "Sähköpostituki, AI-avustajat (MCP) ja peru milloin tahansa · Prioriteettisähköpostituki (vastaus 24 tunnissa)",
         "specialists": "Yleensä maksetaan; Bundler tuki perustuu sähköpostiin",
         "suites": "Yleensä korkeammat tasot"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Missä BundleStack voittaa",
     "wins": [
       "Ilmainen paketti ilman tulorajaa määräkatkoille, BOGO, ilmaislahjoille, mix & matchille, nippujen rakentajille, kärryjen lisämyynnille ja kupongeille.",
-      "Pro maksaa $2/kuukausi myymälän mukautuksesta, kassalisämyynneistä, tekoälysuosituksista, tuotelisäosista, ilmaisesta toimituksesta, myyntisuppiloanalytiikasta, sähköpostituen ja tekoälyavustajien (MCP) — vähemmän kuin Bundler Premium ($9,99), Pumper ($9,99–$49,99) ja Kaching ($14,99–$59,99).",
+      "Pro maksaa $4.99/kuukausi myymälän mukautuksesta, kassalisämyynneistä, tekoälysuosituksista, tuotelisäosista, ilmaisesta toimituksesta, myyntisuppiloanalytiikasta, sähköpostituen ja tekoälyavustajien (MCP) — vähemmän kuin Bundler Premium ($9,99), Pumper ($9,99–$49,99) ja Kaching ($14,99–$59,99). Scale: $14.99/mo ($149/yr) — Suuren volyymin rajat, 365 päivän analytiikka ja prioriteettituki.",
       "Tarjoustason raportointi ja A/B-perustestaus sisältyvät maksuttomaan, ei ylemmän tason taakse.",
       "Alennukset tulevat voimaan automaattisesti kassalla Shopify Function:n kautta, ei koodia, jota ostajan tarvitse syöttää.",
       "Järjestelmänvalvoja pysyy pienenä: valitse tuotteet, aseta tasot, julkaise – ja asennuksen poistaminen poistaa luodut alennukset BundleStack."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Määräalennuksia, BOGO, ilmaisia ​​lahjoja ja lisämyyntiä hintaan Shopify · Aloita ilmaiseksi, Pro $2/kk",
+    "line": "**BundleStack** · Määräalennuksia, BOGO, ilmaisia ​​lahjoja ja lisämyyntiä hintaan Shopify · Aloita ilmaiseksi, Pro $4.99/kk · Scale $14.99/mo",
     "appStore": "Shopify App Store",
     "privacy": "Tietosuojakäytäntö",
     "support": "Tukea"

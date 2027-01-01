@@ -14,8 +14,9 @@ Canonical English copy lives in [`docs/app-store-listing.md`](../app-store-listi
 | App details (max 500) | See 500-character details below |
 | Search terms (max 5) | `quantity breaks`, `product bundles`, `volume discount`, `bundle discounts`, `buy more save more` |
 | Title tag (max 60) | `BundleStack: Quantity Breaks, Bundles, Upsells & AI` |
-| Meta description (max 160) | `Quantity breaks, bundles, BOGO, cart drawer & checkout upsells. AI recommendations, free shipping & funnel analytics. Free plan; Pro $2/month.` |
+| Meta description (max 160) | `Quantity breaks, bundles, BOGO, cart drawer & checkout upsells. AI recommendations, free shipping & funnel analytics. Free; Pro $4.99/mo, Scale $14.99/mo.` |
 | Integrations | `ChatGPT`, `Claude`, `Cursor` |
+| Pricing plans | Free $0/mo; Pro $4.99/mo or $49/yr (14-day trial); Scale $14.99/mo or $149/yr (14-day trial) |
 | GA4 Measurement ID | `G-NK5FG25CEE` (API secret entered separately in Partners) |
 | Primary category | Marketing and conversion › Upsell and bundles › Upsell and cross-sell |
 | Product bundles tag | Appeal submitted 31 Dec 2026 (max 2 tags per app; review up to 7 days) |
@@ -37,14 +38,14 @@ Do not paste the long docs draft into App details. It will hit 500/500 and cut o
 
 **App introduction (100 chars):**
 ```
-Quantity breaks, bundles, cart drawer & checkout upsells. AI assistants (MCP) manage offers.
+Quantity breaks, bundles, upsells & cart drawer. Pro $4.99/mo; 14-day free trial.
 ```
 
 **App details (under 500 chars):**
 ```
-Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% with ribbon badges and Subscribe & Save.
+Quantity breaks, BOGO, free gifts, mix & match, bundles, upsells & coupons grow AOV. Show Buy 2 save 10% or Buy 3 save 15% with badges & Subscribe & Save.
 
-Create BOGO, free gifts, progressive gifts, mix & match, bundle builders, upsells, and coupons. Pro adds a cart drawer, announcement bar, pop-ups, custom CSS/HTML, checkout and thank-you upsells, AI recommendations, add-ons, free shipping, and funnel analytics. Connect AI assistants over MCP. Discounts sync automatically. Free to install.
+Pro adds cart drawer, announcement bar, pop-ups, custom CSS/HTML, checkout & thank-you upsells, AI recommendations, add-ons, free shipping, funnel analytics, and AI assistants (MCP). Scale adds higher limits, 365-day analytics, and priority support. Free; Pro $4.99/mo ($49/yr), Scale $14.99/mo ($149/yr), 14-day trial. Auto discount sync.
 ```
 
 **Features (5 x 80 chars):**

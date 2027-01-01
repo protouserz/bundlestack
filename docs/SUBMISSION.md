@@ -164,7 +164,8 @@ Paste feature bullets from [`app-store-listing.md`](./app-store-listing.md) into
 | Plan | Price | Notes |
 |------|-------|-------|
 | Free | $0/mo | Quantity breaks, BOGO, free gifts, mix and match, upsells, coupons, widget |
-| Pro | $2/mo | Email support |
+| Pro | $4.99/mo or $49/yr | Storefront customization, checkout upsells, analytics, email support, MCP (14-day trial) |
+| Scale | $14.99/mo or $149/yr | 500k views/mo, 25k MCP calls/mo, 365-day analytics, priority support |
 
 Merchants choose a paid plan on the in-app Billing page and approve the charge in Shopify. Plans do not upgrade automatically.
 

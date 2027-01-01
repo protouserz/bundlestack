@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Množstevné zľavy a objemové zľavy",
-    "description": "Základné ponuky, balíky, zásuvka košíka, doplnky v košíku/pri dokončení nákupu, odporúčania AI a analytika funnelu pre Shopify. Zadarmo; Pro 2 $/mesiac."
+    "description": "Základné ponuky, balíky, zásuvka košíka, doplnky v košíku/pri dokončení nákupu, odporúčania AI a analytika funnelu pre Shopify. Zadarmo; Pro 4.99 $/mesiac."
   },
   "hero": {
     "titleBefore": "Premeňte jednotlivé objednávky na ",
     "titleHighlight": "väčšie košíky",
-    "text": "Základné ponuky, BOGO, darčeky zadarmo, mix and match, zostavovač balíkov a doplnky v košíku na pláne Zadarmo — Kúp 2 ušetri 10 %, Kúp 3 ušetri 15 % — s widgetom na stránke produktu, značkami na fotografiách a automatickou synchronizáciou zliav Shopify. Pro je 2 $/mesiac za oznamovací panel, zásuvku košíka, vyskakovacie okná, pevný košík, vlastné CSS, HTML a pravidlá, doplnky pri pokladni a stránke s poďakovaním, odporúčania AI, doplnky produktov, dopravu zadarmo a analytiku funnelu.",
+    "text": "Základné ponuky, BOGO, darčeky zadarmo, mix and match, zostavovač balíkov a doplnky v košíku na pláne Zadarmo — Kúp 2 ušetri 10 %, Kúp 3 ušetri 15 % — s widgetom na stránke produktu, značkami na fotografiách a automatickou synchronizáciou zliav Shopify. Pro je 4.99 $/mesiac za oznamovací panel, zásuvku košíka, vyskakovacie okná, pevný košík, vlastné CSS, HTML a pravidlá, doplnky pri pokladni a stránke s poďakovaním, odporúčania AI, doplnky produktov, dopravu zadarmo a analytiku funnelu.",
     "imageAlt": "Stránka produktu s úrovňami Kúpiť 2 a Kúpiť 3 množstevné zľavy a výberom kombinácie",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "základné ponuky, bez uzáveru"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "E-mailová podpora"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Všetko, čo potrebujete na rast AOV",
-    "subheading": "BundleStack udržiava základné ponuky, BOGO, darčeky zadarmo, mix and match, zostavovač balíkov a často kupované spolu na pláne Zadarmo. Pro je 2 $/mesiac za oznamovacie panely, zásuvku košíka, vyskakovacie okná, vlastné CSS a HTML, vlastné pravidlá, doplnky pri pokladni a stránke s poďakovaním, odporúčania AI, doplnky, dopravu zadarmo a analytiku funnelu.",
+    "subheading": "BundleStack udržiava základné ponuky, BOGO, darčeky zadarmo, mix and match, zostavovač balíkov a často kupované spolu na pláne Zadarmo. Pro je 4.99 $/mesiac za oznamovacie panely, zásuvku košíka, vyskakovacie okná, vlastné CSS a HTML, vlastné pravidlá, doplnky pri pokladni a stránke s poďakovaním, odporúčania AI, doplnky, dopravu zadarmo a analytiku funnelu.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Stanovenie cien",
-    "subheading": "Začnite s plánom Zadarmo. Prejdite na Pro pre prispôsobenie obchodu, upselly pri pokladni, AI odporúčania, doplnky produktov, bezplatnú dopravu, analytiku lievika, emailovú podporu a AI asistentov (MCP).",
+    "subheading": "Začnite s plánom Zadarmo. Prejdite na Pro pre prispôsobenie obchodu, upselly pri pokladni, AI odporúčania, doplnky produktov, bezplatnú dopravu, analytiku lievika, emailovú podporu a AI asistentov (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "navždy",
     "month": "mesiac",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Zachovajte všetky funkcie Zadarmo a pridajte prispôsobenie obchodu, upselly pri pokladni, AI odporúčania, doplnky produktov, bezplatnú dopravu, analytiku lievika, emailovú podporu a AI asistentov (MCP).",
+        "price": "$4.99",
+        "blurb": "Zachovajte všetky funkcie Zadarmo a pridajte prispôsobenie obchodu, upselly pri pokladni, AI odporúčania, doplnky produktov, bezplatnú dopravu, analytiku lievika, emailovú podporu a AI asistentov (MCP). $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Všetko zo Zadarmo",
           "Oznámenie, pop-up okná, lepiaci košík a zásuvka košíka",
@@ -184,7 +184,21 @@
           "Obsah obchodu vo viacerých jazykoch",
           "AI odporúčania, doplnky produktov a bezplatná doprava",
           "Analytika lievika, atribúcia a tipy na optimalizáciu",
-          "Emailová podpora a AI asistenti (MCP)"
+          "Emailová podpora a AI asistenti (MCP)",
+          "Až 100 tis. zobrazení a 5 tis. volaní MCP/mesiac"
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Limity pre veľký objem, 365-dňová analytika a prioritná podpora $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Všetko z Pro",
+          "Až 500 tis. zobrazení a 25 tis. volaní MCP/mesiac",
+          "História analytiky za 365 dní",
+          "Prioritná e-mailová podpora (odpoveď do 24 hodín)",
+          "Pre obchody s veľkým objemom a tímy s viacerými obchodmi"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Ako sme na tom v porovnaní s inými aplikáciami",
-    "subheading": "Bundler, Pumper a Kaching vedú základné ponuky, zatiaľ čo Bold a Rebuy pokrývajú širší merchandising. Niektoré plány zdarma ohraničujú príjem alebo účtujú viac mesačne. BundleStack si zachováva svoje základné typy ponúk — plus základné reportovanie a A/B testovanie — zadarmo, s Pro za $2/mesiac pre oznamovacie lišty, zásuvku košíka, vlastné CSS a HTML, upsell pri platbe, AI odporúčania, doplnky, bezplatnú dopravu a analýzu funnelu.",
+    "subheading": "Bundler, Pumper a Kaching vedú základné ponuky, zatiaľ čo Bold a Rebuy pokrývajú širší merchandising. Niektoré plány zdarma ohraničujú príjem alebo účtujú viac mesačne. BundleStack si zachováva svoje základné typy ponúk — plus základné reportovanie a A/B testovanie — zadarmo, s Pro za $4.99/mesiac pre oznamovacie lišty, zásuvku košíka, vlastné CSS a HTML, upsell pri platbe, AI odporúčania, doplnky, bezplatnú dopravu a analýzu funnelu. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Čo získate",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Typická cena",
-        "us": "Základné ponuky Zadarmo navždy; Pro $2/mesiac za storefront, checkout a analýzy",
+        "us": "Základné ponuky Zadarmo navždy; Pro $4.99/mesiac za storefront, checkout a analýzy · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: Bezplatná tarifa (Premium 9,99 USD/mesiac, Executive 19,99 USD/mesiac); Pumper: bezplatný plán s pridanými výnosmi až do 300 USD, vyplácaných 9,99 – 49,99 USD mesačne; Kaching: 14,99 – 59,99 USD mesačne",
         "suites": "Bold Bundles: vlastné ceny, často 29 – 129 USD mesačne; celých AOV apartmánov je drahšie"
       },
       {
         "label": "Bezplatný plán a limity výnosov",
-        "us": "Základné ponuky v pláne Zadarmo bez obmedzenia príjmu; Pro jednoznačne $2/mesiac",
+        "us": "Základné ponuky v pláne Zadarmo bez obmedzenia príjmu; Pro jednoznačne $4.99/mesiac · Scale $14.99/mo ($149/yr)",
         "specialists": "Bezplatný plán spoločnosti Bundler nemá žiadne obmedzenie príjmu; Bezplatný plán spoločnosti Pumper je obmedzený na 300 USD; Kaching nemá žiadny bezplatný plán pre živé obchody",
         "suites": "Zvyčajne len na skúšku alebo len za poplatok"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "E-mailová podpora",
-        "us": "Pro (2 $/mes.) s prispôsobením obchodu, upsellmi pri pokladni, odporúčaniami AI, doplnkami produktov, dopravou zdarma, analytikou lievika a AI asistentmi (MCP)",
+        "us": "E-mailová podpora, asistenti AI (MCP) a zrušenie kedykoľvek · Prioritná e-mailová podpora (odpoveď do 24 hodín)",
         "specialists": "Zvyčajne sa platí; Podpora Bundler je založená na e-mailoch",
         "suites": "Zvyčajne vyššie úrovne"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Kde vyhráva BundleStack",
     "wins": [
       "Bezplatný plán bez obmedzenia výnosov pre množstevné prestávky, BOGO, bezplatné darčeky, mix & match, zostavy balíkov, dodatočné predaje košíkov a kupóny.",
-      "Pro stojí 2 $/mesiac za prispôsobenie predajne, doplnky pri pokladni, odporúčania AI, doplnky produktov, dopravu zadarmo, analytiku predajného lievika, emailovú podporu a AI asistentov (MCP) — menej než Bundler Premium (9,99 $), Pumper (9,99–49,99 $) a Kaching (14,99–59,99 $).",
+      "Pro stojí 4.99 $/mesiac za prispôsobenie predajne, doplnky pri pokladni, odporúčania AI, doplnky produktov, dopravu zadarmo, analytiku predajného lievika, emailovú podporu a AI asistentov (MCP) — menej než Bundler Premium (9,99 $), Pumper (9,99–49,99 $) a Kaching (14,99–59,99 $). Scale: $14.99/mo ($149/yr) — Limity pre veľký objem, 365-dňová analytika a prioritná podpora.",
       "Prehľady na úrovni ponuky a základné A/B testovanie sú zahrnuté v bezplatnej verzii, nie sú uzamknuté za vyššou úrovňou.",
       "Zľavy sa uplatňujú automaticky pri pokladni prostredníctvom Shopify Function, nie je potrebné, aby kupujúci zadával kód.",
       "Správca zostáva malý: vyberajte produkty, nastavujte úrovne, spúšťajte – a odinštalovaním sa odstránia zľavy BundleStack vytvorené."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Množstevné zľavy, BOGO, bezplatné darčeky a upsells za Shopify · Začnite zadarmo, Pro $2/mesiac",
+    "line": "**BundleStack** · Množstevné zľavy, BOGO, bezplatné darčeky a upsells za Shopify · Začnite zadarmo, Pro $4.99/mesiac · Scale $14.99/mo",
     "appStore": "Shopify App Store",
     "privacy": "Zásady ochrany osobných údajov",
     "support": "Podpora"

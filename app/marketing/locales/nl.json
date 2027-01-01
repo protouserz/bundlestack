@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Staffelkortingen en volumekortingen",
-    "description": "Kernaanbiedingen, bundels, winkelwagenlade, winkelwagen/afrekenen upsells, AI-aanbevelingen en trechteranalyse voor Shopify. Gratis; Pro $2/maand."
+    "description": "Kernaanbiedingen, bundels, winkelwagenlade, winkelwagen/afrekenen upsells, AI-aanbevelingen en trechteranalyse voor Shopify. Gratis; Pro $4.99/maand."
   },
   "hero": {
     "titleBefore": "Zet afzonderlijke bestellingen om in ",
     "titleHighlight": "grotere winkelwagens",
-    "text": "Kernaanbiedingen, BOGO, gratis cadeaus, mix & match, bundelbouwer, en winkelwagenupsells op het Gratis-plan — Koop 2 bespaar 10%, Koop 3 bespaar 15% — met een widget op de productpagina, fototags en automatische Shopify-kortingssynchronisatie. Pro is $2/maand voor de aankondigingsbalk, winkelwagenlade, pop-ups, sticky cart, aangepaste CSS, HTML en regels, checkout- en bedankpagina-upsells, AI-aanbevelingen, productaddons, gratis verzending en trechteranalyse.",
+    "text": "Kernaanbiedingen, BOGO, gratis cadeaus, mix & match, bundelbouwer, en winkelwagenupsells op het Gratis-plan — Koop 2 bespaar 10%, Koop 3 bespaar 15% — met een widget op de productpagina, fototags en automatische Shopify-kortingssynchronisatie. Pro is $4.99/maand voor de aankondigingsbalk, winkelwagenlade, pop-ups, sticky cart, aangepaste CSS, HTML en regels, checkout- en bedankpagina-upsells, AI-aanbevelingen, productaddons, gratis verzending en trechteranalyse.",
     "imageAlt": "Productpagina met Koop 2- en Koop 3-niveaus staffelkortingen en een mix-en-match-kiezer",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "kernaanbiedingen, geen limiet"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "E-mailondersteuning"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Alles wat je nodig hebt om te groeien AOV",
-    "subheading": "BundleStack houdt kernaanbiedingen, BOGO, gratis cadeaus, mix & match, bundelbouwer en vaak samen gekocht op het Gratis-plan. Pro is $2/maand voor aankondigingsbalken, winkelwagenlade, pop-ups, aangepaste CSS en HTML, aangepaste regels, checkout- en bedankpagina-upsells, AI-aanbevelingen, addons, gratis verzending en trechteranalyse.",
+    "subheading": "BundleStack houdt kernaanbiedingen, BOGO, gratis cadeaus, mix & match, bundelbouwer en vaak samen gekocht op het Gratis-plan. Pro is $4.99/maand voor aankondigingsbalken, winkelwagenlade, pop-ups, aangepaste CSS en HTML, aangepaste regels, checkout- en bedankpagina-upsells, AI-aanbevelingen, addons, gratis verzending en trechteranalyse.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Prijzen",
-    "subheading": "Begin met het Gratis-plan. Upgrade naar Pro voor aanpassing van de winkel, checkout-upsells, AI-aanbevelingen, productaddons, gratis verzending, trechteranalyse, e-mailondersteuning en AI-assistenten (MCP).",
+    "subheading": "Begin met het Gratis-plan. Upgrade naar Pro voor aanpassing van de winkel, checkout-upsells, AI-aanbevelingen, productaddons, gratis verzending, trechteranalyse, e-mailondersteuning en AI-assistenten (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "voor altijd",
     "month": "maand",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Behoud alle Gratis functies en voeg aanpassing van de winkel, checkout-upsells, AI-aanbevelingen, productaddons, gratis verzending, trechteranalyse, e-mailondersteuning en AI-assistenten (MCP) toe.",
+        "price": "$4.99",
+        "blurb": "Behoud alle Gratis functies en voeg aanpassing van de winkel, checkout-upsells, AI-aanbevelingen, productaddons, gratis verzending, trechteranalyse, e-mailondersteuning en AI-assistenten (MCP) toe. $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Alles van Gratis",
           "Aankondigingsbalk, pop-ups, kleefwinkelwagen & winkelwagenlade",
@@ -184,7 +184,21 @@
           "Winkelinhoud in meerdere talen",
           "AI-aanbevelingen, productaddons & gratis verzending",
           "Trechteranalyse, toeschrijving & optimalisatietips",
-          "E-mailondersteuning & AI-assistenten (MCP)"
+          "E-mailondersteuning & AI-assistenten (MCP)",
+          "Tot 100k storefront-weergaven en 5k MCP-aanroepen/maand"
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Limieten voor hoog volume, 365 dagen analytics en prioriteitsondersteuning $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Alles uit Pro",
+          "Tot 500k storefront-weergaven en 25k MCP-aanroepen/maand",
+          "Analyticsgeschiedenis van 365 dagen",
+          "Prioritaire e-mailondersteuning (reactie binnen 24 uur)",
+          "Gemaakt voor winkels met hoog volume en teams met meerdere winkels"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Hoe we het vergelijken met andere apps",
-    "subheading": "Bundler, Pumper, en Kaching leiden kernaanbiedingen, terwijl Bold en Rebuy bredere merchandising dekken. Sommige gratis plannen hebben een omzetlimiet of rekenen elke maand meer. BundleStack houdt zijn kernaanbod — plus basisrapportage en A/B-tests — gratis, met Pro voor $2/maand voor aankondigingsbalken, winkelwagenlade, aangepaste CSS en HTML, checkout-upsells, AI-aanbevelingen, extra functies, gratis verzending en trechteranalyse.",
+    "subheading": "Bundler, Pumper, en Kaching leiden kernaanbiedingen, terwijl Bold en Rebuy bredere merchandising dekken. Sommige gratis plannen hebben een omzetlimiet of rekenen elke maand meer. BundleStack houdt zijn kernaanbod — plus basisrapportage en A/B-tests — gratis, met Pro voor $4.99/maand voor aankondigingsbalken, winkelwagenlade, aangepaste CSS en HTML, checkout-upsells, AI-aanbevelingen, extra functies, gratis verzending en trechteranalyse. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Wat je krijgt",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Typische prijs",
-        "us": "Gratis kernaanbiedingen voor altijd; Pro $2/maand voor storefront, checkout & analytics",
+        "us": "Gratis kernaanbiedingen voor altijd; Pro $4.99/maand voor storefront, checkout & analytics · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: gratis abonnement (Premium $9,99/maand, Executive $19,99/maand); Pumper: Gratis abonnement met een extra opbrengst van $ 300, betaald tussen $ 9,99 en $ 49,99 per maand; Kaching: $ 14,99–$ 59,99/maand",
         "suites": "Bold Bundles: aangepaste prijzen, vaak $ 29 - $ 129/maand; volledige AOV suites kosten meer"
       },
       {
         "label": "Gratis abonnement en inkomstenlimieten",
-        "us": "Kernaanbiedingen op het Gratis-plan zonder omzetlimiet; Pro is een vast bedrag van $2/maand",
+        "us": "Kernaanbiedingen op het Gratis-plan zonder omzetlimiet; Pro is een vast bedrag van $4.99/maand · Scale $14.99/mo ($149/yr)",
         "specialists": "Het gratis abonnement van Bundler kent geen opbrengstlimiet; Het gratis abonnement van Pumper is beperkt tot $ 300; Kaching heeft geen gratis abonnement voor live winkels",
         "suites": "Meestal alleen op proef of betaald"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "E-mailondersteuning",
-        "us": "Pro ($2/maand) met storefrontaanpassing, checkout-upsells, AI-aanbevelingen, add-ons, gratis verzending, trechteranalyse en AI-assistenten (MCP)",
+        "us": "E-mailondersteuning, AI-assistenten (MCP) & altijd opzegbaar · Prioritaire e-mailondersteuning (reactie binnen 24 uur)",
         "specialists": "Meestal betaald; Bundler ondersteuning is gebaseerd op e-mail",
         "suites": "Meestal hogere niveaus"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Waar BundleStack wint",
     "wins": [
       "Gratis abonnement zonder opbrengstlimiet voor hoeveelheidsonderbrekingen, BOGO, gratis geschenken, mixen en matchen, bundelbouwers, upsells voor winkelwagentjes en kortingsbonnen.",
-      "Pro is $2/maand voor het aanpassen van de winkel, checkout-upsells, AI-aanbevelingen, productaddons, gratis verzending, funnelanalyse, e-mailondersteuning en AI-assistenten (MCP) — lager dan Bundler Premium ($9,99), Pumper ($9,99–$49,99) en Kaching ($14,99–$59,99).",
+      "Pro is $4.99/maand voor het aanpassen van de winkel, checkout-upsells, AI-aanbevelingen, productaddons, gratis verzending, funnelanalyse, e-mailondersteuning en AI-assistenten (MCP) — lager dan Bundler Premium ($9,99), Pumper ($9,99–$49,99) en Kaching ($14,99–$59,99). Scale: $14.99/mo ($149/yr) — Limieten voor hoog volume, 365 dagen analytics en prioriteitsondersteuning.",
       "Rapportage op aanbiedingsniveau en basistests van A/B zijn inbegrepen bij Free, en zijn niet opgesloten achter een hoger niveau.",
       "Kortingen worden automatisch toegepast bij het afrekenen via een Shopify Function, geen code die kopers hoeven in te voeren.",
       "De beheerder blijft klein: kies producten, stel niveaus in, ga live en verwijder de kortingen die BundleStack zijn gemaakt."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Kwantumkortingen, BOGO, gratis geschenken en upsells voor Shopify · Begin gratis, Pro $ 2/maand",
+    "line": "**BundleStack** · Kwantumkortingen, BOGO, gratis geschenken en upsells voor Shopify · Begin gratis, Pro $4.99/maand · Scale $14.99/mo",
     "appStore": "Shopify App Store",
     "privacy": "Privacybeleid",
     "support": "Steun"

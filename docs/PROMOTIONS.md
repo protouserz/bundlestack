@@ -1,6 +1,6 @@
 # AOV promotions and coupons
 
-Offer types beyond quantity breaks. **BOGO**, **free gifts**, **frequently bought together** (upsell and cross-sell), **mix & match**, **bundle builders**, and **coupons** are included on Free. Quantity breaks also stay on Free. Mix & match shows a piece picker on the product page. Frequently bought together offers also appear in the cart drawer and on the cart page. Pro ($2/month) adds email support.
+Offer types beyond quantity breaks. **BOGO**, **free gifts**, **frequently bought together** (upsell and cross-sell), **mix & match**, **bundle builders**, and **coupons** are included on Free. Quantity breaks also stay on Free. Mix & match shows a piece picker on the product page. Frequently bought together offers also appear in the cart drawer and on the cart page. Pro ($4.99/month or $49/year, 14-day free trial) adds storefront customization (announcement bar, pop-ups, sticky cart, cart drawer, custom CSS/HTML and rules), checkout and thank-you upsells, AI recommendations, product add-ons, free shipping, funnel analytics, email support, and AI assistants (MCP). Scale ($14.99/month or $149/year, 14-day free trial) adds higher limits, 365-day analytics, and priority support.
 
 The storefront proxy returns every active promotion type. Already-synced Shopify automatic discounts keep applying at checkout until they are deleted.
 

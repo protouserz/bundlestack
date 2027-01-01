@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Kvantumsrabatter og volumrabatter",
-    "description": "Kjernetilbud, pakker, handlekurvskuff, handlekurv-/kassaupsells, AI-anbefalinger og salgstraktanalyse for Shopify. Gratis; Pro $2/mnd."
+    "description": "Kjernetilbud, pakker, handlekurvskuff, handlekurv-/kassaupsells, AI-anbefalinger og salgstraktanalyse for Shopify. Gratis; Pro $4.99/mnd."
   },
   "hero": {
     "titleBefore": "Gjør enkeltordrer til ",
     "titleHighlight": "større handlekurver",
-    "text": "Kjernetilbud, BOGO, gratisgaver, mix & match, pakkebygger, og handlekurvupsells på Gratis-planen — Kjøp 2 spar 10 %, kjøp 3 spar 15 % — med en produkt-side-widget, fototagger og automatisk Shopify-rabattsynk. Pro er $2/måned for annonsefelt, handlekurvskuff, pop-ups, sticky handlekurv, tilpasset CSS, HTML og regler, kasse- og takk-sides-upsells, AI-anbefalinger, produkt-tillegg, gratis frakt og salgstraktanalyse.",
+    "text": "Kjernetilbud, BOGO, gratisgaver, mix & match, pakkebygger, og handlekurvupsells på Gratis-planen — Kjøp 2 spar 10 %, kjøp 3 spar 15 % — med en produkt-side-widget, fototagger og automatisk Shopify-rabattsynk. Pro er $4.99/måned for annonsefelt, handlekurvskuff, pop-ups, sticky handlekurv, tilpasset CSS, HTML og regler, kasse- og takk-sides-upsells, AI-anbefalinger, produkt-tillegg, gratis frakt og salgstraktanalyse.",
     "imageAlt": "Produktside med Kjøp 2 og Kjøp 3 kvantumsrabatter-nivåer og en miks-og-match-velger",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "kjernetilbud, ingen tak"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "E-poststøtte"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Alt du trenger for å vokse AOV",
-    "subheading": "BundleStack beholder kjernetilbud, BOGO, gratisgaver, mix & match, pakkebygger og ofte kjøpt sammen på Gratis-planen. Pro er $2/måned for annonsefelt, handlekurvskuff, pop-ups, tilpasset CSS og HTML, tilpassede regler, kasse- og takk-sides-upsells, AI-anbefalinger, tillegg, gratis frakt og salgstraktanalyse.",
+    "subheading": "BundleStack beholder kjernetilbud, BOGO, gratisgaver, mix & match, pakkebygger og ofte kjøpt sammen på Gratis-planen. Pro er $4.99/måned for annonsefelt, handlekurvskuff, pop-ups, tilpasset CSS og HTML, tilpassede regler, kasse- og takk-sides-upsells, AI-anbefalinger, tillegg, gratis frakt og salgstraktanalyse.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Prissetting",
-    "subheading": "Start med Gratis-planen. Oppgrader til Pro for tilpasning av nettbutikk, oppsalg i kassen, AI-anbefalinger, produkt-tillegg, gratis frakt, traktanalyse, e-postsupport og AI-assistenter (MCP).",
+    "subheading": "Start med Gratis-planen. Oppgrader til Pro for tilpasning av nettbutikk, oppsalg i kassen, AI-anbefalinger, produkt-tillegg, gratis frakt, traktanalyse, e-postsupport og AI-assistenter (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "for alltid",
     "month": "måned",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Behold alle Gratis-funksjoner og legg til tilpasning av nettbutikk, oppsalg i kassen, AI-anbefalinger, produkt-tillegg, gratis frakt, traktanalyse, e-postsupport og AI-assistenter (MCP).",
+        "price": "$4.99",
+        "blurb": "Behold alle Gratis-funksjoner og legg til tilpasning av nettbutikk, oppsalg i kassen, AI-anbefalinger, produkt-tillegg, gratis frakt, traktanalyse, e-postsupport og AI-assistenter (MCP). $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Alt i Gratis",
           "Kunngjøringslinje, popup-vinduer, festet handlekurv og handlekurvliste",
@@ -184,7 +184,21 @@
           "Flerspråklig nettbutikkinnhold",
           "AI-anbefalinger, produkt-tillegg og gratis frakt",
           "Traktanalyse, attribusjon og optimaliseringstips",
-          "E-postsupport og AI-assistenter (MCP)"
+          "E-postsupport og AI-assistenter (MCP)",
+          "Opptil 100k visninger og 5k MCP-kall/mnd."
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Grenser for høy trafikk, 365 dagers analyse og prioritert støtte $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Alt i Pro",
+          "Opptil 500k visninger og 25k MCP-kall/mnd.",
+          "Analysehistorikk for 365 dager",
+          "Prioritert e-postsupport (svar innen 24 timer)",
+          "Laget for høyvolumbutikker og team med flere butikker"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Hvordan vi sammenligner med andre apper",
-    "subheading": "Bundler, Pumper og Kaching leder kjernetilbud, mens Bold og Rebuy dekker bredere merchandising. Noen har gratis planer med begrensning på omsetning eller tar mer hver måned. BundleStack holder sine grunnleggende tilbudstyper — pluss grunnleggende rapportering og A/B-testing — gratis, med Pro til $2/måned for kunngjøringsbarer, handlekurvskuff, tilpassede CSS og HTML, oppsalg i kassen, AI-anbefalinger, tillegg, gratis frakt og salgsanalytikk.",
+    "subheading": "Bundler, Pumper og Kaching leder kjernetilbud, mens Bold og Rebuy dekker bredere merchandising. Noen har gratis planer med begrensning på omsetning eller tar mer hver måned. BundleStack holder sine grunnleggende tilbudstyper — pluss grunnleggende rapportering og A/B-testing — gratis, med Pro til $4.99/måned for kunngjøringsbarer, handlekurvskuff, tilpassede CSS og HTML, oppsalg i kassen, AI-anbefalinger, tillegg, gratis frakt og salgsanalytikk. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Hva du får",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Typisk pris",
-        "us": "Gratis grunnleggende tilbud for alltid; Pro $2/mnd for nettbutikk, kasse og analyse",
+        "us": "Gratis grunnleggende tilbud for alltid; Pro $4.99/mnd for nettbutikk, kasse og analyse · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: Gratis plan (Premium USD 9,99/måned, Executive USD 19,99/måned); Pumper: Gratis plan opp til $300 ekstra inntekt, betalt $9,99–$49,99/måned; Kaching: $14,99–$59,99/måned",
         "suites": "Bold Bundles: tilpassede priser, ofte $29–$129/måned; hele AOV suiter koster mer"
       },
       {
         "label": "Gratis plan og inntektsgrenser",
-        "us": "Grunnleggende tilbud på Gratis-planen uten omsetningsgrense; Pro er en fast $2/mnd",
+        "us": "Grunnleggende tilbud på Gratis-planen uten omsetningsgrense; Pro er en fast $4.99/mnd · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundlers gratisplan har ingen inntektsgrense; Pumpers gratisplan er begrenset til $300; Kaching har ingen gratis plan for live-butikker",
         "suites": "Vanligvis prøve eller kun betalt"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "E-poststøtte",
-        "us": "Pro ($2/mnd) med tilpasning av butikkfront, kasse-oppsalg, AI-anbefalinger, tillegg, gratis frakt, traktanalyse og AI-assistenter (MCP)",
+        "us": "E-postsupport, AI-assistenter (MCP) & avbryt når som helst · Prioritert e-postsupport (svar innen 24 timer)",
         "specialists": "Vanligvis betalt; Bundler-støtten er e-postbasert",
         "suites": "Vanligvis høyere nivåer"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Der BundleStack vinner",
     "wins": [
       "Gratis plan uten inntektsgrense for kvantitetspauser, BOGO, gratis gaver, miks og match, pakkebyggere, mersalg av handlevogner og kuponger.",
-      "Pro koster $2/måned for tilpasning av butikkfront, utsjekk-opsjoner, AI-anbefalinger, produkt-tillegg, gratis frakt, traktanalyse, e-postsupport og AI-assistenter (MCP) — lavere enn Bundler Premium ($9,99), Pumper ($9,99–$49,99) og Kaching ($14,99–$59,99).",
+      "Pro koster $4.99/måned for tilpasning av butikkfront, utsjekk-opsjoner, AI-anbefalinger, produkt-tillegg, gratis frakt, traktanalyse, e-postsupport og AI-assistenter (MCP) — lavere enn Bundler Premium ($9,99), Pumper ($9,99–$49,99) og Kaching ($14,99–$59,99). Scale: $14.99/mo ($149/yr) — Grenser for høy trafikk, 365 dagers analyse og prioritert støtte.",
       "Rapportering på tilbudsnivå og grunnleggende A/B-testing er inkludert på gratis, ikke låst bak et høyere nivå.",
       "Rabatter gjelder automatisk ved kassen gjennom en Shopify Function, ikke en kode som kjøpere må angi.",
       "Administratoren forblir liten: velg produkter, sett nivåer, gå live – og avinstaller fjerner rabatter som BundleStack er opprettet."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Kvantumsrabatter, BOGO, gratis gaver og mersalg for Shopify · Start gratis, Pro $2/måned",
+    "line": "**BundleStack** · Kvantumsrabatter, BOGO, gratis gaver og mersalg for Shopify · Start gratis, Pro $4.99/måned · Scale $14.99/mo",
     "appStore": "Shopify App Store",
     "privacy": "Personvernerklæring",
     "support": "Støtte"

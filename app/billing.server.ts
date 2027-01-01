@@ -1,6 +1,8 @@
 import {
+  PLAN_ANNUAL_PRICES,
   PLAN_LABELS,
   PLAN_PRICES,
+  getPlanPrice,
   isPaidPlan,
   normalizeBillingPlan,
   SUPPORT_PLAN,
@@ -9,14 +11,20 @@ import {
 
 export type { BillingPlan } from "./billing.plans";
 export {
+  PLAN_ANNUAL_PRICES,
   PLAN_FEATURES,
   PLAN_LABELS,
+  PLAN_LIMITS,
   PLAN_ORDER,
   PLAN_PRICES,
+  PLAN_RANK,
   PLAN_REVENUE_CAPS,
   PLAN_THRESHOLDS,
+  PLAN_TRIAL_DAYS,
   SUPPORT_PLAN,
   formatPlanPrice,
+  getPlanPrice,
+  isBillingPlan,
   isPaidPlan,
   normalizeBillingPlan,
 } from "./billing.plans";
@@ -32,13 +40,17 @@ export function getSuggestedPlanForRedemptions(
 export const getPlanForRevenue = getSuggestedPlanForRedemptions;
 
 export function getNextPlan(current: BillingPlan): BillingPlan | null {
-  return isPaidPlan(current) ? null : SUPPORT_PLAN;
+  const normalized = normalizeBillingPlan(current);
+  if (normalized === "free") return SUPPORT_PLAN;
+  if (normalized === "pro") return "scale";
+  return null;
 }
 
 export type BillingSummary = {
   plan: BillingPlan;
   planLabel: string;
   monthlyPrice: number;
+  annualPrice: number;
   discountRedemptions: number;
   suggestedPlan: BillingPlan;
   suggestedPlanLabel: string;
@@ -63,18 +75,15 @@ export function getBillingSummary(
     plan: normalized,
     planLabel: PLAN_LABELS[normalized],
     monthlyPrice,
+    annualPrice: PLAN_ANNUAL_PRICES[normalized],
     discountRedemptions: discountUses,
     suggestedPlan,
     suggestedPlanLabel: PLAN_LABELS[suggestedPlan],
     nextPlan,
     nextPlanLabel: nextPlan ? PLAN_LABELS[nextPlan] : null,
-    nextPlanPrice: nextPlan ? PLAN_PRICES[nextPlan] : null,
+    nextPlanPrice: nextPlan ? getPlanPrice(nextPlan, "monthly") : null,
     redemptionsUntilSuggestedTier: null,
     progressToSuggestedTier: 100,
     alertAtEightyPercent: false,
   };
-}
-
-export function isBillingPlan(value: string): value is BillingPlan {
-  return value === "free" || isPaidPlan(value);
 }

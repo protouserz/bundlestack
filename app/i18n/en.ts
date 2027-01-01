@@ -20,6 +20,7 @@ export const en = {
   "common.edit": "Edit",
   "common.dismiss": "Dismiss",
   "common.pro": "Pro",
+  "common.scale": "Scale",
   "common.free": "Free",
   "common.tryToFix": "Try to fix",
   "common.fixing": "Fixing…",
@@ -334,6 +335,8 @@ export const en = {
   "billing.cancelPaid": "Cancel paid subscription",
   "billing.approvePending":
     "Approve the {plan} plan ({price}/mo) in Shopify to activate billing. Your current plan stays {current} until approval is complete.",
+  "billing.approvePendingPeriod":
+    "Approve the {plan} plan ({price}) in Shopify to activate billing. Your current plan stays {current} until approval is complete.",
   "billing.approveInShopify": "Approve {plan} in Shopify",
   "billing.testMode":
     "Test billing mode is on for this store — charges appear as test subscriptions until you install on a live store.",
@@ -566,23 +569,35 @@ export const en = {
 
   "billing.title": "Billing & uninstall",
   "billing.hosted":
-    "Plan changes use Shopify's hosted plan page. Open Support below to approve the $2/month charge in Shopify admin.",
+    "Plan changes use Shopify's hosted plan page. Open Support below to approve the charge in Shopify admin.",
   "billing.intro":
-    "Free includes core offers, reporting, and A/B testing. Pro unlocks cart drawer upsells, checkout upsells, announcement bars, custom CSS/HTML, pop-ups, custom rules, AI recommendations, product add-ons, free shipping, funnel analytics, email support, and AI assistant access (MCP) for $2/month, billed through Shopify on a 30-day cycle. Cancel anytime.",
+    "Free includes core offers, reporting, and A/B testing. Pro unlocks cart drawer upsells, checkout upsells, announcement bars, custom CSS/HTML, pop-ups, custom rules, AI recommendations, product add-ons, free shipping, funnel analytics, email support, and AI assistant access (MCP) for $4.99/month or $49/year, billed through Shopify with a 14-day free trial. Scale adds higher limits, 365-day analytics, and priority support for $14.99/month or $149/year. Cancel anytime.",
   "billing.current": "Current plan",
   "billing.plan": "Plan",
+  "billing.price": "Price",
   "billing.monthly": "Monthly price",
+  "billing.perYear": "/ year",
+  "billing.monthlyBilling": "Monthly",
+  "billing.annualBilling": "Annual",
+  "billing.annualNote": "2 months free",
+  "billing.trialNote": "14-day free trial on Pro and Scale.",
+  "billing.trialBadge": "{days}-day free trial",
+  "billing.switchPeriod": "Switch to {plan} billing",
+  "billing.replaceNote":
+    "Your current subscription is replaced when you approve this change in Shopify.",
+  "billing.periodMonthlyNote": "You are currently billed monthly.",
+  "billing.periodAnnualNote": "You are currently billed annually.",
   "billing.redemptions": "Discount redemptions",
   "billing.subscription": "Shopify subscription",
   "billing.active": "Active: {name}",
   "billing.plans": "Pricing plans",
   "billing.plansIntro":
-    "Free includes quantity breaks, BOGO, free gifts, mix & match, bundle builders, upsells, coupons, ribbon badges, Subscribe & Save, progressive gifts, custom layouts, offer reporting, and A/B testing. Pro adds storefront customization (announcement bar, cart drawer, checkout upsell, custom CSS/HTML, pop-ups, sticky cart, custom rules), AI recommendations, product add-ons, free shipping, advanced funnel analytics, email support, and AI assistant access (MCP) — approve the $2/month charge in Shopify.",
+    "Free includes quantity breaks, BOGO, free gifts, mix & match, bundle builders, upsells, coupons, ribbon badges, Subscribe & Save, progressive gifts, custom layouts, offer reporting, and A/B testing. Pro adds storefront customization (announcement bar, cart drawer, checkout upsell, custom CSS/HTML, pop-ups, sticky cart, custom rules), AI recommendations, product add-ons, free shipping, advanced funnel analytics, email support, and AI assistant access (MCP) for $4.99/month or $49/year with a 14-day free trial. Scale adds 500k views/month, 25k MCP calls/month, 365-day analytics, and priority support for $14.99/month or $149/year — approve the charge in Shopify.",
   "billing.how": "How billing works",
   "billing.howFree":
     "Free includes unlimited quantity-break, BOGO, free gift, and bundle builder offers, mix & match, product-page and cart upsells, coupons, ribbon badges, Subscribe & Save, progressive gifts, row/wrap/stacked layouts with brand colors, photo tags, offer reporting, A/B testing, automatic Shopify discounts, scheduling, and the store health monitor",
   "billing.howPro":
-    "Pro is $2/month and adds storefront customization, checkout upsells, AI recommendations, product add-ons, free shipping, advanced analytics, email customer support, and MCP access for AI assistants — approve the charge in Shopify (not billed automatically)",
+    "Pro is $4.99/month or $49/year (14-day free trial) and adds storefront customization, checkout upsells, AI recommendations, product add-ons, free shipping, advanced analytics, email customer support, and MCP access for AI assistants. Scale is $14.99/month or $149/year with 500k views/month, 25k MCP calls/month, 365-day analytics, and priority support — approve the charge in Shopify (not billed automatically)",
   "billing.howReturn": "Return to Free anytime from this page",
   "billing.howRedemptions":
     "Discount redemptions are counted from your synced Shopify automatic discounts",
@@ -600,7 +615,8 @@ export const en = {
   "billing.freeCap":
     "Core offers, reporting & A/B testing, badges, subscriptions, gifts & layouts",
   "billing.proCap":
-    "Storefront customization, checkout upsells, analytics, email support & AI assistants (MCP)",
+    "Storefront customization, checkout upsells, analytics, email support & AI assistants (MCP) — up to 100k views/month",
+  "billing.scaleCap": "High-volume limits, 365-day analytics & priority support",
   "billing.freeF0": "Unlimited quantity breaks, BOGO, mix & match, bundle builders & free gifts",
   "billing.freeF1": "Ribbon badges, Subscribe & Save & progressive free gifts",
   "billing.freeF2": "Row, wrap & stacked layouts with custom brand colors + photo tags",
@@ -613,6 +629,12 @@ export const en = {
   "billing.proF2": "Checkout upsells, AI recommendations, add-ons & free shipping",
   "billing.proF3": "Funnel analytics, recommendation attribution & custom rules",
   "billing.proF4": "Email support, AI assistants (MCP) & cancel anytime",
+  "billing.proF5": "Up to 100k storefront views & 5k MCP calls/month",
+  "billing.scaleF0": "Everything in Pro",
+  "billing.scaleF1": "Up to 500k storefront views & 25k MCP calls/month",
+  "billing.scaleF2": "365-day analytics history",
+  "billing.scaleF3": "Priority email support (24-hour response)",
+  "billing.scaleF4": "Built for high-volume stores & multi-store teams",
 
   "support.title": "Support",
   "support.thanks":
@@ -632,7 +654,7 @@ export const en = {
     "Do not include customer names, emails, or order details. We use your Shopify login email for follow-up — no separate support address is needed.",
   "support.sendBtn": "Send message",
   "support.locked":
-    "Email customer support is included with the Pro plan for $2/month. Quantity breaks, BOGO, free gifts, mix & match, bundle builders, product-page upsells, and coupons stay on Free.",
+    "Email customer support is included with the Pro plan for $4.99/month. Quantity breaks, BOGO, free gifts, mix & match, bundle builders, product-page upsells, and coupons stay on Free.",
   "support.faq": "Common questions",
   "support.faqDiscount": "Discount not at checkout?",
   "support.faqDiscountBody":
@@ -645,13 +667,13 @@ export const en = {
     " Discounts and offer data are removed automatically when you uninstall the app.",
   "support.required": "Subject and message are required.",
   "support.proOnly":
-    "Customer support is included with the Pro plan ($2/month).",
+    "Customer support is included with the Pro plan ($4.99/month).",
 
   "connect.title": "Connect AI assistants",
   "connect.planNote":
     "MCP is included with the Pro plan. Connect Claude, ChatGPT, Cursor, or any remote MCP client to manage offers, promotions, and coupons for this shop.",
   "connect.proRequired":
-    "AI assistant connections are included with the Pro plan ($2/month). Upgrade to connect Claude, ChatGPT, Cursor, or another MCP client.",
+    "AI assistant connections are included with the Pro plan ($4.99/month). Upgrade to connect Claude, ChatGPT, Cursor, or another MCP client.",
   "connect.urlHeading": "MCP server URL",
   "connect.urlBody":
     "Add this remote MCP URL in Claude, ChatGPT, or Cursor. The connection is shop-scoped and uses Shopify login or a token from this page.",

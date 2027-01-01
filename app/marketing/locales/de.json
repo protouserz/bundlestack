@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Mengenstaffeln und Mengenrabatte",
-    "description": "Kernangebote, Bundles, Warenkorb-Schublade, Warenkorb-/Checkout-Upsells, KI-Empfehlungen & Trichter-Analysen für Shopify. Kostenlos; Pro 2$/Monat."
+    "description": "Kernangebote, Bundles, Warenkorb-Schublade, Warenkorb-/Checkout-Upsells, KI-Empfehlungen & Trichter-Analysen für Shopify. Kostenlos; Pro 4.99 $/Monat."
   },
   "hero": {
     "titleBefore": "Verwandeln Sie einzelne Bestellungen in ",
     "titleHighlight": "größere Warenkörbe",
-    "text": "Kernangebote, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Warenkorb-Upsells im Kostenlos-Plan – Kaufen Sie 2, sparen Sie 10 %, kaufen Sie 3, sparen Sie 15 % – mit einem Produktseiten-Widget, Foto-Tags und automatischer Shopify-Rabattsynchronisierung. Pro kostet 2 $/Monat für die Ankündigungsleiste, die Warenkorbschublade, Pop-ups, den Sticky Cart, benutzerdefinierte CSS, HTML und Regeln, Checkout- und Dankeschön-Seiten-Upsells, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand und Trichteranalysen.",
+    "text": "Kernangebote, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Warenkorb-Upsells im Kostenlos-Plan – Kaufen Sie 2, sparen Sie 10 %, kaufen Sie 3, sparen Sie 15 % – mit einem Produktseiten-Widget, Foto-Tags und automatischer Shopify-Rabattsynchronisierung. Pro kostet 4.99 $/Monat für die Ankündigungsleiste, die Warenkorbschublade, Pop-ups, den Sticky Cart, benutzerdefinierte CSS, HTML und Regeln, Checkout- und Dankeschön-Seiten-Upsells, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand und Trichteranalysen.",
     "imageAlt": "Produktseite mit den Stufen „2 kaufen“ und „3 kaufen“ Mengenrabatte und einer Mix-and-Match-Auswahl",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "Kernangebote, keine Obergrenze"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "E-Mail-Support"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Alles, was Sie zum Wachsen brauchen AOV",
-    "subheading": "BundleStack behält Kernangebote, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Häufig zusammen gekauft im Kostenlos-Plan. Pro kostet 2 $/Monat für Ankündigungsleisten, Warenkorbschublade, Pop-ups, benutzerdefinierte CSS und HTML, benutzerdefinierte Regeln, Checkout- und Dankeschön-Upsells, KI-Empfehlungen, Add-ons, kostenlosen Versand und Trichteranalysen.",
+    "subheading": "BundleStack behält Kernangebote, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Häufig zusammen gekauft im Kostenlos-Plan. Pro kostet 4.99 $/Monat für Ankündigungsleisten, Warenkorbschublade, Pop-ups, benutzerdefinierte CSS und HTML, benutzerdefinierte Regeln, Checkout- und Dankeschön-Upsells, KI-Empfehlungen, Add-ons, kostenlosen Versand und Trichteranalysen.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Preise",
-    "subheading": "Beginnen Sie mit dem Kostenlos-Plan. Upgrade auf Pro für Shop-Anpassungen, Upsells beim Checkout, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, Trichter-Analysen, E-Mail-Support und KI-Assistenten (MCP).",
+    "subheading": "Beginnen Sie mit dem Kostenlos-Plan. Upgrade auf Pro für Shop-Anpassungen, Upsells beim Checkout, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, Trichter-Analysen, E-Mail-Support und KI-Assistenten (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "für immer",
     "month": "Monat",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Behalten Sie jede Kostenlos-Funktion und fügen Sie Shop-Anpassungen, Upsells beim Checkout, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, Trichter-Analysen, E-Mail-Support und KI-Assistenten (MCP) hinzu.",
+        "price": "$4.99",
+        "blurb": "Behalten Sie jede Kostenlos-Funktion und fügen Sie Shop-Anpassungen, Upsells beim Checkout, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, Trichter-Analysen, E-Mail-Support und KI-Assistenten (MCP) hinzu. $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Alles aus Kostenlos",
           "Ankündigungsleiste, Pop-ups, fixer Warenkorb & Warenkorb-Schublade",
@@ -184,7 +184,21 @@
           "Mehrsprachiger Storefront-Inhalt",
           "KI-Empfehlungen, Produktzusätze & kostenfreier Versand",
           "Funnel-Analysen, Attribution & Optimierungstipps",
-          "E-Mail-Support & KI-Assistenten (MCP)"
+          "E-Mail-Support & KI-Assistenten (MCP)",
+          "Bis zu 100.000 Storefront-Aufrufe u. 5.000 MCP-Aufrufe/Monat"
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Grenzen für hohes Volumen, 365-Tage-Analysen und Priority-Support $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Alles aus Pro",
+          "Bis zu 500.000 Storefront-Aufrufe u. 25.000 MCP-Aufrufe/Monat",
+          "365 Tage Analysehistorie",
+          "Prioritierter E-Mail-Support (Antwort innerhalb von 24 h)",
+          "Für umsatzstarke Shops und Multi-Store-Teams"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Wie wir uns mit anderen Apps vergleichen",
-    "subheading": "Bundler, Pumper und Kaching führen Kernangebote, während Bold und Rebuy ein breiteres Merchandising abdecken. Einige begrenzen kostenlose Pläne nach Umsatz oder verlangen jeden Monat mehr. BundleStack hält seine Kernangebotsarten – plus Basisberichte und A/B-Tests – kostenlos, mit Pro für $2/Monat für Ankündigungsleisten, Warenkorb-Schublade, benutzerdefinierte CSS und HTML, Checkout-Upsells, KI-Empfehlungen, Zusätze, kostenfreien Versand und Funnel-Analysen.",
+    "subheading": "Bundler, Pumper und Kaching führen Kernangebote, während Bold und Rebuy ein breiteres Merchandising abdecken. Einige begrenzen kostenlose Pläne nach Umsatz oder verlangen jeden Monat mehr. BundleStack hält seine Kernangebotsarten – plus Basisberichte und A/B-Tests – kostenlos, mit Pro für $4.99/Monat für Ankündigungsleisten, Warenkorb-Schublade, benutzerdefinierte CSS und HTML, Checkout-Upsells, KI-Empfehlungen, Zusätze, kostenfreien Versand und Funnel-Analysen. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Was Sie bekommen",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Typischer Preis",
-        "us": "Kostenlos Kernangebote für immer; Pro $2/Monat für Storefront, Checkout & Analysen",
+        "us": "Kostenlos Kernangebote für immer; Pro $4.99/Monat für Storefront, Checkout & Analysen · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: Kostenloser Plan (Premium 9,99 $/Monat, Executive 19,99 $/Monat); Pumper: Kostenloser Plan bis zu 300 $ zusätzlicher Umsatz, 9,99 $–49,99 $/Monat bezahlt; Kaching: 14,99 $–59,99 $/Monat",
         "suites": "Bold Bundles: individuelle Preise, oft 29–129 $/Monat; Volle AOV Suiten kosten mehr"
       },
       {
         "label": "Kostenloser Plan und Umsatzobergrenzen",
-        "us": "Kernangebote im Kostenlos-Plan ohne Umsatzbegrenzung; Pro ist pauschal $2/Monat",
+        "us": "Kernangebote im Kostenlos-Plan ohne Umsatzbegrenzung; Pro ist pauschal $4.99/Monat · Scale $14.99/mo ($149/yr)",
         "specialists": "Für den kostenlosen Plan von Bundler gibt es keine Umsatzobergrenze. Der kostenlose Plan von Pumper ist auf 300 $ begrenzt; Kaching hat keinen kostenlosen Plan für Live-Shops",
         "suites": "Normalerweise nur Probeversion oder kostenpflichtig"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "E-Mail-Support",
-        "us": "Pro ($2/Monat) mit Storefront-Anpassung, Checkout-Upsells, KI-Empfehlungen, Add-ons, kostenlosem Versand, Trichteranalysen und KI-Assistenten (MCP)",
+        "us": "E-Mail-Support, KI-Assistenten (MCP) & jederzeit kündbar · Prioritierter E-Mail-Support (Antwort innerhalb von 24 h)",
         "specialists": "Normalerweise bezahlt; Der Bundler-Support erfolgt per E-Mail",
         "suites": "Normalerweise höhere Stufen"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Wo BundleStack gewinnt",
     "wins": [
       "Kostenloser Plan ohne Umsatzobergrenze für Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, Warenkorb-Upsells und Coupons.",
-      "Pro kostet 2 $/Monat für Anpassung des Onlineshops, Upsells beim Checkout, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, Funnel-Analysen, E-Mail-Support und KI-Assistenten (MCP) — weniger als Bundler Premium (9,99 $), Pumper (9,99–49,99 $) und Kaching (14,99–59,99 $).",
+      "Pro kostet 4.99 $/Monat für Anpassung des Onlineshops, Upsells beim Checkout, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, Funnel-Analysen, E-Mail-Support und KI-Assistenten (MCP) — weniger als Bundler Premium (9,99 $), Pumper (9,99–49,99 $) und Kaching (14,99–59,99 $). Scale: $14.99/mo ($149/yr) — Grenzen für hohes Volumen, 365-Tage-Analysen und Priority-Support.",
       "Berichte auf Angebotsebene und grundlegende A/B-Tests sind im kostenlosen Angebot enthalten und nicht an eine höhere Stufe gebunden.",
       "Rabatte gelten automatisch an der Kasse über ein Shopify Function, nicht über einen Code, den Käufer eingeben müssen.",
       "Der Administrator bleibt klein: Produkte auswählen, Stufen festlegen, live gehen – und durch die Deinstallation werden die erstellten Rabatte entfernt BundleStack."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Mengenrabatte, BOGO, Gratisgeschenke und Upsells für Shopify · Kostenlos starten, Pro 2 $/Monat",
+    "line": "**BundleStack** · Mengenrabatte, BOGO, Gratisgeschenke und Upsells für Shopify · Kostenlos starten, Pro 4.99 $/Monat · Scale $14.99/mo",
     "appStore": "Shopify App Store",
     "privacy": "Datenschutzrichtlinie",
     "support": "Unterstützung"

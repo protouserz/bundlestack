@@ -13,17 +13,17 @@ export const en = {
   meta: {
     title: "BundleStack: Quantity breaks, bundles & upsells",
     description:
-      "Quantity breaks, bundles, cart drawer, cart/checkout upsells, AI recommendations & funnel analytics for Shopify. Free; Pro $2/mo.",
+      "Quantity breaks, bundles, cart drawer, cart/checkout upsells, AI recommendations & funnel analytics for Shopify. Free; Pro $4.99/mo, Scale $14.99/mo.",
   },
   hero: {
     titleBefore: "Turn single orders into ",
     titleHighlight: "bigger carts",
-    text: "Quantity breaks, BOGO, free gifts, mix and match, bundle builders, and cart upsells on Free — Buy 2 save 10%, Buy 3 save 15% — with a product-page widget, photo tags, and automatic Shopify discount sync. Pro is $2/month for the announcement bar, cart drawer, pop-ups, sticky cart, custom CSS, HTML and rules, checkout and thank-you page upsells, AI recommendations, product add-ons, free shipping, and funnel analytics.",
+    text: "Quantity breaks, BOGO, free gifts, mix and match, bundle builders, and cart upsells on Free — Buy 2 save 10%, Buy 3 save 15% — with a product-page widget, photo tags, and automatic Shopify discount sync. Pro is $4.99/month ($49/year, 14-day free trial) for the announcement bar, cart drawer, pop-ups, sticky cart, custom CSS, HTML and rules, checkout and thank-you page upsells, AI recommendations, product add-ons, free shipping, and funnel analytics.",
     imageAlt:
       "Product page with Buy 2 and Buy 3 quantity-break tiers and a mix-and-match picker",
     stats: [
       { value: "Free", label: "core offers, no cap" },
-      { value: "Pro $2", label: "storefront, checkout & analytics" },
+      { value: "Pro $4.99", label: "storefront, checkout & analytics" },
       { value: "Unlimited", label: "quantity-break offers" },
     ],
     installTitle: "Install on Shopify",
@@ -49,7 +49,7 @@ export const en = {
   features: {
     heading: "Everything you need to grow AOV",
     subheading:
-      "BundleStack keeps quantity breaks, BOGO, free gifts, mix and match, bundle builders, and frequently bought together on Free. Pro is $2/month for announcement bars, cart drawer, pop-ups, custom CSS and HTML, custom rules, checkout and thank-you upsells, AI recommendations, add-ons, free shipping, and funnel analytics.",
+      "BundleStack keeps quantity breaks, BOGO, free gifts, mix and match, bundle builders, and frequently bought together on Free. Pro is $4.99/month ($49/year) for announcement bars, cart drawer, pop-ups, custom CSS and HTML, custom rules, checkout and thank-you upsells, AI recommendations, add-ons, free shipping, and funnel analytics.",
     items: [
       {
         icon: "📦",
@@ -144,7 +144,7 @@ export const en = {
   pricing: {
     heading: "Pricing",
     subheading:
-      "Start on Free. Upgrade to Pro for storefront customization, checkout upsells, AI recommendations, product add-ons, free shipping, funnel analytics, email support, and AI assistants (MCP).",
+      "Start on Free. Upgrade to Pro for $4.99/month or $49/year (14-day free trial) with storefront customization, checkout upsells, AI recommendations, product add-ons, free shipping, funnel analytics, email support, and AI assistants (MCP). Scale adds higher limits, 365-day analytics, and priority support for $14.99/month or $149/year.",
     forever: "forever",
     month: "month",
     plans: [
@@ -168,11 +168,11 @@ export const en = {
         ],
       },
       {
-        id: "starter",
+        id: "pro",
         name: "Pro",
-        price: "$2",
+        price: "$4.99",
         blurb:
-          "Keep every Free feature and add storefront customization, checkout upsells, AI recommendations, product add-ons, free shipping, funnel analytics, email support, and AI assistants (MCP).",
+          "Keep every Free feature and add storefront customization, checkout upsells, AI recommendations, product add-ons, free shipping, funnel analytics, email support, and AI assistants (MCP). $49/year (2 months free) · 14-day free trial.",
         features: [
           "Everything in Free",
           "Announcement bar, pop-ups, sticky cart & cart drawer",
@@ -182,6 +182,21 @@ export const en = {
           "AI recommendations, product add-ons & free shipping",
           "Funnel analytics, attribution & optimization tips",
           "Email support & AI assistants (MCP)",
+          "Up to 100k storefront views & 5k MCP calls/month",
+        ],
+      },
+      {
+        id: "scale",
+        name: "Scale",
+        price: "$14.99",
+        blurb:
+          "For high-volume and multi-store merchants. Everything in Pro plus higher limits, 365-day analytics, and priority email support. $149/year (2 months free) · 14-day free trial.",
+        features: [
+          "Everything in Pro",
+          "Up to 500k storefront views & 25k MCP calls/month",
+          "365-day analytics history",
+          "Priority email support (24h response)",
+          "Built for high-volume stores & multi-store teams",
         ],
       },
     ],
@@ -189,7 +204,7 @@ export const en = {
   },
   compare: {
     "heading": "How we compare to other apps",
-    "subheading": "Bundler, Pumper, and Kaching lead quantity breaks, while Bold and Rebuy cover broader merchandising. Some cap free plans by revenue or charge more each month. BundleStack keeps its core offer types — plus basic reporting and A/B testing — free, with Pro at $2/month for announcement bars, cart drawer, custom CSS and HTML, checkout upsells, AI recommendations, add-ons, free shipping, and funnel analytics.",
+    "subheading": "Bundler, Pumper, and Kaching lead quantity breaks, while Bold and Rebuy cover broader merchandising. Some cap free plans by revenue or charge more each month. BundleStack keeps its core offer types — plus basic reporting and A/B testing — free, with Pro at $4.99/month ($49/year) for announcement bars, cart drawer, custom CSS and HTML, checkout upsells, AI recommendations, add-ons, free shipping, and funnel analytics, and Scale at $14.99/month for high-volume stores.",
     "columns": {
       "whatYouGet": "What you get",
       "bundleStack": "BundleStack",
@@ -199,13 +214,13 @@ export const en = {
     "rows": [
       {
         "label": "Typical price",
-        "us": "Free core offers forever; Pro $2/mo for storefront, checkout & analytics",
+        "us": "Free core offers forever; Pro $4.99/mo ($49/yr) for storefront, checkout & analytics; Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: Free (Premium $9.99/mo, Executive $19.99/mo); Pumper: Free up to $300 added revenue, paid $9.99–$49.99/mo; Kaching: $14.99–$59.99/mo",
         "suites": "Bold Bundles: custom pricing, often $29–$129/mo; full AOV suites cost more"
       },
       {
         "label": "Free plan & revenue caps",
-        "us": "Core offers on Free with no revenue cap; Pro is a flat $2/mo",
+        "us": "Core offers on Free with no revenue cap; Pro $4.99/mo or $49/yr; Scale $14.99/mo or $149/yr",
         "specialists": "Bundler Free has no revenue cap; Pumper Free is capped at $300; Kaching has no live-store free plan",
         "suites": "Usually trial or paid only"
       },
@@ -272,7 +287,7 @@ export const en = {
 
       {
         "label": "Email support",
-        "us": "Pro ($2/mo) with storefront customization, checkout upsells, AI recommendations, add-ons, free shipping, funnel analytics, and AI assistants (MCP)",
+        "us": "Email support on Pro; priority 24-hour support on Scale ($14.99/mo or $149/yr)",
         "specialists": "Usually paid; Bundler support is email based",
         "suites": "Usually higher tiers"
       },
@@ -288,7 +303,7 @@ export const en = {
     "winsTitle": "Where BundleStack wins",
     "wins": [
       "Free plan with no revenue cap for quantity breaks, BOGO, free gifts, mix & match, bundle builders, cart upsells, and coupons.",
-      "Pro is $2/month for storefront customization, checkout upsells, AI recommendations, product add-ons, free shipping, funnel analytics, email support, and AI assistants (MCP) — lower than Bundler Premium ($9.99), Pumper ($9.99–$49.99), and Kaching ($14.99–$59.99).",
+      "Pro is $4.99/month ($49/year) for storefront customization, checkout upsells, AI recommendations, product add-ons, free shipping, funnel analytics, email support, and AI assistants (MCP) — half the price of Bundler Premium ($9.99) and far below Pumper ($9.99–$49.99) and Kaching ($14.99–$59.99) — with a 14-day free trial. Scale is $14.99/month ($149/year) for higher limits, 365-day analytics, and priority support.",
       "Offer-level reporting and basic A/B testing are included on Free, with funnel and recommendation analytics on Pro.",
       "Discounts apply automatically at checkout through a Shopify Function, not a code shoppers have to enter.",
       "Admin stays small: pick products, set tiers, go live — and uninstall removes discounts BundleStack created."
@@ -317,7 +332,7 @@ export const en = {
     ],
   },
   footer: {
-    line: "**BundleStack** · Quantity breaks, bundles, upsells, and analytics for Shopify · Free to start, Pro $2/month",
+    line: "**BundleStack** · Quantity breaks, bundles, upsells, and analytics for Shopify · Free to start, Pro $4.99/mo, Scale $14.99/mo",
     appStore: "Shopify App Store",
     privacy: "Privacy Policy",
     support: "Support",

@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Rabaty ilościowe i rabaty ilościowe",
-    "description": "Podstawowe oferty, pakiety, wysuwany koszyk, upsell w koszyku/zamówieniu, AI i analiza lejka dla Shopify. Bezpłatny; Pro 2 USD/miesiąc."
+    "description": "Podstawowe oferty, pakiety, wysuwany koszyk, upsell w koszyku/zamówieniu, AI i analiza lejka dla Shopify. Bezpłatny; Pro 4.99 USD/miesiąc."
   },
   "hero": {
     "titleBefore": "Zamień pojedyncze zamówienia w ",
     "titleHighlight": "większe koszyki",
-    "text": "Oferty podstawowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i upselle w koszyku w planie Bezpłatny — Kup 2, oszczędź 10%, Kup 3, oszczędź 15% — z widgetem na stronie produktu, tagami zdjęć i automatyczną synchronizacją rabatów Shopify. Pro kosztuje 2 USD/miesiąc za pasek ogłoszeń, wysuwany koszyk, wyskakujące okienka, przyklejony koszyk, niestandardowe CSS, HTML i reguły, upselle w kasie i na stronie podziękowania, rekomendacje AI, dodatki do produktów, darmową wysyłkę oraz analitykę lejkową.",
+    "text": "Oferty podstawowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i upselle w koszyku w planie Bezpłatny — Kup 2, oszczędź 10%, Kup 3, oszczędź 15% — z widgetem na stronie produktu, tagami zdjęć i automatyczną synchronizacją rabatów Shopify. Pro kosztuje 4.99 USD/miesiąc za pasek ogłoszeń, wysuwany koszyk, wyskakujące okienka, przyklejony koszyk, niestandardowe CSS, HTML i reguły, upselle w kasie i na stronie podziękowania, rekomendacje AI, dodatki do produktów, darmową wysyłkę oraz analitykę lejkową.",
     "imageAlt": "Strona produktu z poziomami Kup 2 i Kup 3 rabaty ilościowe oraz selektorem łączenia i dopasowywania",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "oferty podstawowe, bez limitu"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "Wsparcie e-mail"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Wszystko, czego potrzebujesz do rozwoju AOV",
-    "subheading": "BundleStack utrzymuje oferty podstawowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i często kupowane razem w planie Bezpłatny. Pro kosztuje 2 USD/miesiąc za paski ogłoszeń, wysuwany koszyk, wyskakujące okienka, niestandardowe CSS i HTML, niestandardowe reguły, upselle w kasie i na stronie podziękowania, rekomendacje AI, dodatki, darmową wysyłkę i analitykę lejkową.",
+    "subheading": "BundleStack utrzymuje oferty podstawowe, BOGO, prezenty, mieszaj i łącz, kreator zestawów i często kupowane razem w planie Bezpłatny. Pro kosztuje 4.99 USD/miesiąc za paski ogłoszeń, wysuwany koszyk, wyskakujące okienka, niestandardowe CSS i HTML, niestandardowe reguły, upselle w kasie i na stronie podziękowania, rekomendacje AI, dodatki, darmową wysyłkę i analitykę lejkową.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Wycena",
-    "subheading": "Rozpocznij od planu Bezpłatny. Uaktualnij do Pro, aby uzyskać dostosowanie witryny, upselle przy kasie, rekomendacje AI, dodatki do produktów, darmową wysyłkę, analizę lejka, wsparcie e-mailowe i asystentów AI (MCP).",
+    "subheading": "Rozpocznij od planu Bezpłatny. Uaktualnij do Pro, aby uzyskać dostosowanie witryny, upselle przy kasie, rekomendacje AI, dodatki do produktów, darmową wysyłkę, analizę lejka, wsparcie e-mailowe i asystentów AI (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "na zawsze",
     "month": "miesiąc",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Zachowaj każdą funkcję Bezpłatny i dodaj dostosowanie witryny, upselle przy kasie, rekomendacje AI, dodatki do produktów, darmową wysyłkę, analizę lejka, wsparcie e-mailowe i asystentów AI (MCP).",
+        "price": "$4.99",
+        "blurb": "Zachowaj każdą funkcję Bezpłatny i dodaj dostosowanie witryny, upselle przy kasie, rekomendacje AI, dodatki do produktów, darmową wysyłkę, analizę lejka, wsparcie e-mailowe i asystentów AI (MCP). $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Wszystko z planu bezpłatnego",
           "Pasek ogłoszeń, wyskakujące okienka, przyklejony koszyk i szuflada koszyka",
@@ -184,7 +184,21 @@
           "Treści witryny w wielu językach",
           "Rekomendacje AI, dodatki do produktów i darmowa wysyłka",
           "Analiza lejka, atrybucja i wskazówki optymalizacyjne",
-          "Wsparcie e-mailowe i asystenci AI (MCP)"
+          "Wsparcie e-mailowe i asystenci AI (MCP)",
+          "Do 100 tys. wyświetleń i 5 tys. wywołań MCP/mies."
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Limity dla dużego ruchu, 365-dniowa analityka i priorytetowe wsparcie $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Wszystko z Pro",
+          "Do 500 tys. wyświetleń i 25 tys. wywołań MCP/mies.",
+          "Historia analityki z 365 dni",
+          "Priorytetowe wsparcie e-mail (odpowiedź w 24 h)",
+          "Dla sklepów o dużym ruchu i zespołów z wieloma sklepami"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Porównanie z innymi aplikacjami",
-    "subheading": "Bundler, Pumper i Kaching prowadzą oferty podstawowe, podczas gdy Bold i Rebuy obejmują szerszy zakres merchandisingu. Niektóre plany darmowe mają ograniczenia przychodu lub pobierają wyższą opłatę miesięczną. BundleStack utrzymuje swoje podstawowe typy ofert — plus podstawowe raportowanie i testy A/B — za darmo, z Pro w cenie 2 USD/miesiąc za paski ogłoszeń, wysuwany koszyk, niestandardowe CSS i HTML, upsell w kasie, rekomendacje AI, dodatki, darmową wysyłkę oraz analitykę lejkową.",
+    "subheading": "Bundler, Pumper i Kaching prowadzą oferty podstawowe, podczas gdy Bold i Rebuy obejmują szerszy zakres merchandisingu. Niektóre plany darmowe mają ograniczenia przychodu lub pobierają wyższą opłatę miesięczną. BundleStack utrzymuje swoje podstawowe typy ofert — plus podstawowe raportowanie i testy A/B — za darmo, z Pro w cenie 4.99 USD/miesiąc za paski ogłoszeń, wysuwany koszyk, niestandardowe CSS i HTML, upsell w kasie, rekomendacje AI, dodatki, darmową wysyłkę oraz analitykę lejkową. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Co dostajesz",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Typowa cena",
-        "us": "Podstawowe oferty Bezpłatny na zawsze; Pro 2 USD/miesiąc za witrynę sklepową, kasę i analitykę",
+        "us": "Podstawowe oferty Bezpłatny na zawsze; Pro 4.99 USD/miesiąc za witrynę sklepową, kasę i analitykę · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: abonament bezpłatny (Premium 9,99 USD/miesiąc, Executive 19,99 USD/miesiąc); Pumper: bezpłatny plan zapewniający do 300 USD dodatkowych przychodów, płatny 9,99–49,99 USD miesięcznie; Kaching: 14,99–59,99 USD miesięcznie",
         "suites": "Bold Bundles: ceny niestandardowe, często 29–129 USD miesięcznie; pełne AOV apartamenty kosztują więcej"
       },
       {
         "label": "Bezpłatny plan i limity przychodów",
-        "us": "Podstawowe oferty w planie Bezpłatny bez ograniczenia przychodu; Pro stała opłata 2 USD/miesiąc",
+        "us": "Podstawowe oferty w planie Bezpłatny bez ograniczenia przychodu; Pro stała opłata 4.99 USD/miesiąc · Scale $14.99/mo ($149/yr)",
         "specialists": "Bezpłatny plan Bundler nie ma ograniczenia przychodów; Bezpłatny plan Pumper jest ograniczony do 300 USD; Kaching nie ma bezpłatnego planu dla działających sklepów",
         "suites": "Zwykle tylko wersja próbna lub płatna"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "Wsparcie e-mailowe",
-        "us": "Pro (2 $/mies.) z dostosowaniem witryny, upsellami przy kasie, rekomendacjami AI, dodatkami do produktów, darmową wysyłką, analityką lejka i asystentami AI (MCP)",
+        "us": "Wsparcie e-mailowe, asystenci AI (MCP) i anulowanie w dowolnym momencie · Priorytetowe wsparcie e-mail (odpowiedź w 24 h)",
         "specialists": "Zwykle płatne; Pomoc techniczna Bundler odbywa się za pośrednictwem poczty e-mail",
         "suites": "Zwykle wyższe poziomy"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Gdzie BundleStack wygrywa",
     "wins": [
       "Bezpłatny plan bez limitu przychodów obejmujący przerwy ilościowe, BOGO, bezpłatne prezenty, mix & match, narzędzia do tworzenia pakietów, dodatkową sprzedaż koszyków i kupony.",
-      "Pro kosztuje 2 USD/miesiąc za dostosowanie witryny, ulepszenia w kasie, rekomendacje AI, dodatki do produktów, darmową wysyłkę, analitykę lejkową, wsparcie e-mailowe i asystentów AI (MCP) — mniej niż Bundler Premium (9,99 USD), Pumper (9,99–49,99 USD) i Kaching (14,99–59,99 USD).",
+      "Pro kosztuje 4.99 USD/miesiąc za dostosowanie witryny, ulepszenia w kasie, rekomendacje AI, dodatki do produktów, darmową wysyłkę, analitykę lejkową, wsparcie e-mailowe i asystentów AI (MCP) — mniej niż Bundler Premium (9,99 USD), Pumper (9,99–49,99 USD) i Kaching (14,99–59,99 USD). Scale: $14.99/mo ($149/yr) — Limity dla dużego ruchu, 365-dniowa analityka i priorytetowe wsparcie.",
       "Raportowanie na poziomie oferty i podstawowe A/B testy są dostępne w wersji bezpłatnej i nie są zablokowane na wyższym poziomie.",
       "Rabaty naliczają się automatycznie przy kasie za pomocą Shopify Function, a kupujący nie muszą wprowadzać kodu.",
       "Administrator pozostaje niewielki: wybieraj produkty, ustalaj poziomy, uruchamiaj — a odinstalowanie usuwa utworzone rabaty BundleStack."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Rabaty ilościowe, BOGO, darmowe prezenty i wyprzedaże za Shopify · Zacznij bezpłatnie, Pro 2 USD/miesiąc",
+    "line": "**BundleStack** · Rabaty ilościowe, BOGO, darmowe prezenty i wyprzedaże za Shopify · Zacznij bezpłatnie, Pro 4.99 USD/miesiąc · Scale $14.99/mo",
     "appStore": "Shopify Sklep z aplikacjami",
     "privacy": "Polityka prywatności",
     "support": "Wsparcie"

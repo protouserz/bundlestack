@@ -13,7 +13,7 @@ const VIDEO_ID = `${SITE_URL}/#demo-video`;
 
 // Keep these in sync with /public/bundlestack-listing.mp4.
 const DEMO_VIDEO_UPLOAD_DATE = "2027-01-01";
-const DEMO_VIDEO_DURATION = "PT3M28S";
+const DEMO_VIDEO_DURATION = "PT3M42S";
 
 export type SchemaCopy = {
   readonly meta: {

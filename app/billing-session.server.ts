@@ -33,12 +33,16 @@ const APP_SUBSCRIPTION_CREATE = `#graphql
     $name: String!
     $returnUrl: URL!
     $test: Boolean
+    $trialDays: Int
+    $replacementBehavior: AppSubscriptionReplacementBehavior
     $lineItems: [AppSubscriptionLineItemInput!]!
   ) {
     appSubscriptionCreate(
       name: $name
       returnUrl: $returnUrl
       test: $test
+      trialDays: $trialDays
+      replacementBehavior: $replacementBehavior
       lineItems: $lineItems
     ) {
       confirmationUrl
@@ -49,6 +53,16 @@ const APP_SUBSCRIPTION_CREATE = `#graphql
     }
   }
 `;
+
+export type SubscriptionReplacementBehavior =
+  | "STANDARD"
+  | "APPLY_IMMEDIATELY"
+  | "APPLY_ON_NEXT_BILLING_CYCLE";
+
+export type CreateBillingConfirmationOptions = {
+  trialDays?: number;
+  replacementBehavior?: SubscriptionReplacementBehavior;
+};
 
 export async function isPartnerDevelopmentStore(
   admin: AdminApiContext,
@@ -118,6 +132,7 @@ export async function createBillingConfirmationUrl(
   planName: ShopifyBillingPlanName,
   returnUrl: string,
   isTest: boolean,
+  options: CreateBillingConfirmationOptions = {},
 ): Promise<string> {
   const planConfig = shopifyBillingConfig()[planName];
   const lineItems = planConfig.lineItems.map((item) => ({
@@ -132,13 +147,21 @@ export async function createBillingConfirmationUrl(
     },
   }));
 
+  const variables: Record<string, unknown> = {
+    name: planName,
+    returnUrl,
+    test: isTest,
+    lineItems,
+  };
+  if (typeof options.trialDays === "number" && options.trialDays > 0) {
+    variables.trialDays = options.trialDays;
+  }
+  if (options.replacementBehavior) {
+    variables.replacementBehavior = options.replacementBehavior;
+  }
+
   const response = await admin.graphql(APP_SUBSCRIPTION_CREATE, {
-    variables: {
-      name: planName,
-      returnUrl,
-      test: isTest,
-      lineItems,
-    },
+    variables,
   });
 
   const json = (await response.json()) as {

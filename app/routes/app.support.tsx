@@ -9,7 +9,7 @@ import { authenticate } from "../shopify.server";
 import { SButton, SPage } from "../components/polaris";
 import { useI18n } from "../i18n/I18nProvider";
 import prisma from "../db.server";
-import { isBillingPlan, isPaidPlan } from "../billing.server";
+import { isPaidPlan, normalizeBillingPlan } from "../billing.server";
 import {
   getShopSettings,
   resolveCurrentBillingPlan,
@@ -61,9 +61,7 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
     getShopSettings(session.shop),
   ]);
 
-  const storedPlan = isBillingPlan(settings.billingPlan)
-    ? settings.billingPlan
-    : "free";
+  const storedPlan = normalizeBillingPlan(settings.billingPlan);
 
   let hasSupport = isPaidPlan(storedPlan);
   try {
@@ -102,9 +100,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
   }
 
   const settings = await getShopSettings(session.shop);
-  const storedPlan = isBillingPlan(settings.billingPlan)
-    ? settings.billingPlan
-    : "free";
+  const storedPlan = normalizeBillingPlan(settings.billingPlan);
   let hasSupport = isPaidPlan(storedPlan);
   try {
     const billingCheck = await billing.check();
@@ -124,7 +120,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
   if (!hasSupport) {
     return {
       ok: false as const,
-      error: "Customer support is included with the Pro plan ($2/month).",
+      error: "Customer support is included with the Pro plan ($4.99/month).",
     };
   }
 
@@ -165,7 +161,7 @@ export default function AppSupport() {
             {actionData.error === "Subject and message are required."
               ? t("support.required")
               : actionData.error ===
-                  "Customer support is included with the Pro plan ($2/month)."
+                  "Customer support is included with the Pro plan ($4.99/month)."
                 ? t("support.proOnly")
                 : actionData.error}
           </s-banner>

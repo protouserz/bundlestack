@@ -15,7 +15,7 @@ Keep the **app name** as `BundleStack: Quantity Breaks` so it matches `shopify.a
 
 The listing is published in **37 languages** — the same locales the app's admin and storefront ship (`app/i18n/*.ts`): English, Arabic, Bulgarian, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Danish, Dutch, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Lithuanian, Malay, Norwegian (Bokmål), Polish, Portuguese (Brazil), Portuguese (Portugal), Romanian, Russian, Slovak, Slovenian, Spanish, Swedish, Thai, Turkish, Urdu, and Vietnamese.
 
-Shopify auto-translates the English primary listing into those languages. Curated copy that overrides the top 12 languages (so pricing stays Free + Pro and AI/MCP wording stays consistent) lives in [`app-store-listing-i18n.md`](./app-store-listing-i18n.md) and [`app-store-listing-i18n.json`](./app-store-listing-i18n.json). Keep the **app name** `BundleStack: Quantity Breaks` in every language.
+Shopify auto-translates the English primary listing into those languages. Curated copy that overrides the top 12 languages (so pricing stays Free + Pro + Scale and AI/MCP wording stays consistent) lives in [`app-store-listing-i18n.md`](./app-store-listing-i18n.md) and [`app-store-listing-i18n.json`](./app-store-listing-i18n.json). Keep the **app name** `BundleStack: Quantity Breaks` in every language.
 
 The listing editor only exposes the English primary listing, so the English copy below is the source of truth. Saving it refreshes Shopify's translations.
 
@@ -31,13 +31,13 @@ Quantity breaks, bundles & upsells managed with AI (MCP)
 
 ## App introduction (max 100 characters)
 
-Quantity breaks, bundles, cart drawer & checkout upsells. AI assistants (MCP) manage offers.
+Quantity breaks, bundles, upsells & cart drawer. Pro $4.99/mo; 14-day free trial.
 
 ## App details (max 500 characters) — paragraphs only, NO bullet lists
 
-Quantity breaks and volume discounts that grow order value. Shoppers see Buy 2 save 10% or Buy 3 save 15% with ribbon badges and Subscribe & Save.
+Quantity breaks, BOGO, free gifts, mix & match, bundles, upsells & coupons grow AOV. Show Buy 2 save 10% or Buy 3 save 15% with badges & Subscribe & Save.
 
-Create BOGO, free gifts, progressive gifts, mix & match, bundle builders, upsells, and coupons. Pro adds a cart drawer, announcement bar, pop-ups, custom CSS/HTML, checkout and thank-you upsells, AI recommendations, add-ons, free shipping, and funnel analytics. Connect AI assistants over MCP. Discounts sync automatically. Free to install.
+Pro adds cart drawer, announcement bar, pop-ups, custom CSS/HTML, checkout & thank-you upsells, AI recommendations, add-ons, free shipping, funnel analytics, and AI assistants (MCP). Scale adds higher limits, 365-day analytics, and priority support. Free; Pro $4.99/mo ($49/yr), Scale $14.99/mo ($149/yr), 14-day trial. Auto discount sync.
 
 ## App category & categories
 
@@ -53,7 +53,7 @@ Create BOGO, free gifts, progressive gifts, mix & match, bundle builders, upsell
 
 - **App card subtitle (max 62):** Quantity breaks, bundles & upsells managed with AI (MCP)
 - **Title tag (max 60):** BundleStack: Quantity Breaks, Bundles, Upsells & AI
-- **Meta description (max 160):** Quantity breaks, bundles, BOGO, cart drawer & checkout upsells. AI recommendations, free shipping & funnel analytics. Free plan; Pro $2/month.
+- **Meta description (max 160):** Quantity breaks, bundles, BOGO, cart drawer & checkout upsells. AI recommendations, free shipping & funnel analytics. Free; Pro $4.99/mo, Scale $14.99/mo.
 
 ## Search terms (max 5 terms, 20 characters each on the listing form)
 
@@ -98,7 +98,7 @@ Offer reporting & A/B testing
 Checkout coupons, sync & store health
 ```
 
-### Pro — $2 / month
+### Pro — $4.99 / month or $49 / year (14-day free trial)
 
 **Short description:** Storefront customization, checkout upsells, analytics, email support, and AI assistants (MCP)
 
@@ -112,6 +112,19 @@ AI recs, add-ons & free shipping
 Funnel & recommendation analytics
 Connect AI assistants (MCP)
 Email customer support
+```
+
+### Scale — $14.99 / month or $149 / year (14-day free trial)
+
+**Short description:** High-volume limits, 365-day analytics, and priority support for growing Shopify stores
+
+**Features (max 8, 40 characters each):**
+```
+Everything in Pro
+500k views & 25k MCP calls/month
+365-day analytics history
+Priority email support (24h)
+Multi-store & high-volume ready
 ```
 
 ## Feature list (max 5, 80 characters each)
@@ -141,7 +154,7 @@ Listing media (1600×900 PNG, Shopify App Store order) in `docs/app-store/screen
 - Screenshot 5 — `05-cart-upsells-1600x900.png`  
   Caption: `Turn every cart into a bigger order with cart upsells`
 - Screenshot 6 — `06-free-to-start-1600x900.png`  
-  Caption: `Start free. Pro is just $2/month. Clean uninstall.`
+  Caption: `Start free. Pro $4.99/mo or $49/yr; Scale $14.99/mo. Clean uninstall.`
 - Additional library asset — `04-offer-builder-1600x900.png`  
   Caption: `Launch a no-code offer in minutes with tiered discounts`  
   Use on the website or social when highlighting the no-code offer builder.
@@ -157,7 +170,7 @@ Uploaded alt text:
 - Screenshot 3: `Promotions dashboard with all BundleStack offer types`
 - Screenshot 4: `Ribbon badges, Subscribe & Save and progressive gifts widget`
 - Screenshot 5: `Cart drawer upsell with frequently bought together offer`
-- Screenshot 6: `Free plan and $2 Pro billing with clean uninstall`
+- Screenshot 6: `Free, Pro $4.99/mo and Scale $14.99/mo pricing with clean uninstall`
 - Additional library asset: `No-code offer builder with catalog targeting and tiers`
 
 Fresh full-width demo-store captures for the three new styling sections live in `docs/demo-store-showcase/` (`section-08-row-layout.png`, `section-09-wrap-layout.png`, `section-10-custom-colors.png`, 3840px wide).
@@ -166,11 +179,11 @@ Note: Shopify media rules forbid star ratings, review counts, or testimonial quo
 
 ## Feature video
 
-Promotional listing video (1600×900, ~3:28): `docs/app-store/bundlestack-listing-promo.mp4`
+Promotional listing video (1600×900, ~3:42): `docs/app-store/bundlestack-listing-promo.mp4`
 
 Hosted copy: https://bundlestack.jitechnologysolutions.com/bundlestack-listing.mp4
 
-The video is narration-only with a natural Microsoft neural female voice (Ava), timed to the product walkthrough: quantity breaks and mix-and-match on the product page, ribbon badges, Subscribe & Save and progressive gifts, layouts and brand colors, the full offer suite and no-code builder, cart upsells, Pro storefront customization (announcement bar, pop-ups, sticky cart, cart drawer, custom CSS/HTML and rules), AI recommendations, product add-ons and free shipping, funnel and recommendation analytics with optimization tips, checkout discounts and demo coupon codes, and the Free vs $2/month Pro pricing comparison. Shopify’s listing Video field requires a YouTube URL. Upload the file as unlisted, then paste that URL with thumbnail `docs/app-store/screenshots/listing-video-thumb-1600x900.png`.
+The video is narration-only with a natural Microsoft neural female voice (Ava), timed to the product walkthrough: quantity breaks and mix-and-match on the product page, ribbon badges, Subscribe & Save and progressive gifts, layouts and brand colors, the full offer suite and no-code builder, cart upsells, Pro storefront customization (announcement bar, pop-ups, sticky cart, cart drawer, custom CSS/HTML and rules), AI recommendations, product add-ons and free shipping, funnel and recommendation analytics with optimization tips, checkout discounts and demo coupon codes, and the Free vs $4.99/month Pro and $14.99/month Scale pricing comparison. Shopify’s listing Video field requires a YouTube URL. Upload the file as unlisted, then paste that URL with thumbnail `docs/app-store/screenshots/listing-video-thumb-1600x900.png`.
 
 ## Demo screencast script (~3 min)
 
@@ -178,4 +191,4 @@ The video is narration-only with a natural Microsoft neural female voice (Ava), 
 2. Dashboard → Create offer → pick product → add tiers → Active → Save
 3. Theme editor → add BundleStack block to product template
 4. Storefront → product page → click tier → add to cart → checkout shows discount
-5. Mention clean uninstall and free-to-start pricing
+5. Mention clean uninstall and pricing: Free, Pro $4.99/mo ($49/yr), Scale $14.99/mo ($149/yr), 14-day trial

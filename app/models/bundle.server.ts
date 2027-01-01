@@ -1,8 +1,11 @@
 import prisma from "../db.server";
-import { isBillingPlan, type BillingPlan } from "../billing.server";
+import {
+  normalizeBillingPlan,
+  type BillingPeriod,
+  type BillingPlan,
+} from "../billing.plans";
 import { invalidateShopProxyCache } from "./proxy-cache.server";
-import { SUPPORT_PLAN } from "../billing.plans";
-import { getTierForShopifyPlan } from "../billing.shopify";
+import { resolveTierForActiveSubscriptions } from "../billing.shopify";
 import { safeJsonParse } from "../utils/json.server";
 import {
   DEFAULT_VARIANT_B_LABEL,
@@ -781,26 +784,44 @@ export async function getShopBillingPlan(shop: string): Promise<BillingPlan> {
     where: { shop },
     select: { billingPlan: true },
   });
-  return settings && isBillingPlan(settings.billingPlan)
-    ? settings.billingPlan
-    : "free";
+  return settings ? normalizeBillingPlan(settings.billingPlan) : "free";
 }
 
 export async function setShopBillingPlan(shop: string, plan: BillingPlan) {
+  const normalized = normalizeBillingPlan(plan);
   const settings = await prisma.shopSettings.upsert({
     where: { shop },
-    create: { shop, billingPlan: plan, pendingBillingPlan: "" },
-    update: { billingPlan: plan },
+    create: { shop, billingPlan: normalized, pendingBillingPlan: "" },
+    update: { billingPlan: normalized },
   });
   await invalidateShopProxyCache(shop);
   return settings;
 }
 
-export async function setPendingBillingPlan(shop: string, plan: BillingPlan | "") {
+/**
+ * Pending values store the selected interval for annual plans as
+ * "<plan>:annual" so the approval banner can recreate the same charge.
+ */
+export function encodePendingBillingPlan(
+  plan: BillingPlan | "",
+  period: BillingPeriod = "monthly",
+): string {
+  if (!plan) return "";
+  const normalized = normalizeBillingPlan(plan);
+  if (normalized === "free") return "";
+  return period === "annual" ? `${normalized}:annual` : normalized;
+}
+
+export async function setPendingBillingPlan(
+  shop: string,
+  plan: BillingPlan | "",
+  period: BillingPeriod = "monthly",
+) {
+  const pending = encodePendingBillingPlan(plan, period);
   return prisma.shopSettings.upsert({
     where: { shop },
-    create: { shop, pendingBillingPlan: plan },
-    update: { pendingBillingPlan: plan },
+    create: { shop, pendingBillingPlan: pending },
+    update: { pendingBillingPlan: pending },
   });
 }
 
@@ -811,13 +832,7 @@ export async function clearPendingBillingPlan(shop: string) {
 export function resolveBillingPlan(
   activeSubscriptionNames: string[],
 ): BillingPlan {
-  for (const name of activeSubscriptionNames) {
-    if (getTierForShopifyPlan(name)) {
-      return SUPPORT_PLAN;
-    }
-  }
-
-  return "free";
+  return resolveTierForActiveSubscriptions(activeSubscriptionNames);
 }
 
 export function resolveCurrentBillingPlan({
@@ -841,17 +856,22 @@ export function resolveCurrentBillingPlan({
   // stored plan so a transient empty billing.check() does not wipe a
   // legitimate paid tier; cancellations are applied via the subscriptions
   // webhook which writes an authoritative plan.
-  return storedPlan;
+  return normalizeBillingPlan(storedPlan);
+}
+
+export function resolvePendingBillingPeriod(
+  pendingBillingPlan: string,
+): BillingPeriod {
+  return pendingBillingPlan.endsWith(":annual") ? "annual" : "monthly";
 }
 
 export function resolvePendingBillingPlan(
   pendingBillingPlan: string,
 ): BillingPlan | null {
-  if (!pendingBillingPlan || !isBillingPlan(pendingBillingPlan)) {
-    return null;
-  }
-
-  return pendingBillingPlan === "free" ? null : pendingBillingPlan;
+  if (!pendingBillingPlan) return null;
+  const tierPart = pendingBillingPlan.replace(/:annual$/, "");
+  const normalized = normalizeBillingPlan(tierPart);
+  return normalized === "free" ? null : normalized;
 }
 
 export async function ensureShopSettings(shop: string) {

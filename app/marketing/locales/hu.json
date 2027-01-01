@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Mennyiségi kedvezmények és mennyiségi kedvezmények",
-    "description": "Alapvető ajánlatok, csomagok, kosárhúzó, kosár/fizetés kiegészítők, AI ajánlások és tölcséranalitika a(z) Shopify számára. Ingyenes; Pro 2$/hó."
+    "description": "Alapvető ajánlatok, csomagok, kosárhúzó, kosár/fizetés kiegészítők, AI ajánlások és tölcséranalitika a(z) Shopify számára. Ingyenes; Pro 4.99 $/hó."
   },
   "hero": {
     "titleBefore": "Az egyes rendeléseket ",
     "titleHighlight": "nagyobb kosarakká alakíthatja",
-    "text": "Alapvető ajánlatok, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és kosár kiegészítők a(z) Ingyenes terven — Vásárolj 2-t, spórolj 10%-ot, Vásárolj 3-at, spórolj 15%-ot — termékoldali widgettel, fénykép címkékkel és automatikus Shopify kedvezmény szinkronizálással. Pro 2$/hó az értesítő sáv, kosárhúzó, felugró ablakok, rögzített kosár, egyedi CSS, HTML és szabályok, fizetés és köszönőoldali kiegészítők, AI ajánlások, termék kiegészítők, ingyenes szállítás és tölcséranalitika számára.",
+    "text": "Alapvető ajánlatok, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és kosár kiegészítők a(z) Ingyenes terven — Vásárolj 2-t, spórolj 10%-ot, Vásárolj 3-at, spórolj 15%-ot — termékoldali widgettel, fénykép címkékkel és automatikus Shopify kedvezmény szinkronizálással. Pro 4.99 $/hó az értesítő sáv, kosárhúzó, felugró ablakok, rögzített kosár, egyedi CSS, HTML és szabályok, fizetés és köszönőoldali kiegészítők, AI ajánlások, termék kiegészítők, ingyenes szállítás és tölcséranalitika számára.",
     "imageAlt": "Termékoldal a 2. vásárlás és 3. vásárlás mennyiségi kedvezmények szinttel és egy mix-és-match választóval",
     "stats": [
       {
@@ -25,7 +25,7 @@
         "label": "alap ajánlatok, nincs sapka"
       },
       {
-        "value": "Pro $2",
+        "value": "Pro $4.99",
         "label": "E-mailes támogatás"
       },
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Minden, ami a növekedéshez kell AOV",
-    "subheading": "BundleStack megtartja a(z) alapvető ajánlatok, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és gyakran együtt vásárolt kezelőfelületet a(z) Ingyenes terven. Pro 2$/hó az értesítő sávokhoz, kosárhúzóhoz, felugró ablakokhoz, egyedi CSS és HTML-hez, egyedi szabályokhoz, fizetés és köszönőoldali kiegészítőkhez, AI ajánlásokhoz, kiegészítőkhoz, ingyenes szállításhoz és tölcséranalitikához.",
+    "subheading": "BundleStack megtartja a(z) alapvető ajánlatok, BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítő és gyakran együtt vásárolt kezelőfelületet a(z) Ingyenes terven. Pro 4.99 $/hó az értesítő sávokhoz, kosárhúzóhoz, felugró ablakokhoz, egyedi CSS és HTML-hez, egyedi szabályokhoz, fizetés és köszönőoldali kiegészítőkhez, AI ajánlásokhoz, kiegészítőkhoz, ingyenes szállításhoz és tölcséranalitikához.",
     "items": [
       {
         "icon": "📦",
@@ -148,7 +148,7 @@
   },
   "pricing": {
     "heading": "Árképzés",
-    "subheading": "Kezdj a Ingyenes csomaggal. Frissíts a Pro csomagra az áruházi testreszabásért, fizetés közbeni kiegészítőkért, AI-ajánlásokért, termék kiegészítőkért, ingyenes szállításért, értékesítési tölcsér elemzésért, email támogatásért és AI asszisztensekért (MCP).",
+    "subheading": "Kezdj a Ingyenes csomaggal. Frissíts a Pro csomagra az áruházi testreszabásért, fizetés közbeni kiegészítőkért, AI-ajánlásokért, termék kiegészítőkért, ingyenes szállításért, értékesítési tölcsér elemzésért, email támogatásért és AI asszisztensekért (MCP). Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "forever": "örökre",
     "month": "hónap",
     "plans": [
@@ -172,10 +172,10 @@
         ]
       },
       {
-        "id": "starter",
+        "id": "pro",
         "name": "Pro",
-        "price": "$2",
-        "blurb": "Tarts meg minden Ingyenes funkciót, és adj hozzá áruházi testreszabást, fizetés közbeni kiegészítőket, AI-ajánlásokat, termék kiegészítőket, ingyenes szállítást, értékesítési tölcsér elemzést, email támogatást és AI asszisztenseket (MCP).",
+        "price": "$4.99",
+        "blurb": "Tarts meg minden Ingyenes funkciót, és adj hozzá áruházi testreszabást, fizetés közbeni kiegészítőket, AI-ajánlásokat, termék kiegészítőket, ingyenes szállítást, értékesítési tölcsér elemzést, email támogatást és AI asszisztenseket (MCP). $4.99/mo or $49/yr (2 months free) · 14-day free trial.",
         "features": [
           "Minden, ami az Ingyenesben van",
           "Bejelentő sáv, felugró ablakok, ragadós kosár & kosár-tálca",
@@ -184,7 +184,21 @@
           "Többnyelvű áruházi tartalom",
           "AI-ajánlások, termék kiegészítők & ingyenes szállítás",
           "Értékesítési tölcsér elemzés, attribúció & optimalizálási tippek",
-          "Email támogatás & AI asszisztensek (MCP)"
+          "Email támogatás & AI asszisztensek (MCP)",
+          "Legfeljebb 100 ezer kirakatmegtekintés és 5 ezer MCP-hívás/hó"
+        ]
+      },
+      {
+        "id": "scale",
+        "name": "Scale",
+        "price": "$14.99",
+        "blurb": "Nagy forgalom korlátai, 365 napos analitika és elsőbbségi támogatás $14.99/mo or $149/yr (2 months free) · 14-day free trial.",
+        "features": [
+          "Minden, ami a Pro-ban van",
+          "Legfeljebb 500 ezer kirakatmegtekintés és 25 ezer MCP-hívás/hó",
+          "365 napos analitikai előzmények",
+          "Elsőbbségi e-mail támogatás (24 órán belüli válasz)",
+          "Nagy forgalmú üzleteknek és többüzletetes csapatoknak"
         ]
       }
     ],
@@ -192,7 +206,7 @@
   },
   "compare": {
     "heading": "Hogyan viszonyulunk más alkalmazásokhoz",
-    "subheading": "Bundler, Pumper és Kaching vezetik a alapvető ajánlatok-t, míg Bold és Rebuy szélesebb körű merchandisinget fednek le. Néhányan a bevételben korlátozzák az ingyenes terveket, vagy havonta többet számítanak fel. A BundleStack megtartja alapvető ajánlattípusait — plusz alapjelentéseket és A/B tesztelést — ingyenesen, míg a Pro havonta 2$/hó az értesítési sávok, kosárhúzó, egyedi CSS és HTML, fizetésnél felkiegészítések, AI ajánlások, bővítmények, ingyenes szállítás és tölcsér-analitika tekintetében.",
+    "subheading": "Bundler, Pumper és Kaching vezetik a alapvető ajánlatok-t, míg Bold és Rebuy szélesebb körű merchandisinget fednek le. Néhányan a bevételben korlátozzák az ingyenes terveket, vagy havonta többet számítanak fel. A BundleStack megtartja alapvető ajánlattípusait — plusz alapjelentéseket és A/B tesztelést — ingyenesen, míg a Pro havonta 4.99 $/hó az értesítési sávok, kosárhúzó, egyedi CSS és HTML, fizetésnél felkiegészítések, AI ajánlások, bővítmények, ingyenes szállítás és tölcsér-analitika tekintetében. Pro $4.99/mo ($49/yr) · Scale $14.99/mo ($149/yr).",
     "columns": {
       "whatYouGet": "Amit kapsz",
       "bundleStack": "BundleStack",
@@ -202,13 +216,13 @@
     "rows": [
       {
         "label": "Tipikus ár",
-        "us": "Ingyenes alapvető ajánlatai örökre; Pro 2$/hó a webshop, fizetési folyamat és analitika tekintetében",
+        "us": "Ingyenes alapvető ajánlatai örökre; Pro 4.99 $/hó a webshop, fizetési folyamat és analitika tekintetében · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler: Ingyenes csomag (Premium 9,99 USD/hó, Executive 19,99 USD/hó); Pumper: Ingyenes csomag 300 USD hozzáadott bevételig, havi 9,99–49,99 USD fizetéssel; Kaching: 14,99 USD–59,99 USD/hó",
         "suites": "Bold Bundles: egyedi árképzés, gyakran 29–129 USD/hó; a teljes AOV lakosztály többe kerül"
       },
       {
         "label": "Ingyenes csomag és bevételi korlátok",
-        "us": "Alapvető ajánlatok a Ingyenes tervben bevételi korlátozás nélkül; a Pro fix 2$/hó",
+        "us": "Alapvető ajánlatok a Ingyenes tervben bevételi korlátozás nélkül; a Pro fix 4.99 $/hó · Scale $14.99/mo ($149/yr)",
         "specialists": "Bundler ingyenes csomagjában nincs bevételi korlát; Pumper ingyenes csomagja 300 USD; Kaching nem rendelkezik ingyenes csomaggal az élő üzletekhez",
         "suites": "Általában próba vagy csak fizetős"
       },
@@ -274,7 +288,7 @@
       },
       {
         "label": "E-mailes támogatás",
-        "us": "Pro (2 $/hó) áruház testreszabással, pénztári upsell-ekkel, AI-ajánlásokkal, termékkiegészítőkkel, ingyenes szállítással, tölcsér elemzésekkel és AI asszisztensekkel (MCP)",
+        "us": "E-mailes támogatás, AI-asszisztensek (MCP) és bármikor lemondható · Elsőbbségi e-mail támogatás (24 órán belüli válasz)",
         "specialists": "Általában fizetett; A Bundler támogatás e-mail alapú",
         "suites": "Általában magasabb szintek"
       },
@@ -290,7 +304,7 @@
     "winsTitle": "Ahol BundleStack nyer",
     "wins": [
       "Ingyenes csomag bevételi korlát nélkül mennyiségi szünetekre, BOGO, ingyenes ajándékokra, mix & match-re, csomagkészítőkre, kosárfelvásárlásokra és kuponokra.",
-      "Pro havi 2 dollár a bolt testreszabásáért, a fizetés utáni kiegészítőkért, az MI-ajánlásokért, a termékkiegészítőkért, az ingyenes szállításért, a tölcsér-elemzésekért, e-mailes támogatásért és MI-asszisztensekért (MCP) — alacsonyabb, mint a Bundler Premium (9,99 $), Pumper (9,99–49,99 $) és Kaching (14,99–59,99 $).",
+      "Pro havi 2 dollár a bolt testreszabásáért, a fizetés utáni kiegészítőkért, az MI-ajánlásokért, a termékkiegészítőkért, az ingyenes szállításért, a tölcsér-elemzésekért, e-mailes támogatásért és MI-asszisztensekért (MCP) — alacsonyabb, mint a Bundler Premium (9,99 $), Pumper (9,99–49,99 $) és Kaching (14,99–59,99 $). Scale: $14.99/mo ($149/yr) — Nagy forgalom korlátai, 365 napos analitika és elsőbbségi támogatás.",
       "Az ajánlatszintű jelentéseket és az alapvető A/B tesztelést az ingyenes, nem egy magasabb szint mögé zárják.",
       "A kedvezmények automatikusan érvényesülnek a fizetéskor a Shopify Function segítségével, a vásárlóknak nem kell kódot megadniuk.",
       "Az adminisztrátor kicsi marad: válasszon termékeket, állítson be szinteket, éljen – és az eltávolítás eltávolítja a létrehozott BundleStack kedvezményeket."
@@ -319,7 +333,7 @@
     ]
   },
   "footer": {
-    "line": "**BundleStack** · Mennyiségi kedvezmények, BOGO, ingyenes ajándékok és felárértékesítések Shopify áron · Kezdje ingyen, Pro $2/hó",
+    "line": "**BundleStack** · Mennyiségi kedvezmények, BOGO, ingyenes ajándékok és felárértékesítések Shopify áron · Kezdje ingyen, Pro $4.99/hó · Scale $14.99/mo",
     "appStore": "Shopify App Store",
     "privacy": "Adatvédelmi szabályzat",
     "support": "Támogatás"

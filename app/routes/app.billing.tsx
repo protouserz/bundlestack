@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import type {
   ActionFunctionArgs,
   HeadersFunction,
@@ -29,15 +29,19 @@ import {
 } from "../billing-session.server";
 import { openBillingHandoff } from "../billing-client";
 import {
+  getBillingPeriodForShopifyPlan,
   getShopifyPlanForTier,
   getTierForShopifyPlan,
   SHOPIFY_BILLING_PLANS,
 } from "../billing.shopify";
 import {
   formatPlanPrice,
+  normalizeBillingPlan,
   PLAN_ORDER,
-  SUPPORT_PLAN,
+  PLAN_TRIAL_DAYS,
+  type BillingPeriod,
   type BillingPlan,
+  type PaidBillingPlan,
 } from "../billing.plans";
 import { getBillingSummary, isBillingPlan } from "../billing.server";
 import {
@@ -45,6 +49,7 @@ import {
   getShopSettings,
   getShopStats,
   resolveCurrentBillingPlan,
+  resolvePendingBillingPeriod,
   resolvePendingBillingPlan,
   setPendingBillingPlan,
   setShopBillingPlan,
@@ -52,26 +57,36 @@ import {
 
 type BillingContext = Awaited<ReturnType<typeof authenticate.admin>>;
 
+function parseBillingPeriod(value: FormDataEntryValue | null): BillingPeriod {
+  return value === "annual" ? "annual" : "monthly";
+}
+
 async function requestPaidPlan(
   { admin, session }: BillingContext,
   request: Request,
-  plan: Exclude<BillingPlan, "free">,
+  plan: PaidBillingPlan,
+  period: BillingPeriod,
+  activeSubscriptionNames: string[],
 ) {
-  const shopifyPlan = getShopifyPlanForTier(plan);
+  const shopifyPlan = getShopifyPlanForTier(plan, period);
   if (!shopifyPlan) {
     throw new Error("Invalid billing plan selected.");
   }
 
   const isTest = await resolveBillingTestMode(admin);
   const returnUrl = billingReturnUrl(request);
+  const hasActiveSubscription = activeSubscriptionNames.length > 0;
   const confirmationUrl = await createBillingConfirmationUrl(
     admin,
     shopifyPlan,
     returnUrl,
     isTest,
+    hasActiveSubscription
+      ? { replacementBehavior: "APPLY_IMMEDIATELY" }
+      : { trialDays: PLAN_TRIAL_DAYS },
   );
 
-  await setPendingBillingPlan(session.shop, plan);
+  await setPendingBillingPlan(session.shop, plan, period);
 
   return {
     exitIframePath: buildExitIframePath(request, session.shop, confirmationUrl),
@@ -98,9 +113,7 @@ async function loadBillingPage(request: Request, billingContext: BillingContext)
 
   const planHandle = requestUrl.searchParams.get("plan_handle");
   const chargeId = requestUrl.searchParams.get("charge_id");
-  const storedPlan = isBillingPlan(settings.billingPlan)
-    ? settings.billingPlan
-    : "free";
+  const storedPlan = normalizeBillingPlan(settings.billingPlan);
 
   const currentPlan = resolveCurrentBillingPlan({
     activeSubscriptionNames,
@@ -109,6 +122,12 @@ async function loadBillingPage(request: Request, billingContext: BillingContext)
     storedPlan,
   });
   const pendingPlan = resolvePendingBillingPlan(settings.pendingBillingPlan);
+  const pendingPeriod = resolvePendingBillingPeriod(settings.pendingBillingPlan);
+  const currentBillingPeriod: BillingPeriod = activeSubscriptionNames.some(
+    (name) => getBillingPeriodForShopifyPlan(name) === "annual",
+  )
+    ? "annual"
+    : "monthly";
 
   if (currentPlan !== settings.billingPlan) {
     await setShopBillingPlan(session.shop, currentPlan);
@@ -123,7 +142,9 @@ async function loadBillingPage(request: Request, billingContext: BillingContext)
     stats.totalDiscountUses,
   );
   const shopHandle = session.shop.replace(".myshopify.com", "");
-  const pendingShopifyPlan = pendingPlan ? getShopifyPlanForTier(pendingPlan) : null;
+  const pendingShopifyPlan = pendingPlan
+    ? getShopifyPlanForTier(pendingPlan, pendingPeriod)
+    : null;
   const hasActiveShopifySubscription = activeSubscriptions.length > 0;
   const needsSubscriptionApproval =
     pendingPlan !== null &&
@@ -137,6 +158,8 @@ async function loadBillingPage(request: Request, billingContext: BillingContext)
   return {
     billing: billingSummary,
     pendingPlan,
+    pendingPeriod,
+    currentBillingPeriod,
     activeSubscriptions,
     activeSubscriptionNames,
     hasActiveShopifySubscription,
@@ -220,6 +243,7 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     }
 
     const plan = planValue as BillingPlan;
+    const period = parseBillingPeriod(formData.get("period"));
 
     if (plan === "free") {
       await cancelActiveSubscriptions(billing, isTest);
@@ -238,7 +262,13 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     }
 
     try {
-      return await requestPaidPlan(billingContext, request, SUPPORT_PLAN);
+      return await requestPaidPlan(
+        billingContext,
+        request,
+        plan,
+        period,
+        activeSubscriptionNames,
+      );
     } catch (error) {
       if (isManagedPricingBillingError(error)) {
         redirectToShopifyPricing();
@@ -251,9 +281,20 @@ export const action = async ({ request }: ActionFunctionArgs) => {
   const allowedPlans = new Set<string>(Object.values(SHOPIFY_BILLING_PLANS));
   if (typeof legacyPlan === "string" && allowedPlans.has(legacyPlan)) {
     const tier = getTierForShopifyPlan(legacyPlan);
-    if (tier) {
+    if (tier && tier !== "free") {
+      const period = parseBillingPeriod(formData.get("period"));
+      const billingCheck = await billing.check();
+      const activeSubscriptionNames = billingCheck.appSubscriptions
+        .filter((subscription) => subscription.status === "ACTIVE")
+        .map((subscription) => subscription.name);
       try {
-        return await requestPaidPlan(billingContext, request, tier);
+        return await requestPaidPlan(
+          billingContext,
+          request,
+          tier,
+          period,
+          activeSubscriptionNames,
+        );
       } catch (error) {
         if (isManagedPricingBillingError(error)) {
           redirectToShopifyPricing();
@@ -268,13 +309,17 @@ export const action = async ({ request }: ActionFunctionArgs) => {
 
 function PlanCard({
   plan,
+  period,
   currentPlan,
+  currentPeriod,
   hasActiveSubscription,
   usesShopifyAppPricing,
   subscribeFetcher,
 }: {
   plan: BillingPlan;
+  period: BillingPeriod;
   currentPlan: BillingPlan;
+  currentPeriod: BillingPeriod;
   hasActiveSubscription: boolean;
   usesShopifyAppPricing: boolean;
   subscribeFetcher: ReturnType<typeof useFetcher<typeof action>>;
@@ -291,21 +336,40 @@ function PlanCard({
           "billing.freeF4",
           "billing.freeF5",
         ] as const)
-      : ([
-          "billing.proF0",
-          "billing.proF1",
-          "billing.proF2",
-          "billing.proF3",
-          "billing.proF4",
-        ] as const);
+      : plan === "scale"
+        ? ([
+            "billing.scaleF0",
+            "billing.scaleF1",
+            "billing.scaleF2",
+            "billing.scaleF3",
+            "billing.scaleF4",
+          ] as const)
+        : ([
+            "billing.proF0",
+            "billing.proF1",
+            "billing.proF2",
+            "billing.proF3",
+            "billing.proF4",
+            "billing.proF5",
+          ] as const);
   const features = featureKeys.map((key) => t(key));
-  const planLabel = plan === "free" ? t("common.free") : t("common.pro");
-  const isCurrent =
+  const planLabel =
+    plan === "free"
+      ? t("common.free")
+      : plan === "scale"
+        ? t("common.scale")
+        : t("common.pro");
+  const isCurrentPlan =
     plan === currentPlan &&
     (plan === "free" || hasActiveSubscription);
+  const isPeriodSwitch =
+    isCurrentPlan && plan !== "free" && period !== currentPeriod;
+  const isCurrent = isCurrentPlan && !isPeriodSwitch;
   const planIndex = PLAN_ORDER.indexOf(plan);
   const currentIndex = PLAN_ORDER.indexOf(currentPlan);
-  const isUpgrade = planIndex > currentIndex;
+  const isUpgrade =
+    planIndex > currentIndex ||
+    (planIndex === currentIndex && period === "annual" && currentPeriod === "monthly");
   const isBusy =
     navigation.state !== "idle" || subscribeFetcher.state !== "idle";
 
@@ -317,6 +381,13 @@ function PlanCard({
         : isUpgrade
           ? t("billing.upgradeTo", { plan: planLabel })
           : t("billing.downgradeTo", { plan: planLabel });
+
+  const capText =
+    plan === "free"
+      ? t("billing.freeCap")
+      : plan === "scale"
+        ? t("billing.scaleCap")
+        : t("billing.proCap");
 
   return (
     <s-box
@@ -334,12 +405,19 @@ function PlanCard({
             )}
           </s-stack>
           <s-stack direction="inline" gap="base">
-            <span className={styles.priceLarge}>{formatPlanPrice(plan)}</span>
-            <s-text tone="neutral">{t("billing.perMonth")}</s-text>
+            <span className={styles.priceLarge}>
+              {formatPlanPrice(plan, period)}
+            </span>
+            <s-text tone="neutral">
+              {period === "annual" && plan !== "free"
+                ? t("billing.perYear")
+                : t("billing.perMonth")}
+            </s-text>
           </s-stack>
-          <s-text tone="neutral">
-            {plan === "free" ? t("billing.freeCap") : t("billing.proCap")}
-          </s-text>
+          {period === "annual" && plan !== "free" ? (
+            <s-badge tone="success">{t("billing.annualNote")}</s-badge>
+          ) : null}
+          <s-text tone="neutral">{capText}</s-text>
         </s-stack>
 
         <s-stack direction="block" gap="base">
@@ -362,13 +440,14 @@ function PlanCard({
           </subscribeFetcher.Form>
         )}
 
-        {!isCurrent && plan !== "free" && (
+        {(!isCurrentPlan || isPeriodSwitch) && plan !== "free" && (
           <subscribeFetcher.Form method="post">
             <input type="hidden" name="intent" value="subscribe" />
             <input type="hidden" name="plan" value={plan} />
+            <input type="hidden" name="period" value={period} />
             <SButton
               type="submit"
-              variant={isUpgrade ? "primary" : "tertiary"}
+              variant={isUpgrade || isPeriodSwitch ? "primary" : "tertiary"}
               {...(isBusy ? { loading: true } : {})}
             >
               {buttonLabel}
@@ -395,31 +474,40 @@ function PlanCard({
 
 function PendingApprovalBanner({
   pendingPlan,
+  pendingPeriod,
   currentPlanLabel,
   billingTestMode,
   subscribeFetcher,
 }: {
   pendingPlan: BillingPlan;
+  pendingPeriod: BillingPeriod;
   currentPlanLabel: string;
   billingTestMode: boolean;
   subscribeFetcher: ReturnType<typeof useFetcher<typeof action>>;
 }) {
   const { t } = useI18n();
   const pendingLabel =
-    pendingPlan === "free" ? t("common.free") : t("common.pro");
+    pendingPlan === "free"
+      ? t("common.free")
+      : pendingPlan === "scale"
+        ? t("common.scale")
+        : t("common.pro");
+  const periodLabel =
+    pendingPeriod === "annual" ? t("billing.perYear") : t("billing.perMonth");
   return (
     <s-banner tone="warning">
       <s-stack direction="block" gap="base">
         <s-text>
-          {t("billing.approvePending", {
+          {t("billing.approvePendingPeriod", {
             plan: pendingLabel,
-            price: formatPlanPrice(pendingPlan),
+            price: `${formatPlanPrice(pendingPlan, pendingPeriod)} ${periodLabel}`,
             current: currentPlanLabel,
           })}
         </s-text>
         <subscribeFetcher.Form method="post">
           <input type="hidden" name="intent" value="subscribe" />
           <input type="hidden" name="plan" value={pendingPlan} />
+          <input type="hidden" name="period" value={pendingPeriod} />
           <SButton type="submit" variant="primary">
             {t("billing.approveInShopify", { plan: pendingLabel })}
           </SButton>
@@ -437,6 +525,8 @@ export default function BillingPage() {
   const {
     billing,
     pendingPlan,
+    pendingPeriod,
+    currentBillingPeriod,
     activeSubscriptionNames,
     needsSubscriptionApproval,
     pendingShopifyPlan,
@@ -447,6 +537,8 @@ export default function BillingPage() {
     billingError,
     usesShopifyAppPricing,
   } = useLoaderData<typeof loader>();
+  const [billingPeriod, setBillingPeriod] =
+    useState<BillingPeriod>(currentBillingPeriod);
   const fetcherData = subscribeFetcher.data;
   const errorMessage =
     (fetcherData && "error" in fetcherData ? fetcherData.error : undefined) ??
@@ -459,6 +551,16 @@ export default function BillingPage() {
   }, [fetcherData]);
 
   const { t } = useI18n();
+  const currentPlanLabel =
+    billing.plan === "free"
+      ? t("common.free")
+      : billing.plan === "scale"
+        ? t("common.scale")
+        : t("common.pro");
+  const currentPeriodLabel =
+    currentBillingPeriod === "annual"
+      ? t("billing.perYear")
+      : t("billing.perMonth");
 
   return (
     <SPage heading={t("billing.title")}>
@@ -480,9 +582,8 @@ export default function BillingPage() {
         {needsSubscriptionApproval && pendingPlan && pendingShopifyPlan && (
           <PendingApprovalBanner
             pendingPlan={pendingPlan}
-            currentPlanLabel={
-              billing.plan === "free" ? t("common.free") : t("common.pro")
-            }
+            pendingPeriod={pendingPeriod}
+            currentPlanLabel={currentPlanLabel}
             billingTestMode={billingTestMode}
             subscribeFetcher={subscribeFetcher}
           />
@@ -493,16 +594,14 @@ export default function BillingPage() {
             <div className={styles.gridStats}>
               <StatCard
                 label={t("billing.plan")}
-                value={
-                  billing.plan === "free" ? t("common.free") : t("common.pro")
-                }
+                value={currentPlanLabel}
               />
               <StatCard
-                label={t("billing.monthly")}
+                label={t("billing.price")}
                 value={
-                  billing.monthlyPrice === 0
+                  billing.plan === "free"
                     ? "$0.00"
-                    : `$${billing.monthlyPrice.toFixed(2)}`
+                    : `${formatPlanPrice(billing.plan, currentBillingPeriod)} ${currentPeriodLabel}`
                 }
               />
               <StatCard
@@ -530,12 +629,40 @@ export default function BillingPage() {
           <s-stack direction="block" gap="large">
             <s-paragraph>{t("billing.plansIntro")}</s-paragraph>
 
+            <s-stack direction="inline" gap="base">
+              <div className={styles.periodToggle} role="group">
+                <button
+                  type="button"
+                  className={`${styles.periodButton} ${
+                    billingPeriod === "monthly" ? styles.periodButtonActive : ""
+                  }`}
+                  aria-pressed={billingPeriod === "monthly"}
+                  onClick={() => setBillingPeriod("monthly")}
+                >
+                  {t("billing.monthlyBilling")}
+                </button>
+                <button
+                  type="button"
+                  className={`${styles.periodButton} ${
+                    billingPeriod === "annual" ? styles.periodButtonActive : ""
+                  }`}
+                  aria-pressed={billingPeriod === "annual"}
+                  onClick={() => setBillingPeriod("annual")}
+                >
+                  {t("billing.annualBilling")} · {t("billing.annualNote")}
+                </button>
+              </div>
+              <s-text tone="neutral">{t("billing.trialNote")}</s-text>
+            </s-stack>
+
             <div className={styles.gridCards}>
               {PLAN_ORDER.map((plan) => (
                 <PlanCard
                   key={plan}
                   plan={plan}
+                  period={billingPeriod}
                   currentPlan={billing.plan}
+                  currentPeriod={currentBillingPeriod}
                   hasActiveSubscription={hasActiveShopifySubscription}
                   usesShopifyAppPricing={usesShopifyAppPricing}
                   subscribeFetcher={subscribeFetcher}

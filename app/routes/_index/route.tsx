@@ -58,7 +58,7 @@ export const meta: MetaFunction<typeof loader> = ({ data }) => {
     { property: "og:title", content: copy.meta.title },
     { property: "og:description", content: copy.meta.description },
     { property: "og:url", content: localizedUrl("/", locale) },
-    { property: "og:image", content: `${SITE_URL}/marketing/og.jpg?v=20270101` },
+    { property: "og:image", content: `${SITE_URL}/marketing/og.jpg?v=20270101b` },
     { property: "og:image:width", content: "1200" },
     { property: "og:image:height", content: "675" },
     { property: "og:image:alt", content: copy.hero.imageAlt },
@@ -66,7 +66,7 @@ export const meta: MetaFunction<typeof loader> = ({ data }) => {
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: copy.meta.title },
     { name: "twitter:description", content: copy.meta.description },
-    { name: "twitter:image", content: `${SITE_URL}/marketing/og.jpg?v=20270101` },
+    { name: "twitter:image", content: `${SITE_URL}/marketing/og.jpg?v=20270101b` },
     { name: "twitter:image:alt", content: copy.hero.imageAlt },
     {
       "script:ld+json": [
@@ -206,11 +206,11 @@ export default function App() {
               <picture>
                 <source
                   type="image/webp"
-                  srcSet="/marketing/storefront-features-700.webp?v=20270101 700w, /marketing/storefront-features.webp?v=20270101 1400w"
+                  srcSet="/marketing/storefront-features-700.webp?v=20270101b 700w, /marketing/storefront-features.webp?v=20270101b 1400w"
                   sizes="(max-width: 1120px) 100vw, 1072px"
                 />
                 <img
-                  src="/marketing/storefront-features.jpg?v=20270101"
+                  src="/marketing/storefront-features.jpg?v=20270101b"
                   alt={copy.showcase.figureAlt}
                   width={1400}
                   height={788}
@@ -239,16 +239,16 @@ export default function App() {
               controls
               playsInline
               preload="metadata"
-              poster="/marketing/video-poster.jpg?v=20270101"
+              poster="/marketing/video-poster.jpg?v=20270101b"
               width={1600}
               height={900}
               title={copy.demo.heading}
               aria-label={copy.demo.heading}
             >
-              <source src="/bundlestack-listing.mp4?v=20270101" type="video/mp4" />
+              <source src="/bundlestack-listing.mp4?v=20270101b" type="video/mp4" />
               <track
                 kind="captions"
-                src="/bundlestack-listing.vtt?v=20270101"
+                src="/bundlestack-listing.vtt?v=20270101b"
                 srcLang="en"
                 label="English"
                 default

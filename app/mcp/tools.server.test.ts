@@ -38,8 +38,10 @@ describe("MCP tools", () => {
     }
   });
 
-  it("requires the Pro plan for MCP", () => {
+  it("requires the Pro or Scale plan for MCP", () => {
     expect(planAllowsMcp("free")).toBe(false);
-    expect(planAllowsMcp("starter")).toBe(true);
+    expect(planAllowsMcp("starter" as never)).toBe(true);
+    expect(planAllowsMcp("pro")).toBe(true);
+    expect(planAllowsMcp("scale")).toBe(true);
   });
 });

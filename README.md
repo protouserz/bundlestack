@@ -63,9 +63,10 @@ Free to install. Merchants choose a paid plan on the in-app **Billing** page whe
 | Plan | Price | Best for |
 |------|-------|----------|
 | **Free** | $0/mo | Full product |
-| **Support** | $2/mo | Email customer support |
+| **Pro** | $4.99/mo or $49/yr | Storefront customization, checkout upsells, analytics, email support, MCP (14-day trial) |
+| **Scale** | $14.99/mo or $149/yr | 500k views/mo, 25k MCP calls/mo, 365-day analytics, priority support |
 
-Shopify bills the Support plan on a 30-day cycle. Uninstalling removes app discounts and offer data automatically.
+Shopify bills Pro ($4.99/mo or $49/yr) and Scale ($14.99/mo or $149/yr) through the in-app Billing page with a 14-day free trial. Uninstalling removes app discounts and offer data automatically.
 
 > Tier definitions live in `app/billing.plans.ts`. Charge creation uses the Shopify Billing API (with Managed Pricing fallback) in `app/billing.shopify.ts`.
 

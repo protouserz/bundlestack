@@ -56,7 +56,7 @@ export const it = {
   "dashboard.reportingPeriod": "Periodo del report: {range}",
   "dashboard.promotionsAndCoupons": "Promozioni e coupon",
   "dashboard.promotionsPaid":
-    "1+1, omaggi, mix and match, creatori di bundle, acquistati spesso insieme e codici sconto al checkout.",
+    "1+1, omaggi gratuiti, mix and match, creatori di bundle, acquistati spesso insieme, raccomandazioni AI, componenti aggiuntivi del prodotto, spedizione gratuita e codici sconto al checkout.",
   "dashboard.promotionsFree":
     "BOGO, omaggi, mix and match, builder di bundle, spesso acquistati insieme e codici sconto al checkout sono inclusi. Gli acquirenti scelgono ogni pezzo del mix and match nella pagina prodotto.",
   "dashboard.refreshStats": "Aggiorna utilizzi",
@@ -487,7 +487,7 @@ export const it = {
   "billing.hosted":
     "I cambi di piano usano la pagina piani ospitata da Shopify. Apri Supporto qui sotto per approvare l’addebito di 2 $/mese nell’admin Shopify.",
   "billing.intro":
-    "L'app è gratuita con ogni tipo di offerta, reporting e test A/B. Pro aggiunge il supporto via email e l'accesso all'assistente AI (MCP) per $ 2 al mese, fatturati tramite Shopify in un ciclo di 30 giorni. Annulla in qualsiasi momento.",
+    "Gratis include offerte principali, reportistica e test A/B. Pro sblocca upsell nel cassetto del carrello, upsell al pagamento, barre degli annunci, CSS/HTML personalizzati, pop-up, regole personalizzate, raccomandazioni AI, componenti aggiuntivi del prodotto, spedizione gratuita, analisi del funnel, supporto via email e accesso agli assistenti AI (MCP) per $2/mese, fatturato tramite Shopify con un ciclo di 30 giorni. Annulla in qualsiasi momento.",
   "billing.current": "Piano attuale",
   "billing.plan": "Piano",
   "billing.monthly": "Prezzo mensile",
@@ -496,12 +496,12 @@ export const it = {
   "billing.active": "Attivo: {name}",
   "billing.plans": "Piani tariffari",
   "billing.plansIntro":
-    "La tariffa gratuita include riduzioni di quantità, BOGO, omaggi, mix & match, creazione di pacchetti, upsell, coupon, badge a nastro, Subscribe & Save, regali progressivi, layout personalizzati, report sulle offerte e A/B test. Il piano Pro aggiunge il supporto via email e l'accesso all'assistente AI (MCP): approva l'addebito di $ 2 al mese in Shopify. Puoi tornare alla versione gratuita in qualsiasi momento senza reinstallare.",
+    "Gratis include sconti a scaglioni di quantità, 1+1, omaggi gratuiti, mix and match, creatori di bundle, upsell, coupon, badge a nastro, Subscribe & Save, regali progressivi, layout personalizzati, report sulle offerte e test A/B. Pro aggiunge personalizzazione della vetrina (barra degli annunci, cassetto del carrello, upsell al pagamento, CSS/HTML personalizzati, pop-up, carrello fisso, regole personalizzate), raccomandazioni AI, componenti aggiuntivi del prodotto, spedizione gratuita, analisi avanzate del funnel, supporto via email e accesso agli assistenti AI (MCP) — approva l'addebito di $2/mese in Shopify.",
   "billing.how": "Come funziona la fatturazione",
   "billing.howFree":
     "La tariffa gratuita include interruzioni di quantità illimitate, BOGO, regali gratuiti e offerte per la creazione di pacchetti, mix & match, upsell di pagine prodotto e carrello, coupon, badge a nastro, Subscribe & Save, regali progressivi, layout riga/avvolgi/impilati con colori del marchio, tag fotografici, report sulle offerte, test A/B, sconti automatici Shopify, pianificazione e monitoraggio dello stato del negozio",
   "billing.howPro":
-    "Pro costa $ 2 al mese e aggiunge l'assistenza clienti via email e l'accesso a MCP per gli assistenti AI: approva l'addebito in Shopify (non fatturato automaticamente)",
+    "Pro costa $2/mese e aggiunge personalizzazione della vetrina, upsell al pagamento, raccomandazioni AI, componenti aggiuntivi del prodotto, spedizione gratuita, analisi avanzate, assistenza clienti via email e accesso MCP per gli assistenti AI — approva l'addebito in Shopify (non fatturato automaticamente)",
   "billing.howReturn": "Torna a Gratis quando vuoi da questa pagina",
   "billing.howRedemptions":
     "Gli utilizzi degli sconti sono conteggiati dagli sconti automatici Shopify sincronizzati",
@@ -519,7 +519,8 @@ export const it = {
   "billing.currentBadge": "Piano attuale",
   "billing.freeCap":
     "Offerte principali, report e A/B test, badge, abbonamenti, regali e layout",
-  "billing.proCap": "Supporto via email e assistenti IA (MCP)",
+  "billing.proCap":
+    "Personalizzazione della vetrina, upsell al pagamento, analisi, supporto via email e assistenti AI (MCP)",
   "billing.freeF0":
     "Quantità illimitate, BOGO, mix & match, creazione di pacchetti e omaggi",
   "billing.freeF1": "Badge con nastri, Subscribe & Save e omaggi progressivi",
@@ -532,9 +533,12 @@ export const it = {
   "billing.freeF5":
     "Sincronizzazione automatica degli sconti, pianificazione e monitoraggio dello stato del negozio Shopify",
   "billing.proF0": "Tutto ciò che è in Gratis",
-  "billing.proF1": "Assistenza clienti via email",
-  "billing.proF2": "Collega assistenti IA (MCP)",
-  "billing.proF3": "Aiuto per domande sulla configurazione delle offerte",
+  "billing.proF1":
+    "Cassetto del carrello, barra degli annunci, pop-up e CSS/HTML personalizzati",
+  "billing.proF2":
+    "Upsell al pagamento, raccomandazioni AI, componenti aggiuntivi e spedizione gratuita",
+  "billing.proF3":
+    "Analisi del funnel, attribuzione delle raccomandazioni e regole personalizzate",
   "support.title": "Supporto",
   "support.thanks":
     "Grazie — abbiamo ricevuto il tuo messaggio. Se serve una risposta, useremo l’email del tuo account staff Shopify.",
@@ -634,7 +638,7 @@ export const it = {
   "connect.proRequired":
     "Le connessioni agli assistenti IA sono incluse nel piano Pro (2 $/mese). Esegui l'upgrade per collegare Claude, ChatGPT, Cursor o un altro client MCP.",
   "billing.proF4":
-    "Annulla o torna alla versione gratuita in qualsiasi momento",
+    "Supporto via email, assistenti AI (MCP) e annulla in qualsiasi momento",
   "offers.abTitle": "A/B prova",
   "offers.abHelp":
     "Suddividi gli acquirenti tra i livelli attuali (Variante A) e una seconda serie di livelli (Variante B). Ogni visitatore mantiene la stessa variante e il pagamento applica lo sconto Shopify Function corrispondente.",
@@ -672,4 +676,261 @@ export const it = {
   "report.dailyTitle": "Visualizzazioni giornaliere (ultimi 30 giorni)",
   "report.variantA": "Variante A",
   "report.viewsLower": "viste",
+  "nav.storefront": "Vetrina",
+  "nav.analytics": "Analisi",
+  "promotions.ai_recommendation": "Raccomandazioni AI",
+  "promotions.aiRecommendationShort": "Racc. AI",
+  "promotions.aiRecommendationDesc":
+    "Raccomandazioni di prodotto intelligenti su pagine prodotto, carrello e pagamento, con sconti opzionali.",
+  "promotions.aiRecommendationExample": "Completa il look · 10% di sconto",
+  "promotions.add_on": "Componenti aggiuntivi del prodotto",
+  "promotions.addOnShort": "Componenti",
+  "promotions.addOnDesc":
+    "Componenti aggiuntivi con un clic come confezione regalo, elaborazione prioritaria, protezione spedizione, garanzie e upgrade dell'abbonamento.",
+  "promotions.addOnExample": "Confezione regalo · $4.99",
+  "promotions.free_shipping": "Spedizione gratuita",
+  "promotions.freeShippingShort": "Spedizione",
+  "promotions.freeShippingDesc":
+    "Sblocca la spedizione gratuita quando il carrello raggiunge una soglia di spesa o di articoli.",
+  "promotions.freeShippingExample": "Spedizione gratuita oltre $50",
+  "promotions.summaryAi": "{count} raccomandazione/i · {placement}",
+  "promotions.summaryAddOn": "Componente aggiuntivo: {type}",
+  "promotions.summaryFreeShipping": "Offerta di spedizione gratuita",
+  "promotions.aiMode": "Strategia di raccomandazione",
+  "promotions.aiModeComplementary": "Prodotti complementari",
+  "promotions.aiModeFbt": "Acquistati spesso insieme",
+  "promotions.aiModeTrending": "Di tendenza ora",
+  "promotions.placement": "Posizione",
+  "promotions.placementProduct": "Pagina prodotto",
+  "promotions.placementCart": "Cassetto del carrello",
+  "promotions.placementCheckout": "Pagamento / ringraziamento",
+  "promotions.maxRecommendations": "Max raccomandazioni",
+  "promotions.anchorProductsHelp":
+    "Prodotti in cui vengono mostrate le raccomandazioni AI.",
+  "promotions.recommendedProductsHelp":
+    "Prodotti che l'AI raccomanda insieme ai prodotti principali.",
+  "promotions.addonType": "Tipo di componente aggiuntivo",
+  "promotions.addonGiftWrap": "Confezione regalo",
+  "promotions.addonPriorityProcessing": "Elaborazione prioritaria",
+  "promotions.addonShippingProtection": "Protezione spedizione",
+  "promotions.addonWarranty": "Garanzia",
+  "promotions.addonSubscriptionUpgrade": "Upgrade dell'abbonamento",
+  "promotions.addonHeadline": "Titolo del componente aggiuntivo",
+  "promotions.addonDescription": "Descrizione del componente aggiuntivo",
+  "promotions.addonHelper":
+    "Componente aggiuntivo con un clic offerto nel carrello e al pagamento. I prodotti selezionati sopra sono i prodotti aggiuntivi.",
+  "promotions.freeShippingHeadline": "Titolo della spedizione gratuita",
+  "promotions.freeShippingProductsHelp":
+    "Prodotti opzionali richiesti per la spedizione gratuita. Lascia vuoto per applicarla a tutto il negozio.",
+  "promotions.freeShippingThresholdHelp":
+    "Imposta una spesa minima, una quantità minima o entrambe. Lascia entrambe vuote per la spedizione gratuita su ogni ordine.",
+  "storefront.title": "Personalizzazione della vetrina",
+  "storefront.subtitle":
+    "Barre degli annunci, cassetto del carrello, upsell al pagamento, CSS/HTML personalizzati, pop-up, carrello fisso e regole personalizzate.",
+  "storefront.proRequired":
+    "La personalizzazione della vetrina è inclusa nel piano Pro. Il tuo piano attuale è {current}.",
+  "storefront.intro":
+    "Configura l'esperienza Pro della vetrina. Le modifiche vengono salvate in BundleStack e sincronizzate subito con vetrina e pagamento.",
+  "storefront.saved": "Impostazioni della vetrina salvate.",
+  "storefront.save": "Salva impostazioni della vetrina",
+  "storefront.previewNote":
+    "Le funzionalità Pro sono nascoste nella vetrina finché il negozio non passa al piano Pro.",
+  "storefront.announcementBar.title": "Barra degli annunci",
+  "storefront.announcementBar.desc":
+    "Banner in cima al negozio con link opzionale, pulsante di chiusura e targeting per prodotto/carrello.",
+  "storefront.enable": "Abilita questa funzionalità",
+  "storefront.announcementBar.text": "Testo dell'annuncio",
+  "storefront.announcementBar.linkText": "Testo del link",
+  "storefront.announcementBar.linkUrl": "URL del link",
+  "storefront.announcementBar.backgroundColor": "Colore di sfondo",
+  "storefront.announcementBar.textColor": "Colore del testo",
+  "storefront.announcementBar.dismissible": "Chiudibile",
+  "storefront.announcementBar.showOn": "Mostra su",
+  "storefront.announcementBar.showAll": "Tutte le pagine",
+  "storefront.announcementBar.showHome": "Pagina iniziale",
+  "storefront.announcementBar.showProduct": "Pagine prodotto",
+  "storefront.announcementBar.showCart": "Pagina del carrello",
+  "storefront.announcementBar.translations":
+    "Traduzioni (lingua: testo, una per riga)",
+  "storefront.announcementBar.translationsHelp":
+    "Esempio: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Barra di progresso",
+  "storefront.progressBar.desc":
+    "Indicatore di spedizione gratuita o sblocco regalo mostrato nella barra degli annunci e nel cassetto del carrello.",
+  "storefront.progressBar.targetType": "Obiettivo di progresso",
+  "storefront.progressBar.spend": "Spesa nel carrello",
+  "storefront.progressBar.quantity": "Quantità di articoli",
+  "storefront.progressBar.threshold": "Soglia obiettivo",
+  "storefront.progressBar.message": "Messaggio di progresso",
+  "storefront.progressBar.achievedMessage": "Messaggio di sblocco",
+  "storefront.progressBar.showPercentage": "Mostra percentuale",
+  "storefront.cartDrawer.title": "Cassetto del carrello",
+  "storefront.cartDrawer.desc":
+    "Carrello a scomparsa di BundleStack con upsell, barra di progresso e apertura all'aggiunta.",
+  "storefront.cartDrawer.heading": "Titolo del cassetto",
+  "storefront.cartDrawer.subtitle": "Sottotitolo del cassetto",
+  "storefront.cartDrawer.upsellTitle": "Titolo dell'upsell",
+  "storefront.cartDrawer.showProgress":
+    "Mostra barra di progresso nel cassetto",
+  "storefront.cartDrawer.progressThreshold": "Soglia di progresso del cassetto",
+  "storefront.cartDrawer.emptyText": "Messaggio carrello vuoto",
+  "storefront.cartDrawer.openOnAdd":
+    "Apri il cassetto dopo l'aggiunta al carrello",
+  "storefront.checkoutUpsell.title": "Upsell al pagamento",
+  "storefront.checkoutUpsell.desc":
+    "Upsell di prodotto con un clic nella pagina di pagamento e nella pagina di ringraziamento.",
+  "storefront.checkoutUpsell.heading": "Titolo dell'upsell al pagamento",
+  "storefront.checkoutUpsell.description":
+    "Descrizione dell'upsell al pagamento",
+  "storefront.checkoutUpsell.productIds": "Prodotti dell'upsell al pagamento",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Prodotti offerti come componenti aggiuntivi con un clic durante il pagamento.",
+  "storefront.checkoutUpsell.showInCheckout": "Mostra durante il pagamento",
+  "storefront.checkoutUpsell.showOnThankYou":
+    "Mostra nella pagina di ringraziamento",
+  "storefront.checkoutUpsell.thankYouTitle":
+    "Titolo della pagina di ringraziamento",
+  "storefront.checkoutUpsell.thankYouDescription":
+    "Descrizione della pagina di ringraziamento",
+  "storefront.checkoutUpsell.thankYouProductIds":
+    "Prodotti della pagina di ringraziamento",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Prodotti offerti come upsell post-acquisto con un clic nella pagina di ringraziamento.",
+  "storefront.customCss.title": "CSS personalizzato",
+  "storefront.customCss.desc":
+    "Seleziona le classi della vetrina BundleStack per abbinarle al tuo tema. Il CSS non sicuro viene rimosso automaticamente.",
+  "storefront.customCss.code": "Regole CSS",
+  "storefront.customHtml.title": "HTML personalizzato",
+  "storefront.customHtml.desc":
+    "Inietta HTML personalizzato nella vetrina. Script e gestori di eventi vengono rimossi automaticamente.",
+  "storefront.customHtml.code": "Frammento HTML",
+  "storefront.customHtml.placement": "Posizione HTML",
+  "storefront.customHtml.top": "In cima alla pagina",
+  "storefront.customHtml.bottom": "In fondo alla pagina",
+  "storefront.customHtml.afterAnnouncement": "Sotto la barra degli annunci",
+  "storefront.popup.title": "Pop-up",
+  "storefront.popup.desc":
+    "Pop-up di campagna con ritardo, frequenza e link configurabili.",
+  "storefront.popup.heading": "Titolo del pop-up",
+  "storefront.popup.body": "Corpo del pop-up",
+  "storefront.popup.buttonText": "Testo del pulsante",
+  "storefront.popup.buttonUrl": "URL del pulsante",
+  "storefront.popup.delaySeconds": "Ritardo (secondi)",
+  "storefront.popup.frequency": "Frequenza",
+  "storefront.popup.session": "Una volta per sessione",
+  "storefront.popup.once": "Una volta per cliente",
+  "storefront.popup.always": "A ogni visita",
+  "storefront.stickyCart.title": "Carrello fisso",
+  "storefront.stickyCart.desc":
+    "Pulsante del carrello persistente mostrato in fondo alla vetrina.",
+  "storefront.stickyCart.text": "Testo del pulsante",
+  "storefront.customRules.title": "Regole personalizzate",
+  "storefront.customRules.desc":
+    "Mostra o nascondi le funzionalità della vetrina in base a totale del carrello, quantità, URL, prodotto, lingua o valuta.",
+  "storefront.customRules.addRule": "Aggiungi regola",
+  "storefront.customRules.remove": "Rimuovi regola",
+  "storefront.customRules.feature": "Funzionalità",
+  "storefront.customRules.condition": "Condizione",
+  "storefront.customRules.operator": "Operatore",
+  "storefront.customRules.value": "Valore",
+  "storefront.customRules.ruleHelp":
+    "Tutte le regole di una funzionalità devono corrispondere. Nessuna regola significa che la funzionalità è sempre idonea.",
+  "storefront.customRules.feature.announcementBar": "Barra degli annunci",
+  "storefront.customRules.feature.progressBar": "Barra di progresso",
+  "storefront.customRules.feature.cartDrawer": "Cassetto del carrello",
+  "storefront.customRules.feature.popup": "Pop-up",
+  "storefront.customRules.feature.stickyCart": "Carrello fisso",
+  "storefront.customRules.feature.checkoutUpsell": "Upsell al pagamento",
+  "storefront.customRules.condition.cart_total": "Totale carrello",
+  "storefront.customRules.condition.cart_quantity": "Quantità nel carrello",
+  "storefront.customRules.condition.url_contains": "L'URL contiene",
+  "storefront.customRules.condition.product_id": "ID prodotto",
+  "storefront.customRules.condition.locale": "Lingua",
+  "storefront.customRules.condition.currency": "Valuta",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "è uguale a",
+  "storefront.customRules.operator.neq": "non è uguale a",
+  "storefront.customRules.operator.contains": "contiene",
+  "storefront.multiCurrency.title": "Multivaluta",
+  "storefront.multiCurrency.desc":
+    "Formatta i prezzi nella valuta Shopify attiva dell'acquirente.",
+  "storefront.multiLanguage.title": "Multilingua",
+  "storefront.multiLanguage.desc":
+    "Mostra il testo tradotto della barra degli annunci in base alla lingua della vetrina.",
+  "storefront.multiLanguage.locales": "Lingue (separate da virgole)",
+  "storefront.multiLanguage.translationsHint":
+    "Aggiungi traduzioni nelle impostazioni della barra degli annunci usando righe lingua: testo.",
+  "analytics.title": "Analisi",
+  "analytics.subtitle":
+    "Prestazioni del funnel, attribuzione delle raccomandazioni e suggerimenti di ottimizzazione dalla vetrina e dalle promozioni.",
+  "analytics.proRequired":
+    "Le analisi avanzate sono incluse nel piano Pro. Il tuo piano attuale è {current}.",
+  "analytics.days": "Ultimi {days} giorni",
+  "analytics.funnelTitle": "Prestazioni del funnel",
+  "analytics.funnelSubtitle":
+    "Impressioni → clic → aggiunte al carrello → pagamenti → riscatti.",
+  "analytics.impressions": "Impressioni",
+  "analytics.clicks": "Clic",
+  "analytics.addToCarts": "Aggiunte al carrello",
+  "analytics.checkouts": "Pagamenti",
+  "analytics.redemptions": "Riscatti",
+  "analytics.ctr": "Tasso di clic",
+  "analytics.atcRate": "Tasso di aggiunta al carrello",
+  "analytics.checkoutRate": "Tasso di pagamento",
+  "analytics.redemptionRate": "Tasso di riscatto",
+  "analytics.conversionRate": "Tasso di conversione",
+  "analytics.funnelEmpty":
+    "Ancora nessun evento del funnel. Gli eventi compaiono quando gli acquirenti interagiscono con offerte, raccomandazioni, componenti aggiuntivi e widget della vetrina.",
+  "analytics.recommendationTitle": "Prestazioni delle raccomandazioni",
+  "analytics.recommendationSubtitle":
+    "Attribuzione per tipo di offerta, incluse raccomandazioni AI, componenti aggiuntivi, spedizione gratuita e acquistati spesso insieme.",
+  "analytics.recommendationEmpty":
+    "Ancora nessun dato sulle raccomandazioni. Attiva un'offerta Pro di raccomandazione o un componente aggiuntivo per iniziare a raccogliere attribuzioni.",
+  "analytics.type": "Tipo di offerta",
+  "analytics.revenue": "Ricavi attribuiti",
+  "analytics.source": "Origine",
+  "analytics.storefrontWidgets": "Widget della vetrina",
+  "analytics.suggestionsTitle": "Suggerimenti di ottimizzazione",
+  "analytics.suggestionsSubtitle":
+    "Prossimi passi automatici basati sulle prestazioni del funnel e delle offerte.",
+  "analytics.suggestionsEmpty":
+    "Nessun suggerimento al momento. Mantieni attive le offerte per raccogliere attività sufficiente.",
+  "analytics.severity.high": "Priorità alta",
+  "analytics.severity.medium": "Opportunità",
+  "analytics.severity.low": "Suggerimento",
+  "analytics.suggestion.lowCtr": "Migliora la visibilità dell'offerta",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} riceve impressioni ma pochi clic (CTR {rate}). Prova un badge a nastro più marcato o un titolo più chiaro.",
+  "analytics.suggestion.lowAtc": "Rafforza l'offerta",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} ha un tasso di aggiunta al carrello di {rate}. Valuta uno sconto più alto o un bundle con un prodotto complementare.",
+  "analytics.suggestion.lowCheckout":
+    "Aggiungi incentivi dopo l'aggiunta al carrello",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Gli acquirenti aggiungono al carrello ma solo il {rate} raggiunge il pagamento. Attiva il cassetto del carrello con un upsell o una soglia di spedizione gratuita.",
+  "analytics.suggestion.noAi": "Attiva le raccomandazioni AI",
+  "analytics.suggestion.noAiDetail":
+    "Nessuna offerta di raccomandazione AI è attiva. Aggiungi raccomandazioni di prodotti complementari per aumentare il valore medio dell'ordine.",
+  "analytics.suggestion.noAddOns": "Offri componenti aggiuntivi di prodotto",
+  "analytics.suggestion.noAddOnsDetail":
+    "Aggiungi componenti aggiuntivi di confezione regalo, garanzia o elaborazione prioritaria per aumentare il valore dell'ordine con un clic.",
+  "analytics.suggestion.noFreeShipping":
+    "Aggiungi una soglia di spedizione gratuita",
+  "analytics.suggestion.noFreeShippingDetail":
+    "La spedizione gratuita è un incentivo comprovato per completare il carrello. Crea un'offerta Pro di spedizione gratuita per incoraggiare carrelli più grandi.",
+  "analytics.suggestion.bestType": "Scala la tua offerta migliore",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} genera il maggior numero di conversioni ({rate}). Mettila in evidenza nella barra degli annunci o nel cassetto del carrello.",
+  "analytics.suggestion.actionPromotions": "Gestisci offerte",
+  "analytics.suggestion.actionStorefront": "Apri impostazioni della vetrina",
+  "analytics.suggestion.actionAddOffer": "Crea offerta",
+  "report.checkouts": "Pagamenti",
+  "report.checkoutRate": "Tasso di pagamento",
+  "report.funnelTitle": "Funnel di conversione",
+  "report.funnelImpressions": "Impressioni",
+  "report.funnelClicks": "Clic",
+  "report.funnelAddToCarts": "Aggiunte al carrello",
+  "report.funnelCheckouts": "Pagamenti",
+  "report.funnelRedemptions": "Riscatti",
 };

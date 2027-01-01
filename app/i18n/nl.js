@@ -57,7 +57,7 @@ export const nl = {
   "dashboard.reportingPeriod": "Rapportageperiode: {range}",
   "dashboard.promotionsAndCoupons": "Promoties en coupons",
   "dashboard.promotionsPaid":
-    "BOGO, gratis cadeaus, mix and match, bundelbouwers, vaak samen gekocht en kortingscodes bij het afrekenen.",
+    "BOGO, gratis cadeaus, mix and match, bundelbouwers, vaak samen gekocht, AI-aanbevelingen, productaddons, gratis verzending en kortingscodes bij het afrekenen.",
   "dashboard.promotionsFree":
     "BOGO, gratis cadeaus, mix and match, bundelbouwers, vaak samen gekocht en kortingscodes bij het afrekenen zijn inbegrepen. Kopers kiezen elk mix-and-matchstuk op de productpagina.",
   "dashboard.refreshStats": "Inwisselstatistieken vernieuwen",
@@ -487,7 +487,7 @@ export const nl = {
   "billing.hosted":
     "Planwijzigingen gebruiken de gehoste planpagina van Shopify. Open Ondersteuning hieronder om de kosten van $2/maand goed te keuren in Shopify-admin.",
   "billing.intro":
-    "De app is gratis bij elk aanbiedingstype, rapportage en A/B tests. Pro voegt e-mailondersteuning en toegang tot AI-assistenten toe (MCP) voor $ 2/maand, gefactureerd via Shopify in een cyclus van 30 dagen. Annuleer op elk gewenst moment.",
+    "Gratis omvat kernaanbiedingen, rapportage en A/B-tests. Pro ontgrendelt winkelwagenlade-upsells, checkout-upsells, aankondigingsbalken, aangepaste CSS/HTML, pop-ups, aangepaste regels, AI-aanbevelingen, productaddons, gratis verzending, trechteranalyse, e-mailondersteuning en toegang tot AI-assistenten (MCP) voor $2/maand, gefactureerd via Shopify in een cyclus van 30 dagen. Altijd opzegbaar.",
   "billing.current": "Huidig plan",
   "billing.plan": "Plan",
   "billing.monthly": "Maandprijs",
@@ -496,12 +496,12 @@ export const nl = {
   "billing.active": "Actief: {name}",
   "billing.plans": "Prijsplannen",
   "billing.plansIntro":
-    "Gratis omvat hoeveelheidsonderbrekingen, BOGO, gratis geschenken, mix & match, bundelbouwers, upsells, kortingsbonnen, lintbadges, Subscribe & Save, progressieve geschenken, aangepaste lay-outs, aanbiedingsrapportage en A/B testen. Het Pro-abonnement voegt e-mailondersteuning en toegang tot AI-assistenten toe (MCP). Keur de kosten van $ 2 per maand goed in Shopify. Je kunt op elk moment terugkeren naar Free zonder opnieuw te installeren.",
+    "Gratis omvat staffelkortingen, BOGO, gratis cadeaus, mix & match, bundelbouwers, upsells, kortingsbonnen, lintbadges, Subscribe & Save, progressieve cadeaus, aangepaste lay-outs, aanbiedingsrapportage en A/B-tests. Pro voegt storefrontaanpassing toe (aankondigingsbalk, winkelwagenlade, checkout-upsell, aangepaste CSS/HTML, pop-ups, sticky cart, aangepaste regels), AI-aanbevelingen, productaddons, gratis verzending, geavanceerde trechteranalyse, e-mailondersteuning en toegang tot AI-assistenten (MCP) — keur de kosten van $2/maand goed in Shopify.",
   "billing.how": "Hoe facturering werkt",
   "billing.howFree":
     "Gratis omvat een onbeperkt aantal pauzes, BOGO, gratis cadeaus en aanbiedingen voor het samenstellen van bundels, mixen en matchen, upsells van productpagina's en winkelwagens, kortingsbonnen, lintbadges, Subscribe & Save, progressieve cadeaus, rij/verpakking/gestapelde lay-outs met merkkleuren, fototags, aanbiedingsrapportage, A/B testen, automatische Shopify kortingen, planning en de winkelstatusmonitor",
   "billing.howPro":
-    "Pro kost $ 2/maand en voegt e-mailklantenondersteuning en MCP toegang voor AI-assistenten toe. Keur de kosten goed in Shopify (wordt niet automatisch gefactureerd)",
+    "Pro kost $2/maand en voegt storefrontaanpassing, checkout-upsells, AI-aanbevelingen, productaddons, gratis verzending, geavanceerde analyse, e-mailklantenservice en MCP-toegang voor AI-assistenten toe — keur de kosten goed in Shopify (wordt niet automatisch gefactureerd)",
   "billing.howReturn": "Ga op elk moment vanaf deze pagina terug naar Gratis",
   "billing.howRedemptions":
     "Kortingsinwisselingen worden geteld vanuit je gesynchroniseerde automatische Shopify-kortingen",
@@ -519,7 +519,8 @@ export const nl = {
   "billing.currentBadge": "Huidig plan",
   "billing.freeCap":
     "Kernaanbiedingen, rapportage en A/B testen, badges, abonnementen, geschenken en lay-outs",
-  "billing.proCap": "E-mailondersteuning en AI-assistenten (MCP)",
+  "billing.proCap":
+    "Storefrontaanpassing, checkout-upsells, analyse, e-mailondersteuning & AI-assistenten (MCP)",
   "billing.freeF0":
     "Onbeperkte hoeveelheidspauzes, BOGO, mix & match, bundelbouwers en gratis geschenken",
   "billing.freeF1":
@@ -533,9 +534,12 @@ export const nl = {
   "billing.freeF5":
     "Automatische Shopify kortingssynchronisatie, planning en winkelstatusmonitor",
   "billing.proF0": "Alles van Gratis",
-  "billing.proF1": "Klantenservice per e-mail",
-  "billing.proF2": "AI-assistenten verbinden (MCP)",
-  "billing.proF3": "Hulp bij vragen over het instellen van aanbiedingen",
+  "billing.proF1":
+    "Winkelwagenlade, aankondigingsbalk, pop-ups & aangepaste CSS/HTML",
+  "billing.proF2":
+    "Checkout-upsells, AI-aanbevelingen, add-ons & gratis verzending",
+  "billing.proF3":
+    "Trechteranalyse, aanbevelingsattributie & aangepaste regels",
   "support.title": "Ondersteuning",
   "support.thanks":
     "Bedankt — je bericht is ontvangen. Als een antwoord nodig is, gebruiken we het e-mailadres van je Shopify-medewerkersaccount.",
@@ -635,7 +639,8 @@ export const nl = {
   "connect.revoke": "Intrekken",
   "connect.proRequired":
     "Verbindingen met AI-assistenten zijn inbegrepen in het Pro-abonnement ($2/maand). Upgrade om Claude, ChatGPT, Cursor of een andere MCP-client te verbinden.",
-  "billing.proF4": "Annuleer of keer terug naar Free wanneer je maar wilt",
+  "billing.proF4":
+    "E-mailondersteuning, AI-assistenten (MCP) & altijd opzegbaar",
   "offers.abTitle": "A/B testen",
   "offers.abHelp":
     "Verdeel het winkelend publiek over uw huidige niveaus (Variant A) en een tweede set niveaus (Variant B). Elke bezoeker behoudt dezelfde variant en bij het afrekenen wordt de bijbehorende korting van Shopify Function toegepast.",
@@ -675,4 +680,255 @@ export const nl = {
   "report.dailyTitle": "Dagelijkse weergaven (laatste 30 dagen)",
   "report.variantA": "Variant A",
   "report.viewsLower": "bekeken",
+  "nav.storefront": "Storefront",
+  "nav.analytics": "Analyse",
+  "promotions.ai_recommendation": "AI-aanbevelingen",
+  "promotions.aiRecommendationShort": "AI-tips",
+  "promotions.aiRecommendationDesc":
+    "Slimme productaanbevelingen op productpagina's, in de winkelwagen en bij het afrekenen, met optionele kortingen.",
+  "promotions.aiRecommendationExample": "Maak de look compleet · 10% korting",
+  "promotions.add_on": "Productaddons",
+  "promotions.addOnShort": "Add-ons",
+  "promotions.addOnDesc":
+    "Add-ons in één klik zoals cadeauverpakking, prioriteitsverwerking, verzendbescherming, garanties en abonnementsupgrades.",
+  "promotions.addOnExample": "Cadeauverpakking · $4.99",
+  "promotions.free_shipping": "Gratis verzending",
+  "promotions.freeShippingShort": "Verzending",
+  "promotions.freeShippingDesc":
+    "Ontgrendel gratis verzending wanneer de winkelwagen een bestedings- of hoeveelheidsdrempel bereikt.",
+  "promotions.freeShippingExample": "Gratis verzending vanaf $50",
+  "promotions.summaryAi": "{count} aanbeveling(en) · {placement}",
+  "promotions.summaryAddOn": "{type}-add-on",
+  "promotions.summaryFreeShipping": "Aanbod voor gratis verzending",
+  "promotions.aiMode": "Aanbevelingsstrategie",
+  "promotions.aiModeComplementary": "Aanvullende producten",
+  "promotions.aiModeFbt": "Vaak samen gekocht",
+  "promotions.aiModeTrending": "Nu trending",
+  "promotions.placement": "Plaatsing",
+  "promotions.placementProduct": "Productpagina",
+  "promotions.placementCart": "Winkelwagenlade",
+  "promotions.placementCheckout": "Afrekenen / bedankpagina",
+  "promotions.maxRecommendations": "Max. aanbevelingen",
+  "promotions.anchorProductsHelp":
+    "Producten waarop AI-aanbevelingen worden getoond.",
+  "promotions.recommendedProductsHelp":
+    "Producten die de AI naast ankerproducten aanbeveelt.",
+  "promotions.addonType": "Add-on-type",
+  "promotions.addonGiftWrap": "Cadeauverpakking",
+  "promotions.addonPriorityProcessing": "Prioriteitsverwerking",
+  "promotions.addonShippingProtection": "Verzendbescherming",
+  "promotions.addonWarranty": "Garantie",
+  "promotions.addonSubscriptionUpgrade": "Abonnementsupgrade",
+  "promotions.addonHeadline": "Add-on-kop",
+  "promotions.addonDescription": "Add-on-beschrijving",
+  "promotions.addonHelper":
+    "Add-on in één klik die in de winkelwagen en bij het afrekenen wordt aangeboden. De hierboven geselecteerde producten zijn de add-onproducten.",
+  "promotions.freeShippingHeadline": "Kop voor gratis verzending",
+  "promotions.freeShippingProductsHelp":
+    "Optionele producten die vereist zijn voor gratis verzending. Laat leeg om het voor de hele winkel toe te passen.",
+  "promotions.freeShippingThresholdHelp":
+    "Stel een minimumbedrag, een minimumaantal of beide in. Laat beide leeg voor gratis verzending op elke bestelling.",
+  "storefront.title": "Storefront-aanpassing",
+  "storefront.subtitle":
+    "Aankondigingsbalken, winkelwagenlade, checkout-upsells, aangepaste CSS/HTML, pop-ups, sticky cart en aangepaste regels.",
+  "storefront.proRequired":
+    "Storefront-aanpassing is inbegrepen in het Pro-plan. Je huidige plan is {current}.",
+  "storefront.intro":
+    "Configureer de Pro-storefrontervaring. Wijzigingen worden opgeslagen in BundleStack en direct gesynchroniseerd met je storefront en checkout.",
+  "storefront.saved": "Storefrontinstellingen opgeslagen.",
+  "storefront.save": "Storefrontinstellingen opslaan",
+  "storefront.previewNote":
+    "Pro-functies zijn verborgen op de storefront totdat de winkel het Pro-plan heeft.",
+  "storefront.announcementBar.title": "Aankondigingsbalk",
+  "storefront.announcementBar.desc":
+    "Banner bovenaan de winkel met optionele link, sluitknop en gerichte weergave op producten of winkelwagen.",
+  "storefront.enable": "Deze functie inschakelen",
+  "storefront.announcementBar.text": "Aankondigingstekst",
+  "storefront.announcementBar.linkText": "Linktekst",
+  "storefront.announcementBar.linkUrl": "Link-URL",
+  "storefront.announcementBar.backgroundColor": "Achtergrondkleur",
+  "storefront.announcementBar.textColor": "Tekstkleur",
+  "storefront.announcementBar.dismissible": "Sluitbaar",
+  "storefront.announcementBar.showOn": "Tonen op",
+  "storefront.announcementBar.showAll": "Alle pagina's",
+  "storefront.announcementBar.showHome": "Startpagina",
+  "storefront.announcementBar.showProduct": "Productpagina's",
+  "storefront.announcementBar.showCart": "Winkelwagenpagina",
+  "storefront.announcementBar.translations":
+    "Vertalingen (taal: tekst, één per regel)",
+  "storefront.announcementBar.translationsHelp":
+    "Voorbeeld: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Voortgangsbalk",
+  "storefront.progressBar.desc":
+    "Meter voor gratis verzending of cadeau-ontgrendeling in de aankondigingsbalk en winkelwagenlade.",
+  "storefront.progressBar.targetType": "Voortgangsdoel",
+  "storefront.progressBar.spend": "Winkelwagenbedrag",
+  "storefront.progressBar.quantity": "Aantal artikelen",
+  "storefront.progressBar.threshold": "Doeldrempel",
+  "storefront.progressBar.message": "Voortgangsbericht",
+  "storefront.progressBar.achievedMessage": "Bericht bij ontgrendeling",
+  "storefront.progressBar.showPercentage": "Percentage tonen",
+  "storefront.cartDrawer.title": "Winkelwagenlade",
+  "storefront.cartDrawer.desc":
+    "Slide-overwinkelwagen van BundleStack met upsells, voortgangsbalk en automatisch openen bij toevoegen.",
+  "storefront.cartDrawer.heading": "Titel van lade",
+  "storefront.cartDrawer.subtitle": "Ondertitel van lade",
+  "storefront.cartDrawer.upsellTitle": "Upsell-titel",
+  "storefront.cartDrawer.showProgress": "Voortgangsbalk in lade tonen",
+  "storefront.cartDrawer.progressThreshold": "Voortgangsdrempel voor lade",
+  "storefront.cartDrawer.emptyText": "Bericht bij lege winkelwagen",
+  "storefront.cartDrawer.openOnAdd": "Lade openen na toevoegen aan winkelwagen",
+  "storefront.checkoutUpsell.title": "Checkout-upsell",
+  "storefront.checkoutUpsell.desc":
+    "Product-upsells in één klik op de checkoutpagina en de bedankpagina.",
+  "storefront.checkoutUpsell.heading": "Titel van checkout-upsell",
+  "storefront.checkoutUpsell.description": "Beschrijving van checkout-upsell",
+  "storefront.checkoutUpsell.productIds": "Checkout-upsellproducten",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Producten die tijdens het afrekenen als add-ons in één klik worden aangeboden.",
+  "storefront.checkoutUpsell.showInCheckout": "Tonen tijdens afrekenen",
+  "storefront.checkoutUpsell.showOnThankYou": "Tonen op bedankpagina",
+  "storefront.checkoutUpsell.thankYouTitle": "Titel van bedankpagina",
+  "storefront.checkoutUpsell.thankYouDescription":
+    "Beschrijving van bedankpagina",
+  "storefront.checkoutUpsell.thankYouProductIds": "Producten voor bedankpagina",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Producten die na aankoop als upsells in één klik op de bedankpagina worden aangeboden.",
+  "storefront.customCss.title": "Aangepaste CSS",
+  "storefront.customCss.desc":
+    "Richt je op BundleStack-storefrontklassen om aan te sluiten bij je thema. Onveilige CSS wordt automatisch verwijderd.",
+  "storefront.customCss.code": "CSS-regels",
+  "storefront.customHtml.title": "Aangepaste HTML",
+  "storefront.customHtml.desc":
+    "Voeg aangepaste HTML toe aan de storefront. Scripts en event handlers worden automatisch verwijderd.",
+  "storefront.customHtml.code": "HTML-snippet",
+  "storefront.customHtml.placement": "HTML-plaatsing",
+  "storefront.customHtml.top": "Boven aan pagina",
+  "storefront.customHtml.bottom": "Onder aan pagina",
+  "storefront.customHtml.afterAnnouncement": "Onder aankondigingsbalk",
+  "storefront.popup.title": "Pop-ups",
+  "storefront.popup.desc":
+    "Getimede campagnepop-up met instelbare frequentie en link.",
+  "storefront.popup.heading": "Pop-up-titel",
+  "storefront.popup.body": "Pop-up-tekst",
+  "storefront.popup.buttonText": "Knoptekst",
+  "storefront.popup.buttonUrl": "Knop-URL",
+  "storefront.popup.delaySeconds": "Vertraging (seconden)",
+  "storefront.popup.frequency": "Frequentie",
+  "storefront.popup.session": "Eén keer per sessie",
+  "storefront.popup.once": "Eén keer per klant",
+  "storefront.popup.always": "Elk bezoek",
+  "storefront.stickyCart.title": "Sticky cart",
+  "storefront.stickyCart.desc":
+    "Permanente winkelwagenknop onderaan de storefront.",
+  "storefront.stickyCart.text": "Knoptekst",
+  "storefront.customRules.title": "Aangepaste regels",
+  "storefront.customRules.desc":
+    "Storefrontfuncties tonen of verbergen op basis van winkelwagentotaal, aantal, URL, product, locale of valuta.",
+  "storefront.customRules.addRule": "Regel toevoegen",
+  "storefront.customRules.remove": "Regel verwijderen",
+  "storefront.customRules.feature": "Functie",
+  "storefront.customRules.condition": "Voorwaarde",
+  "storefront.customRules.operator": "Operator",
+  "storefront.customRules.value": "Waarde",
+  "storefront.customRules.ruleHelp":
+    "Alle regels voor een functie moeten overeenkomen. Zonder regels is de functie altijd beschikbaar.",
+  "storefront.customRules.feature.announcementBar": "Aankondigingsbalk",
+  "storefront.customRules.feature.progressBar": "Voortgangsbalk",
+  "storefront.customRules.feature.cartDrawer": "Winkelwagenlade",
+  "storefront.customRules.feature.popup": "Pop-ups",
+  "storefront.customRules.feature.stickyCart": "Sticky cart",
+  "storefront.customRules.feature.checkoutUpsell": "Checkout-upsell",
+  "storefront.customRules.condition.cart_total": "Winkelwagentotaal",
+  "storefront.customRules.condition.cart_quantity": "Winkelwagenaantal",
+  "storefront.customRules.condition.url_contains": "URL bevat",
+  "storefront.customRules.condition.product_id": "Product-ID",
+  "storefront.customRules.condition.locale": "Taal",
+  "storefront.customRules.condition.currency": "Valuta",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "is gelijk aan",
+  "storefront.customRules.operator.neq": "is niet gelijk aan",
+  "storefront.customRules.operator.contains": "bevat",
+  "storefront.multiCurrency.title": "Meerdere valuta",
+  "storefront.multiCurrency.desc":
+    "Prijzen formatteren in de actieve Shopify-valuta van de shopper.",
+  "storefront.multiLanguage.title": "Meertaligheid",
+  "storefront.multiLanguage.desc":
+    "Vertalingen van de aankondigingsbalk tonen op basis van de taal van de storefront.",
+  "storefront.multiLanguage.locales": "Talen (kommagescheiden)",
+  "storefront.multiLanguage.translationsHint":
+    "Voeg vertalingen toe in de instellingen van de aankondigingsbalk als regels in de vorm taal: tekst.",
+  "analytics.title": "Analyse",
+  "analytics.subtitle":
+    "Funnelprestaties, aanbevelingsattributie en optimalisatiesuggesties uit je storefront en promoties.",
+  "analytics.proRequired":
+    "Geavanceerde analyses zijn inbegrepen in het Pro-plan. Je huidige plan is {current}.",
+  "analytics.days": "Laatste {days} dagen",
+  "analytics.funnelTitle": "Funnelprestaties",
+  "analytics.funnelSubtitle":
+    "Impressies → klikken → toevoegen aan winkelwagen → checkouts → inwisselingen.",
+  "analytics.impressions": "Impressies",
+  "analytics.clicks": "Klikken",
+  "analytics.addToCarts": "Toevoegen aan winkelwagen",
+  "analytics.checkouts": "Checkouts",
+  "analytics.redemptions": "Inwisselingen",
+  "analytics.ctr": "Klikfrequentie",
+  "analytics.atcRate": "Toevoeg-aan-winkelwagenpercentage",
+  "analytics.checkoutRate": "Checkoutpercentage",
+  "analytics.redemptionRate": "Inwisselpercentage",
+  "analytics.conversionRate": "Conversiepercentage",
+  "analytics.funnelEmpty":
+    "Nog geen funnelgebeurtenissen. Gebeurtenissen verschijnen wanneer shoppers interactie hebben met aanbiedingen, aanbevelingen, add-ons en storefrontwidgets.",
+  "analytics.recommendationTitle": "Aanbevelingsprestaties",
+  "analytics.recommendationSubtitle":
+    "Attributie per aanbiedingstype, inclusief AI-aanbevelingen, add-ons, gratis verzending en vaak samen gekocht.",
+  "analytics.recommendationEmpty":
+    "Nog geen aanbevelingsgegevens. Schakel een Pro-aanbevelings- of add-onaanbieding in om attributie te verzamelen.",
+  "analytics.type": "Aanbiedingstype",
+  "analytics.revenue": "Toegeschreven omzet",
+  "analytics.source": "Bron",
+  "analytics.storefrontWidgets": "Storefrontwidgets",
+  "analytics.suggestionsTitle": "Optimalisatiesuggesties",
+  "analytics.suggestionsSubtitle":
+    "Automatische vervolgstappen op basis van je funnel- en aanbiedingsprestaties.",
+  "analytics.suggestionsEmpty":
+    "Momenteel geen suggesties. Houd aanbiedingen actief om genoeg activiteit te verzamelen.",
+  "analytics.severity.high": "Hoge prioriteit",
+  "analytics.severity.medium": "Kans",
+  "analytics.severity.low": "Tip",
+  "analytics.suggestion.lowCtr": "Zichtbaarheid van de aanbieding verbeteren",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} krijgt impressies maar weinig klikken ({rate} CTR). Probeer een opvallendere lintbadge of een duidelijkere kop.",
+  "analytics.suggestion.lowAtc": "Versterk de aanbieding",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} heeft een toevoeg-aan-winkelwagenpercentage van {rate}. Overweeg een grotere korting of een bundel met een aanvullend product.",
+  "analytics.suggestion.lowCheckout":
+    "Voeg prikkels toe na toevoegen aan winkelwagen",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Shoppers voegen toe aan de winkelwagen, maar slechts {rate} bereikt het afrekenen. Schakel de winkelwagenlade in met een upsell of een drempel voor gratis verzending.",
+  "analytics.suggestion.noAi": "AI-aanbevelingen inschakelen",
+  "analytics.suggestion.noAiDetail":
+    "Er zijn geen AI-aanbevelingsaanbiedingen actief. Voeg aanbevelingen voor aanvullende producten toe om de gemiddelde bestelwaarde te verhogen.",
+  "analytics.suggestion.noAddOns": "Bied productaddons aan",
+  "analytics.suggestion.noAddOnsDetail":
+    "Voeg add-ons zoals cadeauverpakking, garantie of prioriteitsverwerking toe om de bestelwaarde met één klik te verhogen.",
+  "analytics.suggestion.noFreeShipping":
+    "Voeg een drempel voor gratis verzending toe",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Gratis verzending is een bewezen stimulans om de winkelwagen af te ronden. Maak een Pro-aanbieding voor gratis verzending om grotere winkelwagens aan te moedigen.",
+  "analytics.suggestion.bestType": "Schaal je beste aanbieding",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} zorgt voor de meeste conversies ({rate}). Zet het in de spotlight in je aankondigingsbalk of winkelwagenlade.",
+  "analytics.suggestion.actionPromotions": "Aanbiedingen beheren",
+  "analytics.suggestion.actionStorefront": "Storefrontinstellingen openen",
+  "analytics.suggestion.actionAddOffer": "Aanbieding maken",
+  "report.checkouts": "Checkouts",
+  "report.checkoutRate": "Checkoutpercentage",
+  "report.funnelTitle": "Conversietrechter",
+  "report.funnelImpressions": "Impressies",
+  "report.funnelClicks": "Klikken",
+  "report.funnelAddToCarts": "Toevoegen aan winkelwagen",
+  "report.funnelCheckouts": "Checkouts",
+  "report.funnelRedemptions": "Inwisselingen",
 };

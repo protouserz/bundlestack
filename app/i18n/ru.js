@@ -55,7 +55,7 @@ export const ru = {
   "dashboard.reportingPeriod": "Отчётный период: {range}",
   "dashboard.promotionsAndCoupons": "Акции и купоны",
   "dashboard.promotionsPaid":
-    "Купи один — второй бесплатно, подарки, микс и матч, конструкторы наборов, часто покупают вместе и коды скидок при оформлении заказа.",
+    "BOGO (купи один — второй бесплатно), бесплатные подарки, микс и матч, конструкторы наборов, «часто покупают вместе», рекомендации ИИ, дополнения к товарам, бесплатная доставка и коды скидок при оформлении заказа.",
   "dashboard.promotionsFree":
     "BOGO, бесплатные подарки, mix and match, конструкторы наборов, часто покупают вместе и промокоды на оформлении включены. Покупатели выбирают каждую часть mix and match на странице товара.",
   "dashboard.refreshStats": "Обновить статистику применений",
@@ -482,7 +482,7 @@ export const ru = {
   "billing.hosted":
     "Смена плана использует размещённую страницу планов Shopify. Откройте Поддержку ниже, чтобы одобрить списание $2/месяц в админке Shopify.",
   "billing.intro":
-    "Приложение бесплатно со всеми типами предложений, отчетами и A/B тестированием. В версию Pro добавлена ​​поддержка по электронной почте и доступ к ИИ-помощнику (MCP) за 2 доллара США в месяц, оплата осуществляется через Shopify в 30-дневном цикле. Отменить в любое время.",
+    "Бесплатный план включает основные предложения, отчётность и A/B-тестирование. Pro открывает допродажи в выдвижной корзине, допродажи при оформлении заказа, панели объявлений, пользовательские CSS/HTML, всплывающие окна, пользовательские правила, рекомендации ИИ, дополнения к товарам, бесплатную доставку, аналитику воронки, поддержку по электронной почте и доступ к ИИ-ассистентам (MCP) за $2/мес. с оплатой через Shopify каждые 30 дней. Отмена в любое время.",
   "billing.current": "Текущий план",
   "billing.plan": "План",
   "billing.monthly": "Месячная цена",
@@ -491,12 +491,12 @@ export const ru = {
   "billing.active": "Активна: {name}",
   "billing.plans": "Тарифные планы",
   "billing.plansIntro":
-    "Бесплатное включает в себя перерывы по количеству, BOGO, бесплатные подарки, сочетание и сопоставление, создание пакетов, дополнительные продажи, купоны, значки на ленте, Subscribe & Save, прогрессивные подарки, пользовательские макеты, отчеты о предложениях и тестирование A/B. В план Pro добавлена ​​поддержка по электронной почте и доступ к ИИ-помощнику (MCP). Подтвердите оплату в размере 2 долларов США в месяц в Shopify. Вы можете вернуться к бесплатной версии в любое время без переустановки.",
+    "Бесплатный план включает скидки за количество, BOGO, бесплатные подарки, микс и матч, конструкторы наборов, допродажи, купоны, значки-ленты, Subscribe & Save, поэтапные подарки, пользовательские макеты, отчётность по предложениям и A/B-тестирование. Pro добавляет настройку витрины (панель объявлений, выдвижная корзина, допродажи при оформлении, пользовательские CSS/HTML, всплывающие окна, липкая корзина, пользовательские правила), рекомендации ИИ, дополнения к товарам, бесплатную доставку, расширенную аналитику воронки, поддержку по электронной почте и доступ к ИИ-ассистентам (MCP) — подтвердите платёж $2/мес. в Shopify.",
   "billing.how": "Как работает оплата",
   "billing.howFree":
     "Бесплатное предложение включает в себя неограниченное количество перерывов, BOGO, бесплатные подарки и предложения для создания пакетов, сочетание и сопоставление, дополнительные продажи на страницах продуктов и в корзинах, купоны, значки на лентах, Subscribe & Save, прогрессивные подарки, макеты рядов, упаковки или стопок с фирменными цветами, фототеги, отчеты о предложениях, A/B тестирование, автоматические Shopify скидки, планирование и мониторинг состояния магазина.",
   "billing.howPro":
-    "Стоимость версии Pro составляет 2 доллара США в месяц. В нее добавлена ​​поддержка клиентов по электронной почте и доступ к MCP для помощников с искусственным интеллектом – одобрите оплату в Shopify (счета не выставляются автоматически).",
+    "Pro стоит $2/мес. и добавляет настройку витрины, допродажи при оформлении заказа, рекомендации ИИ, дополнения к товарам, бесплатную доставку, расширенную аналитику, поддержку клиентов по электронной почте и доступ к MCP для ИИ-ассистентов — подтвердите платёж в Shopify (автоматически не списывается)",
   "billing.howReturn":
     "Вернуться на бесплатный план можно в любой момент с этой страницы",
   "billing.howRedemptions":
@@ -515,7 +515,7 @@ export const ru = {
   "billing.freeCap":
     "Основные предложения, отчеты и A/B тестирование, значки, подписки, подарки и макеты.",
   "billing.proCap":
-    "Поддержка по электронной почте и помощники с искусственным интеллектом (MCP)",
+    "Настройка витрины, допродажи при оформлении заказа, аналитика, поддержка по почте и ИИ-ассистенты (MCP)",
   "billing.freeF0":
     "Неограниченное количество перерывов, BOGO, комбинируйте и комбинируйте, создайте наборы и бесплатные подарки",
   "billing.freeF1":
@@ -529,9 +529,12 @@ export const ru = {
   "billing.freeF5":
     "Автоматическая синхронизация скидок Shopify, планирование и мониторинг состояния магазина.",
   "billing.proF0": "Всё из бесплатного плана",
-  "billing.proF1": "Поддержка клиентов по почте",
-  "billing.proF2": "Подключить ИИ-ассистентов (MCP)",
-  "billing.proF3": "Помощь с вопросами по настройке предложений",
+  "billing.proF1":
+    "Выдвижная корзина, панель объявлений, всплывающие окна и пользовательские CSS/HTML",
+  "billing.proF2":
+    "Допродажи при оформлении заказа, рекомендации ИИ, дополнения и бесплатная доставка",
+  "billing.proF3":
+    "Аналитика воронки, атрибуция рекомендаций и пользовательские правила",
   "support.title": "Поддержка",
   "support.thanks":
     "Спасибо — ваше сообщение получено. Если нужен ответ, мы используем email из вашей учётной записи сотрудника Shopify.",
@@ -631,7 +634,8 @@ export const ru = {
   "connect.revoke": "Отозвать",
   "connect.proRequired":
     "Подключения ИИ-ассистентов входят в тариф Pro (2 $/месяц). Перейдите на Pro, чтобы подключить Claude, ChatGPT, Cursor или другой MCP-клиент.",
-  "billing.proF4": "Отмените или вернитесь к бесплатному тарифу в любое время.",
+  "billing.proF4":
+    "Поддержка по почте, ИИ-ассистенты (MCP) и отмена в любое время",
   "offers.abTitle": "A/B тест",
   "offers.abHelp":
     "Разделите покупателей между текущими уровнями (вариант А) и вторым набором уровней (вариант Б). Каждый посетитель сохраняет один и тот же вариант, и при оформлении заказа применяется соответствующая скидка Shopify Function.",
@@ -670,4 +674,258 @@ export const ru = {
   "report.dailyTitle": "Ежедневные просмотры (за последние 30 дней)",
   "report.variantA": "Вариант А",
   "report.viewsLower": "просмотры",
+  "nav.storefront": "Витрина",
+  "nav.analytics": "Аналитика",
+  "promotions.ai_recommendation": "Рекомендации ИИ",
+  "promotions.aiRecommendationShort": "ИИ-реком.",
+  "promotions.aiRecommendationDesc":
+    "Умные рекомендации товаров на страницах товаров, в корзине и при оформлении заказа с необязательными скидками.",
+  "promotions.aiRecommendationExample": "Дополните образ · −10%",
+  "promotions.add_on": "Дополнения к товарам",
+  "promotions.addOnShort": "Дополнения",
+  "promotions.addOnDesc":
+    "Дополнения в один клик: подарочная упаковка, приоритетная обработка, защита доставки, гарантии и апгрейд подписки.",
+  "promotions.addOnExample": "Подарочная упаковка · $4.99",
+  "promotions.free_shipping": "Бесплатная доставка",
+  "promotions.freeShippingShort": "Доставка",
+  "promotions.freeShippingDesc":
+    "Открывайте бесплатную доставку, когда корзина достигает порога суммы или количества товаров.",
+  "promotions.freeShippingExample": "Бесплатная доставка от $50",
+  "promotions.summaryAi": "Рекомендаций: {count} · {placement}",
+  "promotions.summaryAddOn": "Дополнение: {type}",
+  "promotions.summaryFreeShipping": "Предложение бесплатной доставки",
+  "promotions.aiMode": "Стратегия рекомендаций",
+  "promotions.aiModeComplementary": "Дополняющие товары",
+  "promotions.aiModeFbt": "Часто покупают вместе",
+  "promotions.aiModeTrending": "Популярное сейчас",
+  "promotions.placement": "Размещение",
+  "promotions.placementProduct": "Страница товара",
+  "promotions.placementCart": "Выдвижная корзина",
+  "promotions.placementCheckout": "Оформление / благодарность",
+  "promotions.maxRecommendations": "Макс. рекомендаций",
+  "promotions.anchorProductsHelp":
+    "Товары, для которых показываются рекомендации ИИ.",
+  "promotions.recommendedProductsHelp":
+    "Товары, которые ИИ рекомендует вместе с основными товарами.",
+  "promotions.addonType": "Тип дополнения",
+  "promotions.addonGiftWrap": "Подарочная упаковка",
+  "promotions.addonPriorityProcessing": "Приоритетная обработка",
+  "promotions.addonShippingProtection": "Защита доставки",
+  "promotions.addonWarranty": "Гарантия",
+  "promotions.addonSubscriptionUpgrade": "Апгрейд подписки",
+  "promotions.addonHeadline": "Заголовок дополнения",
+  "promotions.addonDescription": "Описание дополнения",
+  "promotions.addonHelper":
+    "Дополнение в один клик в корзине и при оформлении заказа. Товары, выбранные выше, — это товары-дополнения.",
+  "promotions.freeShippingHeadline": "Заголовок бесплатной доставки",
+  "promotions.freeShippingProductsHelp":
+    "Необязательные товары, необходимые для бесплатной доставки. Оставьте пустым, чтобы применять ко всему магазину.",
+  "promotions.freeShippingThresholdHelp":
+    "Задайте минимальную сумму, минимальное количество или оба значения. Оставьте оба пустыми для бесплатной доставки на все заказы.",
+  "storefront.title": "Настройка витрины",
+  "storefront.subtitle":
+    "Панели объявлений, выдвижная корзина, допродажи при оформлении, пользовательские CSS/HTML, всплывающие окна, липкая корзина и пользовательские правила.",
+  "storefront.proRequired":
+    "Настройка витрины входит в план Pro. Ваш текущий план — {current}.",
+  "storefront.intro":
+    "Настройте витрину для плана Pro. Изменения сохраняются в BundleStack и сразу синхронизируются с витриной и оформлением заказа.",
+  "storefront.saved": "Настройки витрины сохранены.",
+  "storefront.save": "Сохранить настройки витрины",
+  "storefront.previewNote":
+    "Функции Pro скрыты на витрине, пока магазин не перейдёт на план Pro.",
+  "storefront.announcementBar.title": "Панель объявлений",
+  "storefront.announcementBar.desc":
+    "Баннер вверху магазина с необязательной ссылкой, кнопкой закрытия и таргетингом по товарам/корзине.",
+  "storefront.enable": "Включить эту функцию",
+  "storefront.announcementBar.text": "Текст объявления",
+  "storefront.announcementBar.linkText": "Текст ссылки",
+  "storefront.announcementBar.linkUrl": "URL ссылки",
+  "storefront.announcementBar.backgroundColor": "Цвет фона",
+  "storefront.announcementBar.textColor": "Цвет текста",
+  "storefront.announcementBar.dismissible": "Можно закрыть",
+  "storefront.announcementBar.showOn": "Показывать на",
+  "storefront.announcementBar.showAll": "Все страницы",
+  "storefront.announcementBar.showHome": "Главная страница",
+  "storefront.announcementBar.showProduct": "Страницы товаров",
+  "storefront.announcementBar.showCart": "Страница корзины",
+  "storefront.announcementBar.translations":
+    "Переводы (локаль: текст, по одному на строку)",
+  "storefront.announcementBar.translationsHelp":
+    "Пример: fr: Бесплатная доставка от 50 €",
+  "storefront.progressBar.title": "Индикатор прогресса",
+  "storefront.progressBar.desc":
+    "Шкала бесплатной доставки или открытия подарка в панели объявлений и выдвижной корзине.",
+  "storefront.progressBar.targetType": "Цель прогресса",
+  "storefront.progressBar.spend": "Сумма корзины",
+  "storefront.progressBar.quantity": "Количество товаров",
+  "storefront.progressBar.threshold": "Целевой порог",
+  "storefront.progressBar.message": "Сообщение о прогрессе",
+  "storefront.progressBar.achievedMessage": "Сообщение о достижении",
+  "storefront.progressBar.showPercentage": "Показывать процент",
+  "storefront.cartDrawer.title": "Выдвижная корзина",
+  "storefront.cartDrawer.desc":
+    "Боковая корзина BundleStack с допродажами, индикатором прогресса и открытием при добавлении товара.",
+  "storefront.cartDrawer.heading": "Заголовок корзины",
+  "storefront.cartDrawer.subtitle": "Подзаголовок корзины",
+  "storefront.cartDrawer.upsellTitle": "Заголовок допродажи",
+  "storefront.cartDrawer.showProgress":
+    "Показывать индикатор прогресса в корзине",
+  "storefront.cartDrawer.progressThreshold": "Порог прогресса в корзине",
+  "storefront.cartDrawer.emptyText": "Сообщение о пустой корзине",
+  "storefront.cartDrawer.openOnAdd":
+    "Открывать корзину после добавления товара",
+  "storefront.checkoutUpsell.title": "Допродажи при оформлении",
+  "storefront.checkoutUpsell.desc":
+    "Допродажи товаров в один клик на странице оформления заказа и на странице благодарности.",
+  "storefront.checkoutUpsell.heading": "Заголовок допродажи при оформлении",
+  "storefront.checkoutUpsell.description": "Описание допродажи при оформлении",
+  "storefront.checkoutUpsell.productIds": "Товары для допродажи при оформлении",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Товары, предлагаемые в один клик во время оформления заказа.",
+  "storefront.checkoutUpsell.showInCheckout":
+    "Показывать при оформлении заказа",
+  "storefront.checkoutUpsell.showOnThankYou":
+    "Показывать на странице благодарности",
+  "storefront.checkoutUpsell.thankYouTitle": "Заголовок страницы благодарности",
+  "storefront.checkoutUpsell.thankYouDescription":
+    "Описание страницы благодарности",
+  "storefront.checkoutUpsell.thankYouProductIds":
+    "Товары на странице благодарности",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Товары, предлагаемые в один клик после покупки на странице благодарности.",
+  "storefront.customCss.title": "Пользовательский CSS",
+  "storefront.customCss.desc":
+    "Нацельтесь на классы витрины BundleStack, чтобы подогнать её под вашу тему. Небезопасный CSS удаляется автоматически.",
+  "storefront.customCss.code": "Правила CSS",
+  "storefront.customHtml.title": "Пользовательский HTML",
+  "storefront.customHtml.desc":
+    "Внедряйте пользовательский HTML в витрину. Скрипты и обработчики событий удаляются автоматически.",
+  "storefront.customHtml.code": "Фрагмент HTML",
+  "storefront.customHtml.placement": "Размещение HTML",
+  "storefront.customHtml.top": "Вверху страницы",
+  "storefront.customHtml.bottom": "Внизу страницы",
+  "storefront.customHtml.afterAnnouncement": "Под панелью объявлений",
+  "storefront.popup.title": "Всплывающие окна",
+  "storefront.popup.desc":
+    "Всплывающее окно кампании с задержкой, настраиваемой частотой и ссылкой.",
+  "storefront.popup.heading": "Заголовок всплывающего окна",
+  "storefront.popup.body": "Текст всплывающего окна",
+  "storefront.popup.buttonText": "Текст кнопки",
+  "storefront.popup.buttonUrl": "URL кнопки",
+  "storefront.popup.delaySeconds": "Задержка (секунды)",
+  "storefront.popup.frequency": "Частота",
+  "storefront.popup.session": "Раз за сеанс",
+  "storefront.popup.once": "Раз на клиента",
+  "storefront.popup.always": "При каждом визите",
+  "storefront.stickyCart.title": "Липкая корзина",
+  "storefront.stickyCart.desc": "Постоянная кнопка корзины внизу витрины.",
+  "storefront.stickyCart.text": "Текст кнопки",
+  "storefront.customRules.title": "Пользовательские правила",
+  "storefront.customRules.desc":
+    "Показывайте или скрывайте функции витрины в зависимости от суммы корзины, количества, URL, товара, локали или валюты.",
+  "storefront.customRules.addRule": "Добавить правило",
+  "storefront.customRules.remove": "Удалить правило",
+  "storefront.customRules.feature": "Функция",
+  "storefront.customRules.condition": "Условие",
+  "storefront.customRules.operator": "Оператор",
+  "storefront.customRules.value": "Значение",
+  "storefront.customRules.ruleHelp":
+    "Все правила для функции должны совпадать. Без правил функция доступна всегда.",
+  "storefront.customRules.feature.announcementBar": "Панель объявлений",
+  "storefront.customRules.feature.progressBar": "Индикатор прогресса",
+  "storefront.customRules.feature.cartDrawer": "Выдвижная корзина",
+  "storefront.customRules.feature.popup": "Всплывающие окна",
+  "storefront.customRules.feature.stickyCart": "Липкая корзина",
+  "storefront.customRules.feature.checkoutUpsell": "Допродажи при оформлении",
+  "storefront.customRules.condition.cart_total": "Сумма корзины",
+  "storefront.customRules.condition.cart_quantity": "Количество в корзине",
+  "storefront.customRules.condition.url_contains": "URL содержит",
+  "storefront.customRules.condition.product_id": "ID товара",
+  "storefront.customRules.condition.locale": "Локаль",
+  "storefront.customRules.condition.currency": "Валюта",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "равно",
+  "storefront.customRules.operator.neq": "не равно",
+  "storefront.customRules.operator.contains": "содержит",
+  "storefront.multiCurrency.title": "Мультивалютность",
+  "storefront.multiCurrency.desc":
+    "Форматируйте цены в активной валюте Shopify покупателя.",
+  "storefront.multiLanguage.title": "Многоязычность",
+  "storefront.multiLanguage.desc":
+    "Показывайте переведённый текст панели объявлений в соответствии с локалью витрины.",
+  "storefront.multiLanguage.locales": "Локали (через запятую)",
+  "storefront.multiLanguage.translationsHint":
+    "Добавьте переводы в настройках панели объявлений в формате строк «локаль: текст».",
+  "analytics.title": "Аналитика",
+  "analytics.subtitle":
+    "Эффективность воронки, атрибуция рекомендаций и советы по оптимизации для вашей витрины и акций.",
+  "analytics.proRequired":
+    "Расширенная аналитика входит в план Pro. Ваш текущий план — {current}.",
+  "analytics.days": "Последние {days} дн.",
+  "analytics.funnelTitle": "Эффективность воронки",
+  "analytics.funnelSubtitle":
+    "Показы → клики → добавления в корзину → оформления → использования.",
+  "analytics.impressions": "Показы",
+  "analytics.clicks": "Клики",
+  "analytics.addToCarts": "Добавления в корзину",
+  "analytics.checkouts": "Оформления",
+  "analytics.redemptions": "Использования",
+  "analytics.ctr": "Кликабельность",
+  "analytics.atcRate": "Конверсия в корзину",
+  "analytics.checkoutRate": "Конверсия в оформление",
+  "analytics.redemptionRate": "Доля использований",
+  "analytics.conversionRate": "Конверсия",
+  "analytics.funnelEmpty":
+    "Событий воронки пока нет. Они появятся, когда покупатели начнут взаимодействовать с предложениями, рекомендациями, дополнениями и виджетами витрины.",
+  "analytics.recommendationTitle": "Эффективность рекомендаций",
+  "analytics.recommendationSubtitle":
+    "Атрибуция по типу предложения, включая рекомендации ИИ, дополнения, бесплатную доставку и «часто покупают вместе».",
+  "analytics.recommendationEmpty":
+    "Данных рекомендаций пока нет. Включите предложение Pro или дополнение, чтобы начать сбор атрибуции.",
+  "analytics.type": "Тип предложения",
+  "analytics.revenue": "Атрибутированная выручка",
+  "analytics.source": "Источник",
+  "analytics.storefrontWidgets": "Виджеты витрины",
+  "analytics.suggestionsTitle": "Советы по оптимизации",
+  "analytics.suggestionsSubtitle":
+    "Автоматические следующие шаги на основе эффективности вашей воронки и предложений.",
+  "analytics.suggestionsEmpty":
+    "Сейчас советов нет. Оставляйте предложения активными, чтобы накопить достаточно данных.",
+  "analytics.severity.high": "Высокий приоритет",
+  "analytics.severity.medium": "Возможность",
+  "analytics.severity.low": "Совет",
+  "analytics.suggestion.lowCtr": "Повысьте заметность предложения",
+  "analytics.suggestion.lowCtrDetail":
+    "У «{label}» есть показы, но мало кликов (CTR {rate}). Попробуйте более яркий значок-ленту или более понятный заголовок.",
+  "analytics.suggestion.lowAtc": "Усильте предложение",
+  "analytics.suggestion.lowAtcDetail":
+    "У «{label}» конверсия в корзину {rate}. Рассмотрите большую скидку или набор с дополняющим товаром.",
+  "analytics.suggestion.lowCheckout":
+    "Добавьте стимулы после добавления в корзину",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Покупатели добавляют товар в корзину, но до оформления доходит только {rate}. Включите выдвижную корзину с допродажей или порог бесплатной доставки.",
+  "analytics.suggestion.noAi": "Включите рекомендации ИИ",
+  "analytics.suggestion.noAiDetail":
+    "Нет активных предложений с рекомендациями ИИ. Добавьте рекомендации дополняющих товаров, чтобы повысить средний чек.",
+  "analytics.suggestion.noAddOns": "Предложите дополнения к товарам",
+  "analytics.suggestion.noAddOnsDetail":
+    "Добавьте подарочную упаковку, гарантию или приоритетную обработку — доход в один клик.",
+  "analytics.suggestion.noFreeShipping": "Добавьте порог бесплатной доставки",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Бесплатная доставка — проверенный стимул к завершению покупки. Создайте предложение бесплатной доставки Pro, чтобы поощрять более крупные корзины.",
+  "analytics.suggestion.bestType": "Масштабируйте лучшее предложение",
+  "analytics.suggestion.bestTypeDetail":
+    "«{label}» даёт больше всего конверсий ({rate}). Вынесите его в панель объявлений или выдвижную корзину.",
+  "analytics.suggestion.actionPromotions": "Управлять предложениями",
+  "analytics.suggestion.actionStorefront": "Открыть настройки витрины",
+  "analytics.suggestion.actionAddOffer": "Создать предложение",
+  "report.checkouts": "Оформления",
+  "report.checkoutRate": "Конверсия в оформление",
+  "report.funnelTitle": "Воронка конверсии",
+  "report.funnelImpressions": "Показы",
+  "report.funnelClicks": "Клики",
+  "report.funnelAddToCarts": "Добавления в корзину",
+  "report.funnelCheckouts": "Оформления",
+  "report.funnelRedemptions": "Использования",
 };

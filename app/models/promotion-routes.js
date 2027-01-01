@@ -7,6 +7,9 @@ const SLUG_TO_TYPE = {
   "mix-match": "mix_match",
   builders: "bundle_builder",
   fbt: "fbt",
+  "ai-recommendations": "ai_recommendation",
+  "add-ons": "add_on",
+  "free-shipping": "free_shipping",
 };
 const TYPE_TO_SLUG = {
   bogo: "bogo",
@@ -15,6 +18,9 @@ const TYPE_TO_SLUG = {
   mix_match: "mix-match",
   bundle_builder: "builders",
   fbt: "fbt",
+  ai_recommendation: "ai-recommendations",
+  add_on: "add-ons",
+  free_shipping: "free-shipping",
 };
 
 export function promotionTypeFromSlug(slug) {

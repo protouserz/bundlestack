@@ -56,7 +56,7 @@ export const hu = {
   "dashboard.reportingPeriod": "Jelentési időszak: {range}",
   "dashboard.promotionsAndCoupons": "Promóciók és kuponok",
   "dashboard.promotionsPaid":
-    "BOGO, ingyenes ajándékok, kombináld és párosítsd, csomagkészítők, gyakran együtt vásárolt termékek és pénztári kedvezménykódok.",
+    "BOGO, ingyenes ajándékok, mix & match, csomagkészítők, gyakran együtt vásárolt termékek, AI-ajánlások, termékkiegészítők, ingyenes szállítás és pénztári kedvezménykódok.",
   "dashboard.promotionsFree":
     "A BOGO, az ajándékok, a mix and match, a csomagkészítők, a gyakran együtt vásárolt termékek és a pénztári kedvezménykódok benne vannak. A vásárlók a termékoldalon választják ki a mix and match darabjait.",
   "dashboard.refreshStats": "Beváltási statisztikák frissítése",
@@ -485,7 +485,7 @@ export const hu = {
   "billing.hosted":
     "A csomagváltások a Shopify által üzemeltetett csomagoldalt használják. Nyissa meg lent a Támogatást a $2/hó díj jóváhagyásához a Shopify adminban.",
   "billing.intro":
-    "Az alkalmazás minden ajánlattípussal, jelentéskészítéssel és A/B teszteléssel ingyenes. A Pro e-mail támogatást és mesterséges intelligencia asszisztens hozzáférést (MCP) ad hozzá havi 2 dollárért, 30 napos ciklusonként a következőig: Shopify. Bármikor lemondhatja.",
+    "Az Ingyenes csomag tartalmazza az alapvető ajánlatokat, a jelentéseket és az A/B tesztelést. A Pro feloldja a kosár-tálca upselleket, a pénztári upselleket, a hirdetősávokat, az egyedi CSS/HTML-t, a felugró ablakokat, az egyedi szabályokat, az AI-ajánlásokat, a termékkiegészítőket, az ingyenes szállítást, a tölcsér elemzéseket, az e-mailes támogatást és az AI asszisztens hozzáférést (MCP) havi 2 dollárért, 30 napos ciklusban a Shopify-n keresztül számlázva. Bármikor lemondhatja.",
   "billing.current": "Jelenlegi csomag",
   "billing.plan": "Csomag",
   "billing.monthly": "Havi díj",
@@ -494,12 +494,12 @@ export const hu = {
   "billing.active": "Aktív: {name}",
   "billing.plans": "Árazási csomagok",
   "billing.plansIntro":
-    "Az ingyenes: mennyiségi szünetek, BOGO, ingyenes ajándékok, mix & match, csomagkészítők, felárértékesítések, kuponok, szalagjelvények, Subscribe & Save, progresszív ajándékok, egyéni elrendezések, ajánlatjelentések és A/B tesztelés. A Pro-terv e-mailes támogatást és mesterséges intelligencia asszisztensi hozzáférést (MCP) is tartalmaz – hagyja jóvá a 2 USD/hónap díjat Shopify dátummal. Bármikor visszatérhet az ingyeneshez, újratelepítés nélkül.",
+    "Az Ingyenes csomag tartalmazza a mennyiségi sávokat, a BOGO-t, az ingyenes ajándékokat, a mix & match-t, a csomagkészítőket, az upselleket, a kuponokat, a szalagjelvényeket, a Subscribe & Save-t, a progresszív ajándékokat, az egyedi elrendezéseket, az ajánlatjelentéseket és az A/B tesztelést. A Pro hozzáadja az áruház testreszabását (hirdetősáv, kosár-tálca, pénztári upsell, egyedi CSS/HTML, felugró ablakok, ragadós kosár, egyedi szabályok), az AI-ajánlásokat, a termékkiegészítőket, az ingyenes szállítást, a speciális tölcsér elemzéseket, az e-mailes támogatást és az AI asszisztens hozzáférést (MCP) — hagyja jóvá a havi 2 dolláros díjat a Shopify-ban.",
   "billing.how": "Hogyan működik a számlázás",
   "billing.howFree":
-    "Az ingyenes: korlátlan mennyiségi szünet, BOGO, ingyenes ajándék és csomagkészítő ajánlatok, mix & match, termékoldalak és kosárfelvásárlások, kuponok, szalagjelvények, Subscribe & Save, progresszív ajándékok, sor/csomagolás/halmozott elrendezés márkaszínekkel, fotócímkék, ajánlatjelentések, {{}, automatikus {{{2}, tesztelés egészségügyi monitor",
+    "Az Ingyenes csomag tartalmazza korlátlan számú mennyiségi sávos, BOGO, ingyenes ajándék és csomagkészítő ajánlatot, a mix & match-t, a termékoldali és kosár upselleket, a kuponokat, a szalagjelvényeket, a Subscribe & Save-t, a progresszív ajándékokat, a soros/burkolt/halmozott elrendezéseket márkaszínekkel, a fotócímkéket, az ajánlatjelentéseket, az A/B tesztelést, az automatikus Shopify kedvezményeket, az ütemezést és az áruház állapotának figyelőjét",
   "billing.howPro":
-    "A Pro ára 2 USD/hó, és e-mailes ügyfélszolgálatot és MCP hozzáférést biztosít az AI-asszisztensek számára – hagyja jóvá a terhelést Shopify hónapban (nem számlázzák automatikusan)",
+    "A Pro havi 2 dollárba kerül, és hozzáadja az áruház testreszabását, a pénztári upselleket, az AI-ajánlásokat, a termékkiegészítőket, az ingyenes szállítást, a speciális elemzéseket, az e-mailes ügyfélszolgálatot és az MCP hozzáférést AI-asszisztensek számára — hagyja jóvá a díjat a Shopify-ban (nem számlázzák automatikusan)",
   "billing.howReturn": "Erről az oldalról bármikor visszatérhet az Ingyenesre",
   "billing.howRedemptions":
     "A kedvezménybeváltások a szinkronizált Shopify automatikus kedvezményekből számítódnak",
@@ -516,7 +516,8 @@ export const hu = {
   "billing.currentBadge": "Jelenlegi csomag",
   "billing.freeCap":
     "Alapvető ajánlatok, jelentések és A/B tesztelések, jelvények, előfizetések, ajándékok és elrendezések",
-  "billing.proCap": "E-mailes támogatás és AI-asszisztensek (MCP)",
+  "billing.proCap":
+    "Áruház testreszabása, pénztári upsellek, elemzések, e-mailes támogatás és AI-asszisztensek (MCP)",
   "billing.freeF0":
     "Korlátlan számú szünet, BOGO, mix & match, csomagkészítők és ingyenes ajándékok",
   "billing.freeF1":
@@ -529,10 +530,12 @@ export const hu = {
   "billing.freeF5":
     "Automatikus Shopify kedvezmény szinkronizálás, ütemezés és az üzlet állapotának figyelése",
   "billing.proF0": "Minden, ami az Ingyenesben van",
-  "billing.proF1": "E-mailes ügyfélszolgálat",
-  "billing.proF2": "MI-asszisztensek csatlakoztatása (MCP)",
+  "billing.proF1":
+    "Kosár-tálca, hirdetősáv, felugró ablakok és egyedi CSS/HTML",
+  "billing.proF2":
+    "Pénztári upsellek, AI-ajánlások, termékkiegészítők és ingyenes szállítás",
   "billing.proF3":
-    "Segítség az ajánlatok beállításával kapcsolatos kérdésekben",
+    "Tölcsér elemzések, ajánlás hozzárendelés és egyedi szabályok",
   "support.title": "Támogatás",
   "support.thanks":
     "Köszönjük — megkaptuk az üzenetét. Ha válasz szükséges, a Shopify munkatársi fiókjához tartozó e-mailt használjuk.",
@@ -631,7 +634,8 @@ export const hu = {
   "connect.revoke": "Visszavonás",
   "connect.proRequired":
     "Az MI-asszisztensek csatlakoztatása a Pro csomagban (2 USD/hó) érhető el. Frissítsen, hogy csatlakoztassa a Claude, ChatGPT, Cursor vagy más MCP klienst.",
-  "billing.proF4": "Bármikor lemondhatja, vagy visszatérhet az ingyeneshez",
+  "billing.proF4":
+    "E-mailes támogatás, AI-asszisztensek (MCP) és bármikor lemondható",
   "offers.abTitle": "A/B teszt",
   "offers.abHelp":
     "Ossza meg a vásárlókat a jelenlegi szintjei (A változat) és egy második szintcsoportja (B változat) között. Minden látogató megtartja ugyanazt a változatot, és a pénztárnál a megfelelő Shopify Function kedvezmény érvényes.",
@@ -669,4 +673,254 @@ export const hu = {
   "report.dailyTitle": "Napi megtekintések (az elmúlt 30 napban)",
   "report.variantA": "A változat",
   "report.viewsLower": "nézetek",
+  "nav.storefront": "Áruház",
+  "nav.analytics": "Elemzések",
+  "promotions.ai_recommendation": "AI-ajánlások",
+  "promotions.aiRecommendationShort": "AI ajánl.",
+  "promotions.aiRecommendationDesc":
+    "Intelligens termékajánlások a termékoldalakon, a kosárban és a pénztárnál, opcionális kedvezményekkel.",
+  "promotions.aiRecommendationExample": "Egészítsd ki a stílust · -10%",
+  "promotions.add_on": "Termékkiegészítők",
+  "promotions.addOnShort": "Kiegészítők",
+  "promotions.addOnDesc":
+    "Egy kattintásos kiegészítők, például ajándékcsomagolás, prioritásos feldolgozás, szállítási védelem, garanciák és előfizetés-frissítések.",
+  "promotions.addOnExample": "Ajándékcsomagolás · 4,99 $",
+  "promotions.free_shipping": "Ingyenes szállítás",
+  "promotions.freeShippingShort": "Szállítás",
+  "promotions.freeShippingDesc":
+    "Oldd fel az ingyenes szállítást, amikor a kosár eléri a költési vagy tételmennyiségi küszöböt.",
+  "promotions.freeShippingExample": "Ingyenes szállítás 50 $ felett",
+  "promotions.summaryAi": "{count} ajánlás · {placement}",
+  "promotions.summaryAddOn": "{type} kiegészítő",
+  "promotions.summaryFreeShipping": "Ingyenes szállítás ajánlat",
+  "promotions.aiMode": "Ajánlási stratégia",
+  "promotions.aiModeComplementary": "Kiegészítő termékek",
+  "promotions.aiModeFbt": "Gyakran együtt vásárolt",
+  "promotions.aiModeTrending": "Most népszerű",
+  "promotions.placement": "Elhelyezés",
+  "promotions.placementProduct": "Termékoldal",
+  "promotions.placementCart": "Kosár-tálca",
+  "promotions.placementCheckout": "Pénztár / köszönőoldal",
+  "promotions.maxRecommendations": "Max. ajánlások",
+  "promotions.anchorProductsHelp":
+    "Termékek, amelyeknél az AI-ajánlások megjelennek.",
+  "promotions.recommendedProductsHelp":
+    "Termékek, amelyeket az AI az alaptermékek mellé ajánl.",
+  "promotions.addonType": "Kiegészítő típusa",
+  "promotions.addonGiftWrap": "Ajándékcsomagolás",
+  "promotions.addonPriorityProcessing": "Prioritásos feldolgozás",
+  "promotions.addonShippingProtection": "Szállítási védelem",
+  "promotions.addonWarranty": "Garancia",
+  "promotions.addonSubscriptionUpgrade": "Előfizetés-frissítés",
+  "promotions.addonHeadline": "Kiegészítő címsora",
+  "promotions.addonDescription": "Kiegészítő leírása",
+  "promotions.addonHelper":
+    "Egy kattintásos kiegészítő a kosárban és a pénztárnál. A fent kiválasztott termékek a kiegészítő termékei.",
+  "promotions.freeShippingHeadline": "Ingyenes szállítás címsora",
+  "promotions.freeShippingProductsHelp":
+    "Az ingyenes szállításhoz szükséges opcionális termékek. Hagyd üresen, hogy az egész áruházra érvényes legyen.",
+  "promotions.freeShippingThresholdHelp":
+    "Állíts be minimális költést, minimális mennyiséget vagy mindkettőt. Hagyd mindkettőt üresen, hogy minden rendelésre ingyenes szállítás járjon.",
+  "storefront.title": "Áruház testreszabása",
+  "storefront.subtitle":
+    "Hirdetősávok, kosár-tálca, pénztári kiegészítők, egyedi CSS/HTML, felugró ablakok, ragadós kosár és egyedi szabályok.",
+  "storefront.proRequired":
+    "Az áruház testreszabása a Pro csomag része. Jelenlegi csomagod: {current}.",
+  "storefront.intro":
+    "Állítsd be a Pro áruház élményét. A módosítások a BundleStackben mentődnek, és azonnal szinkronizálódnak az áruházaddal és a pénztárral.",
+  "storefront.saved": "Az áruház beállításai mentve.",
+  "storefront.save": "Áruház beállításainak mentése",
+  "storefront.previewNote":
+    "A Pro funkciók rejtve vannak az áruházban, amíg az áruház nem a Pro csomagon van.",
+  "storefront.announcementBar.title": "Hirdetősáv",
+  "storefront.announcementBar.desc":
+    "Banner az áruház tetején opcionális hivatkozással, bezárás gombbal és termék/kosár célzásával.",
+  "storefront.enable": "Funkció engedélyezése",
+  "storefront.announcementBar.text": "Hirdetmény szövege",
+  "storefront.announcementBar.linkText": "Hivatkozás szövege",
+  "storefront.announcementBar.linkUrl": "Hivatkozás URL-je",
+  "storefront.announcementBar.backgroundColor": "Háttérszín",
+  "storefront.announcementBar.textColor": "Szövegszín",
+  "storefront.announcementBar.dismissible": "Bezárható",
+  "storefront.announcementBar.showOn": "Megjelenítés itt",
+  "storefront.announcementBar.showAll": "Minden oldal",
+  "storefront.announcementBar.showHome": "Főoldal",
+  "storefront.announcementBar.showProduct": "Termékoldalak",
+  "storefront.announcementBar.showCart": "Kosár oldal",
+  "storefront.announcementBar.translations":
+    "Fordítások (nyelv: szöveg, soronként egy)",
+  "storefront.announcementBar.translationsHelp":
+    "Példa: hu: Ingyenes szállítás 50 € felett",
+  "storefront.progressBar.title": "Előrehaladási sáv",
+  "storefront.progressBar.desc":
+    "Ingyenes szállítási vagy ajándékfeloldási mérő a hirdetősávban és a kosár-tálcában.",
+  "storefront.progressBar.targetType": "Előrehaladási cél",
+  "storefront.progressBar.spend": "Kosár értéke",
+  "storefront.progressBar.quantity": "Termékmennyiség",
+  "storefront.progressBar.threshold": "Célküszöb",
+  "storefront.progressBar.message": "Előrehaladási üzenet",
+  "storefront.progressBar.achievedMessage": "Feloldási üzenet",
+  "storefront.progressBar.showPercentage": "Százalék megjelenítése",
+  "storefront.cartDrawer.title": "Kosár-tálca",
+  "storefront.cartDrawer.desc":
+    "BundleStack csúsztatható kosár upsell-ekkel, előrehaladási sávval és hozzáadás utáni automatikus megnyitással.",
+  "storefront.cartDrawer.heading": "Tálca címe",
+  "storefront.cartDrawer.subtitle": "Tálca alcíme",
+  "storefront.cartDrawer.upsellTitle": "Upsell címe",
+  "storefront.cartDrawer.showProgress":
+    "Előrehaladási sáv megjelenítése a tálcában",
+  "storefront.cartDrawer.progressThreshold": "Tálca előrehaladási küszöbe",
+  "storefront.cartDrawer.emptyText": "Üres kosár üzenete",
+  "storefront.cartDrawer.openOnAdd": "Tálca megnyitása kosárba helyezés után",
+  "storefront.checkoutUpsell.title": "Pénztári upsell",
+  "storefront.checkoutUpsell.desc":
+    "Egy kattintásos termék upsell-ek a pénztár oldalon és a köszönőoldalon.",
+  "storefront.checkoutUpsell.heading": "Pénztári upsell címe",
+  "storefront.checkoutUpsell.description": "Pénztári upsell leírása",
+  "storefront.checkoutUpsell.productIds": "Pénztári upsell termékek",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "A pénztár során egy kattintásos kiegészítőként kínált termékek.",
+  "storefront.checkoutUpsell.showInCheckout": "Megjelenítés a pénztár alatt",
+  "storefront.checkoutUpsell.showOnThankYou": "Megjelenítés a köszönőoldalon",
+  "storefront.checkoutUpsell.thankYouTitle": "Köszönőoldal címe",
+  "storefront.checkoutUpsell.thankYouDescription": "Köszönőoldal leírása",
+  "storefront.checkoutUpsell.thankYouProductIds": "Köszönőoldal termékei",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "A köszönőoldalon vásárlás utáni egy kattintásos upsellként kínált termékek.",
+  "storefront.customCss.title": "Egyedi CSS",
+  "storefront.customCss.desc":
+    "Célozd a BundleStack áruház osztályait a témádhoz igazodva. A nem biztonságos CSS automatikusan eltávolításra kerül.",
+  "storefront.customCss.code": "CSS szabályok",
+  "storefront.customHtml.title": "Egyedi HTML",
+  "storefront.customHtml.desc":
+    "Ágyazz be egyedi HTML-t az áruházba. A szkriptek és eseménykezelők automatikusan eltávolításra kerülnek.",
+  "storefront.customHtml.code": "HTML részlet",
+  "storefront.customHtml.placement": "HTML elhelyezés",
+  "storefront.customHtml.top": "Oldal teteje",
+  "storefront.customHtml.bottom": "Oldal alja",
+  "storefront.customHtml.afterAnnouncement": "Hirdetősáv alatt",
+  "storefront.popup.title": "Felugró ablakok",
+  "storefront.popup.desc":
+    "Késleltetett kampány felugró ablak állítható gyakorisággal és hivatkozással.",
+  "storefront.popup.heading": "Felugró ablak címe",
+  "storefront.popup.body": "Felugró ablak szövege",
+  "storefront.popup.buttonText": "Gomb szövege",
+  "storefront.popup.buttonUrl": "Gomb URL-je",
+  "storefront.popup.delaySeconds": "Késleltetés (másodperc)",
+  "storefront.popup.frequency": "Gyakoriság",
+  "storefront.popup.session": "Munkamenetenként egyszer",
+  "storefront.popup.once": "Vásárlónként egyszer",
+  "storefront.popup.always": "Minden látogatáskor",
+  "storefront.stickyCart.title": "Ragadós kosár",
+  "storefront.stickyCart.desc": "Állandó kosár gomb az áruház alján.",
+  "storefront.stickyCart.text": "Gomb szövege",
+  "storefront.customRules.title": "Egyedi szabályok",
+  "storefront.customRules.desc":
+    "Áruházi funkciók megjelenítése vagy elrejtése kosárérték, mennyiség, URL, termék, nyelv vagy pénznem alapján.",
+  "storefront.customRules.addRule": "Szabály hozzáadása",
+  "storefront.customRules.remove": "Szabály eltávolítása",
+  "storefront.customRules.feature": "Funkció",
+  "storefront.customRules.condition": "Feltétel",
+  "storefront.customRules.operator": "Operátor",
+  "storefront.customRules.value": "Érték",
+  "storefront.customRules.ruleHelp":
+    "Egy funkció összes szabályának teljesülnie kell. Szabályok nélkül a funkció mindig elérhető.",
+  "storefront.customRules.feature.announcementBar": "Hirdetősáv",
+  "storefront.customRules.feature.progressBar": "Előrehaladási sáv",
+  "storefront.customRules.feature.cartDrawer": "Kosár-tálca",
+  "storefront.customRules.feature.popup": "Felugró ablakok",
+  "storefront.customRules.feature.stickyCart": "Ragadós kosár",
+  "storefront.customRules.feature.checkoutUpsell": "Pénztári upsell",
+  "storefront.customRules.condition.cart_total": "Kosár összege",
+  "storefront.customRules.condition.cart_quantity": "Kosár mennyisége",
+  "storefront.customRules.condition.url_contains": "URL tartalmazza",
+  "storefront.customRules.condition.product_id": "Termék ID",
+  "storefront.customRules.condition.locale": "Nyelv",
+  "storefront.customRules.condition.currency": "Pénznem",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "egyenlő",
+  "storefront.customRules.operator.neq": "nem egyenlő",
+  "storefront.customRules.operator.contains": "tartalmazza",
+  "storefront.multiCurrency.title": "Több pénznem",
+  "storefront.multiCurrency.desc":
+    "Árak formázása a vásárló aktív Shopify pénznemében.",
+  "storefront.multiLanguage.title": "Több nyelv",
+  "storefront.multiLanguage.desc":
+    "A hirdetősáv fordított szövegének kiszolgálása az áruház nyelvének megfelelően.",
+  "storefront.multiLanguage.locales": "Nyelvek (vesszővel elválasztva)",
+  "storefront.multiLanguage.translationsHint":
+    "Fordítások hozzáadása a hirdetősáv beállításaiban nyelv: szöveg sorokkal.",
+  "analytics.title": "Elemzések",
+  "analytics.subtitle":
+    "Tölcsér teljesítmény, ajánlás hozzárendelés és optimalizálási javaslatok az áruházból és a promóciókból.",
+  "analytics.proRequired":
+    "A speciális elemzések a Pro csomag részei. Jelenlegi csomagod: {current}.",
+  "analytics.days": "Utolsó {days} nap",
+  "analytics.funnelTitle": "Tölcsér teljesítmény",
+  "analytics.funnelSubtitle":
+    "Megjelenítések → kattintások → kosárba helyezések → pénztárak → beváltások.",
+  "analytics.impressions": "Megjelenítések",
+  "analytics.clicks": "Kattintások",
+  "analytics.addToCarts": "Kosárba helyezések",
+  "analytics.checkouts": "Pénztárak",
+  "analytics.redemptions": "Beváltások",
+  "analytics.ctr": "Kattintási arány",
+  "analytics.atcRate": "Kosárba helyezési arány",
+  "analytics.checkoutRate": "Pénztár arány",
+  "analytics.redemptionRate": "Beváltási arány",
+  "analytics.conversionRate": "Konverziós arány",
+  "analytics.funnelEmpty":
+    "Még nincsenek tölcsér események. Az események akkor jelennek meg, amikor a vásárlók interakcióba lépnek az ajánlatokkal, ajánlásokkal, kiegészítőkkel és áruházi widgetekkel.",
+  "analytics.recommendationTitle": "Ajánlások teljesítménye",
+  "analytics.recommendationSubtitle":
+    "Hozzárendelés ajánlat típus szerint, beleértve az AI-ajánlásokat, kiegészítőket, ingyenes szállítást és gyakran együtt vásárolt termékeket.",
+  "analytics.recommendationEmpty":
+    "Még nincs ajánlási adat. Kapcsolj be egy Pro ajánlási vagy kiegészítő ajánlatot a hozzárendelés gyűjtésének megkezdéséhez.",
+  "analytics.type": "Ajánlat típusa",
+  "analytics.revenue": "Hozzárendelt bevétel",
+  "analytics.source": "Forrás",
+  "analytics.storefrontWidgets": "Áruházi widgetek",
+  "analytics.suggestionsTitle": "Optimalizálási javaslatok",
+  "analytics.suggestionsSubtitle":
+    "Automatikus következő lépések a tölcsér és az ajánlatok teljesítménye alapján.",
+  "analytics.suggestionsEmpty":
+    "Most nincsenek javaslatok. Tartsd az ajánlatokat aktívan, hogy elegendő aktivitás gyűljön.",
+  "analytics.severity.high": "Magas prioritás",
+  "analytics.severity.medium": "Lehetőség",
+  "analytics.severity.low": "Tipp",
+  "analytics.suggestion.lowCtr": "Javítsd az ajánlat láthatóságát",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} kap megjelenítéseket, de kevés kattintást ({rate} CTR). Próbálj erősebb szalagos címkét vagy egyértelműbb címsort.",
+  "analytics.suggestion.lowAtc": "Erősítsd meg az ajánlatot",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} kosárba helyezési aránya {rate}. Gondolj nagyobb kedvezményre vagy csomagra egy kiegészítő termékkel.",
+  "analytics.suggestion.lowCheckout":
+    "Adj hozzá ösztönzőket kosárba helyezés után",
+  "analytics.suggestion.lowCheckoutDetail":
+    "A vásárlók kosárba helyeznek, de csak {rate} jut el a pénztárhoz. Engedélyezd a kosár-tálcát upsell-lel vagy ingyenes szállítási küszöbbel.",
+  "analytics.suggestion.noAi": "AI-ajánlások engedélyezése",
+  "analytics.suggestion.noAiDetail":
+    "Nincs aktív AI-ajánlási ajánlat. Adj hozzá kiegészítő termékajánlásokat az átlagos rendelési érték növeléséhez.",
+  "analytics.suggestion.noAddOns": "Kínálj termékkiegészítőket",
+  "analytics.suggestion.noAddOnsDetail":
+    "Adj hozzá ajándékcsomagolási, garanciális vagy prioritásos feldolgozási kiegészítőket az egy kattintásos rendelési érték növeléshez.",
+  "analytics.suggestion.noFreeShipping":
+    "Ingyenes szállítási küszöb hozzáadása",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Az ingyenes szállítás bizonyított kosárbefejezési ösztönző. Hozz létre Pro ingyenes szállítás ajánlatot a nagyobb kosarak ösztönzésére.",
+  "analytics.suggestion.bestType": "A legjobb ajánlatod növelése",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} hozza a legtöbb konverziót ({rate}). Emeld ki a hirdetősávban vagy a kosár-tálcában.",
+  "analytics.suggestion.actionPromotions": "Ajánlatok kezelése",
+  "analytics.suggestion.actionStorefront": "Áruház beállításainak megnyitása",
+  "analytics.suggestion.actionAddOffer": "Ajánlat létrehozása",
+  "report.checkouts": "Pénztárak",
+  "report.checkoutRate": "Pénztár arány",
+  "report.funnelTitle": "Konverziós tölcsér",
+  "report.funnelImpressions": "Megjelenítések",
+  "report.funnelClicks": "Kattintások",
+  "report.funnelAddToCarts": "Kosárba helyezések",
+  "report.funnelCheckouts": "Pénztárak",
+  "report.funnelRedemptions": "Beváltások",
 };

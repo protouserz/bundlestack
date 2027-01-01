@@ -55,7 +55,7 @@ export const ms = {
   "dashboard.reportingPeriod": "Tempoh laporan: {range}",
   "dashboard.promotionsAndCoupons": "Promosi dan kupon",
   "dashboard.promotionsPaid":
-    "BOGO, hadiah percuma, campur dan padan, pembina himpunan, kerap dibeli bersama, dan kod diskaun daftar keluar.",
+    "BOGO, hadiah percuma, campur & padan, pembina himpunan, kerap dibeli bersama, cadangan AI, tambahan produk, penghantaran percuma dan kod diskaun daftar keluar.",
   "dashboard.promotionsFree":
     "BOGO, hadiah percuma, mix and match, pembina berkas, kerap dibeli bersama dan kod diskaun daftar keluar disertakan. Pembeli memilih setiap bahagian mix and match pada halaman produk.",
   "dashboard.refreshStats": "Muat semula statistik penebusan",
@@ -481,7 +481,7 @@ export const ms = {
   "billing.hosted":
     "Perubahan pelan menggunakan halaman pelan yang dihoskan Shopify. Buka Sokongan di bawah untuk meluluskan caj $2/bulan dalam pentadbir Shopify.",
   "billing.intro":
-    "Apl ini percuma dengan setiap jenis tawaran, pelaporan dan ujian A/B. Pro menambah sokongan e-mel dan akses pembantu AI (MCP) untuk $2/bulan, dibilkan melalui Shopify pada kitaran 30 hari. Batalkan bila-bila masa.",
+    "Percuma merangkumi tawaran teras, pelaporan dan ujian A/B. Pro membuka upsell laci troli, upsell daftar keluar, bar pengumuman, CSS/HTML tersuai, pop-up, peraturan tersuai, cadangan AI, tambahan produk, penghantaran percuma, analitik corong, sokongan e-mel dan akses pembantu AI (MCP) pada $2/bulan, dibilkan melalui Shopify dalam kitaran 30 hari. Batal bila-bila masa.",
   "billing.current": "Pelan semasa",
   "billing.plan": "Pelan",
   "billing.monthly": "Harga bulanan",
@@ -490,12 +490,12 @@ export const ms = {
   "billing.active": "Aktif: {name}",
   "billing.plans": "Pelan harga",
   "billing.plansIntro":
-    "Percuma termasuk pecahan kuantiti, BOGO, hadiah percuma, campur & padan, pembina himpunan, jualan tinggi, kupon, lencana reben, Subscribe & Save, hadiah progresif, reka letak tersuai, pelaporan tawaran dan ujian A/B. Pelan Pro menambah sokongan e-mel dan akses pembantu AI (MCP) — meluluskan caj $2/bulan dalam Shopify. Anda boleh kembali ke Percuma pada bila-bila masa tanpa memasang semula.",
+    "Percuma merangkumi pecahan kuantiti, BOGO, hadiah percuma, campur & padan, pembina himpunan, upsell, kupon, lencana reben, Subscribe & Save, hadiah berperingkat, susun atur tersuai, laporan tawaran dan ujian A/B. Pro menambah penyesuaian kedai (bar pengumuman, laci troli, upsell daftar keluar, CSS/HTML tersuai, pop-up, troli melekit, peraturan tersuai), cadangan AI, tambahan produk, penghantaran percuma, analitik corong lanjutan, sokongan e-mel dan akses pembantu AI (MCP) — luluskan caj $2/bulan dalam Shopify.",
   "billing.how": "Cara pengebilan berfungsi",
   "billing.howFree":
-    "Percuma termasuk pecahan kuantiti tanpa had, BOGO, hadiah percuma dan tawaran pembina himpunan, campur & padan, jualan tinggi halaman produk dan troli, kupon, lencana reben, Subscribe & Save, hadiah progresif, susun atur baris/balut/bertindan dengan warna jenama, tag foto, pelaporan tawaran, {{24,}} ujian penjadualan dan pendiskaun kesihatan secara automatik",
+    "Percuma merangkumi tawaran pecahan kuantiti, BOGO, hadiah percuma dan pembina himpunan tanpa had, campur & padan, upsell halaman produk dan troli, kupon, lencana reben, Subscribe & Save, hadiah berperingkat, susun atur baris/balut/susun dengan warna jenama, tag foto, laporan tawaran, ujian A/B, diskaun Shopify automatik, penjadualan dan pemantau kesihatan kedai",
   "billing.howPro":
-    "Pro ialah $2/bulan dan menambah sokongan pelanggan e-mel dan MCP akses untuk pembantu AI — meluluskan caj dalam Shopify (tidak dibilkan secara automatik)",
+    "Pro ialah $2/bulan dan menambah penyesuaian kedai, upsell daftar keluar, cadangan AI, tambahan produk, penghantaran percuma, analitik lanjutan, sokongan pelanggan e-mel dan akses MCP untuk pembantu AI — luluskan caj dalam Shopify (tidak dibilkan secara automatik)",
   "billing.howReturn": "Kembali ke Percuma bila-bila masa dari halaman ini",
   "billing.howRedemptions":
     "Penebusan diskaun dikira daripada diskaun automatik Shopify yang disegerakkan",
@@ -511,7 +511,8 @@ export const ms = {
   "billing.currentBadge": "Pelan semasa",
   "billing.freeCap":
     "Tawaran teras, pelaporan & A/B ujian, lencana, langganan, hadiah & reka letak",
-  "billing.proCap": "Sokongan e-mel & pembantu AI (MCP)",
+  "billing.proCap":
+    "Penyesuaian kedai, upsell daftar keluar, analitik, sokongan e-mel & pembantu AI (MCP)",
   "billing.freeF0":
     "Pemecahan kuantiti tanpa had, BOGO, campur & padan, pembina himpunan & hadiah percuma",
   "billing.freeF1":
@@ -523,9 +524,10 @@ export const ms = {
   "billing.freeF5":
     "Penyegerakan diskaun automatik Shopify, penjadualan & monitor kesihatan kedai",
   "billing.proF0": "Semua dalam Percuma",
-  "billing.proF1": "Sokongan pelanggan e-mel",
-  "billing.proF2": "Sambungkan pembantu AI (MCP)",
-  "billing.proF3": "Bantuan untuk soalan persediaan tawaran",
+  "billing.proF1": "Laci troli, bar pengumuman, pop-up & CSS/HTML tersuai",
+  "billing.proF2":
+    "Upsell daftar keluar, cadangan AI, tambahan & penghantaran percuma",
+  "billing.proF3": "Analitik corong, atribusi cadangan & peraturan tersuai",
   "support.title": "Sokongan",
   "support.thanks":
     "Terima kasih — mesej anda telah diterima. Jika balasan diperlukan, kami akan menggunakan e-mel pada akaun kakitangan Shopify anda.",
@@ -626,7 +628,7 @@ export const ms = {
   "connect.revoke": "Batalkan",
   "connect.proRequired":
     "Sambungan pembantu AI disertakan dalam pelan Pro ($2/bulan). Naik taraf untuk menyambungkan Claude, ChatGPT, Cursor atau klien MCP lain.",
-  "billing.proF4": "Batal atau kembali ke Percuma pada bila-bila masa",
+  "billing.proF4": "Sokongan e-mel, pembantu AI (MCP) & batal bila-bila masa",
   "offers.abTitle": "A/B ujian",
   "offers.abHelp":
     "Pisahkan pembeli antara peringkat semasa anda (Varian A) dan set kedua peringkat (Varian B). Setiap pelawat menyimpan varian yang sama dan pembayaran menggunakan diskaun Shopify Function yang sepadan.",
@@ -664,4 +666,252 @@ export const ms = {
   "report.dailyTitle": "Paparan harian (30 hari lepas)",
   "report.variantA": "Varian A",
   "report.viewsLower": "pandangan",
+  "nav.storefront": "Kedai",
+  "nav.analytics": "Analitik",
+  "promotions.ai_recommendation": "Cadangan AI",
+  "promotions.aiRecommendationShort": "Cadangan AI",
+  "promotions.aiRecommendationDesc":
+    "Cadangan produk pintar di halaman produk, troli dan daftar keluar dengan diskaun pilihan.",
+  "promotions.aiRecommendationExample": "Lengkapkan gaya · 10% diskaun",
+  "promotions.add_on": "Tambahan produk",
+  "promotions.addOnShort": "Tambahan",
+  "promotions.addOnDesc":
+    "Tambahan sekali klik seperti balutan hadiah, pemprosesan keutamaan, perlindungan penghantaran, jaminan dan naik taraf langganan.",
+  "promotions.addOnExample": "Balutan hadiah · $4.99",
+  "promotions.free_shipping": "Penghantaran percuma",
+  "promotions.freeShippingShort": "Penghantaran",
+  "promotions.freeShippingDesc":
+    "Buka penghantaran percuma apabila troli mencapai ambang perbelanjaan atau bilangan item.",
+  "promotions.freeShippingExample": "Penghantaran percuma melebihi $50",
+  "promotions.summaryAi": "{count} cadangan · {placement}",
+  "promotions.summaryAddOn": "Tambahan {type}",
+  "promotions.summaryFreeShipping": "Tawaran penghantaran percuma",
+  "promotions.aiMode": "Strategi cadangan",
+  "promotions.aiModeComplementary": "Produk pelengkap",
+  "promotions.aiModeFbt": "Kerap dibeli bersama",
+  "promotions.aiModeTrending": "Sedang trending",
+  "promotions.placement": "Penempatan",
+  "promotions.placementProduct": "Halaman produk",
+  "promotions.placementCart": "Laci troli",
+  "promotions.placementCheckout": "Daftar keluar / terima kasih",
+  "promotions.maxRecommendations": "Maks. cadangan",
+  "promotions.anchorProductsHelp": "Produk tempat cadangan AI dipaparkan.",
+  "promotions.recommendedProductsHelp":
+    "Produk yang dicadangkan AI bersama produk sauh.",
+  "promotions.addonType": "Jenis tambahan",
+  "promotions.addonGiftWrap": "Balutan hadiah",
+  "promotions.addonPriorityProcessing": "Pemprosesan keutamaan",
+  "promotions.addonShippingProtection": "Perlindungan penghantaran",
+  "promotions.addonWarranty": "Jaminan",
+  "promotions.addonSubscriptionUpgrade": "Naik taraf langganan",
+  "promotions.addonHeadline": "Tajuk tambahan",
+  "promotions.addonDescription": "Penerangan tambahan",
+  "promotions.addonHelper":
+    "Tambahan sekali klik yang ditawarkan di troli dan daftar keluar. Produk yang dipilih di atas ialah produk tambahan.",
+  "promotions.freeShippingHeadline": "Tajuk penghantaran percuma",
+  "promotions.freeShippingProductsHelp":
+    "Produk pilihan yang diperlukan untuk penghantaran percuma. Biarkan kosong untuk terpakai di seluruh kedai.",
+  "promotions.freeShippingThresholdHelp":
+    "Tetapkan minimum perbelanjaan, minimum kuantiti, atau kedua-duanya. Biarkan kedua-duanya kosong untuk penghantaran percuma pada setiap pesanan.",
+  "storefront.title": "Penyesuaian kedai",
+  "storefront.subtitle":
+    "Bar pengumuman, laci troli, upsell daftar keluar, CSS/HTML tersuai, pop-up, troli melekit dan peraturan tersuai.",
+  "storefront.proRequired":
+    "Penyesuaian kedai termasuk dalam pelan Pro. Pelan semasa anda ialah {current}.",
+  "storefront.intro":
+    "Konfigurasikan pengalaman kedai Pro. Perubahan disimpan ke BundleStack dan disegerakkan ke kedai dan daftar keluar anda dengan segera.",
+  "storefront.saved": "Tetapan kedai disimpan.",
+  "storefront.save": "Simpan tetapan kedai",
+  "storefront.previewNote":
+    "Ciri Pro disembunyikan di kedai sehingga kedai menggunakan pelan Pro.",
+  "storefront.announcementBar.title": "Bar pengumuman",
+  "storefront.announcementBar.desc":
+    "Sepanduk bahagian atas kedai dengan pautan, butang tutup dan penyasaran produk/troli pilihan.",
+  "storefront.enable": "Dayakan ciri ini",
+  "storefront.announcementBar.text": "Teks pengumuman",
+  "storefront.announcementBar.linkText": "Teks pautan",
+  "storefront.announcementBar.linkUrl": "URL pautan",
+  "storefront.announcementBar.backgroundColor": "Warna latar belakang",
+  "storefront.announcementBar.textColor": "Warna teks",
+  "storefront.announcementBar.dismissible": "Boleh ditutup",
+  "storefront.announcementBar.showOn": "Papar di",
+  "storefront.announcementBar.showAll": "Semua halaman",
+  "storefront.announcementBar.showHome": "Halaman utama",
+  "storefront.announcementBar.showProduct": "Halaman produk",
+  "storefront.announcementBar.showCart": "Halaman troli",
+  "storefront.announcementBar.translations":
+    "Terjemahan (lokasi: teks, satu setiap baris)",
+  "storefront.announcementBar.translationsHelp":
+    "Contoh: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Bar kemajuan",
+  "storefront.progressBar.desc":
+    "Meter penghantaran percuma atau pembukaan hadiah yang dipaparkan di bar pengumuman dan laci troli.",
+  "storefront.progressBar.targetType": "Sasaran kemajuan",
+  "storefront.progressBar.spend": "Perbelanjaan troli",
+  "storefront.progressBar.quantity": "Kuantiti item",
+  "storefront.progressBar.threshold": "Ambang sasaran",
+  "storefront.progressBar.message": "Mesej kemajuan",
+  "storefront.progressBar.achievedMessage": "Mesej apabila dibuka",
+  "storefront.progressBar.showPercentage": "Papar peratusan",
+  "storefront.cartDrawer.title": "Laci troli",
+  "storefront.cartDrawer.desc":
+    "Troli slaid BundleStack dengan upsell, bar kemajuan dan tingkah laku buka semasa tambah.",
+  "storefront.cartDrawer.heading": "Tajuk laci",
+  "storefront.cartDrawer.subtitle": "Sari kata laci",
+  "storefront.cartDrawer.upsellTitle": "Tajuk upsell",
+  "storefront.cartDrawer.showProgress": "Papar bar kemajuan dalam laci",
+  "storefront.cartDrawer.progressThreshold": "Ambang kemajuan laci",
+  "storefront.cartDrawer.emptyText": "Mesej troli kosong",
+  "storefront.cartDrawer.openOnAdd": "Buka laci selepas tambah ke troli",
+  "storefront.checkoutUpsell.title": "Upsell daftar keluar",
+  "storefront.checkoutUpsell.desc":
+    "Upsell produk sekali klik di halaman daftar keluar dan halaman terima kasih.",
+  "storefront.checkoutUpsell.heading": "Tajuk upsell daftar keluar",
+  "storefront.checkoutUpsell.description": "Penerangan upsell daftar keluar",
+  "storefront.checkoutUpsell.productIds": "Produk upsell daftar keluar",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Produk yang ditawarkan sebagai tambahan sekali klik semasa daftar keluar.",
+  "storefront.checkoutUpsell.showInCheckout": "Papar semasa daftar keluar",
+  "storefront.checkoutUpsell.showOnThankYou": "Papar di halaman terima kasih",
+  "storefront.checkoutUpsell.thankYouTitle": "Tajuk halaman terima kasih",
+  "storefront.checkoutUpsell.thankYouDescription":
+    "Penerangan halaman terima kasih",
+  "storefront.checkoutUpsell.thankYouProductIds": "Produk halaman terima kasih",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Produk yang ditawarkan sebagai upsell selepas pembelian sekali klik di halaman terima kasih.",
+  "storefront.customCss.title": "CSS tersuai",
+  "storefront.customCss.desc":
+    "Sasarkan kelas kedai BundleStack agar sepadan dengan tema anda. CSS tidak selamat dialih keluar secara automatik.",
+  "storefront.customCss.code": "Peraturan CSS",
+  "storefront.customHtml.title": "HTML tersuai",
+  "storefront.customHtml.desc":
+    "Suntik HTML tersuai ke dalam kedai. Skrip dan pengendali peristiwa dialih keluar secara automatik.",
+  "storefront.customHtml.code": "Coretan HTML",
+  "storefront.customHtml.placement": "Penempatan HTML",
+  "storefront.customHtml.top": "Bahagian atas halaman",
+  "storefront.customHtml.bottom": "Bahagian bawah halaman",
+  "storefront.customHtml.afterAnnouncement": "Di bawah bar pengumuman",
+  "storefront.popup.title": "Pop-up",
+  "storefront.popup.desc":
+    "Pop-up kempen berjadual dengan kekerapan dan pautan yang boleh dikonfigurasikan.",
+  "storefront.popup.heading": "Tajuk pop-up",
+  "storefront.popup.body": "Isi pop-up",
+  "storefront.popup.buttonText": "Teks butang",
+  "storefront.popup.buttonUrl": "URL butang",
+  "storefront.popup.delaySeconds": "Jeda (saat)",
+  "storefront.popup.frequency": "Kekerapan",
+  "storefront.popup.session": "Sekali setiap sesi",
+  "storefront.popup.once": "Sekali setiap pelanggan",
+  "storefront.popup.always": "Setiap lawatan",
+  "storefront.stickyCart.title": "Troli melekit",
+  "storefront.stickyCart.desc":
+    "Butang troli kekal yang dipaparkan di bahagian bawah kedai.",
+  "storefront.stickyCart.text": "Teks butang",
+  "storefront.customRules.title": "Peraturan tersuai",
+  "storefront.customRules.desc":
+    "Papar atau sembunyikan ciri kedai berdasarkan jumlah troli, kuantiti, URL, produk, lokasi atau mata wang.",
+  "storefront.customRules.addRule": "Tambah peraturan",
+  "storefront.customRules.remove": "Alih keluar peraturan",
+  "storefront.customRules.feature": "Ciri",
+  "storefront.customRules.condition": "Syarat",
+  "storefront.customRules.operator": "Pengendali",
+  "storefront.customRules.value": "Nilai",
+  "storefront.customRules.ruleHelp":
+    "Semua peraturan untuk sesuatu ciri mesti sepadan. Tiada peraturan bermaksud ciri sentiasa layak.",
+  "storefront.customRules.feature.announcementBar": "Bar pengumuman",
+  "storefront.customRules.feature.progressBar": "Bar kemajuan",
+  "storefront.customRules.feature.cartDrawer": "Laci troli",
+  "storefront.customRules.feature.popup": "Pop-up",
+  "storefront.customRules.feature.stickyCart": "Troli melekit",
+  "storefront.customRules.feature.checkoutUpsell": "Upsell daftar keluar",
+  "storefront.customRules.condition.cart_total": "Jumlah troli",
+  "storefront.customRules.condition.cart_quantity": "Kuantiti troli",
+  "storefront.customRules.condition.url_contains": "URL mengandungi",
+  "storefront.customRules.condition.product_id": "ID produk",
+  "storefront.customRules.condition.locale": "Lokasi",
+  "storefront.customRules.condition.currency": "Mata wang",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "sama dengan",
+  "storefront.customRules.operator.neq": "tidak sama dengan",
+  "storefront.customRules.operator.contains": "mengandungi",
+  "storefront.multiCurrency.title": "Pelbagai mata wang",
+  "storefront.multiCurrency.desc":
+    "Formatkan harga dalam mata wang Shopify aktif pembeli.",
+  "storefront.multiLanguage.title": "Pelbagai bahasa",
+  "storefront.multiLanguage.desc":
+    "Sajikan teks bar pengumuman yang diterjemahkan mengikut lokasi kedai.",
+  "storefront.multiLanguage.locales": "Lokasi (dipisahkan koma)",
+  "storefront.multiLanguage.translationsHint":
+    "Tambah terjemahan dalam tetapan bar pengumuman menggunakan baris lokasi: teks.",
+  "analytics.title": "Analitik",
+  "analytics.subtitle":
+    "Prestasi corong, atribusi cadangan dan cadangan pengoptimuman daripada kedai dan promosi anda.",
+  "analytics.proRequired":
+    "Analitik lanjutan termasuk dalam pelan Pro. Pelan semasa anda ialah {current}.",
+  "analytics.days": "{days} hari terakhir",
+  "analytics.funnelTitle": "Prestasi corong",
+  "analytics.funnelSubtitle":
+    "Tontonan → klik → tambah ke troli → daftar keluar → penebusan.",
+  "analytics.impressions": "Tontonan",
+  "analytics.clicks": "Klik",
+  "analytics.addToCarts": "Tambah ke troli",
+  "analytics.checkouts": "Daftar keluar",
+  "analytics.redemptions": "Penebusan",
+  "analytics.ctr": "Kadar klik",
+  "analytics.atcRate": "Kadar tambah ke troli",
+  "analytics.checkoutRate": "Kadar daftar keluar",
+  "analytics.redemptionRate": "Kadar penebusan",
+  "analytics.conversionRate": "Kadar penukaran",
+  "analytics.funnelEmpty":
+    "Belum ada peristiwa corong. Peristiwa muncul apabila pembeli berinteraksi dengan tawaran, cadangan, tambahan dan widget kedai.",
+  "analytics.recommendationTitle": "Prestasi cadangan",
+  "analytics.recommendationSubtitle":
+    "Atribusi mengikut jenis tawaran, termasuk cadangan AI, tambahan, penghantaran percuma dan kerap dibeli bersama.",
+  "analytics.recommendationEmpty":
+    "Belum ada data cadangan. Dayakan tawaran cadangan atau tambahan Pro untuk mula mengumpul atribusi.",
+  "analytics.type": "Jenis tawaran",
+  "analytics.revenue": "Hasil diatribusikan",
+  "analytics.source": "Sumber",
+  "analytics.storefrontWidgets": "Widget kedai",
+  "analytics.suggestionsTitle": "Cadangan pengoptimuman",
+  "analytics.suggestionsSubtitle":
+    "Langkah seterusnya automatik berdasarkan prestasi corong dan tawaran anda.",
+  "analytics.suggestionsEmpty":
+    "Tiada cadangan sekarang. Kekalkan tawaran aktif untuk mengumpul aktiviti yang cukup.",
+  "analytics.severity.high": "Keutamaan tinggi",
+  "analytics.severity.medium": "Peluang",
+  "analytics.severity.low": "Tip",
+  "analytics.suggestion.lowCtr": "Tingkatkan keterlihatan tawaran",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} mendapat tontonan tetapi sedikit klik ({rate} CTR). Cuba lencana reben yang lebih menonjol atau tajuk yang lebih jelas.",
+  "analytics.suggestion.lowAtc": "Kukuhkan tawaran",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} mempunyai kadar tambah ke troli {rate}. Pertimbangkan diskaun lebih besar atau himpunan dengan produk pelengkap.",
+  "analytics.suggestion.lowCheckout": "Tambah insentif selepas tambah ke troli",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Pembeli menambah ke troli tetapi hanya {rate} sampai ke daftar keluar. Dayakan laci troli dengan upsell atau ambang penghantaran percuma.",
+  "analytics.suggestion.noAi": "Dayakan cadangan AI",
+  "analytics.suggestion.noAiDetail":
+    "Tiada tawaran cadangan AI yang aktif. Tambah cadangan produk pelengkap untuk meningkatkan nilai pesanan purata.",
+  "analytics.suggestion.noAddOns": "Tawarkan tambahan produk",
+  "analytics.suggestion.noAddOnsDetail":
+    "Tambah tambahan balutan hadiah, jaminan atau pemprosesan keutamaan untuk kenaikan nilai pesanan sekali klik.",
+  "analytics.suggestion.noFreeShipping": "Tambah ambang penghantaran percuma",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Penghantaran percuma ialah insentif penyempurnaan troli yang terbukti. Cipta tawaran penghantaran percuma Pro untuk menggalakkan troli lebih besar.",
+  "analytics.suggestion.bestType": "Skalakan tawaran terbaik anda",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} mendorong paling banyak penukaran ({rate}). Tonjolkan di bar pengumuman atau laci troli anda.",
+  "analytics.suggestion.actionPromotions": "Urus tawaran",
+  "analytics.suggestion.actionStorefront": "Buka tetapan kedai",
+  "analytics.suggestion.actionAddOffer": "Cipta tawaran",
+  "report.checkouts": "Daftar keluar",
+  "report.checkoutRate": "Kadar daftar keluar",
+  "report.funnelTitle": "Corong penukaran",
+  "report.funnelImpressions": "Tontonan",
+  "report.funnelClicks": "Klik",
+  "report.funnelAddToCarts": "Tambah ke troli",
+  "report.funnelCheckouts": "Daftar keluar",
+  "report.funnelRedemptions": "Penebusan",
 };

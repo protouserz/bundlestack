@@ -9,6 +9,7 @@ import {
 } from "../models/promotion.server";
 import { deletePromotionDiscounts } from "../models/promotion-sync.server";
 import { assertPromotionPlanAccess } from "../models/promotion-access.server";
+import { syncStorefrontMetafieldsForShop } from "../models/storefront.server";
 import { promotionTypeFromSlug } from "../models/promotion-routes";
 import { PROMOTION_TYPE_META } from "../models/promotion.types";
 import { PLAN_LABELS } from "../billing.plans";
@@ -24,6 +25,9 @@ const TYPE_LABEL = {
   mix_match: "promotions.mix",
   bundle_builder: "promotions.builder",
   fbt: "promotions.fbt",
+  ai_recommendation: "promotions.ai_recommendation",
+  add_on: "promotions.add_on",
+  free_shipping: "promotions.free_shipping",
 };
 const TYPE_SHORT = {
   bogo: "promotions.bogoShort",
@@ -32,6 +36,9 @@ const TYPE_SHORT = {
   mix_match: "promotions.mixShort",
   bundle_builder: "promotions.builderShort",
   fbt: "promotions.fbtShort",
+  ai_recommendation: "promotions.aiRecommendationShort",
+  add_on: "promotions.addOnShort",
+  free_shipping: "promotions.freeShippingShort",
 };
 const TYPE_DESC = {
   bogo: "promotions.bogoDesc",
@@ -40,6 +47,9 @@ const TYPE_DESC = {
   mix_match: "promotions.mixDesc",
   bundle_builder: "promotions.builderDesc",
   fbt: "promotions.fbtDesc",
+  ai_recommendation: "promotions.aiRecommendationDesc",
+  add_on: "promotions.addOnDesc",
+  free_shipping: "promotions.freeShippingDesc",
 };
 
 export const loader = async ({ request, params }) => {
@@ -113,6 +123,12 @@ export const action = async ({ request, params }) => {
     await deletePromotionDiscounts(admin, promotion);
     await removePromotionRecord(session.shop, promotionId);
 
+    try {
+      await syncStorefrontMetafieldsForShop(admin, session.shop);
+    } catch {
+      // Checkout upsell metafields refresh best-effort.
+    }
+
     return redirect(listPath);
   }
 
@@ -124,6 +140,12 @@ export const action = async ({ request, params }) => {
     }
 
     await deletePromotionsByType(session.shop, promotionType);
+
+    try {
+      await syncStorefrontMetafieldsForShop(admin, session.shop);
+    } catch {
+      // Checkout upsell metafields refresh best-effort.
+    }
 
     return redirect(listPath);
   }

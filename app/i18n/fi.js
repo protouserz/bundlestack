@@ -56,7 +56,7 @@ export const fi = {
   "dashboard.reportingPeriod": "Raportointijakso: {range}",
   "dashboard.promotionsAndCoupons": "Kampanjat ja kupongit",
   "dashboard.promotionsPaid":
-    "BOGO, ilmaiset lahjat, yhdistele ja sovita, pakettien rakentajat, usein yhdessä ostetut ja kassan alennuskoodit.",
+    "BOGO, ilmaiset lahjat, mix and match, pakettien rakentajat, usein yhdessä ostetut, AI-suositukset, tuotelisäosat, ilmainen toimitus ja kassan alennuskoodit.",
   "dashboard.promotionsFree":
     "BOGO, ilmaiset lahjat, mix and match, pakettien rakentajat, usein yhdessä ostetut ja kassan alennuskoodit sisältyvät. Ostajat valitsevat jokaisen mix and match -osan tuotesivulla.",
   "dashboard.refreshStats": "Päivitä lunastustilastot",
@@ -483,7 +483,7 @@ export const fi = {
   "billing.hosted":
     "Tilausmuutokset käyttävät Shopifyn isännöimää tilaussivua. Avaa Tuki alta hyväksyäksesi $2/kk-maksun Shopifyn hallinnassa.",
   "billing.intro":
-    "Sovellus on ilmainen kaikkien tarjoustyyppien, raportoinnin ja A/B testauksen kanssa. Pro lisää sähköpostituen ja tekoälyavustajan käyttöoikeuden (MCP) hintaan 2 $/kk, laskutetaan Shopify asti 30 päivän jaksossa. Peru milloin tahansa.",
+    "Ilmainen sisältää ydintarjoukset, raportoinnin ja A/B-testauksen. Pro avaa ostoskoriluukun lisämyynnit, kassan lisämyynnit, ilmoituspalkit, mukautetun CSS/HTML, ponnahdusikkunat, mukautetut säännöt, AI-suositukset, tuotelisäosat, ilmaisen toimituksen, myyntiputkianalytiikan, sähköpostituen ja AI-avustajien käyttöoikeuden (MCP) hintaan $2/kk, laskutettuna Shopifyn kautta 30 päivän jaksolla. Peru milloin tahansa.",
   "billing.current": "Nykyinen tilaus",
   "billing.plan": "Tilaus",
   "billing.monthly": "Kuukausihinta",
@@ -492,12 +492,12 @@ export const fi = {
   "billing.active": "Aktiivinen: {name}",
   "billing.plans": "Hinnoittelutilaukset",
   "billing.plansIntro":
-    "Ilmainen sisältää määräkatkoja, BOGO, ilmaisia ​​lahjoja, mix & matchia, nippujen rakentajia, lisämyyntiä, kuponkeja, nauhamerkkejä, Subscribe & Save, progressiivisia lahjoja, mukautettuja asetteluja, tarjousraportointia ja A/B testausta. Pro-paketti lisää sähköpostituen ja tekoälyavustajan pääsyn (MCP) – hyväksy 2 dollarin kuukausimaksu Shopify. Voit palata ilmaiseen milloin tahansa ilman uudelleenasennusta.",
+    "Ilmainen sisältää määräporrastukset, BOGO-tarjoukset, ilmaiset lahjat, mix & match -tarjoukset, pakettien rakentajat, lisämyynnit, kupongit, nauhamerkit, Subscribe & Save -tilaukset, progressiiviset lahjat, mukautetut asettelut, tarjousraportoinnin ja A/B-testauksen. Pro lisää myymälän mukauttamisen (ilmoituspalkki, ostoskoriluukku, kassan lisämyynti, mukautettu CSS/HTML, ponnahdusikkunat, kiinteä ostoskori, mukautetut säännöt), AI-suositukset, tuotelisäosat, ilmaisen toimituksen, edistyneen myyntiputkianalytiikan, sähköpostituen ja AI-avustajien käyttöoikeuden (MCP) — hyväksy $2/kk-maksu Shopifyssa.",
   "billing.how": "Miten laskutus toimii",
   "billing.howFree":
-    "Ilmainen sisältää rajoittamattoman määrän taukoa, BOGO, ilmaisia lahjoja ja nippujen rakennustarjouksia, yhdistelmää, tuotesivujen ja ostoskorien lisämyyntiä, kuponkeja, nauhamerkkejä, Subscribe & Save, progressiivisia lahjoja, rivi-/kääre-/pinottuja asetteluja merkkiväreillä, valokuvatunnisteet, tarjousraportointi, {{}automaattinen {{2}, 1dull-testaus terveyden seuranta",
+    "Ilmainen sisältää rajoittamattomat määräporrastus-, BOGO-, ilmaislahja- ja paketinrakentajatarjoukset, mix & match -tarjoukset, tuotesivun ja ostoskorin lisämyynnit, kupongit, nauhamerkit, Subscribe & Save -tilaukset, progressiiviset lahjat, rivi-/kääritty/pinottu asettelut merkkiväreillä, valokuvatunnisteet, tarjousraportoinnin, A/B-testauksen, automaattiset Shopify-alennukset, ajastuksen ja myymälän kunnon seurannan",
   "billing.howPro":
-    "Pron hinta on 2 dollaria kuukaudessa ja se lisää sähköpostin asiakastuen ja MCP pääsyn tekoälyavustajille – hyväksy veloitus Shopify (ei laskuteta automaattisesti)",
+    "Pro maksaa $2/kk ja lisää myymälän mukauttamisen, kassan lisämyynnit, AI-suositukset, tuotelisäosat, ilmaisen toimituksen, edistyneen analytiikan, sähköposti-asiakastuen ja MCP-käyttöoikeuden AI-avustajille — hyväksy maksu Shopifyssa (ei laskuteta automaattisesti)",
   "billing.howReturn": "Palaa ilmaiseen milloin tahansa tältä sivulta",
   "billing.howRedemptions":
     "Alennusten lunastukset lasketaan synkronoiduista Shopifyn automaattisista alennuksista",
@@ -515,7 +515,8 @@ export const fi = {
   "billing.currentBadge": "Nykyinen tilaus",
   "billing.freeCap":
     "Ydintarjoukset, raportointi ja A/B testaus, merkit, tilaukset, lahjat ja asettelut",
-  "billing.proCap": "Sähköpostituki ja tekoälyavustajat (MCP)",
+  "billing.proCap":
+    "Myymälän mukauttaminen, kassan lisämyynnit, analytiikka, sähköpostituki ja AI-avustajat (MCP)",
   "billing.freeF0":
     "Rajoittamaton määrä taukoja, BOGO, mix & match, nippurakentajat ja ilmaisia ​​lahjoja",
   "billing.freeF1":
@@ -528,9 +529,12 @@ export const fi = {
   "billing.freeF5":
     "Automaattinen Shopify alennussynkronointi, aikataulutus ja kaupan kunnon valvonta",
   "billing.proF0": "Kaikki ilmaisesta",
-  "billing.proF1": "Sähköpostiasiakastuki",
-  "billing.proF2": "Yhdistä tekoälyavustajat (MCP)",
-  "billing.proF3": "Apua tarjousten määrityskysymyksiin",
+  "billing.proF1":
+    "Ostoskoriluukku, ilmoituspalkki, ponnahdusikkunat ja mukautettu CSS/HTML",
+  "billing.proF2":
+    "Kassan lisämyynnit, AI-suositukset, lisäosat ja ilmainen toimitus",
+  "billing.proF3":
+    "Myyntiputkianalyysi, suositusten kohdistus ja mukautetut säännöt",
   "support.title": "Tuki",
   "support.thanks":
     "Kiitos — viestisi on vastaanotettu. Jos vastausta tarvitaan, käytämme Shopify-henkilöstötilisi sähköpostia.",
@@ -629,7 +633,7 @@ export const fi = {
   "connect.revoke": "Peruuta",
   "connect.proRequired":
     "Tekoälyavustajien yhteydet sisältyvät Pro-suunnitelmaan (2 $/kk). Päivitä yhdistääksesi Clauden, ChatGPT:n, Cursorin tai muun MCP-asiakkaan.",
-  "billing.proF4": "Peruuta tai palaa ilmaisiin milloin tahansa",
+  "billing.proF4": "Sähköpostituki, AI-avustajat (MCP) ja peru milloin tahansa",
   "offers.abTitle": "A/B testi",
   "offers.abHelp":
     "Jaa ostajat nykyisten tasosi (versio A) ja toisen tasojoukon (versio B) kesken. Jokainen vierailija säilyttää saman muunnelman, ja kassalla sovelletaan vastaavaa Shopify Function alennusta.",
@@ -667,4 +671,252 @@ export const fi = {
   "report.dailyTitle": "Päivittäiset katselukerrat (viimeiset 30 päivää)",
   "report.variantA": "Variantti A",
   "report.viewsLower": "näkymät",
+  "nav.storefront": "Myymälä",
+  "nav.analytics": "Analytiikka",
+  "promotions.ai_recommendation": "AI-suositukset",
+  "promotions.aiRecommendationShort": "AI-suositukset",
+  "promotions.aiRecommendationDesc":
+    "Älykkäät tuotesuositukset tuotesivuilla, ostoskorissa ja kassalla, valinnaisilla alennuksilla.",
+  "promotions.aiRecommendationExample": "Täydennä kokonaisuus · 10 % alennus",
+  "promotions.add_on": "Tuotelisäosat",
+  "promotions.addOnShort": "Lisäosat",
+  "promotions.addOnDesc":
+    "Yhden klikkauksen lisäosat, kuten lahjapaketointi, ensisijainen käsittely, toimituksen suojaus, takuut ja tilauksen päivitykset.",
+  "promotions.addOnExample": "Lahjapaketointi · $4.99",
+  "promotions.free_shipping": "Ilmainen toimitus",
+  "promotions.freeShippingShort": "Toimitus",
+  "promotions.freeShippingDesc":
+    "Avaa ilmainen toimitus, kun ostoskori saavuttaa kulutus- tai tuotemäärärajan.",
+  "promotions.freeShippingExample": "Ilmainen toimitus yli $50",
+  "promotions.summaryAi": "{count} suositusta · {placement}",
+  "promotions.summaryAddOn": "{type}-lisäosa",
+  "promotions.summaryFreeShipping": "Ilmaisen toimituksen tarjous",
+  "promotions.aiMode": "Suositusstrategia",
+  "promotions.aiModeComplementary": "Täydentävät tuotteet",
+  "promotions.aiModeFbt": "Usein yhdessä ostetut",
+  "promotions.aiModeTrending": "Nyt trendaavat",
+  "promotions.placement": "Sijoituspaikka",
+  "promotions.placementProduct": "Tuotesivu",
+  "promotions.placementCart": "Ostoskoriluukku",
+  "promotions.placementCheckout": "Kassa / kiitossivu",
+  "promotions.maxRecommendations": "Suositusten enimmäismäärä",
+  "promotions.anchorProductsHelp": "Tuotteet, joilla AI-suositukset näytetään.",
+  "promotions.recommendedProductsHelp":
+    "Tuotteet, joita AI suosittelee ankkurituotteiden rinnalla.",
+  "promotions.addonType": "Lisäosan tyyppi",
+  "promotions.addonGiftWrap": "Lahjapaketointi",
+  "promotions.addonPriorityProcessing": "Ensisijainen käsittely",
+  "promotions.addonShippingProtection": "Toimituksen suojaus",
+  "promotions.addonWarranty": "Takuu",
+  "promotions.addonSubscriptionUpgrade": "Tilauksen päivitys",
+  "promotions.addonHeadline": "Lisäosan otsikko",
+  "promotions.addonDescription": "Lisäosan kuvaus",
+  "promotions.addonHelper":
+    "Yhden klikkauksen lisäosa ostoskorissa ja kassalla. Yllä valitut tuotteet ovat lisäosatuotteita.",
+  "promotions.freeShippingHeadline": "Ilmaisen toimituksen otsikko",
+  "promotions.freeShippingProductsHelp":
+    "Valinnaiset tuotteet, jotka vaaditaan ilmaiseen toimitukseen. Jätä tyhjäksi, jos tarjous koskee koko myymälää.",
+  "promotions.freeShippingThresholdHelp":
+    "Aseta vähimmäiskulutus, vähimmäismäärä tai molemmat. Jätä molemmat tyhjiksi, jos ilmainen toimitus koskee kaikkia tilauksia.",
+  "storefront.title": "Myymälän mukauttaminen",
+  "storefront.subtitle":
+    "Ilmoituspalkit, ostoskoriluukku, kassan lisämyynnit, mukautettu CSS/HTML, ponnahdusikkunat, kiinteä ostoskori ja mukautetut säännöt.",
+  "storefront.proRequired":
+    "Myymälän mukauttaminen sisältyy Pro-tilaukseen. Nykyinen tilauksesi on {current}.",
+  "storefront.intro":
+    "Määritä Pro-myymäläkokemus. Muutokset tallennetaan BundleStackiin ja synkronoidaan heti myymälään ja kassalle.",
+  "storefront.saved": "Myymäläasetukset tallennettiin.",
+  "storefront.save": "Tallenna myymäläasetukset",
+  "storefront.previewNote":
+    "Pro-ominaisuudet on piilotettu myymälästä, kunnes kauppa on Pro-tilauksella.",
+  "storefront.announcementBar.title": "Ilmoituspalkki",
+  "storefront.announcementBar.desc":
+    "Kaupan yläreunan banneri valinnaisella linkillä, sulkemispainikkeella ja tuote-/ostoskorikohdistuksella.",
+  "storefront.enable": "Ota tämä ominaisuus käyttöön",
+  "storefront.announcementBar.text": "Ilmoitusteksti",
+  "storefront.announcementBar.linkText": "Linkin teksti",
+  "storefront.announcementBar.linkUrl": "Linkin URL",
+  "storefront.announcementBar.backgroundColor": "Taustaväri",
+  "storefront.announcementBar.textColor": "Tekstin väri",
+  "storefront.announcementBar.dismissible": "Suljettavissa",
+  "storefront.announcementBar.showOn": "Näytä sivulla",
+  "storefront.announcementBar.showAll": "Kaikki sivut",
+  "storefront.announcementBar.showHome": "Etusivu",
+  "storefront.announcementBar.showProduct": "Tuotesivut",
+  "storefront.announcementBar.showCart": "Ostoskorisivu",
+  "storefront.announcementBar.translations":
+    "Käännökset (kieliversio: teksti, yksi per rivi)",
+  "storefront.announcementBar.translationsHelp":
+    "Esimerkki: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Edistymispalkki",
+  "storefront.progressBar.desc":
+    "Ilmaisen toimituksen tai lahjan avaamisen mittari ilmoituspalkissa ja ostoskoriluukussa.",
+  "storefront.progressBar.targetType": "Edistymistavoite",
+  "storefront.progressBar.spend": "Ostoskorin kulutus",
+  "storefront.progressBar.quantity": "Tuotteiden määrä",
+  "storefront.progressBar.threshold": "Tavoiteraja",
+  "storefront.progressBar.message": "Edistymisviesti",
+  "storefront.progressBar.achievedMessage": "Avattu-viesti",
+  "storefront.progressBar.showPercentage": "Näytä prosenttiosuus",
+  "storefront.cartDrawer.title": "Ostoskoriluukku",
+  "storefront.cartDrawer.desc":
+    "BundleStack-liukukori lisämyynneillä, edistymispalkilla ja avautumisella lisäyksen yhteydessä.",
+  "storefront.cartDrawer.heading": "Luukun otsikko",
+  "storefront.cartDrawer.subtitle": "Luukun alaotsikko",
+  "storefront.cartDrawer.upsellTitle": "Lisämyynnin otsikko",
+  "storefront.cartDrawer.showProgress": "Näytä edistymispalkki luukussa",
+  "storefront.cartDrawer.progressThreshold": "Luukun edistymisraja",
+  "storefront.cartDrawer.emptyText": "Tyhjän ostoskorin viesti",
+  "storefront.cartDrawer.openOnAdd":
+    "Avaa luukku ostoskoriin lisäämisen jälkeen",
+  "storefront.checkoutUpsell.title": "Kassan lisämyynti",
+  "storefront.checkoutUpsell.desc":
+    "Yhden klikkauksen tuotelisämyynnit kassasivulla ja kiitossivulla.",
+  "storefront.checkoutUpsell.heading": "Kassan lisämyynnin otsikko",
+  "storefront.checkoutUpsell.description": "Kassan lisämyynnin kuvaus",
+  "storefront.checkoutUpsell.productIds": "Kassan lisämyyntituotteet",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Tuotteet, joita tarjotaan yhden klikkauksen lisäosina kassalla.",
+  "storefront.checkoutUpsell.showInCheckout": "Näytä kassalla",
+  "storefront.checkoutUpsell.showOnThankYou": "Näytä kiitossivulla",
+  "storefront.checkoutUpsell.thankYouTitle": "Kiitossivun otsikko",
+  "storefront.checkoutUpsell.thankYouDescription": "Kiitossivun kuvaus",
+  "storefront.checkoutUpsell.thankYouProductIds": "Kiitossivun tuotteet",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Tuotteet, joita tarjotaan yhden klikkauksen ostonjälkeisinä lisämyynteinä kiitossivulla.",
+  "storefront.customCss.title": "Mukautettu CSS",
+  "storefront.customCss.desc":
+    "Kohdista BundleStack-myymälän luokat teemaasi sopiviksi. Turvaton CSS poistetaan automaattisesti.",
+  "storefront.customCss.code": "CSS-säännöt",
+  "storefront.customHtml.title": "Mukautettu HTML",
+  "storefront.customHtml.desc":
+    "Lisää mukautettu HTML myymälään. Skriptit ja tapahtumakäsittelijät poistetaan automaattisesti.",
+  "storefront.customHtml.code": "HTML-pätkä",
+  "storefront.customHtml.placement": "HTML-sijoitus",
+  "storefront.customHtml.top": "Sivun yläosa",
+  "storefront.customHtml.bottom": "Sivun alaosa",
+  "storefront.customHtml.afterAnnouncement": "Ilmoituspalkin alapuolella",
+  "storefront.popup.title": "Ponnahdusikkunat",
+  "storefront.popup.desc":
+    "Viivästetty kampanjaponnahdusikkuna säädettävällä toistuvuudella ja linkillä.",
+  "storefront.popup.heading": "Ponnahdusikkunan otsikko",
+  "storefront.popup.body": "Ponnahdusikkunan sisältö",
+  "storefront.popup.buttonText": "Painikkeen teksti",
+  "storefront.popup.buttonUrl": "Painikkeen URL",
+  "storefront.popup.delaySeconds": "Viive (sekuntia)",
+  "storefront.popup.frequency": "Toistuvuus",
+  "storefront.popup.session": "Kerran istunnossa",
+  "storefront.popup.once": "Kerran asiakkaalle",
+  "storefront.popup.always": "Joka käynnillä",
+  "storefront.stickyCart.title": "Kiinteä ostoskori",
+  "storefront.stickyCart.desc": "Pysyvä ostoskoripainike myymälän alareunassa.",
+  "storefront.stickyCart.text": "Painikkeen teksti",
+  "storefront.customRules.title": "Mukautetut säännöt",
+  "storefront.customRules.desc":
+    "Näytä tai piilota myymäläominaisuuksia ostoskorin summan, määrän, URL-osoitteen, tuotteen, kieliversion tai valuutan perusteella.",
+  "storefront.customRules.addRule": "Lisää sääntö",
+  "storefront.customRules.remove": "Poista sääntö",
+  "storefront.customRules.feature": "Ominaisuus",
+  "storefront.customRules.condition": "Ehto",
+  "storefront.customRules.operator": "Operaattori",
+  "storefront.customRules.value": "Arvo",
+  "storefront.customRules.ruleHelp":
+    "Kaikkien ominaisuuden sääntöjen on täytyttävä. Ilman sääntöjä ominaisuus on aina kelvollinen.",
+  "storefront.customRules.feature.announcementBar": "Ilmoituspalkki",
+  "storefront.customRules.feature.progressBar": "Edistymispalkki",
+  "storefront.customRules.feature.cartDrawer": "Ostoskoriluukku",
+  "storefront.customRules.feature.popup": "Ponnahdusikkunat",
+  "storefront.customRules.feature.stickyCart": "Kiinteä ostoskori",
+  "storefront.customRules.feature.checkoutUpsell": "Kassan lisämyynti",
+  "storefront.customRules.condition.cart_total": "Ostoskorin summa",
+  "storefront.customRules.condition.cart_quantity": "Ostoskorin määrä",
+  "storefront.customRules.condition.url_contains": "URL sisältää",
+  "storefront.customRules.condition.product_id": "Tuotteen ID",
+  "storefront.customRules.condition.locale": "Kieliversio",
+  "storefront.customRules.condition.currency": "Valuutta",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "on yhtä suuri kuin",
+  "storefront.customRules.operator.neq": "ei ole yhtä suuri kuin",
+  "storefront.customRules.operator.contains": "sisältää",
+  "storefront.multiCurrency.title": "Monivaluutta",
+  "storefront.multiCurrency.desc":
+    "Muotoile hinnat ostajan aktiivisessa Shopify-valuutassa.",
+  "storefront.multiLanguage.title": "Monikielisyys",
+  "storefront.multiLanguage.desc":
+    "Näytä käännetty ilmoituspalkin teksti myymälän kieliversion mukaan.",
+  "storefront.multiLanguage.locales": "Kieliversiot (pilkuilla erotettu)",
+  "storefront.multiLanguage.translationsHint":
+    "Lisää käännökset ilmoituspalkin asetuksiin käyttämällä kieliversio: teksti -rivejä.",
+  "analytics.title": "Analytiikka",
+  "analytics.subtitle":
+    "Myyntiputken suorituskyky, suositusten kohdistus ja optimointiehdotukset myymälästäsi ja kampanjoistasi.",
+  "analytics.proRequired":
+    "Edistynyt analytiikka sisältyy Pro-tilaukseen. Nykyinen tilauksesi on {current}.",
+  "analytics.days": "Viimeiset {days} päivää",
+  "analytics.funnelTitle": "Myyntiputken suorituskyky",
+  "analytics.funnelSubtitle":
+    "Näyttökerrat → klikkaukset → ostoskoriin lisäykset → kassalle siirtymiset → lunastukset.",
+  "analytics.impressions": "Näyttökerrat",
+  "analytics.clicks": "Klikkaukset",
+  "analytics.addToCarts": "Ostoskoriin lisäykset",
+  "analytics.checkouts": "Kassalle siirtymiset",
+  "analytics.redemptions": "Lunastukset",
+  "analytics.ctr": "Klikkausprosentti",
+  "analytics.atcRate": "Ostoskoriin lisäämisaste",
+  "analytics.checkoutRate": "Kassalle siirtymisaste",
+  "analytics.redemptionRate": "Lunastusaste",
+  "analytics.conversionRate": "Konversioaste",
+  "analytics.funnelEmpty":
+    "Ei vielä myyntiputken tapahtumia. Tapahtumat ilmestyvät, kun ostajat ovat vuorovaikutuksessa tarjousten, suositusten, lisäosien ja myymäläwidgettien kanssa.",
+  "analytics.recommendationTitle": "Suositusten suorituskyky",
+  "analytics.recommendationSubtitle":
+    "Kohdistus tarjoustyypin mukaan, mukaan lukien AI-suositukset, lisäosat, ilmainen toimitus ja usein yhdessä ostetut.",
+  "analytics.recommendationEmpty":
+    "Ei vielä suositustietoja. Ota Pro-suositus tai lisäosatarjous käyttöön aloittaaksesi kohdistuksen keräämisen.",
+  "analytics.type": "Tarjoustyyppi",
+  "analytics.revenue": "Kohdistettu liikevaihto",
+  "analytics.source": "Lähde",
+  "analytics.storefrontWidgets": "Myymäläwidgetit",
+  "analytics.suggestionsTitle": "Optimointiehdotukset",
+  "analytics.suggestionsSubtitle":
+    "Automaattiset seuraavat vaiheet myyntiputkesi ja tarjoustesi suorituskyvyn perusteella.",
+  "analytics.suggestionsEmpty":
+    "Ei ehdotuksia juuri nyt. Pidä tarjoukset käytössä, jotta saat kerättyä tarpeeksi aktiviteettia.",
+  "analytics.severity.high": "Korkea prioriteetti",
+  "analytics.severity.medium": "Mahdollisuus",
+  "analytics.severity.low": "Vinkki",
+  "analytics.suggestion.lowCtr": "Paranna tarjouksen näkyvyyttä",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} saa näyttökertoja mutta vähän klikkauksia ({rate} CTR). Kokeile näkyvämpää nauhamerkkiä tai selkeämpää otsikkoa.",
+  "analytics.suggestion.lowAtc": "Vahvista tarjousta",
+  "analytics.suggestion.lowAtcDetail":
+    "Tarjouksen {label} ostoskoriin lisäämisaste on {rate}. Harkitse suurempaa alennusta tai pakettia täydentävän tuotteen kanssa.",
+  "analytics.suggestion.lowCheckout":
+    "Lisää ostoskoriin lisäämisen jälkeisiä kannustimia",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Ostajat lisäävät ostoskoriin, mutta vain {rate} etenee kassalle. Ota ostoskoriluukku käyttöön lisämyynnillä tai ilmaisen toimituksen rajalla.",
+  "analytics.suggestion.noAi": "Ota AI-suositukset käyttöön",
+  "analytics.suggestion.noAiDetail":
+    "Aktiivisia AI-suositustarjouksia ei ole. Lisää täydentävien tuotteiden suosituksia keskiostoksen nostamiseksi.",
+  "analytics.suggestion.noAddOns": "Tarjoa tuotelisäosia",
+  "analytics.suggestion.noAddOnsDetail":
+    "Lisää lahjapaketointi-, takuu- tai ensisijaisen käsittelyn lisäosia yhden klikkauksen tilausarvon nostoon.",
+  "analytics.suggestion.noFreeShipping": "Lisää ilmaisen toimituksen raja",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Ilmainen toimitus on todistetusti ostoskorin loppuunsaattamista edistävä kannustin. Luo Pro-ilmaisen toimituksen tarjous kannustaaksesi suurempiin ostoskoreihin.",
+  "analytics.suggestion.bestType": "Skaalaa paras tarjouksesi",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} tuottaa eniten konversioita ({rate}). Nosta se esiin ilmoituspalkissasi tai ostoskoriluukussa.",
+  "analytics.suggestion.actionPromotions": "Hallinnoi tarjouksia",
+  "analytics.suggestion.actionStorefront": "Avaa myymäläasetukset",
+  "analytics.suggestion.actionAddOffer": "Luo tarjous",
+  "report.checkouts": "Kassalle siirtymiset",
+  "report.checkoutRate": "Kassalle siirtymisaste",
+  "report.funnelTitle": "Myyntiputki",
+  "report.funnelImpressions": "Näyttökerrat",
+  "report.funnelClicks": "Klikkaukset",
+  "report.funnelAddToCarts": "Ostoskoriin lisäykset",
+  "report.funnelCheckouts": "Kassalle siirtymiset",
+  "report.funnelRedemptions": "Lunastukset",
 };

@@ -125,6 +125,51 @@ export function metafieldValueForPromotion(promotion) {
       });
     }
 
+    case "ai_recommendation": {
+      const config = promotion.config;
+
+      return JSON.stringify({
+        type: "ai_recommendation",
+        placement: config.placement,
+        mode: config.mode,
+        anchorProductIds:
+          config.anchorProductIds?.length > 0
+            ? config.anchorProductIds
+            : promotion.productIds,
+        recommendedProductIds: config.recommendedProductIds ?? [],
+        discountType: config.discountType,
+        discountValue: config.discountValue,
+        requireAll: config.requireAll,
+        maxRecommendations: config.maxRecommendations,
+        productIds: promotion.productIds,
+      });
+    }
+
+    case "add_on": {
+      const config = promotion.config;
+
+      return JSON.stringify({
+        type: "add_on",
+        addonType: config.addonType,
+        headline: config.headline,
+        discountType: config.discountType,
+        discountValue: config.discountValue,
+        productIds: promotion.productIds,
+      });
+    }
+
+    case "free_shipping": {
+      const config = promotion.config;
+
+      return JSON.stringify({
+        type: "free_shipping",
+        minSubtotal: config.minSubtotal,
+        minQuantity: config.minQuantity,
+        headline: config.headline,
+        productIds: promotion.productIds,
+      });
+    }
+
     default: {
       const exhaustive = promotion.promotionType;
 
@@ -233,6 +278,31 @@ function validateActivePromotion(promotion) {
       break;
     }
 
+    case "ai_recommendation": {
+      const config = promotion.config;
+
+      if ((config.recommendedProductIds ?? []).length === 0) {
+        throw new Error(
+          "Select at least one recommended product for an active AI recommendation",
+        );
+      }
+
+      break;
+    }
+
+    case "add_on": {
+      if (promotion.productIds.length === 0) {
+        throw new Error("Select the add-on product for an active add-on offer");
+      }
+
+      break;
+    }
+
+    case "free_shipping": {
+      // Thresholds are optional; both empty means free shipping on every order.
+      break;
+    }
+
     default: {
       const exhaustive = promotion.promotionType;
 
@@ -249,6 +319,9 @@ function titleFor(promotion) {
     mix_match: "Mix",
     bundle_builder: "Builder",
     fbt: "FBT",
+    ai_recommendation: "AI Recs",
+    add_on: "Add-on",
+    free_shipping: "Shipping",
   };
 
   return `BundleStack ${labels[promotion.promotionType]} · ${promotion.id} · ${promotion.title}`.slice(
@@ -259,6 +332,7 @@ function titleFor(promotion) {
 
 async function createAppDiscount(admin, promotion) {
   const startsAt = new Date().toISOString();
+  const isShippingOffer = promotion.promotionType === "free_shipping";
   const response = await admin.graphql(
     `#graphql
       mutation discountAutomaticAppCreate($automaticAppDiscount: DiscountAutomaticAppInput!) {
@@ -278,11 +352,12 @@ async function createAppDiscount(admin, promotion) {
           title: titleFor(promotion),
           functionHandle: FUNCTION_HANDLE,
           startsAt,
-          discountClasses: ["PRODUCT"],
+          discountClasses: [isShippingOffer ? "SHIPPING" : "PRODUCT"],
           combinesWith: {
             orderDiscounts: true,
-            productDiscounts: promotion.promotionType !== "free_gift",
-            shippingDiscounts: true,
+            productDiscounts:
+              promotion.promotionType !== "free_gift" && !isShippingOffer,
+            shippingDiscounts: !isShippingOffer,
           },
           metafields: [
             {
@@ -345,6 +420,15 @@ export async function applyPromotionDiscountSync(
   }
 
   validateActivePromotion(promotion);
+
+  if (promotion.promotionType === "add_on") {
+    const addon = promotion.config;
+
+    if (!(Number(addon.discountValue) > 0)) {
+      return [];
+    }
+  }
+
   const discountId = await createAppDiscount(admin, promotion);
 
   return [discountId];

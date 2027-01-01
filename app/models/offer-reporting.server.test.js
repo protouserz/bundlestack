@@ -8,6 +8,12 @@ const prismaMock = vi.hoisted(() => ({
     upsert: vi.fn(),
     groupBy: vi.fn(),
   },
+  promotion: {
+    findFirst: vi.fn(),
+  },
+  promotionStat: {
+    upsert: vi.fn(),
+  },
 }));
 
 vi.mock("../db.server", () => ({ default: prismaMock }));
@@ -15,7 +21,9 @@ import {
   decideExperimentWinner,
   getOfferReport,
   normalizeOfferEvent,
+  normalizePromotionEvent,
   recordOfferEvent,
+  recordPromotionEvent,
 } from "./offer-reporting.server";
 
 beforeEach(() => {
@@ -66,6 +74,14 @@ describe("decideExperimentWinner", () => {
         variant("B", 100, 20, 10),
       ]),
     ).toEqual({ winner: null, metric: "addToCarts" });
+  });
+});
+describe("normalizePromotionEvent", () => {
+  it("accepts funnel promotion events only", () => {
+    expect(normalizePromotionEvent("impression")).toBe("impression");
+    expect(normalizePromotionEvent("redemption")).toBe("redemption");
+    expect(normalizePromotionEvent("purchase")).toBeNull();
+    expect(normalizePromotionEvent(undefined)).toBeNull();
   });
 });
 describe("recordOfferEvent", () => {
@@ -134,6 +150,83 @@ describe("recordOfferEvent", () => {
       }),
     ).resolves.toBe(false);
     expect(prismaMock.offerStat.upsert).not.toHaveBeenCalled();
+  });
+});
+describe("recordPromotionEvent", () => {
+  it("scopes stored rows by shop so storefront widgets do not collide", async () => {
+    prismaMock.promotionStat.upsert.mockResolvedValue({});
+    await expect(
+      recordPromotionEvent("shop-a.myshopify.com", {
+        promotionId: "widget:announcement_bar",
+        promotionType: "announcement_bar",
+        event: "impression",
+      }),
+    ).resolves.toBe(true);
+    expect(prismaMock.promotionStat.upsert).toHaveBeenCalledWith(
+      expect.objectContaining({
+        where: {
+          shop_promotionId_date: {
+            shop: "shop-a.myshopify.com",
+            promotionId: "widget:announcement_bar",
+            date: expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/),
+          },
+        },
+      }),
+    );
+  });
+  it("rejects unknown widget ids, event types, and promotions from other shops", async () => {
+    prismaMock.promotionStat.upsert.mockResolvedValue({});
+    prismaMock.promotion.findFirst.mockResolvedValue(null);
+    await expect(
+      recordPromotionEvent("shop-a.myshopify.com", {
+        promotionId: "widget:not_a_widget",
+        promotionType: "announcement_bar",
+        event: "impression",
+      }),
+    ).resolves.toBe(false);
+    await expect(
+      recordPromotionEvent("shop-a.myshopify.com", {
+        promotionId: "widget:announcement_bar",
+        promotionType: "bogo",
+        event: "impression",
+      }),
+    ).resolves.toBe(false);
+    await expect(
+      recordPromotionEvent("shop-a.myshopify.com", {
+        promotionId: "promo1",
+        promotionType: "injected_type",
+        event: "impression",
+      }),
+    ).resolves.toBe(false);
+    await expect(
+      recordPromotionEvent("shop-a.myshopify.com", {
+        promotionId: "promo1",
+        promotionType: "bogo",
+        event: "click",
+      }),
+    ).resolves.toBe(false);
+    expect(prismaMock.promotion.findFirst).toHaveBeenCalledWith({
+      where: { id: "promo1", shop: "shop-a.myshopify.com" },
+      select: { id: true },
+    });
+    expect(prismaMock.promotionStat.upsert).not.toHaveBeenCalled();
+  });
+  it("records events for promotions owned by the shop", async () => {
+    prismaMock.promotion.findFirst.mockResolvedValue({ id: "promo1" });
+    prismaMock.promotionStat.upsert.mockResolvedValue({});
+    await expect(
+      recordPromotionEvent("shop-a.myshopify.com", {
+        promotionId: "promo1",
+        promotionType: "bogo",
+        event: "click",
+      }),
+    ).resolves.toBe(true);
+    expect(prismaMock.promotionStat.upsert).toHaveBeenCalledWith(
+      expect.objectContaining({
+        create: expect.objectContaining({ clicks: 1 }),
+        update: { clicks: { increment: 1 } },
+      }),
+    );
   });
 });
 describe("getOfferReport", () => {

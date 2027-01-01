@@ -55,7 +55,7 @@ export const sk = {
   "dashboard.reportingPeriod": "Obdobie prehľadu: {range}",
   "dashboard.promotionsAndCoupons": "Akcie a kupóny",
   "dashboard.promotionsPaid":
-    "Kúpte jeden, druhý zadarmo, darčeky, mix and match, zostavovače balíkov, často kupované spolu a zľavové kódy pri pokladni.",
+    "BOGO, darčeky zadarmo, mix and match, zostavovače balíkov, často kupované spolu, odporúčania AI, doplnky produktov, doprava zdarma a zľavové kódy pri pokladni.",
   "dashboard.promotionsFree":
     "BOGO, darčeky zadarmo, mix and match, zostavovače balíkov, často kupované spolu a zľavové kódy v pokladni sú v cene. Kupujúci vyberajú každý diel mix and match na stránke produktu.",
   "dashboard.refreshStats": "Obnoviť štatistiky uplatnení",
@@ -478,7 +478,7 @@ export const sk = {
   "billing.hosted":
     "Zmeny plánu používajú hostovanú stránku plánov Shopify. Otvorte Podporu nižšie a schváľte poplatok $2/mesiac v administrácii Shopify.",
   "billing.intro":
-    "Aplikácia je bezplatná s každým typom ponuky, prehľadmi a A/B testovaním. Pro pridáva e-mailovú podporu a prístup asistenta AI (MCP) za 2 doláre mesačne, fakturované prostredníctvom Shopify v 30-dňovom cykle. Zrušiť kedykoľvek.",
+    "Zadarmo zahŕňa základné ponuky, prehľady a A/B testovanie. Pro odomyká upselly v zásuvke košíka, upselly pri pokladni, oznamovacie pásy, vlastné CSS/HTML, vyskakovacie okná, vlastné pravidlá, odporúčania AI, doplnky produktov, dopravu zdarma, analytiku lievika, e-mailovú podporu a prístup k asistentovi AI (MCP) za 2 doláre mesačne, fakturované cez Shopify v 30-dňovom cykle. Zrušiť môžete kedykoľvek.",
   "billing.current": "Aktuálny plán",
   "billing.plan": "Plán",
   "billing.monthly": "Mesačná cena",
@@ -487,12 +487,12 @@ export const sk = {
   "billing.active": "Aktívne: {name}",
   "billing.plans": "Cenové plány",
   "billing.plansIntro":
-    "Zadarmo zahŕňa množstevné prestávky, BOGO, bezplatné darčeky, mix & match, zostavovanie balíkov, upsells, kupóny, odznaky s páskou, Subscribe & Save, progresívne darčeky, vlastné rozloženia, prehľady ponúk a A/B testovanie. Plán Pro pridáva e-mailovú podporu a prístup asistenta AI (MCP) – schváľte poplatok 2 $/mesiac v Shopify. Do Free sa môžete kedykoľvek vrátiť bez preinštalovania.",
+    "Zadarmo zahŕňa množstevné prahy, BOGO, darčeky zadarmo, mix & match, zostavovače balíkov, upselly, kupóny, odznaky so stužkou, Subscribe & Save, progresívne darčeky, vlastné rozloženia, prehľady ponúk a A/B testovanie. Pro pridáva prispôsobenie obchodu (oznamovací pás, zásuvka košíka, upsell pri pokladni, vlastné CSS/HTML, vyskakovacie okná, lepiaci košík, vlastné pravidlá), odporúčania AI, doplnky produktov, dopravu zdarma, pokročilú analytiku lievika, e-mailovú podporu a prístup k asistentovi AI (MCP) — schváľte poplatok 2 $/mesiac v Shopify.",
   "billing.how": "Ako funguje fakturácia",
   "billing.howFree":
     "Zadarmo zahŕňa neobmedzené množstvo, BOGO, bezplatné darčeky a ponuky na tvorbu balíkov, mix & match, upsells produktovej stránky a košíka, kupóny, odznaky na stužkovú, Subscribe & Save, progresívne darčeky, rozloženie riadkov/balenia/skladaných s farbami značky, menovky na fotkách, prehľad ponúk, A/B testovanie, automatické Shopify plánovanie monitorovania zdravia obchodu a zľavy,",
   "billing.howPro":
-    "Pro je 2 doláre mesačne a pridáva e-mailovú zákaznícku podporu a MCP prístup pre asistentov AI – schváľte poplatok v Shopify (neúčtuje sa automaticky)",
+    "Pro stojí 2 doláre mesačne a pridáva prispôsobenie obchodu, upselly pri pokladni, odporúčania AI, doplnky produktov, dopravu zdarma, pokročilú analytiku, e-mailovú zákaznícku podporu a MCP prístup pre asistentov AI — schváľte poplatok v Shopify (neúčtuje sa automaticky)",
   "billing.howReturn": "Na Zadarmo sa môžete kedykoľvek vrátiť z tejto stránky",
   "billing.howRedemptions":
     "Uplatnenia zliav sa počítajú zo synchronizovaných automatických zliav Shopify",
@@ -508,7 +508,8 @@ export const sk = {
   "billing.currentBadge": "Aktuálny plán",
   "billing.freeCap":
     "Základné ponuky, prehľady a A/B testovanie, odznaky, odbery, darčeky a rozloženia",
-  "billing.proCap": "E-mailová podpora a asistenti AI (MCP)",
+  "billing.proCap":
+    "Prispôsobenie obchodu, upselly pri pokladni, analytika, e-mailová podpora a asistenti AI (MCP)",
   "billing.freeF0":
     "Neobmedzené množstvo prestávok, BOGO, mix & match, zostavy balíkov a bezplatné darčeky",
   "billing.freeF1":
@@ -522,9 +523,11 @@ export const sk = {
   "billing.freeF5":
     "Automatická Shopify synchronizácia, plánovanie a sledovanie stavu obchodu",
   "billing.proF0": "Všetko zo Zadarmo",
-  "billing.proF1": "E-mailová zákaznícka podpora",
-  "billing.proF2": "Pripojiť AI asistentov (MCP)",
-  "billing.proF3": "Pomoc s otázkami k nastaveniu ponúk",
+  "billing.proF1":
+    "Zásuvka košíka, oznamovací pás, vyskakovacie okná a vlastné CSS/HTML",
+  "billing.proF2":
+    "Upselly pri pokladni, odporúčania AI, doplnky produktov a doprava zdarma",
+  "billing.proF3": "Analytika lievika, atribúcia odporúčaní a vlastné pravidlá",
   "support.title": "Podpora",
   "support.thanks":
     "Ďakujeme — vašu správu sme prijali. Ak bude treba odpovedať, použijeme e-mail z vášho zamestnaneckého účtu Shopify.",
@@ -623,7 +626,8 @@ export const sk = {
   "connect.revoke": "Odvolať",
   "connect.proRequired":
     "Pripojenia AI asistentov sú súčasťou plánu Pro (2 $/mesiac). Upgradujte a pripojte Claude, ChatGPT, Cursor alebo iného MCP klienta.",
-  "billing.proF4": "Zrušte alebo sa vráťte na Bezplatný kedykoľvek",
+  "billing.proF4":
+    "E-mailová podpora, asistenti AI (MCP) a zrušenie kedykoľvek",
   "offers.abTitle": "A/B test",
   "offers.abHelp":
     "Rozdeľte nakupujúcich medzi svoje aktuálne úrovne (variant A) a druhú skupinu úrovní (variant B). Každý návštevník si ponechá rovnaký variant a pri pokladni sa uplatní zodpovedajúca zľava Shopify Function.",
@@ -661,4 +665,254 @@ export const sk = {
   "report.dailyTitle": "Denné zobrazenia (posledných 30 dní)",
   "report.variantA": "Variant A",
   "report.viewsLower": "názory",
+  "nav.storefront": "Obchod",
+  "nav.analytics": "Analytika",
+  "promotions.ai_recommendation": "Odporúčania AI",
+  "promotions.aiRecommendationShort": "Odpor. AI",
+  "promotions.aiRecommendationDesc":
+    "Inteligentné odporúčania produktov na stránkach produktov, v košíku a pri pokladni, s voliteľnými zľavami.",
+  "promotions.aiRecommendationExample": "Doplňte štýl · -10 %",
+  "promotions.add_on": "Doplnky produktov",
+  "promotions.addOnShort": "Doplnky",
+  "promotions.addOnDesc":
+    "Doplnky jedným kliknutím, ako balenie darčekov, prioritné spracovanie, ochrana zásielky, záruky a upgradu predplatného.",
+  "promotions.addOnExample": "Balenie darčekov · 4,99 $",
+  "promotions.free_shipping": "Doprava zdarma",
+  "promotions.freeShippingShort": "Doprava",
+  "promotions.freeShippingDesc":
+    "Odomknite dopravu zdarma, keď košík dosiahne prah útraty alebo počtu položiek.",
+  "promotions.freeShippingExample": "Doprava zdarma nad 50 $",
+  "promotions.summaryAi": "{count} odporúčaní · {placement}",
+  "promotions.summaryAddOn": "Doplnok: {type}",
+  "promotions.summaryFreeShipping": "Ponuka dopravy zdarma",
+  "promotions.aiMode": "Stratégia odporúčaní",
+  "promotions.aiModeComplementary": "Doplnkové produkty",
+  "promotions.aiModeFbt": "Často kupované spolu",
+  "promotions.aiModeTrending": "Práve populárne",
+  "promotions.placement": "Umiestnenie",
+  "promotions.placementProduct": "Stránka produktu",
+  "promotions.placementCart": "Zásuvka košíka",
+  "promotions.placementCheckout": "Pokladňa / poďakovanie",
+  "promotions.maxRecommendations": "Max. odporúčaní",
+  "promotions.anchorProductsHelp":
+    "Produkty, pri ktorých sa zobrazujú odporúčania AI.",
+  "promotions.recommendedProductsHelp":
+    "Produkty, ktoré AI odporúča spolu s hlavnými produktmi.",
+  "promotions.addonType": "Typ doplnku",
+  "promotions.addonGiftWrap": "Balenie darčekov",
+  "promotions.addonPriorityProcessing": "Prioritné spracovanie",
+  "promotions.addonShippingProtection": "Ochrana zásielky",
+  "promotions.addonWarranty": "Záruka",
+  "promotions.addonSubscriptionUpgrade": "Upgrade predplatného",
+  "promotions.addonHeadline": "Nadpis doplnku",
+  "promotions.addonDescription": "Popis doplnku",
+  "promotions.addonHelper":
+    "Doplnok jedným kliknutím ponúkaný v košíku a pri pokladni. Produkty vybrané vyššie sú produkty doplnku.",
+  "promotions.freeShippingHeadline": "Nadpis dopravy zdarma",
+  "promotions.freeShippingProductsHelp":
+    "Voliteľné produkty vyžadované na dopravu zdarma. Ponechajte prázdne, aby platila pre celý obchod.",
+  "promotions.freeShippingThresholdHelp":
+    "Nastavte minimálnu útratu, minimálne množstvo alebo oboje. Ponechajte oboje prázdne pre dopravu zdarma pri každej objednávke.",
+  "storefront.title": "Prispôsobenie obchodu",
+  "storefront.subtitle":
+    "Oznamovacie pásy, zásuvka košíka, upselly pri pokladni, vlastné CSS/HTML, vyskakovacie okná, lepiaci košík a vlastné pravidlá.",
+  "storefront.proRequired":
+    "Prispôsobenie obchodu je súčasťou plánu Pro. Váš aktuálny plán je {current}.",
+  "storefront.intro":
+    "Nastavte prostredie obchodu Pro. Zmeny sa uložia do BundleStack a okamžite sa synchronizujú s vaším obchodom a pokladňou.",
+  "storefront.saved": "Nastavenia obchodu uložené.",
+  "storefront.save": "Uložiť nastavenia obchodu",
+  "storefront.previewNote":
+    "Funkcie Pro sú v obchode skryté, kým obchod nepoužíva plán Pro.",
+  "storefront.announcementBar.title": "Oznamovací pás",
+  "storefront.announcementBar.desc":
+    "Banner v hornej časti obchodu s voliteľným odkazom, tlačidlom zatvorenia a zacielením na produkty/košík.",
+  "storefront.enable": "Zapnúť túto funkciu",
+  "storefront.announcementBar.text": "Text oznámenia",
+  "storefront.announcementBar.linkText": "Text odkazu",
+  "storefront.announcementBar.linkUrl": "URL odkazu",
+  "storefront.announcementBar.backgroundColor": "Farba pozadia",
+  "storefront.announcementBar.textColor": "Farba textu",
+  "storefront.announcementBar.dismissible": "Dá sa zavrieť",
+  "storefront.announcementBar.showOn": "Zobraziť na",
+  "storefront.announcementBar.showAll": "Všetky stránky",
+  "storefront.announcementBar.showHome": "Domovská stránka",
+  "storefront.announcementBar.showProduct": "Stránky produktov",
+  "storefront.announcementBar.showCart": "Stránka košíka",
+  "storefront.announcementBar.translations":
+    "Preklady (locale: text, jeden na riadok)",
+  "storefront.announcementBar.translationsHelp":
+    "Príklad: sk: Doprava zdarma od 50 €",
+  "storefront.progressBar.title": "Ukazovateľ priebehu",
+  "storefront.progressBar.desc":
+    "Merač dopravy zdarma alebo odomknutia darčeka zobrazený v oznamovacom páse a zásuvke košíka.",
+  "storefront.progressBar.targetType": "Cieľ priebehu",
+  "storefront.progressBar.spend": "Útrata košíka",
+  "storefront.progressBar.quantity": "Počet položiek",
+  "storefront.progressBar.threshold": "Cieľový prah",
+  "storefront.progressBar.message": "Správa priebehu",
+  "storefront.progressBar.achievedMessage": "Správa po odomknutí",
+  "storefront.progressBar.showPercentage": "Zobraziť percentá",
+  "storefront.cartDrawer.title": "Zásuvka košíka",
+  "storefront.cartDrawer.desc":
+    "Vysúvací košík BundleStack s upsellmi, ukazovateľom priebehu a otváraním po pridaní.",
+  "storefront.cartDrawer.heading": "Názov zásuvky",
+  "storefront.cartDrawer.subtitle": "Podtitul zásuvky",
+  "storefront.cartDrawer.upsellTitle": "Názov upsellov",
+  "storefront.cartDrawer.showProgress":
+    "Zobraziť ukazovateľ priebehu v zásuvke",
+  "storefront.cartDrawer.progressThreshold": "Prah priebehu zásuvky",
+  "storefront.cartDrawer.emptyText": "Správa prázdneho košíka",
+  "storefront.cartDrawer.openOnAdd": "Otvoriť zásuvku po pridaní do košíka",
+  "storefront.checkoutUpsell.title": "Upsell pri pokladni",
+  "storefront.checkoutUpsell.desc":
+    "Upselly produktov jedným kliknutím na stránke pokladne a ďakovnej stránke.",
+  "storefront.checkoutUpsell.heading": "Názov upsellu pri pokladni",
+  "storefront.checkoutUpsell.description": "Popis upsellu pri pokladni",
+  "storefront.checkoutUpsell.productIds": "Produkty upsellu pri pokladni",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Produkty ponúkané ako doplnky jedným kliknutím počas pokladne.",
+  "storefront.checkoutUpsell.showInCheckout": "Zobraziť počas pokladne",
+  "storefront.checkoutUpsell.showOnThankYou": "Zobraziť na ďakovnej stránke",
+  "storefront.checkoutUpsell.thankYouTitle": "Názov ďakovnej stránky",
+  "storefront.checkoutUpsell.thankYouDescription": "Popis ďakovnej stránky",
+  "storefront.checkoutUpsell.thankYouProductIds":
+    "Produkty na ďakovnej stránke",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Produkty ponúkané ako upselly po nákupe jedným kliknutím na ďakovnej stránke.",
+  "storefront.customCss.title": "Vlastné CSS",
+  "storefront.customCss.desc":
+    "Cieľte na triedy obchodu BundleStack, aby zodpovedali vašej téme. Nebezpečné CSS sa automaticky odstráni.",
+  "storefront.customCss.code": "Pravidlá CSS",
+  "storefront.customHtml.title": "Vlastné HTML",
+  "storefront.customHtml.desc":
+    "Vložte vlastné HTML do obchodu. Skripty a obslužné rutiny udalostí sa automaticky odstránia.",
+  "storefront.customHtml.code": "Fragment HTML",
+  "storefront.customHtml.placement": "Umiestnenie HTML",
+  "storefront.customHtml.top": "Horná časť stránky",
+  "storefront.customHtml.bottom": "Dolná časť stránky",
+  "storefront.customHtml.afterAnnouncement": "Pod oznamovacím pásom",
+  "storefront.popup.title": "Vyskakovacie okná",
+  "storefront.popup.desc":
+    "Odložené vyskakovacie okno kampane s nastaviteľnou frekvenciou a odkazom.",
+  "storefront.popup.heading": "Názov okna",
+  "storefront.popup.body": "Text okna",
+  "storefront.popup.buttonText": "Text tlačidla",
+  "storefront.popup.buttonUrl": "URL tlačidla",
+  "storefront.popup.delaySeconds": "Oneskorenie (sekundy)",
+  "storefront.popup.frequency": "Frekvencia",
+  "storefront.popup.session": "Raz za reláciu",
+  "storefront.popup.once": "Raz na zákazníka",
+  "storefront.popup.always": "Pri každej návšteve",
+  "storefront.stickyCart.title": "Lepiaci košík",
+  "storefront.stickyCart.desc":
+    "Trvalé tlačidlo košíka zobrazené v dolnej časti obchodu.",
+  "storefront.stickyCart.text": "Text tlačidla",
+  "storefront.customRules.title": "Vlastné pravidlá",
+  "storefront.customRules.desc":
+    "Zobrazujte alebo skrývajte funkcie obchodu podľa celkovej sumy košíka, množstva, URL, produktu, jazyka alebo meny.",
+  "storefront.customRules.addRule": "Pridať pravidlo",
+  "storefront.customRules.remove": "Odstrániť pravidlo",
+  "storefront.customRules.feature": "Funkcia",
+  "storefront.customRules.condition": "Podmienka",
+  "storefront.customRules.operator": "Operátor",
+  "storefront.customRules.value": "Hodnota",
+  "storefront.customRules.ruleHelp":
+    "Všetky pravidlá pre funkciu musia zodpovedať. Bez pravidiel je funkcia vždy dostupná.",
+  "storefront.customRules.feature.announcementBar": "Oznamovací pás",
+  "storefront.customRules.feature.progressBar": "Ukazovateľ priebehu",
+  "storefront.customRules.feature.cartDrawer": "Zásuvka košíka",
+  "storefront.customRules.feature.popup": "Vyskakovacie okná",
+  "storefront.customRules.feature.stickyCart": "Lepiaci košík",
+  "storefront.customRules.feature.checkoutUpsell": "Upsell pri pokladni",
+  "storefront.customRules.condition.cart_total": "Celková suma košíka",
+  "storefront.customRules.condition.cart_quantity": "Množstvo v košíku",
+  "storefront.customRules.condition.url_contains": "URL obsahuje",
+  "storefront.customRules.condition.product_id": "ID produktu",
+  "storefront.customRules.condition.locale": "Jazyk",
+  "storefront.customRules.condition.currency": "Mena",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "rovná sa",
+  "storefront.customRules.operator.neq": "nerovná sa",
+  "storefront.customRules.operator.contains": "obsahuje",
+  "storefront.multiCurrency.title": "Viac mien",
+  "storefront.multiCurrency.desc":
+    "Formátujte ceny v aktívnej mene Shopify zákazníka.",
+  "storefront.multiLanguage.title": "Viac jazykov",
+  "storefront.multiLanguage.desc":
+    "Zobrazujte preložený text oznamovacieho pásu podľa jazyka obchodu.",
+  "storefront.multiLanguage.locales": "Jazyky (oddelené čiarkou)",
+  "storefront.multiLanguage.translationsHint":
+    "Pridajte preklady v nastaveniach oznamovacieho pásu pomocou riadkov jazyk: text.",
+  "analytics.title": "Analytika",
+  "analytics.subtitle":
+    "Výkon lievika, atribúcia odporúčaní a návrhy optimalizácie z vášho obchodu a akcií.",
+  "analytics.proRequired":
+    "Pokročilá analytika je súčasťou plánu Pro. Váš aktuálny plán je {current}.",
+  "analytics.days": "Posledných {days} dní",
+  "analytics.funnelTitle": "Výkon lievika",
+  "analytics.funnelSubtitle":
+    "Zobrazenia → kliknutia → pridania do košíka → pokladne → uplatnenia.",
+  "analytics.impressions": "Zobrazenia",
+  "analytics.clicks": "Kliknutia",
+  "analytics.addToCarts": "Pridania do košíka",
+  "analytics.checkouts": "Pokladne",
+  "analytics.redemptions": "Uplatnenia",
+  "analytics.ctr": "Miera prekliku",
+  "analytics.atcRate": "Miera pridania do košíka",
+  "analytics.checkoutRate": "Miera prechodu k pokladni",
+  "analytics.redemptionRate": "Miera uplatnenia",
+  "analytics.conversionRate": "Miera konverzie",
+  "analytics.funnelEmpty":
+    "Zatiaľ žiadne udalosti lievika. Udalosti sa zobrazia, keď zákazníci interagujú s ponukami, odporúčaniami, doplnkami a widgetmi obchodu.",
+  "analytics.recommendationTitle": "Výkon odporúčaní",
+  "analytics.recommendationSubtitle":
+    "Atribúcia podľa typu ponuky vrátane odporúčaní AI, doplnkov, dopravy zdarma a často kupovaných spolu.",
+  "analytics.recommendationEmpty":
+    "Zatiaľ žiadne údaje o odporúčaniach. Zapnite ponuku odporúčania alebo doplnku Pro a začnite zhromažďovať atribúciu.",
+  "analytics.type": "Typ ponuky",
+  "analytics.revenue": "Priradený príjem",
+  "analytics.source": "Zdroj",
+  "analytics.storefrontWidgets": "Widgety obchodu",
+  "analytics.suggestionsTitle": "Návrhy optimalizácie",
+  "analytics.suggestionsSubtitle":
+    "Automatické ďalšie kroky na základe výkonu vášho lievika a ponúk.",
+  "analytics.suggestionsEmpty":
+    "Práve teraz žiadne návrhy. Ponechajte ponuky aktívne, aby sa zhromaždilo dostatok aktivity.",
+  "analytics.severity.high": "Vysoká priorita",
+  "analytics.severity.medium": "Príležitosť",
+  "analytics.severity.low": "Tip",
+  "analytics.suggestion.lowCtr": "Zlepšite viditeľnosť ponuky",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} získava zobrazenia, ale málo kliknutí (CTR {rate}). Skúste výraznejší štítok so stuhou alebo jasnejší nadpis.",
+  "analytics.suggestion.lowAtc": "Posilnite ponuku",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} má mieru pridania do košíka {rate}. Zvážte väčšiu zľavu alebo balík s doplnkovým produktom.",
+  "analytics.suggestion.lowCheckout": "Pridajte stimuly po pridaní do košíka",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Zákazníci pridávajú do košíka, ale len {rate} dospeje k pokladni. Zapnite zásuvku košíka s upsellom alebo prahom dopravy zdarma.",
+  "analytics.suggestion.noAi": "Zapnite odporúčania AI",
+  "analytics.suggestion.noAiDetail":
+    "Žiadne ponuky odporúčaní AI nie sú aktívne. Pridajte odporúčania doplnkových produktov na zvýšenie priemernej hodnoty objednávky.",
+  "analytics.suggestion.noAddOns": "Ponúkajte doplnky produktov",
+  "analytics.suggestion.noAddOnsDetail":
+    "Pridajte doplnky balenie darčekov, záruku alebo prioritné spracovanie na zvýšenie hodnoty objednávky jedným kliknutím.",
+  "analytics.suggestion.noFreeShipping": "Pridajte prah dopravy zdarma",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Doprava zdarma je osvedčený stimul na dokončenie košíka. Vytvorte ponuku dopravy zdarma Pro na podporu väčších košíkov.",
+  "analytics.suggestion.bestType": "Rozvíjajte najlepšiu ponuku",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} prináša najviac konverzií ({rate}). Zviditeľnite ju v oznamovacom páse alebo zásuvke košíka.",
+  "analytics.suggestion.actionPromotions": "Spravovať ponuky",
+  "analytics.suggestion.actionStorefront": "Otvoriť nastavenia obchodu",
+  "analytics.suggestion.actionAddOffer": "Vytvoriť ponuku",
+  "report.checkouts": "Pokladne",
+  "report.checkoutRate": "Miera prechodu k pokladni",
+  "report.funnelTitle": "Konverzný lievik",
+  "report.funnelImpressions": "Zobrazenia",
+  "report.funnelClicks": "Kliknutia",
+  "report.funnelAddToCarts": "Pridania do košíka",
+  "report.funnelCheckouts": "Pokladne",
+  "report.funnelRedemptions": "Uplatnenia",
 };

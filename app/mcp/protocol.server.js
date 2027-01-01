@@ -6,7 +6,7 @@ import {
 import { authenticateMcpBearer } from "./auth.server";
 import { allowMcpRequest } from "./rate-limit.server";
 import { shopAllowsMcp } from "./access.server";
-import { MCP_TOOLS, callMcpTool } from "./tools.server";
+import { callMcpTool, getMcpTools } from "./tools.server";
 
 function rpcResult(id, result) {
   return { jsonrpc: "2.0", id: id ?? null, result };
@@ -34,18 +34,24 @@ async function handleRpc(shop, message) {
   }
 
   switch (message.method) {
-    case "initialize":
+    case "initialize": {
+      const tools = getMcpTools();
+      const assistantNote = tools.some((tool) => tool.name === "assistant")
+        ? " For plain-language requests, you can also call the assistant tool with the merchant's request."
+        : "";
+
       return rpcResult(message.id, {
         protocolVersion: MCP_PROTOCOL_VERSION,
         capabilities: { tools: { listChanged: false } },
         serverInfo: { name: "BundleStack", version: "1.0.0" },
-        instructions:
-          "BundleStack tools manage quantity breaks, promotions, and coupons for the connected shop. For plain-language requests, call the assistant tool with the merchant's request. Writes need confirm: true after the merchant agrees.",
+        instructions: `BundleStack tools manage quantity breaks, promotions, and coupons for the connected shop. Call the read and write tools directly for merchant requests.${assistantNote} Writes need confirm: true after the merchant agrees.`,
       });
+    }
+
     case "ping":
       return rpcResult(message.id, {});
     case "tools/list":
-      return rpcResult(message.id, { tools: MCP_TOOLS });
+      return rpcResult(message.id, { tools: getMcpTools() });
 
     case "tools/call": {
       const params =

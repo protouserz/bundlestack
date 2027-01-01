@@ -54,7 +54,7 @@ export const nb = {
   "dashboard.reportingPeriod": "Rapportperiode: {range}",
   "dashboard.promotionsAndCoupons": "Kampanjer og kuponger",
   "dashboard.promotionsPaid":
-    "BOGO, gratisgaver, mix and match, pakkebyggere, ofte kjøpt sammen og rabattkoder i kassen.",
+    "BOGO, gratisgaver, mix and match, pakkebyggere, ofte kjøpt sammen, AI-anbefalinger, produkttillegg, gratis frakt og rabattkoder i kassen.",
   "dashboard.promotionsFree":
     "BOGO, gratis gaver, mix and match, pakkebyggere, ofte kjøpt sammen og rabattkoder i kassen er inkludert. Kjøpere velger hver mix and match-del på produktsiden.",
   "dashboard.refreshStats": "Oppdater innløsningsstatistikk",
@@ -477,7 +477,7 @@ export const nb = {
   "billing.hosted":
     "Planendringer bruker Shopifys vertsbaserte planside. Åpne Support nedenfor for å godkjenne gebyret på $2/måned i Shopify-admin.",
   "billing.intro":
-    "Appen er gratis med alle tilbudstyper, rapportering og A/B-testing. Pro legger til e-poststøtte og AI-assistenttilgang (MCP) for $2/måned, fakturert gjennom Shopify i en 30-dagers syklus. Avbryt når som helst.",
+    "Gratis inkluderer kjernetilbud, rapportering og A/B-testing. Pro låser opp handlekurvskuff-oppsalg, kasse-upsells, kunngjøringslinjer, tilpasset CSS/HTML, pop-ups, tilpassede regler, AI-anbefalinger, produkttillegg, gratis frakt, traktanalyse, e-postsupport og tilgang til AI-assistenter (MCP) for $2/måned, fakturert gjennom Shopify i en 30-dagers syklus. Avbryt når som helst.",
   "billing.current": "Nåværende plan",
   "billing.plan": "Plan",
   "billing.monthly": "Månedspris",
@@ -486,12 +486,12 @@ export const nb = {
   "billing.active": "Aktiv: {name}",
   "billing.plans": "Prisplaner",
   "billing.plansIntro":
-    "Gratis inkluderer kvantitetspauser, BOGO, gratisgaver, miks og match, pakkebyggere, mersalg, kuponger, båndmerker, Subscribe & Save, progressive gaver, tilpassede oppsett, tilbudsrapportering og A/B-testing. Pro-planen legger til e-poststøtte og tilgang til AI-assistent (MCP) – godkjenn kostnaden på $2 per måned i Shopify. Du kan gå tilbake til Gratis når som helst uten å installere på nytt.",
+    "Gratis inkluderer mengdetrapper, BOGO, gratisgaver, mix & match, pakkebyggere, oppsalg, kuponger, båndmerker, Subscribe & Save, progressive gaver, tilpassede oppsett, tilbudsrapportering og A/B-testing. Pro legger til tilpasning av butikkfronten (kunngjøringslinje, handlekurvskuff, kasse-upsell, tilpasset CSS/HTML, pop-ups, festet handlekurv, tilpassede regler), AI-anbefalinger, produkttillegg, gratis frakt, avansert traktanalyse, e-postsupport og tilgang til AI-assistenter (MCP) — godkjenn kostnaden på $2/måned i Shopify.",
   "billing.how": "Slik fungerer fakturering",
   "billing.howFree":
-    "Gratis inkluderer ubegrenset antall-pause, BOGO, gratis gave- og pakkebyggertilbud, miks og match, mersalg av produktsider og handlekurv, kuponger, båndmerker, Subscribe & Save, progressive gaver, rad-/paknings-/stablede oppsett med merkefarger, bildemerker, tilbudsrapportering, {{24} automatiske rabatter, testing, A/B lagre helsemonitor",
+    "Gratis inkluderer ubegrensede mengdetrapp-, BOGO-, gratisgave- og pakkebyggertilbud, mix & match, oppsalg på produktsider og i handlekurven, kuponger, båndmerker, Subscribe & Save, progressive gaver, rad-/radbrytnings-/stablede oppsett med merkefarger, bildemerker, tilbudsrapportering, A/B-testing, automatiske Shopify-rabatter, planlegging og butikkhelsemonitoren",
   "billing.howPro":
-    "Pro koster $2/måned og legger til e-postkundestøtte og MCP-tilgang for AI-assistenter – godkjenn belastningen i Shopify (faktureres ikke automatisk)",
+    "Pro koster $2/måned og legger til tilpasning av butikkfronten, kasse-oppsalg, AI-anbefalinger, produkttillegg, gratis frakt, avansert analyse, e-postkundestøtte og MCP-tilgang for AI-assistenter — godkjenn belastningen i Shopify (faktureres ikke automatisk)",
   "billing.howReturn": "Gå tilbake til Gratis når som helst fra denne siden",
   "billing.howRedemptions":
     "Rabattinnløsninger telles fra de synkroniserte automatiske Shopify-rabattene dine",
@@ -507,7 +507,8 @@ export const nb = {
   "billing.currentBadge": "Nåværende plan",
   "billing.freeCap":
     "Kjernetilbud, rapportering og A/B testing, merker, abonnementer, gaver og oppsett",
-  "billing.proCap": "E-poststøtte og AI-assistenter (MCP)",
+  "billing.proCap":
+    "Tilpasning av butikkfronten, kasse-oppsalg, analyse, e-postsupport & AI-assistenter (MCP)",
   "billing.freeF0":
     "Ubegrenset antall pauser, BOGO, miks og match, pakkebyggere og gratis gaver",
   "billing.freeF1": "Båndmerker, Subscribe & Save og progressive gratisgaver",
@@ -518,9 +519,11 @@ export const nb = {
   "billing.freeF5":
     "Automatisk Shopify rabattsynkronisering, planlegging og butikkhelsemonitor",
   "billing.proF0": "Alt i Gratis",
-  "billing.proF1": "E-postkundestøtte",
-  "billing.proF2": "Koble til AI-assistenter (MCP)",
-  "billing.proF3": "Hjelp med spørsmål om oppsett av tilbud",
+  "billing.proF1":
+    "Handlekurvskuff, kunngjøringslinje, pop-ups & tilpasset CSS/HTML",
+  "billing.proF2":
+    "Kasse-oppsalg, AI-anbefalinger, produkttillegg & gratis frakt",
+  "billing.proF3": "Traktanalyse, anbefalingsattribusjon & tilpassede regler",
   "support.title": "Support",
   "support.thanks":
     "Takk — meldingen din er mottatt. Hvis det trengs et svar, bruker vi e-posten på Shopify-medarbeiderkontoen din.",
@@ -619,7 +622,7 @@ export const nb = {
   "connect.revoke": "Tilbakekall",
   "connect.proRequired":
     "Tilkoblinger til AI-assistenter er inkludert i Pro-planen (2 $/måned). Oppgrader for å koble til Claude, ChatGPT, Cursor eller en annen MCP-klient.",
-  "billing.proF4": "Avbryt eller gå tilbake til Gratis når som helst",
+  "billing.proF4": "E-postsupport, AI-assistenter (MCP) & avbryt når som helst",
   "offers.abTitle": "A/B test",
   "offers.abHelp":
     "Del kunder mellom dine nåværende nivåer (variant A) og et andre sett med nivåer (variant B). Hver besøkende beholder den samme varianten, og kassen bruker den matchende Shopify Function-rabatten.",
@@ -657,4 +660,253 @@ export const nb = {
   "report.dailyTitle": "Daglige visninger (siste 30 dager)",
   "report.variantA": "Variant A",
   "report.viewsLower": "visninger",
+  "nav.storefront": "Butikkfront",
+  "nav.analytics": "Analyse",
+  "promotions.ai_recommendation": "AI-anbefalinger",
+  "promotions.aiRecommendationShort": "AI-tips",
+  "promotions.aiRecommendationDesc":
+    "Smarte produktanbefalinger på produktsider, i handlekurven og i kassen, med valgfrie rabatter.",
+  "promotions.aiRecommendationExample": "Fullfør looken · 10 % rabatt",
+  "promotions.add_on": "Produkttillegg",
+  "promotions.addOnShort": "Tillegg",
+  "promotions.addOnDesc":
+    "Ettklikks-tillegg som gaveinnpakning, prioritert behandling, forsendelsesbeskyttelse, garantier og abonnementsoppgraderinger.",
+  "promotions.addOnExample": "Gaveinnpakning · $4.99",
+  "promotions.free_shipping": "Gratis frakt",
+  "promotions.freeShippingShort": "Frakt",
+  "promotions.freeShippingDesc":
+    "Lås opp gratis frakt når handlekurven når en beløps- eller antallsgrense.",
+  "promotions.freeShippingExample": "Gratis frakt over $50",
+  "promotions.summaryAi": "{count} anbefaling(er) · {placement}",
+  "promotions.summaryAddOn": "{type}-tillegg",
+  "promotions.summaryFreeShipping": "Tilbud om gratis frakt",
+  "promotions.aiMode": "Anbefalingsstrategi",
+  "promotions.aiModeComplementary": "Komplementære produkter",
+  "promotions.aiModeFbt": "Ofte kjøpt sammen",
+  "promotions.aiModeTrending": "Trender nå",
+  "promotions.placement": "Plassering",
+  "promotions.placementProduct": "Produktside",
+  "promotions.placementCart": "Handlekurvskuff",
+  "promotions.placementCheckout": "Kasse / takk-siden",
+  "promotions.maxRecommendations": "Maks. anbefalinger",
+  "promotions.anchorProductsHelp": "Produkter der AI-anbefalinger vises.",
+  "promotions.recommendedProductsHelp":
+    "Produkter AI-en anbefaler sammen med hovedproduktene.",
+  "promotions.addonType": "Tilleggstype",
+  "promotions.addonGiftWrap": "Gaveinnpakning",
+  "promotions.addonPriorityProcessing": "Prioritert behandling",
+  "promotions.addonShippingProtection": "Forsendelsesbeskyttelse",
+  "promotions.addonWarranty": "Garanti",
+  "promotions.addonSubscriptionUpgrade": "Abonnementsoppgradering",
+  "promotions.addonHeadline": "Tilleggsoverskrift",
+  "promotions.addonDescription": "Tilleggsbeskrivelse",
+  "promotions.addonHelper":
+    "Ettklikks-tillegg som tilbys i handlekurven og i kassen. Produktene som velges ovenfor, er tilleggsproduktene.",
+  "promotions.freeShippingHeadline": "Overskrift for gratis frakt",
+  "promotions.freeShippingProductsHelp":
+    "Valgfrie produkter som kreves for gratis frakt. La stå tomt for å gjelde i hele butikken.",
+  "promotions.freeShippingThresholdHelp":
+    "Angi et minimumsbeløp, et minimumsantall eller begge. La begge stå tomme for gratis frakt på alle ordrer.",
+  "storefront.title": "Tilpasning av butikkfront",
+  "storefront.subtitle":
+    "Kunngjøringslinjer, handlekurvskuff, kasse-upsells, tilpasset CSS/HTML, pop-ups, festet handlekurv og tilpassede regler.",
+  "storefront.proRequired":
+    "Tilpasning av butikkfront er inkludert i Pro-planen. Din nåværende plan er {current}.",
+  "storefront.intro":
+    "Konfigurer Pro-nettbutikkopplevelsen. Endringer lagres i BundleStack og synkroniseres umiddelbart med butikkfronten og kassen.",
+  "storefront.saved": "Butikkfrontinnstillinger lagret.",
+  "storefront.save": "Lagre butikkfrontinnstillinger",
+  "storefront.previewNote":
+    "Pro-funksjoner skjules i butikkfronten til butikken er på Pro-planen.",
+  "storefront.announcementBar.title": "Kunngjøringslinje",
+  "storefront.announcementBar.desc":
+    "Banner øverst i butikken med valgfri lenke, lukkeknapp og målretting mot produkter eller handlekurv.",
+  "storefront.enable": "Aktiver denne funksjonen",
+  "storefront.announcementBar.text": "Kunngjøringstekst",
+  "storefront.announcementBar.linkText": "Lenketekst",
+  "storefront.announcementBar.linkUrl": "Lenke-URL",
+  "storefront.announcementBar.backgroundColor": "Bakgrunnsfarge",
+  "storefront.announcementBar.textColor": "Tekstfarge",
+  "storefront.announcementBar.dismissible": "Kan lukkes",
+  "storefront.announcementBar.showOn": "Vis på",
+  "storefront.announcementBar.showAll": "Alle sider",
+  "storefront.announcementBar.showHome": "Forside",
+  "storefront.announcementBar.showProduct": "Produktsider",
+  "storefront.announcementBar.showCart": "Handlekurvside",
+  "storefront.announcementBar.translations":
+    "Oversettelser (språk: tekst, én per linje)",
+  "storefront.announcementBar.translationsHelp":
+    "Eksempel: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Fremdriftslinje",
+  "storefront.progressBar.desc":
+    "Måler for gratis frakt eller gaveopplåsing som vises i kunngjøringslinjen og handlekurvskuffen.",
+  "storefront.progressBar.targetType": "Fremdriftsmål",
+  "storefront.progressBar.spend": "Handlekurvbeløp",
+  "storefront.progressBar.quantity": "Antall varer",
+  "storefront.progressBar.threshold": "Målgrense",
+  "storefront.progressBar.message": "Fremdriftsmelding",
+  "storefront.progressBar.achievedMessage": "Melding ved opplåsing",
+  "storefront.progressBar.showPercentage": "Vis prosent",
+  "storefront.cartDrawer.title": "Handlekurvskuff",
+  "storefront.cartDrawer.desc":
+    "Slide-over-handlekurv fra BundleStack med upsells, fremdriftslinje og automatisk åpning ved tillegg.",
+  "storefront.cartDrawer.heading": "Skufftittel",
+  "storefront.cartDrawer.subtitle": "Skuffundertittel",
+  "storefront.cartDrawer.upsellTitle": "Upsell-tittel",
+  "storefront.cartDrawer.showProgress": "Vis fremdriftslinje i skuffen",
+  "storefront.cartDrawer.progressThreshold": "Fremdriftsgrense for skuffen",
+  "storefront.cartDrawer.emptyText": "Melding ved tom handlekurv",
+  "storefront.cartDrawer.openOnAdd":
+    "Åpne skuffen etter tillegg i handlekurven",
+  "storefront.checkoutUpsell.title": "Kasse-upsell",
+  "storefront.checkoutUpsell.desc":
+    "Produkt-upsells med ett klikk på kassesiden og takk-siden.",
+  "storefront.checkoutUpsell.heading": "Tittel for kasse-upsell",
+  "storefront.checkoutUpsell.description": "Beskrivelse for kasse-upsell",
+  "storefront.checkoutUpsell.productIds": "Produkter for kasse-upsell",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Produkter som tilbys som tillegg med ett klikk i kassen.",
+  "storefront.checkoutUpsell.showInCheckout": "Vis i kassen",
+  "storefront.checkoutUpsell.showOnThankYou": "Vis på takk-siden",
+  "storefront.checkoutUpsell.thankYouTitle": "Tittel på takk-siden",
+  "storefront.checkoutUpsell.thankYouDescription": "Beskrivelse på takk-siden",
+  "storefront.checkoutUpsell.thankYouProductIds": "Produkter for takk-siden",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Produkter som tilbys som upsells med ett klikk etter kjøp på takk-siden.",
+  "storefront.customCss.title": "Tilpasset CSS",
+  "storefront.customCss.desc":
+    "Målrett BundleStack-butikkfrontklasser for å matche temaet ditt. Usikker CSS fjernes automatisk.",
+  "storefront.customCss.code": "CSS-regler",
+  "storefront.customHtml.title": "Tilpasset HTML",
+  "storefront.customHtml.desc":
+    "Legg inn tilpasset HTML i butikkfronten. Skript og hendelsesbehandlere fjernes automatisk.",
+  "storefront.customHtml.code": "HTML-snutt",
+  "storefront.customHtml.placement": "HTML-plassering",
+  "storefront.customHtml.top": "Toppen av siden",
+  "storefront.customHtml.bottom": "Bunnen av siden",
+  "storefront.customHtml.afterAnnouncement": "Under kunngjøringslinjen",
+  "storefront.popup.title": "Pop-ups",
+  "storefront.popup.desc":
+    "Tidsstyrt kampanjepopup med konfigurerbar frekvens og lenke.",
+  "storefront.popup.heading": "Popup-tittel",
+  "storefront.popup.body": "Popup-tekst",
+  "storefront.popup.buttonText": "Knapptekst",
+  "storefront.popup.buttonUrl": "Knapp-URL",
+  "storefront.popup.delaySeconds": "Forsinkelse (sekunder)",
+  "storefront.popup.frequency": "Frekvens",
+  "storefront.popup.session": "Én gang per økt",
+  "storefront.popup.once": "Én gang per kunde",
+  "storefront.popup.always": "Ved hvert besøk",
+  "storefront.stickyCart.title": "Festet handlekurv",
+  "storefront.stickyCart.desc":
+    "Vedvarende handlekurvknapp nederst i butikkfronten.",
+  "storefront.stickyCart.text": "Knapptekst",
+  "storefront.customRules.title": "Tilpassede regler",
+  "storefront.customRules.desc":
+    "Vis eller skjul butikkfrontfunksjoner basert på handlekurvens total, antall, URL, produkt, språk eller valuta.",
+  "storefront.customRules.addRule": "Legg til regel",
+  "storefront.customRules.remove": "Fjern regel",
+  "storefront.customRules.feature": "Funksjon",
+  "storefront.customRules.condition": "Betingelse",
+  "storefront.customRules.operator": "Operator",
+  "storefront.customRules.value": "Verdi",
+  "storefront.customRules.ruleHelp":
+    "Alle regler for en funksjon må samsvare. Uten regler er funksjonen alltid tilgjengelig.",
+  "storefront.customRules.feature.announcementBar": "Kunngjøringslinje",
+  "storefront.customRules.feature.progressBar": "Fremdriftslinje",
+  "storefront.customRules.feature.cartDrawer": "Handlekurvskuff",
+  "storefront.customRules.feature.popup": "Pop-ups",
+  "storefront.customRules.feature.stickyCart": "Festet handlekurv",
+  "storefront.customRules.feature.checkoutUpsell": "Kasse-upsell",
+  "storefront.customRules.condition.cart_total": "Handlekurvtotal",
+  "storefront.customRules.condition.cart_quantity": "Handlekurvantall",
+  "storefront.customRules.condition.url_contains": "URL inneholder",
+  "storefront.customRules.condition.product_id": "Produkt-ID",
+  "storefront.customRules.condition.locale": "Språk",
+  "storefront.customRules.condition.currency": "Valuta",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "er lik",
+  "storefront.customRules.operator.neq": "er ikke lik",
+  "storefront.customRules.operator.contains": "inneholder",
+  "storefront.multiCurrency.title": "Flere valutaer",
+  "storefront.multiCurrency.desc":
+    "Formater priser i kundens aktive Shopify-valuta.",
+  "storefront.multiLanguage.title": "Flerspråklighet",
+  "storefront.multiLanguage.desc":
+    "Vis oversatte tekster for kunngjøringslinjen basert på butikkfrontens språk.",
+  "storefront.multiLanguage.locales": "Språk (kommaseparert)",
+  "storefront.multiLanguage.translationsHint":
+    "Legg til oversettelser i innstillingene for kunngjøringslinjen som linjer i formatet språk: tekst.",
+  "analytics.title": "Analyse",
+  "analytics.subtitle":
+    "Traktresultater, anbefalingsattribusjon og optimaliseringsforslag fra butikkfronten og kampanjene dine.",
+  "analytics.proRequired":
+    "Avansert analyse er inkludert i Pro-planen. Din nåværende plan er {current}.",
+  "analytics.days": "Siste {days} dager",
+  "analytics.funnelTitle": "Traktresultater",
+  "analytics.funnelSubtitle":
+    "Visninger → klikk → tillegg i handlekurv → kasser → innløsninger.",
+  "analytics.impressions": "Visninger",
+  "analytics.clicks": "Klikk",
+  "analytics.addToCarts": "Tillegg i handlekurv",
+  "analytics.checkouts": "Kasser",
+  "analytics.redemptions": "Innløsninger",
+  "analytics.ctr": "Klikkfrekvens",
+  "analytics.atcRate": "Tilleggsfrekvens",
+  "analytics.checkoutRate": "Kassefrekvens",
+  "analytics.redemptionRate": "Innløsningsfrekvens",
+  "analytics.conversionRate": "Konverteringsgrad",
+  "analytics.funnelEmpty":
+    "Ingen traktthandelser ennå. Hendelser vises når kunder samhandler med tilbud, anbefalinger, tillegg og butikkfrontwidgeter.",
+  "analytics.recommendationTitle": "Anbefalingsresultater",
+  "analytics.recommendationSubtitle":
+    "Attribusjon etter tilbudstype, inkludert AI-anbefalinger, tillegg, gratis frakt og ofte kjøpt sammen.",
+  "analytics.recommendationEmpty":
+    "Ingen anbefalingsdata ennå. Aktiver et Pro-anbefalings- eller tilleggstilbud for å begynne å samle attribusjon.",
+  "analytics.type": "Tilbudstype",
+  "analytics.revenue": "Tilskrevet inntekt",
+  "analytics.source": "Kilde",
+  "analytics.storefrontWidgets": "Butikkfrontwidgeter",
+  "analytics.suggestionsTitle": "Optimaliseringsforslag",
+  "analytics.suggestionsSubtitle":
+    "Automatiske neste steg basert på trakt- og tilbudsresultatene dine.",
+  "analytics.suggestionsEmpty":
+    "Ingen forslag akkurat nå. Hold tilbud aktive for å samle nok aktivitet.",
+  "analytics.severity.high": "Høy prioritet",
+  "analytics.severity.medium": "Mulighet",
+  "analytics.severity.low": "Tips",
+  "analytics.suggestion.lowCtr": "Forbedre synligheten til tilbudet",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} får visninger, men få klikk ({rate} CTR). Prøv et sterkere båndmerke eller en tydeligere overskrift.",
+  "analytics.suggestion.lowAtc": "Styrk tilbudet",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} har en tilleggsfrekvens i handlekurv på {rate}. Vurder en større rabatt eller en pakke med et komplementært produkt.",
+  "analytics.suggestion.lowCheckout":
+    "Legg til insentiver etter tillegg i handlekurv",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Kunder legger til i handlekurven, men bare {rate} når kassen. Aktiver handlekurvskuffen med en upsell eller en grense for gratis frakt.",
+  "analytics.suggestion.noAi": "Aktiver AI-anbefalinger",
+  "analytics.suggestion.noAiDetail":
+    "Ingen AI-anbefalingstilbud er aktive. Legg til anbefalinger for komplementære produkter for å øke gjennomsnittlig ordreverdi.",
+  "analytics.suggestion.noAddOns": "Tilby produkttillegg",
+  "analytics.suggestion.noAddOnsDetail":
+    "Legg til tillegg som gaveinnpakning, garanti eller prioritert behandling for å øke ordreverdien med ett klikk.",
+  "analytics.suggestion.noFreeShipping": "Legg til en grense for gratis frakt",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Gratis frakt er et velprøvd insentiv for å fullføre handlekurven. Opprett et Pro-tilbud for gratis frakt for å oppmuntre til større handlekurver.",
+  "analytics.suggestion.bestType": "Skaler ditt beste tilbud",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} driver flest konverteringer ({rate}). Fremhev det i kunngjøringslinjen eller handlekurvskuffen.",
+  "analytics.suggestion.actionPromotions": "Administrer tilbud",
+  "analytics.suggestion.actionStorefront": "Åpne butikkfrontinnstillinger",
+  "analytics.suggestion.actionAddOffer": "Opprett tilbud",
+  "report.checkouts": "Kasser",
+  "report.checkoutRate": "Kassefrekvens",
+  "report.funnelTitle": "Konverteringstrakt",
+  "report.funnelImpressions": "Visninger",
+  "report.funnelClicks": "Klikk",
+  "report.funnelAddToCarts": "Tillegg i handlekurv",
+  "report.funnelCheckouts": "Kasser",
+  "report.funnelRedemptions": "Innløsninger",
 };

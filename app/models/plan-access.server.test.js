@@ -25,3 +25,15 @@ describe("planIncludesPromotionType", () => {
     expect(planIncludesPromotionType("starter", "bundle_builder")).toBe(true);
   });
 });
+describe("Pro-only promotion and storefront features", () => {
+  it("gates AI recommendations, add-ons, and free shipping to paid plans", () => {
+    expect(planIncludesPromotionType("free", "ai_recommendation")).toBe(false);
+    expect(planIncludesPromotionType("free", "add_on")).toBe(false);
+    expect(planIncludesPromotionType("free", "free_shipping")).toBe(false);
+    expect(planIncludesPromotionType("starter", "ai_recommendation")).toBe(
+      true,
+    );
+    expect(planIncludesPromotionType("pro", "add_on")).toBe(true);
+    expect(planIncludesPromotionType("pro", "free_shipping")).toBe(true);
+  });
+});

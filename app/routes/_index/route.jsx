@@ -59,7 +59,10 @@ export const meta = ({ data }) => {
     { property: "og:title", content: copy.meta.title },
     { property: "og:description", content: copy.meta.description },
     { property: "og:url", content: localizedUrl("/", locale) },
-    { property: "og:image", content: `${SITE_URL}/marketing/og.jpg` },
+    {
+      property: "og:image",
+      content: `${SITE_URL}/marketing/og.jpg?v=20270101`,
+    },
     { property: "og:image:width", content: "1200" },
     { property: "og:image:height", content: "675" },
     { property: "og:image:alt", content: copy.hero.imageAlt },
@@ -67,7 +70,10 @@ export const meta = ({ data }) => {
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: copy.meta.title },
     { name: "twitter:description", content: copy.meta.description },
-    { name: "twitter:image", content: `${SITE_URL}/marketing/og.jpg` },
+    {
+      name: "twitter:image",
+      content: `${SITE_URL}/marketing/og.jpg?v=20270101`,
+    },
     { name: "twitter:image:alt", content: copy.hero.imageAlt },
     {
       "script:ld+json": [
@@ -204,11 +210,11 @@ export default function App() {
               <picture>
                 <source
                   type="image/webp"
-                  srcSet="/marketing/storefront-features-700.webp 700w, /marketing/storefront-features.webp 1400w"
+                  srcSet="/marketing/storefront-features-700.webp?v=20270101 700w, /marketing/storefront-features.webp?v=20270101 1400w"
                   sizes="(max-width: 1120px) 100vw, 1072px"
                 />
                 <img
-                  src="/marketing/storefront-features.jpg"
+                  src="/marketing/storefront-features.jpg?v=20270101"
                   alt={copy.showcase.figureAlt}
                   width={1400}
                   height={788}
@@ -235,19 +241,19 @@ export default function App() {
               controls
               playsInline
               preload="metadata"
-              poster="/marketing/video-poster.jpg"
+              poster="/marketing/video-poster.jpg?v=20270101"
               width={1600}
               height={900}
               title={copy.demo.heading}
               aria-label={copy.demo.heading}
             >
               <source
-                src="/bundlestack-listing.mp4?v=20261229b"
+                src="/bundlestack-listing.mp4?v=20270101"
                 type="video/mp4"
               />
               <track
                 kind="captions"
-                src="/bundlestack-listing.vtt?v=20261229b"
+                src="/bundlestack-listing.vtt?v=20270101"
                 srcLang="en"
                 label="English"
                 default
@@ -306,11 +312,11 @@ export default function App() {
                 <picture>
                   <source
                     type="image/webp"
-                    srcSet="/marketing/dashboard-700.webp 700w, /marketing/dashboard.webp 1400w"
+                    srcSet="/marketing/analytics-700.webp 700w, /marketing/analytics.webp 1400w"
                     sizes="(max-width: 720px) 100vw, 540px"
                   />
                   <img
-                    src="/marketing/dashboard.jpg"
+                    src="/marketing/analytics.jpg"
                     alt={copy.features.shots[0]?.alt ?? ""}
                     width={1400}
                     height={788}
@@ -324,11 +330,11 @@ export default function App() {
                 <picture>
                   <source
                     type="image/webp"
-                    srcSet="/marketing/offers-700.webp 700w, /marketing/offers.webp 1400w"
+                    srcSet="/marketing/storefront-studio-700.webp 700w, /marketing/storefront-studio.webp 1400w"
                     sizes="(max-width: 720px) 100vw, 540px"
                   />
                   <img
-                    src="/marketing/offers.jpg"
+                    src="/marketing/storefront-studio.jpg"
                     alt={copy.features.shots[1]?.alt ?? ""}
                     width={1400}
                     height={788}

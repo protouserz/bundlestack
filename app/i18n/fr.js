@@ -57,7 +57,7 @@ export const fr = {
   "dashboard.reportingPeriod": "Période du rapport : {range}",
   "dashboard.promotionsAndCoupons": "Promotions et coupons",
   "dashboard.promotionsPaid":
-    "1 acheté = 1 offert, cadeaux, mix and match, créateurs de lots, souvent achetés ensemble et codes de remise au paiement.",
+    "1 acheté = 1 offert, cadeaux gratuits, mix and match, créateurs de lots, souvent achetés ensemble, recommandations IA, options de produits, livraison gratuite et codes de remise au paiement.",
   "dashboard.promotionsFree":
     "1 acheté = 1 offert, cadeaux, mix and match, créateurs de lots, souvent achetés ensemble et codes de remise au paiement sont inclus. Les acheteurs choisissent chaque pièce du mix and match sur la page produit.",
   "dashboard.refreshStats": "Actualiser les utilisations",
@@ -488,7 +488,7 @@ export const fr = {
   "billing.hosted":
     "Les changements de formule utilisent la page de formules hébergée par Shopify. Ouvrez Assistance ci-dessous pour approuver les 2 $/mois dans l’admin Shopify.",
   "billing.intro":
-    "L'application est gratuite avec tous les types d'offres, rapports et tests A/B. Pro ajoute une assistance par e-mail et un accès à l'assistant IA (MCP) pour 2 $/mois, facturés via Shopify sur un cycle de 30 jours. Annulez à tout moment.",
+    "Gratuit comprend les offres de base, les rapports et les tests A/B. Pro débloque les ventes incitatives du tiroir de panier, les ventes incitatives au paiement, les barres d’annonces, le CSS/HTML personnalisé, les pop-ups, les règles personnalisées, les recommandations IA, les options de produits, la livraison gratuite, les analyses de l’entonnoir, l’assistance par e-mail et l’accès à l’assistant IA (MCP) pour 2 $/mois, facturé via Shopify sur un cycle de 30 jours. Annulez à tout moment.",
   "billing.current": "Formule actuelle",
   "billing.plan": "Formule",
   "billing.monthly": "Prix mensuel",
@@ -497,12 +497,12 @@ export const fr = {
   "billing.active": "Actif : {name}",
   "billing.plans": "Formules tarifaires",
   "billing.plansIntro":
-    "Gratuit comprend des réductions de quantité, BOGO, des cadeaux gratuits, des mix & match, des créateurs de lots, des ventes incitatives, des coupons, des badges en ruban, Subscribe & Save, des cadeaux progressifs, des mises en page personnalisées, des rapports sur les offres et des tests A/B. Le forfait Pro ajoute une assistance par e-mail et un accès à l'assistant IA (MCP) – approuvez les frais de 2 $/mois en Shopify. Vous pouvez revenir à Free à tout moment sans réinstaller.",
+    "Gratuit comprend les remises par palier de quantité, 1 acheté = 1 offert, les cadeaux gratuits, le mix & match, les créateurs de lots, les ventes incitatives, les coupons, les badges en ruban, Subscribe & Save, les cadeaux progressifs, les mises en page personnalisées, les rapports sur les offres et les tests A/B. Pro ajoute la personnalisation de la vitrine (barre d’annonces, tiroir de panier, ventes incitatives au paiement, CSS/HTML personnalisé, pop-ups, panier fixe, règles personnalisées), les recommandations IA, les options de produits, la livraison gratuite, les analyses avancées de l’entonnoir, l’assistance par e-mail et l’accès à l’assistant IA (MCP) — approuvez les frais de 2 $/mois dans Shopify.",
   "billing.how": "Fonctionnement de la facturation",
   "billing.howFree":
     "Gratuit comprend des réductions de quantité illimitées, BOGO, des offres de cadeaux gratuits et de création d'offres groupées, des mix & match, des ventes incitatives de pages de produits et de paniers, des coupons, des badges en ruban, Subscribe & Save, des cadeaux progressifs, des mises en page en rangées/emballages/empilées avec les couleurs de la marque, des balises photo, des rapports sur les offres, des tests A/B, des remises automatiques Shopify, la planification et le moniteur de santé du magasin.",
   "billing.howPro":
-    "Pro coûte 2 $/mois et ajoute une assistance client par e-mail et un accès MCP pour les assistants IA – approuvez les frais dans Shopify (non facturé automatiquement)",
+    "Pro coûte 2 $/mois et ajoute la personnalisation de la vitrine, les ventes incitatives au paiement, les recommandations IA, les options de produits, la livraison gratuite, les analyses avancées, l’assistance client par e-mail et l’accès MCP pour les assistants IA — approuvez les frais dans Shopify (non facturé automatiquement)",
   "billing.howReturn": "Revenez à Gratuit à tout moment depuis cette page",
   "billing.howRedemptions":
     "Les utilisations de remise sont comptées à partir de vos remises automatiques Shopify synchronisées",
@@ -521,7 +521,8 @@ export const fr = {
   "billing.currentBadge": "Formule actuelle",
   "billing.freeCap":
     "Offres de base, rapports et tests A/B, badges, abonnements, cadeaux et mises en page",
-  "billing.proCap": "Assistance par e-mail et assistants IA (MCP)",
+  "billing.proCap":
+    "Personnalisation de la vitrine, ventes incitatives au paiement, analyses, assistance par e-mail et assistants IA (MCP)",
   "billing.freeF0":
     "Remises en quantité illimitées, BOGO, mix & match, créateurs de bundles et cadeaux gratuits",
   "billing.freeF1":
@@ -535,9 +536,12 @@ export const fr = {
   "billing.freeF5":
     "Synchronisation automatique des remises Shopify, planification et surveillance de l'état du magasin",
   "billing.proF0": "Tout ce qui est inclus dans Gratuit",
-  "billing.proF1": "Assistance client par e-mail",
-  "billing.proF2": "Connecter des assistants IA (MCP)",
-  "billing.proF3": "Aide pour les questions de configuration des offres",
+  "billing.proF1":
+    "Tiroir de panier, barre d’annonces, pop-ups et CSS/HTML personnalisé",
+  "billing.proF2":
+    "Ventes incitatives au paiement, recommandations IA, options de produits et livraison gratuite",
+  "billing.proF3":
+    "Analyses de l’entonnoir, attribution des recommandations et règles personnalisées",
   "support.title": "Assistance",
   "support.thanks":
     "Merci — votre message a bien été reçu. Si une réponse est nécessaire, nous utiliserons l’e-mail de votre compte personnel Shopify.",
@@ -637,7 +641,8 @@ export const fr = {
   "connect.revoke": "Révoquer",
   "connect.proRequired":
     "Les connexions aux assistants IA sont incluses dans le plan Pro (2 $/mois). Passez à Pro pour connecter Claude, ChatGPT, Cursor ou un autre client MCP.",
-  "billing.proF4": "Annuler ou revenir à Free à tout moment",
+  "billing.proF4":
+    "Assistance par e-mail, assistants IA (MCP) et annulation à tout moment",
   "offers.abTitle": "A/B essai",
   "offers.abHelp":
     "Répartissez les acheteurs entre vos niveaux actuels (variante A) et un deuxième ensemble de niveaux (variante B). Chaque visiteur conserve la même variante et le paiement applique la remise Shopify Function correspondante.",
@@ -676,4 +681,263 @@ export const fr = {
   "report.dailyTitle": "Vues quotidiennes (30 derniers jours)",
   "report.variantA": "Variante A",
   "report.viewsLower": "vues",
+  "nav.storefront": "Vitrine",
+  "nav.analytics": "Analyses",
+  "promotions.ai_recommendation": "Recommandations IA",
+  "promotions.aiRecommendationShort": "Recos IA",
+  "promotions.aiRecommendationDesc":
+    "Recommandations de produits intelligentes sur les pages produit, le panier et le paiement, avec remises facultatives.",
+  "promotions.aiRecommendationExample": "Complétez le look · -10 %",
+  "promotions.add_on": "Options de produits",
+  "promotions.addOnShort": "Options",
+  "promotions.addOnDesc":
+    "Options en un clic comme l’emballage cadeau, le traitement prioritaire, la protection d’expédition, les garanties et les mises à niveau d’abonnement.",
+  "promotions.addOnExample": "Emballage cadeau · 4,99 $",
+  "promotions.free_shipping": "Livraison gratuite",
+  "promotions.freeShippingShort": "Livraison",
+  "promotions.freeShippingDesc":
+    "Débloquez la livraison gratuite lorsque le panier atteint un seuil de dépense ou d’articles.",
+  "promotions.freeShippingExample": "Livraison gratuite dès 50 $",
+  "promotions.summaryAi": "{count} recommandation(s) · {placement}",
+  "promotions.summaryAddOn": "Option : {type}",
+  "promotions.summaryFreeShipping": "Offre de livraison gratuite",
+  "promotions.aiMode": "Stratégie de recommandation",
+  "promotions.aiModeComplementary": "Produits complémentaires",
+  "promotions.aiModeFbt": "Souvent achetés ensemble",
+  "promotions.aiModeTrending": "Tendances du moment",
+  "promotions.placement": "Emplacement",
+  "promotions.placementProduct": "Page produit",
+  "promotions.placementCart": "Tiroir de panier",
+  "promotions.placementCheckout": "Paiement / remerciement",
+  "promotions.maxRecommendations": "Recommandations max.",
+  "promotions.anchorProductsHelp":
+    "Produits sur lesquels les recommandations IA sont affichées.",
+  "promotions.recommendedProductsHelp":
+    "Produits recommandés par l’IA en complément des produits d’ancrage.",
+  "promotions.addonType": "Type d’option",
+  "promotions.addonGiftWrap": "Emballage cadeau",
+  "promotions.addonPriorityProcessing": "Traitement prioritaire",
+  "promotions.addonShippingProtection": "Protection d’expédition",
+  "promotions.addonWarranty": "Garantie",
+  "promotions.addonSubscriptionUpgrade": "Mise à niveau d’abonnement",
+  "promotions.addonHeadline": "Titre de l’option",
+  "promotions.addonDescription": "Description de l’option",
+  "promotions.addonHelper":
+    "Option en un clic proposée dans le panier et au paiement. Les produits sélectionnés ci-dessus sont les produits de l’option.",
+  "promotions.freeShippingHeadline": "Titre de la livraison gratuite",
+  "promotions.freeShippingProductsHelp":
+    "Produits facultatifs requis pour la livraison gratuite. Laissez vide pour l’appliquer à toute la boutique.",
+  "promotions.freeShippingThresholdHelp":
+    "Définissez un minimum de dépense, une quantité minimale, ou les deux. Laissez les deux vides pour la livraison gratuite sur toutes les commandes.",
+  "storefront.title": "Personnalisation de la vitrine",
+  "storefront.subtitle":
+    "Barres d’annonces, tiroir de panier, ventes incitatives au paiement, CSS/HTML personnalisés, pop-ups, panier fixe et règles personnalisées.",
+  "storefront.proRequired":
+    "La personnalisation de la vitrine est incluse dans la formule Pro. Votre formule actuelle est {current}.",
+  "storefront.intro":
+    "Configurez l’expérience vitrine Pro. Les modifications sont enregistrées dans BundleStack et synchronisées immédiatement avec votre vitrine et votre paiement.",
+  "storefront.saved": "Paramètres de la vitrine enregistrés.",
+  "storefront.save": "Enregistrer les paramètres de la vitrine",
+  "storefront.previewNote":
+    "Les fonctionnalités Pro sont masquées sur la vitrine tant que la boutique n’est pas sur la formule Pro.",
+  "storefront.announcementBar.title": "Barre d’annonces",
+  "storefront.announcementBar.desc":
+    "Bannière en haut de la boutique avec lien facultatif, bouton de fermeture et ciblage par produit/panier.",
+  "storefront.enable": "Activer cette fonctionnalité",
+  "storefront.announcementBar.text": "Texte de l’annonce",
+  "storefront.announcementBar.linkText": "Texte du lien",
+  "storefront.announcementBar.linkUrl": "URL du lien",
+  "storefront.announcementBar.backgroundColor": "Couleur d’arrière-plan",
+  "storefront.announcementBar.textColor": "Couleur du texte",
+  "storefront.announcementBar.dismissible": "Fermable",
+  "storefront.announcementBar.showOn": "Afficher sur",
+  "storefront.announcementBar.showAll": "Toutes les pages",
+  "storefront.announcementBar.showHome": "Page d’accueil",
+  "storefront.announcementBar.showProduct": "Pages produit",
+  "storefront.announcementBar.showCart": "Page du panier",
+  "storefront.announcementBar.translations":
+    "Traductions (locale : texte, une par ligne)",
+  "storefront.announcementBar.translationsHelp":
+    "Exemple : fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Barre de progression",
+  "storefront.progressBar.desc":
+    "Jauge de livraison gratuite ou de déblocage de cadeau affichée dans la barre d’annonces et le tiroir de panier.",
+  "storefront.progressBar.targetType": "Objectif de progression",
+  "storefront.progressBar.spend": "Dépense du panier",
+  "storefront.progressBar.quantity": "Quantité d’articles",
+  "storefront.progressBar.threshold": "Seuil cible",
+  "storefront.progressBar.message": "Message de progression",
+  "storefront.progressBar.achievedMessage": "Message de déblocage",
+  "storefront.progressBar.showPercentage": "Afficher le pourcentage",
+  "storefront.cartDrawer.title": "Tiroir de panier",
+  "storefront.cartDrawer.desc":
+    "Panier coulissant BundleStack avec ventes incitatives, barre de progression et ouverture à l’ajout.",
+  "storefront.cartDrawer.heading": "Titre du tiroir",
+  "storefront.cartDrawer.subtitle": "Sous-titre du tiroir",
+  "storefront.cartDrawer.upsellTitle": "Titre des ventes incitatives",
+  "storefront.cartDrawer.showProgress":
+    "Afficher la barre de progression dans le tiroir",
+  "storefront.cartDrawer.progressThreshold": "Seuil de progression du tiroir",
+  "storefront.cartDrawer.emptyText": "Message de panier vide",
+  "storefront.cartDrawer.openOnAdd": "Ouvrir le tiroir après l’ajout au panier",
+  "storefront.checkoutUpsell.title": "Ventes incitatives au paiement",
+  "storefront.checkoutUpsell.desc":
+    "Ventes incitatives de produits en un clic sur la page de paiement et la page de remerciement.",
+  "storefront.checkoutUpsell.heading":
+    "Titre des ventes incitatives au paiement",
+  "storefront.checkoutUpsell.description":
+    "Description des ventes incitatives au paiement",
+  "storefront.checkoutUpsell.productIds":
+    "Produits des ventes incitatives au paiement",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Produits proposés en un clic lors du paiement.",
+  "storefront.checkoutUpsell.showInCheckout": "Afficher pendant le paiement",
+  "storefront.checkoutUpsell.showOnThankYou":
+    "Afficher sur la page de remerciement",
+  "storefront.checkoutUpsell.thankYouTitle": "Titre de la page de remerciement",
+  "storefront.checkoutUpsell.thankYouDescription":
+    "Description de la page de remerciement",
+  "storefront.checkoutUpsell.thankYouProductIds":
+    "Produits de la page de remerciement",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Produits proposés en un clic après l’achat sur la page de remerciement.",
+  "storefront.customCss.title": "CSS personnalisé",
+  "storefront.customCss.desc":
+    "Ciblez les classes de la vitrine BundleStack pour correspondre à votre thème. Les CSS non sûrs sont supprimés automatiquement.",
+  "storefront.customCss.code": "Règles CSS",
+  "storefront.customHtml.title": "HTML personnalisé",
+  "storefront.customHtml.desc":
+    "Injectez du HTML personnalisé dans la vitrine. Les scripts et gestionnaires d’événements sont supprimés automatiquement.",
+  "storefront.customHtml.code": "Extrait HTML",
+  "storefront.customHtml.placement": "Emplacement du HTML",
+  "storefront.customHtml.top": "Haut de page",
+  "storefront.customHtml.bottom": "Bas de page",
+  "storefront.customHtml.afterAnnouncement": "Sous la barre d’annonces",
+  "storefront.popup.title": "Pop-ups",
+  "storefront.popup.desc":
+    "Pop-up de campagne différé avec fréquence et lien configurables.",
+  "storefront.popup.heading": "Titre du pop-up",
+  "storefront.popup.body": "Corps du pop-up",
+  "storefront.popup.buttonText": "Texte du bouton",
+  "storefront.popup.buttonUrl": "URL du bouton",
+  "storefront.popup.delaySeconds": "Délai (secondes)",
+  "storefront.popup.frequency": "Fréquence",
+  "storefront.popup.session": "Une fois par session",
+  "storefront.popup.once": "Une fois par client",
+  "storefront.popup.always": "À chaque visite",
+  "storefront.stickyCart.title": "Panier fixe",
+  "storefront.stickyCart.desc":
+    "Bouton de panier persistant affiché en bas de la vitrine.",
+  "storefront.stickyCart.text": "Texte du bouton",
+  "storefront.customRules.title": "Règles personnalisées",
+  "storefront.customRules.desc":
+    "Affichez ou masquez les fonctionnalités de la vitrine selon le total du panier, la quantité, l’URL, le produit, la locale ou la devise.",
+  "storefront.customRules.addRule": "Ajouter une règle",
+  "storefront.customRules.remove": "Supprimer la règle",
+  "storefront.customRules.feature": "Fonctionnalité",
+  "storefront.customRules.condition": "Condition",
+  "storefront.customRules.operator": "Opérateur",
+  "storefront.customRules.value": "Valeur",
+  "storefront.customRules.ruleHelp":
+    "Toutes les règles d’une fonctionnalité doivent correspondre. Sans règles, la fonctionnalité est toujours éligible.",
+  "storefront.customRules.feature.announcementBar": "Barre d’annonces",
+  "storefront.customRules.feature.progressBar": "Barre de progression",
+  "storefront.customRules.feature.cartDrawer": "Tiroir de panier",
+  "storefront.customRules.feature.popup": "Pop-ups",
+  "storefront.customRules.feature.stickyCart": "Panier fixe",
+  "storefront.customRules.feature.checkoutUpsell":
+    "Ventes incitatives au paiement",
+  "storefront.customRules.condition.cart_total": "Total du panier",
+  "storefront.customRules.condition.cart_quantity": "Quantité du panier",
+  "storefront.customRules.condition.url_contains": "L’URL contient",
+  "storefront.customRules.condition.product_id": "ID produit",
+  "storefront.customRules.condition.locale": "Locale",
+  "storefront.customRules.condition.currency": "Devise",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "égal à",
+  "storefront.customRules.operator.neq": "différent de",
+  "storefront.customRules.operator.contains": "contient",
+  "storefront.multiCurrency.title": "Multi-devises",
+  "storefront.multiCurrency.desc":
+    "Formatez les prix dans la devise Shopify active de l’acheteur.",
+  "storefront.multiLanguage.title": "Multi-langue",
+  "storefront.multiLanguage.desc":
+    "Affichez le texte traduit de la barre d’annonces selon la locale de la vitrine.",
+  "storefront.multiLanguage.locales": "Locales (séparées par des virgules)",
+  "storefront.multiLanguage.translationsHint":
+    "Ajoutez des traductions dans les paramètres de la barre d’annonces avec des lignes locale: texte.",
+  "analytics.title": "Analyses",
+  "analytics.subtitle":
+    "Performance de l’entonnoir, attribution des recommandations et suggestions d’optimisation depuis votre vitrine et vos promotions.",
+  "analytics.proRequired":
+    "Les analyses avancées sont incluses dans la formule Pro. Votre formule actuelle est {current}.",
+  "analytics.days": "{days} derniers jours",
+  "analytics.funnelTitle": "Performance de l’entonnoir",
+  "analytics.funnelSubtitle":
+    "Impressions → clics → ajouts au panier → paiements → utilisations.",
+  "analytics.impressions": "Impressions",
+  "analytics.clicks": "Clics",
+  "analytics.addToCarts": "Ajouts au panier",
+  "analytics.checkouts": "Paiements",
+  "analytics.redemptions": "Utilisations",
+  "analytics.ctr": "Taux de clic",
+  "analytics.atcRate": "Taux d’ajout au panier",
+  "analytics.checkoutRate": "Taux de passage au paiement",
+  "analytics.redemptionRate": "Taux d’utilisation",
+  "analytics.conversionRate": "Taux de conversion",
+  "analytics.funnelEmpty":
+    "Aucun événement d’entonnoir pour l’instant. Les événements apparaissent lorsque les acheteurs interagissent avec les offres, recommandations, options et widgets de la vitrine.",
+  "analytics.recommendationTitle": "Performance des recommandations",
+  "analytics.recommendationSubtitle":
+    "Attribution par type d’offre, y compris recommandations IA, options, livraison gratuite et souvent achetés ensemble.",
+  "analytics.recommendationEmpty":
+    "Aucune donnée de recommandation pour l’instant. Activez une offre de recommandation ou d’option Pro pour commencer à collecter l’attribution.",
+  "analytics.type": "Type d’offre",
+  "analytics.revenue": "Revenu attribué",
+  "analytics.source": "Source",
+  "analytics.storefrontWidgets": "Widgets de vitrine",
+  "analytics.suggestionsTitle": "Suggestions d’optimisation",
+  "analytics.suggestionsSubtitle":
+    "Étapes suivantes automatiques basées sur les performances de votre entonnoir et de vos offres.",
+  "analytics.suggestionsEmpty":
+    "Aucune suggestion pour le moment. Gardez des offres actives pour collecter suffisamment d’activité.",
+  "analytics.severity.high": "Priorité élevée",
+  "analytics.severity.medium": "Opportunité",
+  "analytics.severity.low": "Astuce",
+  "analytics.suggestion.lowCtr": "Améliorez la visibilité de l’offre",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} obtient des impressions mais peu de clics ({rate} de CTR). Essayez un badge ruban plus marquant ou un titre plus clair.",
+  "analytics.suggestion.lowAtc": "Renforcez l’offre",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} a un taux d’ajout au panier de {rate}. Envisagez une remise plus importante ou un lot avec un produit complémentaire.",
+  "analytics.suggestion.lowCheckout":
+    "Ajoutez des incitations après l’ajout au panier",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Les acheteurs ajoutent au panier mais seulement {rate} arrivent au paiement. Activez le tiroir de panier avec une vente incitative ou un seuil de livraison gratuite.",
+  "analytics.suggestion.noAi": "Activez les recommandations IA",
+  "analytics.suggestion.noAiDetail":
+    "Aucune offre de recommandation IA n’est active. Ajoutez des recommandations de produits complémentaires pour augmenter le panier moyen.",
+  "analytics.suggestion.noAddOns": "Proposez des options de produits",
+  "analytics.suggestion.noAddOnsDetail":
+    "Ajoutez une option emballage cadeau, garantie ou traitement prioritaire pour augmenter la valeur de commande en un clic.",
+  "analytics.suggestion.noFreeShipping":
+    "Ajoutez un seuil de livraison gratuite",
+  "analytics.suggestion.noFreeShippingDetail":
+    "La livraison gratuite est une incitation éprouvée à finaliser le panier. Créez une offre de livraison gratuite Pro pour encourager les paniers plus volumineux.",
+  "analytics.suggestion.bestType": "Développez votre meilleure offre",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} génère le plus de conversions ({rate}). Mettez-la en avant dans votre barre d’annonces ou votre tiroir de panier.",
+  "analytics.suggestion.actionPromotions": "Gérer les offres",
+  "analytics.suggestion.actionStorefront":
+    "Ouvrir les paramètres de la vitrine",
+  "analytics.suggestion.actionAddOffer": "Créer une offre",
+  "report.checkouts": "Paiements",
+  "report.checkoutRate": "Taux de passage au paiement",
+  "report.funnelTitle": "Entonnoir de conversion",
+  "report.funnelImpressions": "Impressions",
+  "report.funnelClicks": "Clics",
+  "report.funnelAddToCarts": "Ajouts au panier",
+  "report.funnelCheckouts": "Paiements",
+  "report.funnelRedemptions": "Utilisations",
 };

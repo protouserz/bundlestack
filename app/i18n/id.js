@@ -55,7 +55,7 @@ export const id = {
   "dashboard.reportingPeriod": "Periode laporan: {range}",
   "dashboard.promotionsAndCoupons": "Promosi dan kupon",
   "dashboard.promotionsPaid":
-    "BOGO, hadiah gratis, campur dan cocokkan, pembuat bundel, sering dibeli bersama, dan kode diskon checkout.",
+    "BOGO, hadiah gratis, mix and match, pembuat bundel, sering dibeli bersama, rekomendasi AI, tambahan produk, pengiriman gratis, dan kode diskon checkout.",
   "dashboard.promotionsFree":
     "BOGO, hadiah gratis, mix and match, pembuat bundel, sering dibeli bersama, dan kode diskon checkout sudah termasuk. Pembeli memilih setiap bagian mix and match di halaman produk.",
   "dashboard.refreshStats": "Segarkan statistik penukaran",
@@ -481,7 +481,7 @@ export const id = {
   "billing.hosted":
     "Perubahan paket memakai halaman paket yang di-host Shopify. Buka Dukungan di bawah untuk menyetujui biaya $2/bulan di admin Shopify.",
   "billing.intro":
-    "Aplikasi ini gratis dengan semua jenis penawaran, pelaporan, dan A/B pengujian. Pro menambahkan dukungan email dan akses asisten AI (MCP) seharga $2/bulan, ditagih melalui Shopify dalam siklus 30 hari. Batalkan kapan saja.",
+    "Gratis mencakup penawaran inti, pelaporan, dan pengujian A/B. Pro membuka upsell laci keranjang, upsell checkout, bilah pengumuman, CSS/HTML kustom, pop-up, aturan kustom, rekomendasi AI, tambahan produk, pengiriman gratis, analitik funnel, dukungan email, dan akses asisten AI (MCP) seharga $2/bulan, ditagih melalui Shopify dalam siklus 30 hari. Batalkan kapan saja.",
   "billing.current": "Paket saat ini",
   "billing.plan": "Paket",
   "billing.monthly": "Harga bulanan",
@@ -490,12 +490,12 @@ export const id = {
   "billing.active": "Aktif: {name}",
   "billing.plans": "Paket harga",
   "billing.plansIntro":
-    "Gratis termasuk jeda kuantitas, BOGO, hadiah gratis, padu padan, pembuat paket, peningkatan penjualan, kupon, lencana pita, Subscribe & Save, hadiah progresif, tata letak khusus, pelaporan penawaran, dan pengujian A/B. Paket Pro menambahkan dukungan email dan akses asisten AI (MCP) — menyetujui biaya $2/bulan di Shopify. Anda dapat kembali ke Gratis kapan saja tanpa menginstal ulang.",
+    "Gratis mencakup jeda kuantitas, BOGO, hadiah gratis, mix & match, pembuat bundel, upsell, kupon, lencana pita, Subscribe & Save, hadiah progresif, tata letak kustom, pelaporan penawaran, dan pengujian A/B. Pro menambahkan kustomisasi etalase (bilah pengumuman, laci keranjang, upsell checkout, CSS/HTML kustom, pop-up, keranjang lengket, aturan kustom), rekomendasi AI, tambahan produk, pengiriman gratis, analitik funnel lanjutan, dukungan email, dan akses asisten AI (MCP) — setujui biaya $2/bulan di Shopify.",
   "billing.how": "Cara kerja tagihan",
   "billing.howFree":
     "Gratis mencakup jeda jumlah tak terbatas, BOGO, hadiah gratis, dan penawaran pembuat bundel, padupadan, peningkatan penjualan halaman produk dan keranjang, kupon, lencana pita, Subscribe & Save, hadiah progresif, tata letak baris/bungkus/tumpuk dengan warna merek, tag foto, pelaporan penawaran, pengujian A/B, diskon Shopify otomatis, penjadwalan, dan monitor kesehatan toko",
   "billing.howPro":
-    "Pro berharga $2/bulan dan menambahkan dukungan pelanggan email dan akses MCP untuk asisten AI — setujui tagihan di Shopify (tidak ditagih secara otomatis)",
+    "Pro berharga $2/bulan dan menambahkan kustomisasi etalase, upsell checkout, rekomendasi AI, tambahan produk, pengiriman gratis, analitik lanjutan, dukungan pelanggan email, dan akses MCP untuk asisten AI — setujui biaya di Shopify (tidak ditagih otomatis)",
   "billing.howReturn": "Kembali ke Gratis kapan saja dari halaman ini",
   "billing.howRedemptions":
     "Penukaran diskon dihitung dari diskon otomatis Shopify yang tersinkron",
@@ -511,7 +511,8 @@ export const id = {
   "billing.currentBadge": "Paket saat ini",
   "billing.freeCap":
     "Penawaran inti, pelaporan & pengujian A/B, lencana, langganan, hadiah & tata letak",
-  "billing.proCap": "Dukungan email & asisten AI (MCP)",
+  "billing.proCap":
+    "Kustomisasi etalase, upsell checkout, analitik, dukungan email & asisten AI (MCP)",
   "billing.freeF0":
     "Istirahat, BOGO, padu padan, pembuat bundel & hadiah gratis dalam jumlah tak terbatas",
   "billing.freeF1": "Lencana pita, Subscribe & Save & hadiah gratis progresif",
@@ -523,9 +524,10 @@ export const id = {
   "billing.freeF5":
     "Sinkronisasi diskon Shopify otomatis, penjadwalan & pemantauan kesehatan toko",
   "billing.proF0": "Semua yang ada di Gratis",
-  "billing.proF1": "Dukungan pelanggan email",
-  "billing.proF2": "Hubungkan asisten AI (MCP)",
-  "billing.proF3": "Bantuan untuk pertanyaan penyiapan penawaran",
+  "billing.proF1": "Laci keranjang, bilah pengumuman, pop-up & CSS/HTML kustom",
+  "billing.proF2":
+    "Upsell checkout, rekomendasi AI, tambahan & pengiriman gratis",
+  "billing.proF3": "Analitik funnel, atribusi rekomendasi & aturan kustom",
   "support.title": "Dukungan",
   "support.thanks":
     "Terima kasih — pesan Anda sudah diterima. Jika perlu balasan, kami akan memakai email di akun staf Shopify Anda.",
@@ -625,7 +627,7 @@ export const id = {
   "connect.revoke": "Cabut",
   "connect.proRequired":
     "Koneksi asisten AI disertakan dalam paket Pro ($2/bulan). Tingkatkan paket untuk menghubungkan Claude, ChatGPT, Cursor, atau klien MCP lainnya.",
-  "billing.proF4": "Batalkan atau kembali ke Gratis kapan saja",
+  "billing.proF4": "Dukungan email, asisten AI (MCP) & batalkan kapan saja",
   "offers.abTitle": "A/B tes",
   "offers.abHelp":
     "Pisahkan pembeli antara tingkatan Anda saat ini (Varian A) dan rangkaian tingkatan kedua (Varian B). Setiap pengunjung menggunakan varian yang sama, dan pembayaran menerapkan diskon Shopify Function yang sesuai.",
@@ -664,4 +666,254 @@ export const id = {
   "report.dailyTitle": "Penayangan harian (30 hari terakhir)",
   "report.variantA": "Varian A",
   "report.viewsLower": "dilihat",
+  "nav.storefront": "Etalase",
+  "nav.analytics": "Analitik",
+  "promotions.ai_recommendation": "Rekomendasi AI",
+  "promotions.aiRecommendationShort": "Rek AI",
+  "promotions.aiRecommendationDesc":
+    "Rekomendasi produk pintar di halaman produk, keranjang, dan checkout dengan diskon opsional.",
+  "promotions.aiRecommendationExample": "Lengkapi tampilan · diskon 10%",
+  "promotions.add_on": "Tambahan produk",
+  "promotions.addOnShort": "Tambahan",
+  "promotions.addOnDesc":
+    "Tambahan sekali klik seperti bungkus kado, pemrosesan prioritas, perlindungan pengiriman, garansi, dan peningkatan langganan.",
+  "promotions.addOnExample": "Bungkus kado · $4.99",
+  "promotions.free_shipping": "Pengiriman gratis",
+  "promotions.freeShippingShort": "Pengiriman",
+  "promotions.freeShippingDesc":
+    "Buka pengiriman gratis saat keranjang mencapai ambang belanja atau jumlah barang.",
+  "promotions.freeShippingExample": "Gratis ongkir di atas $50",
+  "promotions.summaryAi": "{count} rekomendasi · {placement}",
+  "promotions.summaryAddOn": "Tambahan {type}",
+  "promotions.summaryFreeShipping": "Penawaran pengiriman gratis",
+  "promotions.aiMode": "Strategi rekomendasi",
+  "promotions.aiModeComplementary": "Produk pelengkap",
+  "promotions.aiModeFbt": "Sering dibeli bersama",
+  "promotions.aiModeTrending": "Sedang tren",
+  "promotions.placement": "Penempatan",
+  "promotions.placementProduct": "Halaman produk",
+  "promotions.placementCart": "Laci keranjang",
+  "promotions.placementCheckout": "Checkout / terima kasih",
+  "promotions.maxRecommendations": "Maks. rekomendasi",
+  "promotions.anchorProductsHelp": "Produk tempat rekomendasi AI ditampilkan.",
+  "promotions.recommendedProductsHelp":
+    "Produk yang direkomendasikan AI bersama produk jangkar.",
+  "promotions.addonType": "Jenis tambahan",
+  "promotions.addonGiftWrap": "Bungkus kado",
+  "promotions.addonPriorityProcessing": "Pemrosesan prioritas",
+  "promotions.addonShippingProtection": "Perlindungan pengiriman",
+  "promotions.addonWarranty": "Garansi",
+  "promotions.addonSubscriptionUpgrade": "Peningkatan langganan",
+  "promotions.addonHeadline": "Judul tambahan",
+  "promotions.addonDescription": "Deskripsi tambahan",
+  "promotions.addonHelper":
+    "Tambahan sekali klik yang ditawarkan di keranjang dan checkout. Produk yang dipilih di atas adalah produk tambahan.",
+  "promotions.freeShippingHeadline": "Judul pengiriman gratis",
+  "promotions.freeShippingProductsHelp":
+    "Produk opsional yang diperlukan untuk pengiriman gratis. Biarkan kosong untuk berlaku di seluruh toko.",
+  "promotions.freeShippingThresholdHelp":
+    "Tetapkan minimum belanja, minimum kuantitas, atau keduanya. Biarkan keduanya kosong untuk pengiriman gratis di setiap pesanan.",
+  "storefront.title": "Kustomisasi etalase",
+  "storefront.subtitle":
+    "Bilah pengumuman, laci keranjang, upsell checkout, CSS/HTML kustom, pop-up, keranjang lengket, dan aturan kustom.",
+  "storefront.proRequired":
+    "Kustomisasi etalase termasuk dalam paket Pro. Paket Anda saat ini adalah {current}.",
+  "storefront.intro":
+    "Konfigurasikan pengalaman etalase Pro. Perubahan disimpan ke BundleStack dan disinkronkan ke etalase dan checkout Anda segera.",
+  "storefront.saved": "Setelan etalase disimpan.",
+  "storefront.save": "Simpan setelan etalase",
+  "storefront.previewNote":
+    "Fitur Pro disembunyikan di etalase sampai toko menggunakan paket Pro.",
+  "storefront.announcementBar.title": "Bilah pengumuman",
+  "storefront.announcementBar.desc":
+    "Spanduk di bagian atas toko dengan tautan, tombol tutup, dan penargetan produk/keranjang opsional.",
+  "storefront.enable": "Aktifkan fitur ini",
+  "storefront.announcementBar.text": "Teks pengumuman",
+  "storefront.announcementBar.linkText": "Teks tautan",
+  "storefront.announcementBar.linkUrl": "URL tautan",
+  "storefront.announcementBar.backgroundColor": "Warna latar belakang",
+  "storefront.announcementBar.textColor": "Warna teks",
+  "storefront.announcementBar.dismissible": "Dapat ditutup",
+  "storefront.announcementBar.showOn": "Tampilkan di",
+  "storefront.announcementBar.showAll": "Semua halaman",
+  "storefront.announcementBar.showHome": "Halaman beranda",
+  "storefront.announcementBar.showProduct": "Halaman produk",
+  "storefront.announcementBar.showCart": "Halaman keranjang",
+  "storefront.announcementBar.translations":
+    "Terjemahan (lokal: teks, satu per baris)",
+  "storefront.announcementBar.translationsHelp":
+    "Contoh: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Bilah kemajuan",
+  "storefront.progressBar.desc":
+    "Pengukur pengiriman gratis atau pembukaan hadiah yang ditampilkan di bilah pengumuman dan laci keranjang.",
+  "storefront.progressBar.targetType": "Target kemajuan",
+  "storefront.progressBar.spend": "Belanja keranjang",
+  "storefront.progressBar.quantity": "Kuantitas barang",
+  "storefront.progressBar.threshold": "Ambang target",
+  "storefront.progressBar.message": "Pesan kemajuan",
+  "storefront.progressBar.achievedMessage": "Pesan saat terbuka",
+  "storefront.progressBar.showPercentage": "Tampilkan persentase",
+  "storefront.cartDrawer.title": "Laci keranjang",
+  "storefront.cartDrawer.desc":
+    "Keranjang slide-over BundleStack dengan upsell, bilah kemajuan, dan perilaku buka saat ditambah.",
+  "storefront.cartDrawer.heading": "Judul laci",
+  "storefront.cartDrawer.subtitle": "Subjudul laci",
+  "storefront.cartDrawer.upsellTitle": "Judul upsell",
+  "storefront.cartDrawer.showProgress": "Tampilkan bilah kemajuan di laci",
+  "storefront.cartDrawer.progressThreshold": "Ambang kemajuan laci",
+  "storefront.cartDrawer.emptyText": "Pesan keranjang kosong",
+  "storefront.cartDrawer.openOnAdd": "Buka laci setelah tambah ke keranjang",
+  "storefront.checkoutUpsell.title": "Upsell checkout",
+  "storefront.checkoutUpsell.desc":
+    "Upsell produk sekali klik di halaman checkout dan halaman terima kasih.",
+  "storefront.checkoutUpsell.heading": "Judul upsell checkout",
+  "storefront.checkoutUpsell.description": "Deskripsi upsell checkout",
+  "storefront.checkoutUpsell.productIds": "Produk upsell checkout",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Produk yang ditawarkan sebagai tambahan sekali klik selama checkout.",
+  "storefront.checkoutUpsell.showInCheckout": "Tampilkan selama checkout",
+  "storefront.checkoutUpsell.showOnThankYou":
+    "Tampilkan di halaman terima kasih",
+  "storefront.checkoutUpsell.thankYouTitle": "Judul halaman terima kasih",
+  "storefront.checkoutUpsell.thankYouDescription":
+    "Deskripsi halaman terima kasih",
+  "storefront.checkoutUpsell.thankYouProductIds": "Produk halaman terima kasih",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Produk yang ditawarkan sebagai upsell pasca-pembelian sekali klik di halaman terima kasih.",
+  "storefront.customCss.title": "CSS kustom",
+  "storefront.customCss.desc":
+    "Targetkan kelas etalase BundleStack agar cocok dengan tema Anda. CSS tidak aman dihapus otomatis.",
+  "storefront.customCss.code": "Aturan CSS",
+  "storefront.customHtml.title": "HTML kustom",
+  "storefront.customHtml.desc":
+    "Sisipkan HTML kustom ke etalase. Skrip dan penangan peristiwa dihapus otomatis.",
+  "storefront.customHtml.code": "Cuplikan HTML",
+  "storefront.customHtml.placement": "Penempatan HTML",
+  "storefront.customHtml.top": "Atas halaman",
+  "storefront.customHtml.bottom": "Bawah halaman",
+  "storefront.customHtml.afterAnnouncement": "Di bawah bilah pengumuman",
+  "storefront.popup.title": "Pop-up",
+  "storefront.popup.desc":
+    "Pop-up kampanye berjeda dengan frekuensi dan tautan yang dapat dikonfigurasi.",
+  "storefront.popup.heading": "Judul pop-up",
+  "storefront.popup.body": "Isi pop-up",
+  "storefront.popup.buttonText": "Teks tombol",
+  "storefront.popup.buttonUrl": "URL tombol",
+  "storefront.popup.delaySeconds": "Jeda (detik)",
+  "storefront.popup.frequency": "Frekuensi",
+  "storefront.popup.session": "Sekali per sesi",
+  "storefront.popup.once": "Sekali per pelanggan",
+  "storefront.popup.always": "Setiap kunjungan",
+  "storefront.stickyCart.title": "Keranjang lengket",
+  "storefront.stickyCart.desc":
+    "Tombol keranjang permanen yang ditampilkan di bagian bawah etalase.",
+  "storefront.stickyCart.text": "Teks tombol",
+  "storefront.customRules.title": "Aturan kustom",
+  "storefront.customRules.desc":
+    "Tampilkan atau sembunyikan fitur etalase berdasarkan total keranjang, kuantitas, URL, produk, lokal, atau mata uang.",
+  "storefront.customRules.addRule": "Tambah aturan",
+  "storefront.customRules.remove": "Hapus aturan",
+  "storefront.customRules.feature": "Fitur",
+  "storefront.customRules.condition": "Kondisi",
+  "storefront.customRules.operator": "Operator",
+  "storefront.customRules.value": "Nilai",
+  "storefront.customRules.ruleHelp":
+    "Semua aturan untuk suatu fitur harus cocok. Tanpa aturan berarti fitur selalu memenuhi syarat.",
+  "storefront.customRules.feature.announcementBar": "Bilah pengumuman",
+  "storefront.customRules.feature.progressBar": "Bilah kemajuan",
+  "storefront.customRules.feature.cartDrawer": "Laci keranjang",
+  "storefront.customRules.feature.popup": "Pop-up",
+  "storefront.customRules.feature.stickyCart": "Keranjang lengket",
+  "storefront.customRules.feature.checkoutUpsell": "Upsell checkout",
+  "storefront.customRules.condition.cart_total": "Total keranjang",
+  "storefront.customRules.condition.cart_quantity": "Kuantitas keranjang",
+  "storefront.customRules.condition.url_contains": "URL berisi",
+  "storefront.customRules.condition.product_id": "ID produk",
+  "storefront.customRules.condition.locale": "Lokal",
+  "storefront.customRules.condition.currency": "Mata uang",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "sama dengan",
+  "storefront.customRules.operator.neq": "tidak sama dengan",
+  "storefront.customRules.operator.contains": "berisi",
+  "storefront.multiCurrency.title": "Multi-mata uang",
+  "storefront.multiCurrency.desc":
+    "Format harga dalam mata uang Shopify aktif pembeli.",
+  "storefront.multiLanguage.title": "Multi-bahasa",
+  "storefront.multiLanguage.desc":
+    "Sajikan teks bilah pengumuman yang diterjemahkan sesuai lokal etalase.",
+  "storefront.multiLanguage.locales": "Lokal (pisahkan dengan koma)",
+  "storefront.multiLanguage.translationsHint":
+    "Tambahkan terjemahan di setelan bilah pengumuman menggunakan baris lokal: teks.",
+  "analytics.title": "Analitik",
+  "analytics.subtitle":
+    "Performa funnel, atribusi rekomendasi, dan saran optimasi dari etalase dan promosi Anda.",
+  "analytics.proRequired":
+    "Analitik lanjutan termasuk dalam paket Pro. Paket Anda saat ini adalah {current}.",
+  "analytics.days": "{days} hari terakhir",
+  "analytics.funnelTitle": "Performa funnel",
+  "analytics.funnelSubtitle":
+    "Tayangan → klik → tambah ke keranjang → checkout → penukaran.",
+  "analytics.impressions": "Tayangan",
+  "analytics.clicks": "Klik",
+  "analytics.addToCarts": "Tambah ke keranjang",
+  "analytics.checkouts": "Checkout",
+  "analytics.redemptions": "Penukaran",
+  "analytics.ctr": "Tingkat klik",
+  "analytics.atcRate": "Tingkat tambah ke keranjang",
+  "analytics.checkoutRate": "Tingkat checkout",
+  "analytics.redemptionRate": "Tingkat penukaran",
+  "analytics.conversionRate": "Tingkat konversi",
+  "analytics.funnelEmpty":
+    "Belum ada peristiwa funnel. Peristiwa muncul saat pembeli berinteraksi dengan penawaran, rekomendasi, tambahan, dan widget etalase.",
+  "analytics.recommendationTitle": "Performa rekomendasi",
+  "analytics.recommendationSubtitle":
+    "Atribusi berdasarkan jenis penawaran, termasuk rekomendasi AI, tambahan, pengiriman gratis, dan sering dibeli bersama.",
+  "analytics.recommendationEmpty":
+    "Belum ada data rekomendasi. Aktifkan penawaran rekomendasi atau tambahan Pro untuk mulai mengumpulkan atribusi.",
+  "analytics.type": "Jenis penawaran",
+  "analytics.revenue": "Pendapatan teratribusi",
+  "analytics.source": "Sumber",
+  "analytics.storefrontWidgets": "Widget etalase",
+  "analytics.suggestionsTitle": "Saran optimasi",
+  "analytics.suggestionsSubtitle":
+    "Langkah berikutnya otomatis berdasarkan performa funnel dan penawaran Anda.",
+  "analytics.suggestionsEmpty":
+    "Tidak ada saran saat ini. Biarkan penawaran tetap aktif untuk mengumpulkan cukup aktivitas.",
+  "analytics.severity.high": "Prioritas tinggi",
+  "analytics.severity.medium": "Peluang",
+  "analytics.severity.low": "Tips",
+  "analytics.suggestion.lowCtr": "Tingkatkan visibilitas penawaran",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} mendapat tayangan tetapi sedikit klik ({rate} CTR). Coba lencana pita yang lebih menonjol atau judul yang lebih jelas.",
+  "analytics.suggestion.lowAtc": "Perkuat penawaran",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} memiliki tingkat tambah ke keranjang {rate}. Pertimbangkan diskon lebih besar atau bundel dengan produk pelengkap.",
+  "analytics.suggestion.lowCheckout":
+    "Tambahkan insentif pasca tambah ke keranjang",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Pembeli menambah ke keranjang tetapi hanya {rate} yang mencapai checkout. Aktifkan laci keranjang dengan upsell atau ambang pengiriman gratis.",
+  "analytics.suggestion.noAi": "Aktifkan rekomendasi AI",
+  "analytics.suggestion.noAiDetail":
+    "Tidak ada penawaran rekomendasi AI yang aktif. Tambahkan rekomendasi produk pelengkap untuk meningkatkan nilai pesanan rata-rata.",
+  "analytics.suggestion.noAddOns": "Tawarkan tambahan produk",
+  "analytics.suggestion.noAddOnsDetail":
+    "Tambahkan tambahan bungkus kado, garansi, atau pemrosesan prioritas untuk menaikkan nilai pesanan sekali klik.",
+  "analytics.suggestion.noFreeShipping": "Tambahkan ambang pengiriman gratis",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Pengiriman gratis adalah insentif penyelesaian keranjang yang terbukti. Buat penawaran pengiriman gratis Pro untuk mendorong keranjang lebih besar.",
+  "analytics.suggestion.bestType": "Skalakan penawaran terbaik Anda",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} mendorong konversi terbanyak ({rate}). Tampilkan di bilah pengumuman atau laci keranjang Anda.",
+  "analytics.suggestion.actionPromotions": "Kelola penawaran",
+  "analytics.suggestion.actionStorefront": "Buka setelan etalase",
+  "analytics.suggestion.actionAddOffer": "Buat penawaran",
+  "report.checkouts": "Checkout",
+  "report.checkoutRate": "Tingkat checkout",
+  "report.funnelTitle": "Funnel konversi",
+  "report.funnelImpressions": "Tayangan",
+  "report.funnelClicks": "Klik",
+  "report.funnelAddToCarts": "Tambah ke keranjang",
+  "report.funnelCheckouts": "Checkout",
+  "report.funnelRedemptions": "Penukaran",
 };

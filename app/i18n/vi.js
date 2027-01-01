@@ -53,7 +53,7 @@ export const vi = {
   "dashboard.reportingPeriod": "Kỳ báo cáo: {range}",
   "dashboard.promotionsAndCoupons": "Khuyến mãi và mã giảm giá",
   "dashboard.promotionsPaid":
-    "Mua 1 tặng 1, quà tặng, phối hợp sản phẩm, bộ dựng combo, thường mua cùng nhau, và mã giảm giá khi thanh toán.",
+    "BOGO, quà tặng miễn phí, kết hợp và kết hợp, trình tạo gói, thường được mua cùng nhau, đề xuất AI, sản phẩm bổ sung, miễn phí vận chuyển và mã giảm giá khi thanh toán.",
   "dashboard.promotionsFree":
     "BOGO, quà tặng miễn phí, mix and match, trình tạo gói, thường được mua cùng và mã giảm giá khi thanh toán đều được bao gồm. Người mua chọn từng phần mix and match trên trang sản phẩm.",
   "dashboard.refreshStats": "Làm mới số lần dùng giảm giá",
@@ -477,7 +477,7 @@ export const vi = {
   "billing.hosted":
     "Đổi gói dùng trang gói do Shopify lưu trữ. Mở Hỗ trợ bên dưới để phê duyệt phí $2/tháng trong trang quản trị Shopify.",
   "billing.intro":
-    "Ứng dụng này miễn phí với mọi loại ưu đãi, báo cáo và thử nghiệm A/B. Pro bổ sung thêm hỗ trợ qua email và quyền truy cập trợ lý AI (MCP) với giá 2 USD/tháng, thanh toán qua Shopify trong chu kỳ 30 ngày. Hủy bỏ bất cứ lúc nào.",
+    "Miễn phí bao gồm ưu đãi cốt lõi, báo cáo và thử nghiệm A/B. Pro mở khóa bán thêm trong ngăn kéo giỏ hàng, bán thêm khi thanh toán, thanh thông báo, CSS/HTML tùy chỉnh, cửa sổ bật lên, quy tắc tùy chỉnh, đề xuất AI, sản phẩm bổ sung, miễn phí vận chuyển, phân tích phễu, hỗ trợ email và quyền truy cập trợ lý AI (MCP) với giá $2/tháng, thanh toán qua Shopify theo chu kỳ 30 ngày. Hủy bất cứ lúc nào.",
   "billing.current": "Gói hiện tại",
   "billing.plan": "Gói",
   "billing.monthly": "Giá tháng",
@@ -486,12 +486,12 @@ export const vi = {
   "billing.active": "Đang chạy: {name}",
   "billing.plans": "Các gói giá",
   "billing.plansIntro":
-    "Miễn phí bao gồm giảm số lượng, BOGO, quà tặng miễn phí, kết hợp và kết hợp, tạo gói, bán thêm, phiếu giảm giá, huy hiệu ruy băng, Subscribe & Save, quà tặng lũy ​​tiến, bố cục tùy chỉnh, báo cáo ưu đãi và thử nghiệm A/B. Gói Pro bổ sung thêm tính năng hỗ trợ qua email và quyền truy cập vào trợ lý AI (MCP) — phê duyệt mức phí 2 USD/tháng trong Shopify. Bạn có thể quay lại Free bất cứ lúc nào mà không cần cài đặt lại.",
+    "Miễn phí bao gồm giảm giá theo bậc số lượng, BOGO, quà tặng miễn phí, kết hợp và kết hợp, trình tạo gói, bán thêm, phiếu giảm giá, huy hiệu ruy băng, Subscribe & Save, quà tặng lũy tiến, bố cục tùy chỉnh, báo cáo ưu đãi và thử nghiệm A/B. Pro bổ sung tùy chỉnh giao diện cửa hàng (thanh thông báo, ngăn kéo giỏ hàng, bán thêm khi thanh toán, CSS/HTML tùy chỉnh, cửa sổ bật lên, giỏ hàng cố định, quy tắc tùy chỉnh), đề xuất AI, sản phẩm bổ sung, miễn phí vận chuyển, phân tích phễu nâng cao, hỗ trợ email và quyền truy cập trợ lý AI (MCP) — phê duyệt khoản phí $2/tháng trong Shopify.",
   "billing.how": "Thanh toán hoạt động thế nào",
   "billing.howFree":
     "Miễn phí bao gồm giảm số lượng không giới hạn, BOGO, quà tặng miễn phí và ưu đãi của trình tạo gói, kết hợp và kết hợp, bán thêm trang sản phẩm và giỏ hàng, phiếu giảm giá, huy hiệu ruy băng, Subscribe & Save, quà tặng lũy ​​tiến, bố cục hàng/bọc/xếp chồng với màu sắc thương hiệu, thẻ ảnh, báo cáo ưu đãi, thử nghiệm A/B, giảm giá Shopify tự động, lên lịch và theo dõi tình trạng cửa hàng",
   "billing.howPro":
-    "Gói Pro có giá $2/tháng và bổ sung thêm dịch vụ hỗ trợ khách hàng qua email cũng như quyền truy cập MCP dành cho trợ lý AI — phê duyệt khoản phí trong Shopify (không tự động thanh toán)",
+    "Pro có giá $2/tháng và bổ sung tùy chỉnh giao diện cửa hàng, bán thêm khi thanh toán, đề xuất AI, sản phẩm bổ sung, miễn phí vận chuyển, phân tích nâng cao, hỗ trợ khách hàng qua email và quyền truy cập MCP cho trợ lý AI — phê duyệt khoản phí trong Shopify (không tự động thanh toán)",
   "billing.howReturn": "Về gói miễn phí bất cứ lúc nào từ trang này",
   "billing.howRedemptions":
     "Lượt dùng giảm giá được đếm từ giảm giá tự động Shopify đã đồng bộ",
@@ -508,7 +508,8 @@ export const vi = {
   "billing.currentBadge": "Gói hiện tại",
   "billing.freeCap":
     "Ưu đãi cốt lõi, báo cáo và thử nghiệm A/B, huy hiệu, đăng ký, quà tặng và bố cục",
-  "billing.proCap": "Hỗ trợ qua email và trợ lý AI (MCP)",
+  "billing.proCap":
+    "Tùy chỉnh giao diện cửa hàng, bán thêm khi thanh toán, phân tích, hỗ trợ email & trợ lý AI (MCP)",
   "billing.freeF0":
     "Giảm số lượng không giới hạn, BOGO, trộn và kết hợp, tạo gói & quà tặng miễn phí",
   "billing.freeF1":
@@ -522,9 +523,11 @@ export const vi = {
   "billing.freeF5":
     "Tự động đồng bộ hóa giảm giá Shopify, lên lịch và theo dõi tình trạng cửa hàng",
   "billing.proF0": "Mọi thứ trong gói miễn phí",
-  "billing.proF1": "Hỗ trợ khách hàng qua email",
-  "billing.proF2": "Kết nối trợ lý AI (MCP)",
-  "billing.proF3": "Hỗ trợ câu hỏi thiết lập ưu đãi",
+  "billing.proF1":
+    "Ngăn kéo giỏ hàng, thanh thông báo, cửa sổ bật lên & CSS/HTML tùy chỉnh",
+  "billing.proF2":
+    "Bán thêm khi thanh toán, đề xuất AI, bổ sung & miễn phí vận chuyển",
+  "billing.proF3": "Phân tích phễu, phân bổ đề xuất & quy tắc tùy chỉnh",
   "support.title": "Hỗ trợ",
   "support.thanks":
     "Cảm ơn — chúng tôi đã nhận tin nhắn của bạn. Nếu cần trả lời, chúng tôi sẽ dùng email trên tài khoản nhân viên Shopify của bạn.",
@@ -623,7 +626,7 @@ export const vi = {
   "connect.revoke": "Thu hồi",
   "connect.proRequired":
     "Kết nối trợ lý AI được bao gồm trong gói Pro (2 $/tháng). Nâng cấp để kết nối Claude, ChatGPT, Cursor hoặc ứng dụng khách MCP khác.",
-  "billing.proF4": "Hủy hoặc quay lại Miễn phí bất cứ lúc nào",
+  "billing.proF4": "Hỗ trợ email, trợ lý AI (MCP) & hủy bất cứ lúc nào",
   "offers.abTitle": "bài kiểm tra A/B",
   "offers.abHelp":
     "Phân chia người mua sắm giữa các cấp độ hiện tại của bạn (Biến thể A) và nhóm cấp độ thứ hai (Biến thể B). Mỗi khách truy cập giữ cùng một biến thể và việc thanh toán sẽ áp dụng mức giảm giá Shopify Function phù hợp.",
@@ -662,4 +665,252 @@ export const vi = {
   "report.dailyTitle": "Lượt xem hàng ngày (30 ngày qua)",
   "report.variantA": "Biến thể A",
   "report.viewsLower": "lượt xem",
+  "nav.storefront": "Giao diện cửa hàng",
+  "nav.analytics": "Phân tích",
+  "promotions.ai_recommendation": "Đề xuất AI",
+  "promotions.aiRecommendationShort": "Đề xuất AI",
+  "promotions.aiRecommendationDesc":
+    "Đề xuất sản phẩm thông minh trên trang sản phẩm, giỏ hàng và thanh toán, kèm giảm giá tùy chọn.",
+  "promotions.aiRecommendationExample": "Hoàn thiện phong cách · Giảm 10%",
+  "promotions.add_on": "Sản phẩm bổ sung",
+  "promotions.addOnShort": "Bổ sung",
+  "promotions.addOnDesc":
+    "Bổ sung một cú nhấp như gói quà, xử lý ưu tiên, bảo vệ vận chuyển, bảo hành và nâng cấp đăng ký định kỳ.",
+  "promotions.addOnExample": "Gói quà · $4.99",
+  "promotions.free_shipping": "Miễn phí vận chuyển",
+  "promotions.freeShippingShort": "Vận chuyển",
+  "promotions.freeShippingDesc":
+    "Mở khóa miễn phí vận chuyển khi giỏ hàng đạt ngưỡng chi tiêu hoặc số lượng sản phẩm.",
+  "promotions.freeShippingExample": "Miễn phí vận chuyển từ $50",
+  "promotions.summaryAi": "{count} đề xuất · {placement}",
+  "promotions.summaryAddOn": "Bổ sung {type}",
+  "promotions.summaryFreeShipping": "Ưu đãi miễn phí vận chuyển",
+  "promotions.aiMode": "Chiến lược đề xuất",
+  "promotions.aiModeComplementary": "Sản phẩm bổ trợ",
+  "promotions.aiModeFbt": "Thường được mua cùng nhau",
+  "promotions.aiModeTrending": "Đang thịnh hành",
+  "promotions.placement": "Vị trí hiển thị",
+  "promotions.placementProduct": "Trang sản phẩm",
+  "promotions.placementCart": "Ngăn kéo giỏ hàng",
+  "promotions.placementCheckout": "Thanh toán / cảm ơn",
+  "promotions.maxRecommendations": "Số đề xuất tối đa",
+  "promotions.anchorProductsHelp": "Sản phẩm hiển thị đề xuất AI.",
+  "promotions.recommendedProductsHelp":
+    "Sản phẩm AI đề xuất kèm theo sản phẩm gốc.",
+  "promotions.addonType": "Loại bổ sung",
+  "promotions.addonGiftWrap": "Gói quà",
+  "promotions.addonPriorityProcessing": "Xử lý ưu tiên",
+  "promotions.addonShippingProtection": "Bảo vệ vận chuyển",
+  "promotions.addonWarranty": "Bảo hành",
+  "promotions.addonSubscriptionUpgrade": "Nâng cấp đăng ký định kỳ",
+  "promotions.addonHeadline": "Tiêu đề bổ sung",
+  "promotions.addonDescription": "Mô tả bổ sung",
+  "promotions.addonHelper":
+    "Bổ sung một cú nhấp hiển thị trong giỏ hàng và thanh toán. Các sản phẩm chọn ở trên là sản phẩm bổ sung.",
+  "promotions.freeShippingHeadline": "Tiêu đề miễn phí vận chuyển",
+  "promotions.freeShippingProductsHelp":
+    "Sản phẩm điều kiện tùy chọn cho miễn phí vận chuyển. Để trống để áp dụng toàn cửa hàng.",
+  "promotions.freeShippingThresholdHelp":
+    "Đặt mức chi tiêu tối thiểu, số lượng tối thiểu hoặc cả hai. Để trống cả hai để miễn phí vận chuyển cho mọi đơn hàng.",
+  "storefront.title": "Tùy chỉnh giao diện cửa hàng",
+  "storefront.subtitle":
+    "Thanh thông báo, ngăn kéo giỏ hàng, bán thêm khi thanh toán, CSS/HTML tùy chỉnh, cửa sổ bật lên, giỏ hàng cố định và quy tắc tùy chỉnh.",
+  "storefront.proRequired":
+    "Tùy chỉnh giao diện cửa hàng có trong gói Pro. Gói hiện tại của bạn là {current}.",
+  "storefront.intro":
+    "Cấu hình trải nghiệm giao diện cửa hàng Pro. Thay đổi được lưu vào BundleStack và đồng bộ ngay với giao diện cửa hàng và thanh toán.",
+  "storefront.saved": "Đã lưu cài đặt giao diện cửa hàng.",
+  "storefront.save": "Lưu cài đặt giao diện cửa hàng",
+  "storefront.previewNote":
+    "Các tính năng Pro bị ẩn trên giao diện cửa hàng cho đến khi cửa hàng dùng gói Pro.",
+  "storefront.announcementBar.title": "Thanh thông báo",
+  "storefront.announcementBar.desc":
+    "Biểu ngữ đầu cửa hàng với liên kết, nút đóng và nhắm mục tiêu theo sản phẩm/giỏ hàng (tùy chọn).",
+  "storefront.enable": "Bật tính năng này",
+  "storefront.announcementBar.text": "Nội dung thông báo",
+  "storefront.announcementBar.linkText": "Văn bản liên kết",
+  "storefront.announcementBar.linkUrl": "URL liên kết",
+  "storefront.announcementBar.backgroundColor": "Màu nền",
+  "storefront.announcementBar.textColor": "Màu chữ",
+  "storefront.announcementBar.dismissible": "Có thể đóng",
+  "storefront.announcementBar.showOn": "Hiển thị trên",
+  "storefront.announcementBar.showAll": "Tất cả trang",
+  "storefront.announcementBar.showHome": "Trang chủ",
+  "storefront.announcementBar.showProduct": "Trang sản phẩm",
+  "storefront.announcementBar.showCart": "Trang giỏ hàng",
+  "storefront.announcementBar.translations":
+    "Bản dịch (ngôn ngữ: văn bản, mỗi dòng một mục)",
+  "storefront.announcementBar.translationsHelp":
+    "Ví dụ: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Thanh tiến trình",
+  "storefront.progressBar.desc":
+    "Đồng hồ miễn phí vận chuyển hoặc mở khóa quà tặng hiển thị trên thanh thông báo và ngăn kéo giỏ hàng.",
+  "storefront.progressBar.targetType": "Mục tiêu tiến trình",
+  "storefront.progressBar.spend": "Chi tiêu giỏ hàng",
+  "storefront.progressBar.quantity": "Số lượng sản phẩm",
+  "storefront.progressBar.threshold": "Ngưỡng mục tiêu",
+  "storefront.progressBar.message": "Thông điệp tiến trình",
+  "storefront.progressBar.achievedMessage": "Thông điệp khi đạt",
+  "storefront.progressBar.showPercentage": "Hiển thị phần trăm",
+  "storefront.cartDrawer.title": "Ngăn kéo giỏ hàng",
+  "storefront.cartDrawer.desc":
+    "Giỏ hàng trượt ra của BundleStack với bán thêm, thanh tiến trình và tự mở khi thêm vào giỏ.",
+  "storefront.cartDrawer.heading": "Tiêu đề ngăn kéo",
+  "storefront.cartDrawer.subtitle": "Phụ đề ngăn kéo",
+  "storefront.cartDrawer.upsellTitle": "Tiêu đề bán thêm",
+  "storefront.cartDrawer.showProgress":
+    "Hiển thị thanh tiến trình trong ngăn kéo",
+  "storefront.cartDrawer.progressThreshold": "Ngưỡng tiến trình ngăn kéo",
+  "storefront.cartDrawer.emptyText": "Thông điệp giỏ hàng trống",
+  "storefront.cartDrawer.openOnAdd": "Mở ngăn kéo sau khi thêm vào giỏ",
+  "storefront.checkoutUpsell.title": "Bán thêm khi thanh toán",
+  "storefront.checkoutUpsell.desc":
+    "Bán thêm sản phẩm một cú nhấp trên trang thanh toán và trang cảm ơn.",
+  "storefront.checkoutUpsell.heading": "Tiêu đề bán thêm khi thanh toán",
+  "storefront.checkoutUpsell.description": "Mô tả bán thêm khi thanh toán",
+  "storefront.checkoutUpsell.productIds": "Sản phẩm bán thêm khi thanh toán",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Sản phẩm được cung cấp dưới dạng bổ sung một cú nhấp khi thanh toán.",
+  "storefront.checkoutUpsell.showInCheckout": "Hiển thị khi thanh toán",
+  "storefront.checkoutUpsell.showOnThankYou": "Hiển thị trên trang cảm ơn",
+  "storefront.checkoutUpsell.thankYouTitle": "Tiêu đề trang cảm ơn",
+  "storefront.checkoutUpsell.thankYouDescription": "Mô tả trang cảm ơn",
+  "storefront.checkoutUpsell.thankYouProductIds": "Sản phẩm trên trang cảm ơn",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Sản phẩm được cung cấp dưới dạng bán thêm sau mua hàng một cú nhấp trên trang cảm ơn.",
+  "storefront.customCss.title": "CSS tùy chỉnh",
+  "storefront.customCss.desc":
+    "Nhắm các lớp giao diện cửa hàng BundleStack để khớp với chủ đề. CSS không an toàn sẽ tự động bị loại bỏ.",
+  "storefront.customCss.code": "Quy tắc CSS",
+  "storefront.customHtml.title": "HTML tùy chỉnh",
+  "storefront.customHtml.desc":
+    "Chèn HTML tùy chỉnh vào giao diện cửa hàng. Script và trình xử lý sự kiện sẽ tự động bị loại bỏ.",
+  "storefront.customHtml.code": "Đoạn HTML",
+  "storefront.customHtml.placement": "Vị trí hiển thị HTML",
+  "storefront.customHtml.top": "Đầu trang",
+  "storefront.customHtml.bottom": "Cuối trang",
+  "storefront.customHtml.afterAnnouncement": "Bên dưới thanh thông báo",
+  "storefront.popup.title": "Cửa sổ bật lên",
+  "storefront.popup.desc":
+    "Cửa sổ bật lên chiến dịch hiển thị trễ với tần suất và liên kết có thể cấu hình.",
+  "storefront.popup.heading": "Tiêu đề cửa sổ bật lên",
+  "storefront.popup.body": "Nội dung cửa sổ bật lên",
+  "storefront.popup.buttonText": "Văn bản nút",
+  "storefront.popup.buttonUrl": "URL nút",
+  "storefront.popup.delaySeconds": "Độ trễ (giây)",
+  "storefront.popup.frequency": "Tần suất",
+  "storefront.popup.session": "Mỗi phiên một lần",
+  "storefront.popup.once": "Mỗi khách hàng một lần",
+  "storefront.popup.always": "Mỗi lần truy cập",
+  "storefront.stickyCart.title": "Giỏ hàng cố định",
+  "storefront.stickyCart.desc":
+    "Nút giỏ hàng luôn hiển thị ở cuối giao diện cửa hàng.",
+  "storefront.stickyCart.text": "Văn bản nút",
+  "storefront.customRules.title": "Quy tắc tùy chỉnh",
+  "storefront.customRules.desc":
+    "Hiển thị hoặc ẩn các tính năng giao diện cửa hàng dựa trên tổng giỏ hàng, số lượng, URL, sản phẩm, ngôn ngữ hoặc tiền tệ.",
+  "storefront.customRules.addRule": "Thêm quy tắc",
+  "storefront.customRules.remove": "Xóa quy tắc",
+  "storefront.customRules.feature": "Tính năng",
+  "storefront.customRules.condition": "Điều kiện",
+  "storefront.customRules.operator": "Toán tử",
+  "storefront.customRules.value": "Giá trị",
+  "storefront.customRules.ruleHelp":
+    "Tất cả quy tắc của một tính năng phải khớp. Không có quy tắc nghĩa là tính năng luôn đủ điều kiện.",
+  "storefront.customRules.feature.announcementBar": "Thanh thông báo",
+  "storefront.customRules.feature.progressBar": "Thanh tiến trình",
+  "storefront.customRules.feature.cartDrawer": "Ngăn kéo giỏ hàng",
+  "storefront.customRules.feature.popup": "Cửa sổ bật lên",
+  "storefront.customRules.feature.stickyCart": "Giỏ hàng cố định",
+  "storefront.customRules.feature.checkoutUpsell": "Bán thêm khi thanh toán",
+  "storefront.customRules.condition.cart_total": "Tổng giỏ hàng",
+  "storefront.customRules.condition.cart_quantity": "Số lượng trong giỏ",
+  "storefront.customRules.condition.url_contains": "URL chứa",
+  "storefront.customRules.condition.product_id": "ID sản phẩm",
+  "storefront.customRules.condition.locale": "Ngôn ngữ",
+  "storefront.customRules.condition.currency": "Tiền tệ",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "bằng",
+  "storefront.customRules.operator.neq": "không bằng",
+  "storefront.customRules.operator.contains": "chứa",
+  "storefront.multiCurrency.title": "Đa tiền tệ",
+  "storefront.multiCurrency.desc":
+    "Định dạng giá theo tiền tệ Shopify đang hoạt động của người mua.",
+  "storefront.multiLanguage.title": "Đa ngôn ngữ",
+  "storefront.multiLanguage.desc":
+    "Phục vụ nội dung thanh thông báo đã dịch theo ngôn ngữ của giao diện cửa hàng.",
+  "storefront.multiLanguage.locales": "Ngôn ngữ (phân cách bằng dấu phẩy)",
+  "storefront.multiLanguage.translationsHint":
+    "Thêm bản dịch trong cài đặt thanh thông báo bằng các dòng ngôn ngữ: văn bản.",
+  "analytics.title": "Phân tích",
+  "analytics.subtitle":
+    "Hiệu suất phễu, phân bổ đề xuất và gợi ý tối ưu hóa từ giao diện cửa hàng và khuyến mãi của bạn.",
+  "analytics.proRequired":
+    "Phân tích nâng cao có trong gói Pro. Gói hiện tại của bạn là {current}.",
+  "analytics.days": "{days} ngày qua",
+  "analytics.funnelTitle": "Hiệu suất phễu",
+  "analytics.funnelSubtitle":
+    "Lượt hiển thị → lượt nhấp → thêm vào giỏ → thanh toán → quy đổi.",
+  "analytics.impressions": "Lượt hiển thị",
+  "analytics.clicks": "Lượt nhấp",
+  "analytics.addToCarts": "Thêm vào giỏ",
+  "analytics.checkouts": "Thanh toán",
+  "analytics.redemptions": "Quy đổi",
+  "analytics.ctr": "Tỷ lệ nhấp chuột",
+  "analytics.atcRate": "Tỷ lệ thêm vào giỏ hàng",
+  "analytics.checkoutRate": "Tỷ lệ thanh toán",
+  "analytics.redemptionRate": "Tỷ lệ quy đổi",
+  "analytics.conversionRate": "Tỷ lệ chuyển đổi",
+  "analytics.funnelEmpty":
+    "Chưa có sự kiện phễu nào. Sự kiện sẽ xuất hiện khi người mua tương tác với ưu đãi, đề xuất, bổ sung và tiện ích giao diện cửa hàng.",
+  "analytics.recommendationTitle": "Hiệu suất đề xuất",
+  "analytics.recommendationSubtitle":
+    "Phân bổ theo loại ưu đãi, gồm đề xuất AI, bổ sung, miễn phí vận chuyển và thường được mua cùng nhau.",
+  "analytics.recommendationEmpty":
+    "Chưa có dữ liệu đề xuất. Bật ưu đãi đề xuất hoặc bổ sung Pro để bắt đầu thu thập phân bổ.",
+  "analytics.type": "Loại ưu đãi",
+  "analytics.revenue": "Doanh thu quy kết",
+  "analytics.source": "Nguồn",
+  "analytics.storefrontWidgets": "Tiện ích giao diện cửa hàng",
+  "analytics.suggestionsTitle": "Gợi ý tối ưu hóa",
+  "analytics.suggestionsSubtitle":
+    "Các bước tiếp theo tự động dựa trên hiệu suất phễu và ưu đãi của bạn.",
+  "analytics.suggestionsEmpty":
+    "Chưa có gợi ý nào. Hãy để ưu đãi hoạt động để thu thập đủ dữ liệu.",
+  "analytics.severity.high": "Ưu tiên cao",
+  "analytics.severity.medium": "Cơ hội",
+  "analytics.severity.low": "Mẹo",
+  "analytics.suggestion.lowCtr": "Cải thiện độ hiển thị ưu đãi",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} có lượt hiển thị nhưng ít lượt nhấp (CTR {rate}). Hãy thử huy hiệu ruy băng nổi bật hơn hoặc tiêu đề rõ ràng hơn.",
+  "analytics.suggestion.lowAtc": "Tăng sức hấp dẫn của ưu đãi",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} có tỷ lệ thêm vào giỏ hàng là {rate}. Hãy cân nhắc giảm giá nhiều hơn hoặc kết hợp với sản phẩm bổ trợ.",
+  "analytics.suggestion.lowCheckout": "Thêm ưu đãi sau khi thêm vào giỏ",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Người mua thêm vào giỏ nhưng chỉ {rate} tiếp tục thanh toán. Hãy bật ngăn kéo giỏ hàng có bán thêm hoặc ngưỡng miễn phí vận chuyển.",
+  "analytics.suggestion.noAi": "Bật đề xuất AI",
+  "analytics.suggestion.noAiDetail":
+    "Không có ưu đãi đề xuất AI nào đang hoạt động. Thêm đề xuất sản phẩm bổ trợ để tăng giá trị đơn hàng trung bình.",
+  "analytics.suggestion.noAddOns": "Cung cấp sản phẩm bổ sung",
+  "analytics.suggestion.noAddOnsDetail":
+    "Thêm bổ sung gói quà, bảo hành hoặc xử lý ưu tiên để tăng giá trị đơn hàng với một cú nhấp.",
+  "analytics.suggestion.noFreeShipping": "Thêm ngưỡng miễn phí vận chuyển",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Miễn phí vận chuyển là ưu đãi đã được chứng minh giúp hoàn tất giỏ hàng. Tạo ưu đãi miễn phí vận chuyển Pro để khuyến khích giỏ hàng lớn hơn.",
+  "analytics.suggestion.bestType": "Nhân rộng ưu đãi hiệu quả nhất",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} mang lại nhiều chuyển đổi nhất ({rate}). Hãy đưa nó lên thanh thông báo hoặc ngăn kéo giỏ hàng.",
+  "analytics.suggestion.actionPromotions": "Quản lý ưu đãi",
+  "analytics.suggestion.actionStorefront": "Mở cài đặt giao diện cửa hàng",
+  "analytics.suggestion.actionAddOffer": "Tạo ưu đãi",
+  "report.checkouts": "Thanh toán",
+  "report.checkoutRate": "Tỷ lệ thanh toán",
+  "report.funnelTitle": "Phễu chuyển đổi",
+  "report.funnelImpressions": "Lượt hiển thị",
+  "report.funnelClicks": "Lượt nhấp",
+  "report.funnelAddToCarts": "Thêm vào giỏ",
+  "report.funnelCheckouts": "Thanh toán",
+  "report.funnelRedemptions": "Quy đổi",
 };

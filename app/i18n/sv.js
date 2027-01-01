@@ -55,7 +55,7 @@ export const sv = {
   "dashboard.reportingPeriod": "Rapportperiod: {range}",
   "dashboard.promotionsAndCoupons": "Kampanjer och kuponger",
   "dashboard.promotionsPaid":
-    "BOGO, gratisgåvor, mix and match, paketbyggare, köps ofta tillsammans och rabattkoder i kassan.",
+    "BOGO, gratisgåvor, mix and match, paketbyggare, köps ofta tillsammans, AI-rekommendationer, produkttillägg, fri frakt och rabattkoder i kassan.",
   "dashboard.promotionsFree":
     "BOGO, gratisgåvor, mix and match, paketbyggare, köps ofta tillsammans och rabattkoder i kassan ingår. Köpare väljer varje mix and match-del på produktsidan.",
   "dashboard.refreshStats": "Uppdatera inlösningsstatistik",
@@ -478,7 +478,7 @@ export const sv = {
   "billing.hosted":
     "Planändringar använder Shopifys värdbaserade plansida. Öppna Support nedan för att godkänna avgiften på $2/månad i Shopify-admin.",
   "billing.intro":
-    "Appen är gratis med alla typer av erbjudanden, rapportering och A/B tester. Pro lägger till e-postsupport och åtkomst till AI-assistent (MCP) för 2 USD/månad, fakturerad via Shopify på en 30-dagarscykel. Avbryt när som helst.",
+    "Gratis inkluderar kärnerbjudanden, rapportering och A/B-testning. Pro låser upp kundvagnsutdrags-uppsäljningar, kassa-upsells, meddelandefält, anpassad CSS/HTML, pop-ups, anpassade regler, AI-rekommendationer, produkttillägg, fri frakt, försäljningstrattanalys, e-postsupport och åtkomst till AI-assistenter (MCP) för $2/månad, fakturerad via Shopify på en 30-dagarscykel. Avbryt när som helst.",
   "billing.current": "Nuvarande plan",
   "billing.plan": "Plan",
   "billing.monthly": "Månadspris",
@@ -487,12 +487,12 @@ export const sv = {
   "billing.active": "Aktiv: {name}",
   "billing.plans": "Prisplaner",
   "billing.plansIntro":
-    "Gratis inkluderar kvantitetsavbrott, BOGO, gratispresenter, mix & match, paketbyggare, merförsäljningar, kuponger, bandmärken, Subscribe & Save, progressiva presenter, anpassade layouter, erbjudandensrapportering och A/B-testning. Pro-planen lägger till e-poststöd och åtkomst till AI-assistent (MCP) – godkänn avgiften på $2/månad i Shopify. Du kan återgå till Gratis när som helst utan att installera om.",
+    "Gratis inkluderar mängdsteg, BOGO, gratisgåvor, mix & match, paketbyggare, uppsäljningar, kuponger, bandmärken, Subscribe & Save, progressiva gåvor, anpassade layouter, erbjudanderapportering och A/B-testning. Pro lägger till butiksfrontsanpassning (meddelandefält, kundvagnsutdrag, kassa-upsell, anpassad CSS/HTML, pop-ups, klistrig kundvagn, anpassade regler), AI-rekommendationer, produkttillägg, fri frakt, avancerad försäljningstrattanalys, e-postsupport och åtkomst till AI-assistenter (MCP) – godkänn avgiften på $2/månad i Shopify.",
   "billing.how": "Så fungerar fakturering",
   "billing.howFree":
-    "Gratis inkluderar obegränsad kvantitetsavbrott, BOGO, gratis present- och paketbyggarerbjudanden, mix & match, merförsäljning av produktsidor och kundvagnar, kuponger, bandmärken, Subscribe & Save, progressiva presenter, rad-/omslags-/staplade layouter med varumärkesfärger, fototaggar, erbjudandensrapportering, {{24} automatiska rabatter, testning, {24}} butikshälsomonitor",
+    "Gratis inkluderar obegränsade mängdstegs-, BOGO-, gratisgåvo- och paketbyggarerbjudanden, mix & match, uppsäljningar på produktsidor och i kundvagnen, kuponger, bandmärken, Subscribe & Save, progressiva gåvor, rad-/radbrytnings-/staplade layouter med varumärkesfärger, fototaggar, erbjudanderapportering, A/B-testning, automatiska Shopify-rabatter, schemaläggning och butikshälsomonitorn",
   "billing.howPro":
-    "Pro kostar 2 USD/månad och lägger till kundsupport via e-post och MCP-åtkomst för AI-assistenter – godkänn debiteringen i Shopify (faktureras inte automatiskt)",
+    "Pro kostar $2/månad och lägger till butiksfrontsanpassning, checkout-upsells, AI-rekommendationer, produkttillägg, fri frakt, avancerad analys, e-postkundsupport och MCP-åtkomst för AI-assistenter – godkänn debiteringen i Shopify (faktureras inte automatiskt)",
   "billing.howReturn": "Återgå till Gratis när som helst från den här sidan",
   "billing.howRedemptions":
     "Rabattinlösen räknas från dina synkade automatiska Shopify-rabatter",
@@ -508,7 +508,8 @@ export const sv = {
   "billing.currentBadge": "Nuvarande plan",
   "billing.freeCap":
     "Kärnerbjudanden, rapportering och A/B tester, märken, prenumerationer, gåvor och layouter",
-  "billing.proCap": "E-postsupport och AI-assistenter (MCP)",
+  "billing.proCap":
+    "Butiksfrontsanpassning, checkout-upsells, analys, e-postsupport & AI-assistenter (MCP)",
   "billing.freeF0":
     "Obegränsade antal pauser, BOGO, mix & matcha, paketbyggare och gratis presenter",
   "billing.freeF1":
@@ -521,9 +522,11 @@ export const sv = {
   "billing.freeF5":
     "Automatisk Shopify rabattsynkronisering, schemaläggning och butikshälsoövervakning",
   "billing.proF0": "Allt i Gratis",
-  "billing.proF1": "E-postkundsupport",
-  "billing.proF2": "Anslut AI-assistenter (MCP)",
-  "billing.proF3": "Hjälp med frågor om att ställa in erbjudanden",
+  "billing.proF1":
+    "Kundvagnsutdrag, meddelandefält, pop-ups & anpassad CSS/HTML",
+  "billing.proF2": "Checkout-upsells, AI-rekommendationer, tillägg & fri frakt",
+  "billing.proF3":
+    "Försäljningstrattanalys, rekommendationsattribution & anpassade regler",
   "support.title": "Support",
   "support.thanks":
     "Tack — ditt meddelande har tagits emot. Om ett svar behövs använder vi e-postadressen på ditt Shopify-personalkonto.",
@@ -622,7 +625,7 @@ export const sv = {
   "connect.revoke": "Återkalla",
   "connect.proRequired":
     "Anslutningar till AI-assistenter ingår i Pro-planen (2 $/månad). Uppgradera för att ansluta Claude, ChatGPT, Cursor eller en annan MCP-klient.",
-  "billing.proF4": "Avbryt eller återgå till Gratis när som helst",
+  "billing.proF4": "E-postsupport, AI-assistenter (MCP) & avbryt när som helst",
   "offers.abTitle": "A/B test",
   "offers.abHelp":
     "Dela kunder mellan dina nuvarande nivåer (variant A) och en andra uppsättning nivåer (variant B). Varje besökare behåller samma variant och kassan tillämpar den matchande rabatten på Shopify Function.",
@@ -660,4 +663,254 @@ export const sv = {
   "report.dailyTitle": "Dagliga visningar (senaste 30 dagarna)",
   "report.variantA": "Variant A",
   "report.viewsLower": "vyer",
+  "nav.storefront": "Butiksfront",
+  "nav.analytics": "Analys",
+  "promotions.ai_recommendation": "AI-rekommendationer",
+  "promotions.aiRecommendationShort": "AI-tips",
+  "promotions.aiRecommendationDesc":
+    "Smarta produktrekommendationer på produktsidor, i kundvagnen och i kassan, med valfria rabatter.",
+  "promotions.aiRecommendationExample": "Komplettera looken · 10 % rabatt",
+  "promotions.add_on": "Produkttillägg",
+  "promotions.addOnShort": "Tillägg",
+  "promotions.addOnDesc":
+    "Tillägg med ett klick som presentinslagning, prioriterad behandling, fraktsskydd, garantier och prenumerationsuppgraderingar.",
+  "promotions.addOnExample": "Presentinslagning · $4.99",
+  "promotions.free_shipping": "Gratis frakt",
+  "promotions.freeShippingShort": "Frakt",
+  "promotions.freeShippingDesc":
+    "Lås upp gratis frakt när kundvagnen når en belopps- eller antalsgräns.",
+  "promotions.freeShippingExample": "Gratis frakt över $50",
+  "promotions.summaryAi": "{count} rekommendation(er) · {placement}",
+  "promotions.summaryAddOn": "{type}-tillägg",
+  "promotions.summaryFreeShipping": "Erbjudande om gratis frakt",
+  "promotions.aiMode": "Rekommendationsstrategi",
+  "promotions.aiModeComplementary": "Kompletterande produkter",
+  "promotions.aiModeFbt": "Köps ofta tillsammans",
+  "promotions.aiModeTrending": "Trendar just nu",
+  "promotions.placement": "Placering",
+  "promotions.placementProduct": "Produktsida",
+  "promotions.placementCart": "Kundvagnsutdrag",
+  "promotions.placementCheckout": "Kassa / tack-sida",
+  "promotions.maxRecommendations": "Max antal rekommendationer",
+  "promotions.anchorProductsHelp": "Produkter där AI-rekommendationer visas.",
+  "promotions.recommendedProductsHelp":
+    "Produkter som AI:n rekommenderar tillsammans med huvudprodukterna.",
+  "promotions.addonType": "Tilläggstyp",
+  "promotions.addonGiftWrap": "Presentinslagning",
+  "promotions.addonPriorityProcessing": "Prioriterad behandling",
+  "promotions.addonShippingProtection": "Fraktsskydd",
+  "promotions.addonWarranty": "Garanti",
+  "promotions.addonSubscriptionUpgrade": "Prenumerationsuppgradering",
+  "promotions.addonHeadline": "Tilläggsrubrik",
+  "promotions.addonDescription": "Tilläggsbeskrivning",
+  "promotions.addonHelper":
+    "Tillägg med ett klick som erbjuds i kundvagnen och i kassan. Produkterna som väljs ovan är tilläggsprodukterna.",
+  "promotions.freeShippingHeadline": "Rubrik för gratis frakt",
+  "promotions.freeShippingProductsHelp":
+    "Valfria produkter som krävs för gratis frakt. Lämna tomt för att gälla i hela butiken.",
+  "promotions.freeShippingThresholdHelp":
+    "Ange ett minimibelopp, ett minsta antal eller båda. Lämna båda tomma för gratis frakt på varje order.",
+  "storefront.title": "Butiksfrontanpassning",
+  "storefront.subtitle":
+    "Meddelandefält, kundvagnsutdrag, kassa-upsells, anpassad CSS/HTML, pop-ups, klistrig kundvagn och anpassade regler.",
+  "storefront.proRequired":
+    "Butiksfrontanpassning ingår i Pro-planen. Din nuvarande plan är {current}.",
+  "storefront.intro":
+    "Konfigurera Pro-butiksupplevelsen. Ändringar sparas i BundleStack och synkas direkt med din butiksfront och kassa.",
+  "storefront.saved": "Butiksfrontinställningar sparade.",
+  "storefront.save": "Spara butiksfrontinställningar",
+  "storefront.previewNote":
+    "Pro-funktioner döljs i butiksfronten tills butiken har Pro-planen.",
+  "storefront.announcementBar.title": "Meddelandefält",
+  "storefront.announcementBar.desc":
+    "Banner högst upp i butiken med valfri länk, stängningsknapp och inriktning mot produkter eller kundvagn.",
+  "storefront.enable": "Aktivera den här funktionen",
+  "storefront.announcementBar.text": "Meddelandetext",
+  "storefront.announcementBar.linkText": "Länktext",
+  "storefront.announcementBar.linkUrl": "Länk-URL",
+  "storefront.announcementBar.backgroundColor": "Bakgrundsfärg",
+  "storefront.announcementBar.textColor": "Textfärg",
+  "storefront.announcementBar.dismissible": "Kan stängas",
+  "storefront.announcementBar.showOn": "Visa på",
+  "storefront.announcementBar.showAll": "Alla sidor",
+  "storefront.announcementBar.showHome": "Startsida",
+  "storefront.announcementBar.showProduct": "Produktsidor",
+  "storefront.announcementBar.showCart": "Kundvagnssida",
+  "storefront.announcementBar.translations":
+    "Översättningar (språk: text, en per rad)",
+  "storefront.announcementBar.translationsHelp":
+    "Exempel: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Förloppsindikator",
+  "storefront.progressBar.desc":
+    "Mätare för gratis frakt eller upplåst gåva i meddelandefältet och kundvagnsutdraget.",
+  "storefront.progressBar.targetType": "Förloppsmål",
+  "storefront.progressBar.spend": "Kundvagnsbelopp",
+  "storefront.progressBar.quantity": "Antal artiklar",
+  "storefront.progressBar.threshold": "Målgräns",
+  "storefront.progressBar.message": "Förloppsmeddelande",
+  "storefront.progressBar.achievedMessage": "Meddelande vid upplåsning",
+  "storefront.progressBar.showPercentage": "Visa procent",
+  "storefront.cartDrawer.title": "Kundvagnsutdrag",
+  "storefront.cartDrawer.desc":
+    "Slide-over-kundvagn från BundleStack med uppsäljningar, förloppsindikator och öppnas automatiskt vid tillägg.",
+  "storefront.cartDrawer.heading": "Rubrik för utdraget",
+  "storefront.cartDrawer.subtitle": "Underrubrik för utdraget",
+  "storefront.cartDrawer.upsellTitle": "Uppsäljningsrubrik",
+  "storefront.cartDrawer.showProgress": "Visa förloppsindikator i utdraget",
+  "storefront.cartDrawer.progressThreshold": "Förloppsgräns för utdraget",
+  "storefront.cartDrawer.emptyText": "Meddelande för tom kundvagn",
+  "storefront.cartDrawer.openOnAdd":
+    "Öppna utdraget efter tillägg i kundvagnen",
+  "storefront.checkoutUpsell.title": "Kassa-upsell",
+  "storefront.checkoutUpsell.desc":
+    "Produktuppsäljningar med ett klick på kassasidan och tack-sidan.",
+  "storefront.checkoutUpsell.heading": "Rubrik för kassa-upsell",
+  "storefront.checkoutUpsell.description": "Beskrivning för kassa-upsell",
+  "storefront.checkoutUpsell.productIds": "Produkter för kassa-upsell",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Produkter som erbjuds som tillägg med ett klick i kassan.",
+  "storefront.checkoutUpsell.showInCheckout": "Visa i kassan",
+  "storefront.checkoutUpsell.showOnThankYou": "Visa på tack-sidan",
+  "storefront.checkoutUpsell.thankYouTitle": "Rubrik för tack-sidan",
+  "storefront.checkoutUpsell.thankYouDescription": "Beskrivning för tack-sidan",
+  "storefront.checkoutUpsell.thankYouProductIds": "Produkter för tack-sidan",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Produkter som erbjuds som uppsäljningar med ett klick efter köp på tack-sidan.",
+  "storefront.customCss.title": "Anpassad CSS",
+  "storefront.customCss.desc":
+    "Rikta in dig på BundleStack-butiksklasser för att matcha ditt tema. Osäker CSS tas bort automatiskt.",
+  "storefront.customCss.code": "CSS-regler",
+  "storefront.customHtml.title": "Anpassad HTML",
+  "storefront.customHtml.desc":
+    "Lägg in anpassad HTML i butiksfronten. Skript och händelsehanterare tas bort automatiskt.",
+  "storefront.customHtml.code": "HTML-snutt",
+  "storefront.customHtml.placement": "HTML-placering",
+  "storefront.customHtml.top": "Sidan topp",
+  "storefront.customHtml.bottom": "Sidan botten",
+  "storefront.customHtml.afterAnnouncement": "Under meddelandefältet",
+  "storefront.popup.title": "Pop-up-fönster",
+  "storefront.popup.desc":
+    "Tidsstyrd kampanjpopup med konfigurerbar frekvens och länk.",
+  "storefront.popup.heading": "Popup-rubrik",
+  "storefront.popup.body": "Popup-text",
+  "storefront.popup.buttonText": "Knapptext",
+  "storefront.popup.buttonUrl": "Knapp-URL",
+  "storefront.popup.delaySeconds": "Fördröjning (sekunder)",
+  "storefront.popup.frequency": "Frekvens",
+  "storefront.popup.session": "En gång per session",
+  "storefront.popup.once": "En gång per kund",
+  "storefront.popup.always": "Varje besök",
+  "storefront.stickyCart.title": "Klistrig kundvagn",
+  "storefront.stickyCart.desc":
+    "Kundvagnsknapp som alltid visas längst ned i butiksfronten.",
+  "storefront.stickyCart.text": "Knapptext",
+  "storefront.customRules.title": "Anpassade regler",
+  "storefront.customRules.desc":
+    "Visa eller dölj butiksfunktioner baserat på kundvagnssumma, antal, URL, produkt, språk eller valuta.",
+  "storefront.customRules.addRule": "Lägg till regel",
+  "storefront.customRules.remove": "Ta bort regel",
+  "storefront.customRules.feature": "Funktion",
+  "storefront.customRules.condition": "Villkor",
+  "storefront.customRules.operator": "Operator",
+  "storefront.customRules.value": "Värde",
+  "storefront.customRules.ruleHelp":
+    "Alla regler för en funktion måste matcha. Utan regler är funktionen alltid tillgänglig.",
+  "storefront.customRules.feature.announcementBar": "Meddelandefält",
+  "storefront.customRules.feature.progressBar": "Förloppsindikator",
+  "storefront.customRules.feature.cartDrawer": "Kundvagnsutdrag",
+  "storefront.customRules.feature.popup": "Pop-up-fönster",
+  "storefront.customRules.feature.stickyCart": "Klistrig kundvagn",
+  "storefront.customRules.feature.checkoutUpsell": "Kassa-upsell",
+  "storefront.customRules.condition.cart_total": "Kundvagnssumma",
+  "storefront.customRules.condition.cart_quantity": "Kundvagnsantal",
+  "storefront.customRules.condition.url_contains": "URL innehåller",
+  "storefront.customRules.condition.product_id": "Produkt-ID",
+  "storefront.customRules.condition.locale": "Språk",
+  "storefront.customRules.condition.currency": "Valuta",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "är lika med",
+  "storefront.customRules.operator.neq": "är inte lika med",
+  "storefront.customRules.operator.contains": "innehåller",
+  "storefront.multiCurrency.title": "Flera valutor",
+  "storefront.multiCurrency.desc":
+    "Formatera priser i kundens aktiva Shopify-valuta.",
+  "storefront.multiLanguage.title": "Flerspråkighet",
+  "storefront.multiLanguage.desc":
+    "Visa översatta texter i meddelandefältet baserat på butiksfrontens språk.",
+  "storefront.multiLanguage.locales": "Språk (kommaseparerade)",
+  "storefront.multiLanguage.translationsHint":
+    "Lägg till översättningar i inställningarna för meddelandefältet med rader i formatet språk: text.",
+  "analytics.title": "Analys",
+  "analytics.subtitle":
+    "Funnelresultat, rekommendationsattribution och optimeringsförslag från din butiksfront och dina kampanjer.",
+  "analytics.proRequired":
+    "Avancerad analys ingår i Pro-planen. Din nuvarande plan är {current}.",
+  "analytics.days": "Senaste {days} dagarna",
+  "analytics.funnelTitle": "Funnelresultat",
+  "analytics.funnelSubtitle":
+    "Visningar → klick → tillägg i kundvagn → kassor → inlösen.",
+  "analytics.impressions": "Visningar",
+  "analytics.clicks": "Klick",
+  "analytics.addToCarts": "Tillägg i kundvagn",
+  "analytics.checkouts": "Kassor",
+  "analytics.redemptions": "Inlösen",
+  "analytics.ctr": "Klickfrekvens",
+  "analytics.atcRate": "Tilläggsfrekvens",
+  "analytics.checkoutRate": "Kassafrekvens",
+  "analytics.redemptionRate": "Inlösenfrekvens",
+  "analytics.conversionRate": "Konverteringsgrad",
+  "analytics.funnelEmpty":
+    "Inga funnelhändelser ännu. Händelser visas när kunder interagerar med erbjudanden, rekommendationer, tillägg och butikswidgetar.",
+  "analytics.recommendationTitle": "Rekommendationsresultat",
+  "analytics.recommendationSubtitle":
+    "Attribution per erbjudandetyp, inklusive AI-rekommendationer, tillägg, gratis frakt och köps ofta tillsammans.",
+  "analytics.recommendationEmpty":
+    "Ingen rekommendationsdata ännu. Aktivera ett Pro-rekommendations- eller tilläggserbjudande för att börja samla attribution.",
+  "analytics.type": "Erbjudandetyp",
+  "analytics.revenue": "Tillskriven intäkt",
+  "analytics.source": "Källa",
+  "analytics.storefrontWidgets": "Butikswidgetar",
+  "analytics.suggestionsTitle": "Optimeringsförslag",
+  "analytics.suggestionsSubtitle":
+    "Automatiska nästa steg baserat på dina funnel- och erbjudanderesultat.",
+  "analytics.suggestionsEmpty":
+    "Inga förslag just nu. Håll erbjudanden aktiva för att samla tillräcklig aktivitet.",
+  "analytics.severity.high": "Hög prioritet",
+  "analytics.severity.medium": "Möjlighet",
+  "analytics.severity.low": "Tips",
+  "analytics.suggestion.lowCtr": "Förbättra erbjudandets synlighet",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} får visningar men få klick ({rate} CTR). Prova en starkare banderollbadge eller en tydligare rubrik.",
+  "analytics.suggestion.lowAtc": "Förstärk erbjudandet",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} har en tilläggsfrekvens i kundvagn på {rate}. Överväg en större rabatt eller ett paket med en kompletterande produkt.",
+  "analytics.suggestion.lowCheckout":
+    "Lägg till incitament efter tillägg i kundvagn",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Kunder lägger till i kundvagnen men bara {rate} når kassan. Aktivera kundvagnsutdraget med en uppsäljning eller en gräns för gratis frakt.",
+  "analytics.suggestion.noAi": "Aktivera AI-rekommendationer",
+  "analytics.suggestion.noAiDetail":
+    "Inga AI-rekommendationserbjudanden är aktiva. Lägg till rekommendationer för kompletterande produkter för att öka genomsnittligt ordervärde.",
+  "analytics.suggestion.noAddOns": "Erbjud produkttillägg",
+  "analytics.suggestion.noAddOnsDetail":
+    "Lägg till tillägg som presentinslagning, garanti eller prioriterad behandling för att öka ordervärdet med ett klick.",
+  "analytics.suggestion.noFreeShipping": "Lägg till en gräns för gratis frakt",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Gratis frakt är ett beprövat incitament för att slutföra kundvagnen. Skapa ett Pro-erbjudande för gratis frakt för att uppmuntra större kundvagnar.",
+  "analytics.suggestion.bestType": "Skala ditt bästa erbjudande",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} driver flest konverteringar ({rate}). Lyft fram det i ditt meddelandefält eller kundvagnsutdrag.",
+  "analytics.suggestion.actionPromotions": "Hantera erbjudanden",
+  "analytics.suggestion.actionStorefront":
+    "Öppna inställningar för butiksfronten",
+  "analytics.suggestion.actionAddOffer": "Skapa erbjudande",
+  "report.checkouts": "Kassor",
+  "report.checkoutRate": "Kassafrekvens",
+  "report.funnelTitle": "Konverteringstratt",
+  "report.funnelImpressions": "Visningar",
+  "report.funnelClicks": "Klick",
+  "report.funnelAddToCarts": "Tillägg i kundvagn",
+  "report.funnelCheckouts": "Kassor",
+  "report.funnelRedemptions": "Inlösen",
 };

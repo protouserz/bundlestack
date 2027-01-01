@@ -54,7 +54,7 @@ export const ko = {
   "dashboard.reportingPeriod": "보고 기간: {range}",
   "dashboard.promotionsAndCoupons": "프로모션 및 쿠폰",
   "dashboard.promotionsPaid":
-    "BOGO, 무료 사은품, 믹스 앤 매치, 번들 빌더, 함께 구매하면 좋은 상품, 결제 할인 코드.",
+    "BOGO, 무료 사은품, 믹스 앤 매치, 번들 빌더, 함께 구매하면 좋은 상품, AI 추천, 제품 추가 옵션, 무료 배송, 결제 할인 코드.",
   "dashboard.promotionsFree":
     "BOGO, 무료 선물, 믹스 앤 매치, 번들 빌더, 함께 구매하면 좋은 상품, 결제 할인 코드가 포함됩니다. 구매자는 상품 페이지에서 믹스 앤 매치 각 상품을 고릅니다.",
   "dashboard.refreshStats": "사용 통계 새로고침",
@@ -474,7 +474,7 @@ export const ko = {
   "billing.hosted":
     "플랜 변경은 Shopify의 호스팅 플랜 페이지를 사용합니다. 아래 지원을 열어 Shopify 관리자에서 월 $2 요금을 승인하세요.",
   "billing.intro":
-    "앱은 모든 제안 유형, 보고 및 A/B 테스트를 무료로 제공합니다. Pro에는 이메일 지원 및 AI 보조 액세스(MCP)가 월 2달러에 추가되며 30일 주기로 Shopify을(를) 통해 청구됩니다. 언제든지 취소하세요.",
+    "무료에는 핵심 오퍼, 보고, A/B 테스트가 포함됩니다. Pro는 장바구니 드로어 업셀, 체크아웃 업셀, 공지 바, 맞춤 CSS/HTML, 팝업, 맞춤 규칙, AI 추천, 제품 추가 옵션, 무료 배송, 퍼널 분석, 이메일 지원, AI 어시스턴트 액세스(MCP)를 월 $2에 제공하며 Shopify를 통해 30일 주기로 청구됩니다. 언제든지 취소할 수 있습니다.",
   "billing.current": "현재 플랜",
   "billing.plan": "플랜",
   "billing.monthly": "월 요금",
@@ -483,12 +483,12 @@ export const ko = {
   "billing.active": "활성: {name}",
   "billing.plans": "요금제",
   "billing.plansIntro":
-    "무료에는 수량 할인, BOGO, 사은품, 믹스 앤 매치, 번들 빌더, 상향 판매, 쿠폰, 리본 배지, Subscribe & Save, 점진적인 선물, 맞춤 레이아웃, 제안 보고 및 A/B 테스트가 포함됩니다. Pro 계획에는 이메일 지원 및 AI 보조자 액세스가 추가됩니다(MCP). Shopify에서 월 2달러 요금을 승인하세요. 다시 설치하지 않고도 언제든지 무료로 돌아갈 수 있습니다.",
+    "무료에는 수량 할인, BOGO, 무료 사은품, 믹스 앤 매치, 번들 빌더, 업셀, 쿠폰, 리본 배지, Subscribe & Save, 점진적 선물, 맞춤 레이아웃, 오퍼 보고, A/B 테스트가 포함됩니다. Pro는 스토어프런트 맞춤 설정(공지 바, 장바구니 드로어, 체크아웃 업셀, 맞춤 CSS/HTML, 팝업, 고정 장바구니, 맞춤 규칙), AI 추천, 제품 추가 옵션, 무료 배송, 고급 퍼널 분석, 이메일 지원, AI 어시스턴트 액세스(MCP)를 추가합니다 — Shopify에서 월 $2 요금을 승인하세요.",
   "billing.how": "결제 방식",
   "billing.howFree":
     "무료에는 무제한 수량 할인, BOGO, 무료 선물 및 번들 빌더 제안, 믹스 앤 매치, 제품 페이지 및 장바구니 상향 판매, 쿠폰, 리본 배지, Subscribe & Save, 점진적 선물, 브랜드 색상이 포함된 행/랩/스택 레이아웃, 사진 태그, 제안 보고, A/B 테스트, 자동 Shopify 할인, 예약 및 매장 상태 모니터가 포함됩니다.",
   "billing.howPro":
-    "Pro 가격은 월 2달러이며 이메일 고객 지원과 AI 보조원에 대한 MCP 액세스가 추가됩니다. Shopify에서 요금을 승인하세요(자동으로 청구되지 않음).",
+    "Pro는 월 $2이며 스토어프런트 맞춤 설정, 체크아웃 업셀, AI 추천, 제품 추가 옵션, 무료 배송, 고급 분석, 이메일 고객 지원, AI 어시스턴트용 MCP 액세스를 추가합니다 — Shopify에서 요금을 승인하세요(자동 청구되지 않음)",
   "billing.howReturn": "이 페이지에서 언제든 무료로 돌아갈 수 있습니다",
   "billing.howRedemptions":
     "할인 사용 횟수는 동기화된 Shopify 자동 할인에서 집계됩니다",
@@ -504,7 +504,8 @@ export const ko = {
   "billing.currentBadge": "현재 플랜",
   "billing.freeCap":
     "핵심 제안, 보고 및 A/B 테스트, 배지, 구독, 선물 및 레이아웃",
-  "billing.proCap": "이메일 지원 및 AI 도우미 (MCP)",
+  "billing.proCap":
+    "스토어프런트 맞춤 설정, 체크아웃 업셀, 분석, 이메일 지원 & AI 어시스턴트(MCP)",
   "billing.freeF0":
     "무제한 수량 나누기, BOGO, 믹스 앤 매치, 번들 빌더 및 사은품",
   "billing.freeF1": "리본 배지, Subscribe & Save 및 점진적 사은품",
@@ -514,9 +515,9 @@ export const ko = {
   "billing.freeF4": "성능 보고서, A/B 테스트 및 결제 시 쿠폰 코드",
   "billing.freeF5": "자동 Shopify 할인 동기화, 예약 및 매장 상태 모니터",
   "billing.proF0": "무료 플랜의 모든 기능",
-  "billing.proF1": "이메일 고객 지원",
-  "billing.proF2": "AI 어시스턴트 연결(MCP)",
-  "billing.proF3": "혜택 설정 질문에 대한 도움",
+  "billing.proF1": "장바구니 드로어, 공지 바, 팝업 & 맞춤 CSS/HTML",
+  "billing.proF2": "체크아웃 업셀, AI 추천, 추가 옵션 & 무료 배송",
+  "billing.proF3": "퍼널 분석, 추천 기여도 & 맞춤 규칙",
   "support.title": "지원",
   "support.thanks":
     "감사합니다. 메시지를 받았습니다. 답장이 필요하면 Shopify 직원 계정의 이메일을 사용합니다.",
@@ -613,7 +614,7 @@ export const ko = {
   "connect.revoke": "취소",
   "connect.proRequired":
     "AI 어시스턴트 연결은 Pro 플랜(월 $2)에 포함되어 있습니다. 업그레이드하여 Claude, ChatGPT, Cursor 또는 다른 MCP 클라이언트를 연결하세요.",
-  "billing.proF4": "언제든지 취소하거나 무료로 돌아가세요",
+  "billing.proF4": "이메일 지원, AI 어시스턴트(MCP) & 언제든지 취소",
   "offers.abTitle": "A/B 테스트",
   "offers.abHelp":
     "현재 계층(변형 A)과 두 번째 계층 집합(변형 B) 간에 쇼핑객을 분할합니다. 각 방문자는 동일한 변형을 유지하며 결제 시 일치하는 Shopify Function 할인이 적용됩니다.",
@@ -651,4 +652,250 @@ export const ko = {
   "report.dailyTitle": "일일 조회수(지난 30일)",
   "report.variantA": "변형 A",
   "report.viewsLower": "조회수",
+  "nav.storefront": "스토어프런트",
+  "nav.analytics": "분석",
+  "promotions.ai_recommendation": "AI 추천",
+  "promotions.aiRecommendationShort": "AI 추천",
+  "promotions.aiRecommendationDesc":
+    "상품 페이지, 장바구니, 결제에서 스마트한 상품 추천을 제공합니다. 할인을 선택적으로 추가할 수 있습니다.",
+  "promotions.aiRecommendationExample": "스타일 완성 · 10% 할인",
+  "promotions.add_on": "제품 추가 옵션",
+  "promotions.addOnShort": "추가 옵션",
+  "promotions.addOnDesc":
+    "선물 포장, 우선 처리, 배송 보호, 보증, 구독 업그레이드 같은 원클릭 추가 옵션.",
+  "promotions.addOnExample": "선물 포장 · $4.99",
+  "promotions.free_shipping": "무료 배송",
+  "promotions.freeShippingShort": "배송",
+  "promotions.freeShippingDesc":
+    "장바구니 금액 또는 상품 수가 기준에 도달하면 무료 배송이 적용됩니다.",
+  "promotions.freeShippingExample": "$50 이상 무료 배송",
+  "promotions.summaryAi": "추천 {count}개 · {placement}",
+  "promotions.summaryAddOn": "{type} 추가 옵션",
+  "promotions.summaryFreeShipping": "무료 배송 오퍼",
+  "promotions.aiMode": "추천 전략",
+  "promotions.aiModeComplementary": "보완 상품",
+  "promotions.aiModeFbt": "함께 구매하면 좋은 상품",
+  "promotions.aiModeTrending": "인기 급상승",
+  "promotions.placement": "노출 위치",
+  "promotions.placementProduct": "상품 페이지",
+  "promotions.placementCart": "장바구니 드로어",
+  "promotions.placementCheckout": "결제 / 감사 페이지",
+  "promotions.maxRecommendations": "최대 추천 수",
+  "promotions.anchorProductsHelp": "AI 추천이 표시되는 상품입니다.",
+  "promotions.recommendedProductsHelp":
+    "기준 상품과 함께 AI가 추천하는 상품입니다.",
+  "promotions.addonType": "추가 옵션 유형",
+  "promotions.addonGiftWrap": "선물 포장",
+  "promotions.addonPriorityProcessing": "우선 처리",
+  "promotions.addonShippingProtection": "배송 보호",
+  "promotions.addonWarranty": "보증",
+  "promotions.addonSubscriptionUpgrade": "구독 업그레이드",
+  "promotions.addonHeadline": "추가 옵션 제목",
+  "promotions.addonDescription": "추가 옵션 설명",
+  "promotions.addonHelper":
+    "장바구니와 결제에서 제공되는 원클릭 추가 옵션입니다. 위에서 선택한 상품이 추가 옵션 상품입니다.",
+  "promotions.freeShippingHeadline": "무료 배송 제목",
+  "promotions.freeShippingProductsHelp":
+    "무료 배송에 필요한 선택적 상품입니다. 비워 두면 스토어 전체에 적용됩니다.",
+  "promotions.freeShippingThresholdHelp":
+    "최소 금액, 최소 수량 또는 둘 다를 설정하세요. 둘 다 비워 두면 모든 주문에 무료 배송이 적용됩니다.",
+  "storefront.title": "스토어프런트 맞춤 설정",
+  "storefront.subtitle":
+    "공지 바, 장바구니 드로어, 체크아웃 업셀, 맞춤 CSS/HTML, 팝업, 고정 장바구니, 맞춤 규칙.",
+  "storefront.proRequired":
+    "스토어프런트 맞춤 설정은 Pro 플랜에 포함됩니다. 현재 플랜은 {current}입니다.",
+  "storefront.intro":
+    "Pro 스토어프런트 환경을 설정하세요. 변경 사항은 BundleStack에 저장되고 스토어프런트와 결제에 즉시 동기화됩니다.",
+  "storefront.saved": "스토어프런트 설정이 저장되었습니다.",
+  "storefront.save": "스토어프런트 설정 저장",
+  "storefront.previewNote":
+    "스토어가 Pro 플랜에 가입될 때까지 Pro 기능은 스토어프런트에 표시되지 않습니다.",
+  "storefront.announcementBar.title": "공지 바",
+  "storefront.announcementBar.desc":
+    "스토어 상단 배너로 선택적 링크, 닫기 버튼, 상품/장바구니 타겟팅을 지원합니다.",
+  "storefront.enable": "이 기능 사용",
+  "storefront.announcementBar.text": "공지 문구",
+  "storefront.announcementBar.linkText": "링크 텍스트",
+  "storefront.announcementBar.linkUrl": "링크 URL",
+  "storefront.announcementBar.backgroundColor": "배경색",
+  "storefront.announcementBar.textColor": "텍스트 색상",
+  "storefront.announcementBar.dismissible": "닫기 가능",
+  "storefront.announcementBar.showOn": "표시 위치",
+  "storefront.announcementBar.showAll": "모든 페이지",
+  "storefront.announcementBar.showHome": "홈 페이지",
+  "storefront.announcementBar.showProduct": "상품 페이지",
+  "storefront.announcementBar.showCart": "장바구니 페이지",
+  "storefront.announcementBar.translations":
+    "번역(로케일: 텍스트, 한 줄에 하나씩)",
+  "storefront.announcementBar.translationsHelp":
+    "예: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "진행률 표시줄",
+  "storefront.progressBar.desc":
+    "공지 바와 장바구니 드로어에 표시되는 무료 배송 또는 선물 잠금 해제 표시기입니다.",
+  "storefront.progressBar.targetType": "진행 기준",
+  "storefront.progressBar.spend": "장바구니 금액",
+  "storefront.progressBar.quantity": "상품 수량",
+  "storefront.progressBar.threshold": "목표 기준",
+  "storefront.progressBar.message": "진행 메시지",
+  "storefront.progressBar.achievedMessage": "달성 메시지",
+  "storefront.progressBar.showPercentage": "백분율 표시",
+  "storefront.cartDrawer.title": "장바구니 드로어",
+  "storefront.cartDrawer.desc":
+    "업셀, 진행률 표시줄, 장바구니 추가 시 열리는 동작이 포함된 BundleStack 슬라이드 오버 장바구니입니다.",
+  "storefront.cartDrawer.heading": "드로어 제목",
+  "storefront.cartDrawer.subtitle": "드로어 부제목",
+  "storefront.cartDrawer.upsellTitle": "업셀 제목",
+  "storefront.cartDrawer.showProgress": "드로어에 진행률 표시줄 표시",
+  "storefront.cartDrawer.progressThreshold": "드로어 진행 기준",
+  "storefront.cartDrawer.emptyText": "빈 장바구니 메시지",
+  "storefront.cartDrawer.openOnAdd": "장바구니에 추가 후 드로어 열기",
+  "storefront.checkoutUpsell.title": "체크아웃 업셀",
+  "storefront.checkoutUpsell.desc":
+    "결제 페이지와 감사 페이지에서 원클릭 상품 업셀입니다.",
+  "storefront.checkoutUpsell.heading": "체크아웃 업셀 제목",
+  "storefront.checkoutUpsell.description": "체크아웃 업셀 설명",
+  "storefront.checkoutUpsell.productIds": "체크아웃 업셀 상품",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "결제 중 원클릭 추가 상품으로 제공되는 상품입니다.",
+  "storefront.checkoutUpsell.showInCheckout": "결제 중 표시",
+  "storefront.checkoutUpsell.showOnThankYou": "감사 페이지에 표시",
+  "storefront.checkoutUpsell.thankYouTitle": "감사 페이지 제목",
+  "storefront.checkoutUpsell.thankYouDescription": "감사 페이지 설명",
+  "storefront.checkoutUpsell.thankYouProductIds": "감사 페이지 상품",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "감사 페이지에서 구매 후 원클릭 업셀로 제공되는 상품입니다.",
+  "storefront.customCss.title": "맞춤 CSS",
+  "storefront.customCss.desc":
+    "테마에 맞게 BundleStack 스토어프런트 클래스를 지정합니다. 안전하지 않은 CSS는 자동으로 제거됩니다.",
+  "storefront.customCss.code": "CSS 규칙",
+  "storefront.customHtml.title": "맞춤 HTML",
+  "storefront.customHtml.desc":
+    "스토어프런트에 맞춤 HTML을 삽입합니다. 스크립트와 이벤트 핸들러는 자동으로 제거됩니다.",
+  "storefront.customHtml.code": "HTML 스니펫",
+  "storefront.customHtml.placement": "HTML 배치 위치",
+  "storefront.customHtml.top": "페이지 상단",
+  "storefront.customHtml.bottom": "페이지 하단",
+  "storefront.customHtml.afterAnnouncement": "공지 바 아래",
+  "storefront.popup.title": "팝업",
+  "storefront.popup.desc":
+    "표시 빈도와 링크를 설정할 수 있는 지연 표시 캠페인 팝업입니다.",
+  "storefront.popup.heading": "팝업 제목",
+  "storefront.popup.body": "팝업 본문",
+  "storefront.popup.buttonText": "버튼 텍스트",
+  "storefront.popup.buttonUrl": "버튼 URL",
+  "storefront.popup.delaySeconds": "지연(초)",
+  "storefront.popup.frequency": "표시 빈도",
+  "storefront.popup.session": "세션당 한 번",
+  "storefront.popup.once": "고객당 한 번",
+  "storefront.popup.always": "방문할 때마다",
+  "storefront.stickyCart.title": "고정 장바구니",
+  "storefront.stickyCart.desc":
+    "스토어프런트 하단에 항상 표시되는 장바구니 버튼입니다.",
+  "storefront.stickyCart.text": "버튼 텍스트",
+  "storefront.customRules.title": "맞춤 규칙",
+  "storefront.customRules.desc":
+    "장바구니 합계, 수량, URL, 상품, 로케일, 통화에 따라 스토어프런트 기능을 표시하거나 숨깁니다.",
+  "storefront.customRules.addRule": "규칙 추가",
+  "storefront.customRules.remove": "규칙 삭제",
+  "storefront.customRules.feature": "기능",
+  "storefront.customRules.condition": "조건",
+  "storefront.customRules.operator": "연산자",
+  "storefront.customRules.value": "값",
+  "storefront.customRules.ruleHelp":
+    "기능의 모든 규칙이 일치해야 합니다. 규칙이 없으면 기능이 항상 적용됩니다.",
+  "storefront.customRules.feature.announcementBar": "공지 바",
+  "storefront.customRules.feature.progressBar": "진행률 표시줄",
+  "storefront.customRules.feature.cartDrawer": "장바구니 드로어",
+  "storefront.customRules.feature.popup": "팝업",
+  "storefront.customRules.feature.stickyCart": "고정 장바구니",
+  "storefront.customRules.feature.checkoutUpsell": "체크아웃 업셀",
+  "storefront.customRules.condition.cart_total": "장바구니 합계",
+  "storefront.customRules.condition.cart_quantity": "장바구니 수량",
+  "storefront.customRules.condition.url_contains": "URL 포함",
+  "storefront.customRules.condition.product_id": "상품 ID",
+  "storefront.customRules.condition.locale": "로케일",
+  "storefront.customRules.condition.currency": "통화",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "같음",
+  "storefront.customRules.operator.neq": "같지 않음",
+  "storefront.customRules.operator.contains": "포함",
+  "storefront.multiCurrency.title": "다중 통화",
+  "storefront.multiCurrency.desc":
+    "쇼핑객의 활성 Shopify 통화로 가격을 표시합니다.",
+  "storefront.multiLanguage.title": "다국어",
+  "storefront.multiLanguage.desc":
+    "스토어프런트 로케일에 따라 번역된 공지 바 문구를 제공합니다.",
+  "storefront.multiLanguage.locales": "로케일(쉼표로 구분)",
+  "storefront.multiLanguage.translationsHint":
+    "공지 바 설정에서 '로케일: 텍스트' 줄을 사용해 번역을 추가하세요.",
+  "analytics.title": "분석",
+  "analytics.subtitle":
+    "스토어프런트와 프로모션의 퍼널 성과, 추천 기여도, 최적화 제안입니다.",
+  "analytics.proRequired":
+    "고급 분석은 Pro 플랜에 포함됩니다. 현재 플랜은 {current}입니다.",
+  "analytics.days": "최근 {days}일",
+  "analytics.funnelTitle": "퍼널 성과",
+  "analytics.funnelSubtitle": "노출 → 클릭 → 장바구니 추가 → 결제 → 사용.",
+  "analytics.impressions": "노출수",
+  "analytics.clicks": "클릭수",
+  "analytics.addToCarts": "장바구니 추가",
+  "analytics.checkouts": "결제",
+  "analytics.redemptions": "사용",
+  "analytics.ctr": "클릭률",
+  "analytics.atcRate": "장바구니 담기 비율",
+  "analytics.checkoutRate": "결제율",
+  "analytics.redemptionRate": "사용률",
+  "analytics.conversionRate": "전환율",
+  "analytics.funnelEmpty":
+    "아직 퍼널 이벤트가 없습니다. 쇼핑객이 오퍼, 추천, 추가 옵션, 스토어프런트 위젯과 상호작용하면 이벤트가 표시됩니다.",
+  "analytics.recommendationTitle": "추천 성과",
+  "analytics.recommendationSubtitle":
+    "AI 추천, 추가 옵션, 무료 배송, 함께 구매하면 좋은 상품 등 오퍼 유형별 기여도입니다.",
+  "analytics.recommendationEmpty":
+    "아직 추천 데이터가 없습니다. Pro 추천 또는 추가 옵션 오퍼를 켜서 기여도 수집을 시작하세요.",
+  "analytics.type": "오퍼 유형",
+  "analytics.revenue": "기여 매출",
+  "analytics.source": "출처",
+  "analytics.storefrontWidgets": "스토어프런트 위젯",
+  "analytics.suggestionsTitle": "최적화 제안",
+  "analytics.suggestionsSubtitle":
+    "퍼널과 오퍼 성과를 기반으로 한 자동 다음 단계입니다.",
+  "analytics.suggestionsEmpty":
+    "지금은 제안이 없습니다. 오퍼를 계속 운영하여 충분한 활동을 수집하세요.",
+  "analytics.severity.high": "높은 우선순위",
+  "analytics.severity.medium": "기회",
+  "analytics.severity.low": "팁",
+  "analytics.suggestion.lowCtr": "오퍼 노출 개선",
+  "analytics.suggestion.lowCtrDetail":
+    "{label}의 노출은 있지만 클릭이 적습니다(CTR {rate}). 더 눈에 띄는 리본 배지나 명확한 제목을 사용해 보세요.",
+  "analytics.suggestion.lowAtc": "오퍼 강화",
+  "analytics.suggestion.lowAtcDetail":
+    "{label}의 장바구니 담기 비율은 {rate}입니다. 더 큰 할인이나 보완 상품과의 번들을 고려해 보세요.",
+  "analytics.suggestion.lowCheckout": "장바구니 추가 후 혜택 추가",
+  "analytics.suggestion.lowCheckoutDetail":
+    "쇼핑객이 장바구니에 담지만 결제까지 도달하는 비율은 {rate}에 불과합니다. 업셀이 포함된 장바구니 드로어 또는 무료 배송 기준을 활성화하세요.",
+  "analytics.suggestion.noAi": "AI 추천 사용",
+  "analytics.suggestion.noAiDetail":
+    "활성 AI 추천 오퍼가 없습니다. 보완 상품 추천을 추가하여 평균 주문 금액을 높이세요.",
+  "analytics.suggestion.noAddOns": "제품 추가 옵션 제공",
+  "analytics.suggestion.noAddOnsDetail":
+    "선물 포장, 보증, 우선 처리 등의 추가 옵션을 추가하여 원클릭으로 주문 금액을 높이세요.",
+  "analytics.suggestion.noFreeShipping": "무료 배송 기준 추가",
+  "analytics.suggestion.noFreeShippingDetail":
+    "무료 배송은 구매 완료를 유도하는 검증된 혜택입니다. Pro 무료 배송 오퍼를 만들어 더 큰 장바구니를 장려하세요.",
+  "analytics.suggestion.bestType": "가장 성과 좋은 오퍼 확대",
+  "analytics.suggestion.bestTypeDetail":
+    "{label}이(가) 가장 많은 전환({rate})을 이끌고 있습니다. 공지 바나 장바구니 드로어에 노출하세요.",
+  "analytics.suggestion.actionPromotions": "오퍼 관리",
+  "analytics.suggestion.actionStorefront": "스토어프런트 설정 열기",
+  "analytics.suggestion.actionAddOffer": "오퍼 만들기",
+  "report.checkouts": "결제",
+  "report.checkoutRate": "결제율",
+  "report.funnelTitle": "전환 퍼널",
+  "report.funnelImpressions": "노출수",
+  "report.funnelClicks": "클릭수",
+  "report.funnelAddToCarts": "장바구니 추가",
+  "report.funnelCheckouts": "결제",
+  "report.funnelRedemptions": "사용",
 };

@@ -57,7 +57,7 @@ export const el = {
   "dashboard.reportingPeriod": "Περίοδος αναφοράς: {range}",
   "dashboard.promotionsAndCoupons": "Προωθήσεις και κουπόνια",
   "dashboard.promotionsPaid":
-    "BOGO, δωρεάν δώρα, συνδυάστε και ταιριάξτε, δημιουργοί πακέτων, συχνά αγοράζονται μαζί και κωδικοί έκπτωσης στο ταμείο.",
+    "BOGO, δωρεάν δώρα, συνδυάστε και ταιριάξτε, δημιουργοί πακέτων, συχνά αγοράζονται μαζί, προτάσεις AI, πρόσθετα προϊόντων, δωρεάν αποστολή και κωδικοί έκπτωσης στο ταμείο.",
   "dashboard.promotionsFree":
     "BOGO, δωρεάν δώρα, mix and match, δημιουργοί πακέτων, συχνά αγοράζονται μαζί και κωδικοί έκπτωσης στο ταμείο περιλαμβάνονται. Οι αγοραστές επιλέγουν κάθε κομμάτι mix and match στη σελίδα προϊόντος.",
   "dashboard.refreshStats": "Ανανέωση στατιστικών εξαργύρωσης",
@@ -488,7 +488,7 @@ export const el = {
   "billing.hosted":
     "Οι αλλαγές πλάνου χρησιμοποιούν τη φιλοξενούμενη σελίδα πλάνου του Shopify. Ανοίξτε την Υποστήριξη παρακάτω για να εγκρίνετε τη χρέωση $2/μήνα στη διαχείριση Shopify.",
   "billing.intro":
-    "Η εφαρμογή είναι δωρεάν με κάθε τύπο προσφοράς, αναφορά και A/B δοκιμή. Το Pro προσθέτει υποστήριξη ηλεκτρονικού ταχυδρομείου και πρόσβαση βοηθού τεχνητής νοημοσύνης (MCP) για 2 $/μήνα, με χρέωση έως τις Shopify σε κύκλο 30 ημερών. Ακύρωση ανά πάσα στιγμή.",
+    "Το Δωρεάν περιλαμβάνει βασικές προσφορές, αναφορές και A/B δοκιμές. Το Pro ξεκλειδώνει προωθήσεις στο συρτάρι καλαθιού, προωθήσεις στο ταμείο, γραμμές ανακοινώσεων, προσαρμοσμένα CSS/HTML, αναδυόμενα παράθυρα, προσαρμοσμένους κανόνες, προτάσεις AI, πρόσθετα προϊόντων, δωρεάν αποστολή, αναλυτικά διοχέτευσης, υποστήριξη μέσω email και πρόσβαση βοηθού AI (MCP) για $2/μήνα, με χρέωση μέσω Shopify σε κύκλο 30 ημερών. Ακύρωση ανά πάσα στιγμή.",
   "billing.current": "Τρέχον πλάνο",
   "billing.plan": "Πλάνο",
   "billing.monthly": "Μηνιαία τιμή",
@@ -497,12 +497,12 @@ export const el = {
   "billing.active": "Ενεργό: {name}",
   "billing.plans": "Πλάνα τιμολόγησης",
   "billing.plansIntro":
-    "Το δωρεάν περιλαμβάνει διαλείμματα ποσότητας, BOGO, δωρεάν δώρα, mix & match, bundle builders, upsells, κουπόνια, σήματα κορδέλας, Subscribe & Save, προοδευτικά δώρα, προσαρμοσμένες διατάξεις, αναφορές προσφορών και A/B δοκιμές. Το πρόγραμμα Pro προσθέτει υποστήριξη ηλεκτρονικού ταχυδρομείου και πρόσβαση βοηθού τεχνητής νοημοσύνης (MCP) — εγκρίνετε τη χρέωση 2 $/μήνα στο Shopify. Μπορείτε να επιστρέψετε στο Δωρεάν οποιαδήποτε στιγμή χωρίς επανεγκατάσταση.",
+    "Το Δωρεάν περιλαμβάνει κλιμάκια ποσότητας, BOGO, δωρεάν δώρα, mix & match, δημιουργούς πακέτων, προωθήσεις, κουπόνια, σήματα κορδέλας, Subscribe & Save, σταδιακά δώρα, προσαρμοσμένες διατάξεις, αναφορές προσφορών και A/B δοκιμές. Το Pro προσθέτει προσαρμογή βιτρίνας (γραμμή ανακοινώσεων, συρτάρι καλαθιού, προώθηση ταμείου, προσαρμοσμένα CSS/HTML, αναδυόμενα παράθυρα, κολλητό καλάθι, προσαρμοσμένοι κανόνες), προτάσεις AI, πρόσθετα προϊόντων, δωρεάν αποστολή, προηγμένα αναλυτικά διοχέτευσης, υποστήριξη μέσω email και πρόσβαση βοηθού AI (MCP) — εγκρίνετε τη χρέωση $2/μήνα στο Shopify.",
   "billing.how": "Πώς λειτουργεί η χρέωση",
   "billing.howFree":
-    "Το δωρεάν περιλαμβάνει απεριόριστο διάλειμμα ποσότητας, BOGO, δωρεάν δώρο και προσφορές δημιουργίας πακέτου, μίξη και αντιστοίχιση, πωλήσεις σελίδων προϊόντων και καλαθιού αγορών, κουπόνια, σήματα κορδέλας, Subscribe & Save, προοδευτικά δώρα, διατάξεις σειράς/αναδίπλωσης/στοίβαξης με χρώματα επωνυμίας, ετικέτες φωτογραφιών, αυτόματη αναφορά 4} {2}, δοκιμή προσφοράς, {2} χρονοδιάγραμμα, και τον έλεγχο υγείας του καταστήματος",
+    "Το Δωρεάν περιλαμβάνει απεριόριστες προσφορές κλιμακίων ποσότητας, BOGO, δωρεάν δώρων και δημιουργών πακέτων, mix & match, προωθήσεις σελίδας προϊόντος και καλαθιού, κουπόνια, σήματα κορδέλας, Subscribe & Save, σταδιακά δώρα, διατάξεις σειράς/αναδίπλωσης/στοίβαξης με χρώματα μάρκας, ετικέτες φωτογραφιών, αναφορές προσφορών, A/B δοκιμές, αυτόματες εκπτώσεις Shopify, χρονοπρογραμματισμό και παρακολούθηση υγείας καταστήματος",
   "billing.howPro":
-    "Το Pro κοστίζει 2 $/μήνα και προσθέτει υποστήριξη πελατών μέσω ηλεκτρονικού ταχυδρομείου και MCP πρόσβαση για βοηθούς τεχνητής νοημοσύνης — εγκρίνετε τη χρέωση σε Shopify (δεν χρεώνεται αυτόματα)",
+    "Το Pro κοστίζει $2/μήνα και προσθέτει προσαρμογή βιτρίνας, προωθήσεις στο ταμείο, προτάσεις AI, πρόσθετα προϊόντων, δωρεάν αποστολή, προηγμένα αναλυτικά, υποστήριξη πελατών μέσω email και πρόσβαση MCP για βοηθούς AI — εγκρίνετε τη χρέωση στο Shopify (δεν χρεώνεται αυτόματα)",
   "billing.howReturn": "Επιστρέψτε στο Δωρεάν οποτεδήποτε από αυτή τη σελίδα",
   "billing.howRedemptions":
     "Οι εξαργυρώσεις εκπτώσεων μετρώνται από τις συγχρονισμένες αυτόματες εκπτώσεις Shopify",
@@ -520,7 +520,7 @@ export const el = {
   "billing.freeCap":
     "Βασικές προσφορές, αναφορές και A/B δοκιμές, σήματα, συνδρομές, δώρα και διατάξεις",
   "billing.proCap":
-    "Υποστήριξη ηλεκτρονικού ταχυδρομείου και βοηθοί τεχνητής νοημοσύνης (MCP)",
+    "Προσαρμογή βιτρίνας, προωθήσεις στο ταμείο, αναλυτικά, υποστήριξη email & βοηθοί AI (MCP)",
   "billing.freeF0":
     "Διαλείμματα απεριόριστης ποσότητας, BOGO, mix & match, bundle builders και δωρεάν δώρα",
   "billing.freeF1":
@@ -534,9 +534,12 @@ export const el = {
   "billing.freeF5":
     "Αυτόματος Shopify συγχρονισμός εκπτώσεων, προγραμματισμός και παρακολούθηση υγείας καταστήματος",
   "billing.proF0": "Όλα όσα έχει το Δωρεάν",
-  "billing.proF1": "Υποστήριξη πελατών μέσω email",
-  "billing.proF2": "Σύνδεση βοηθών AI (MCP)",
-  "billing.proF3": "Βοήθεια για ερωτήσεις ρύθμισης προσφορών",
+  "billing.proF1":
+    "Συρτάρι καλαθιού, γραμμή ανακοινώσεων, αναδυόμενα παράθυρα & προσαρμοσμένα CSS/HTML",
+  "billing.proF2":
+    "Προωθήσεις στο ταμείο, προτάσεις AI, πρόσθετα & δωρεάν αποστολή",
+  "billing.proF3":
+    "Αναλυτικά διοχέτευσης, απόδοση προτάσεων & προσαρμοσμένοι κανόνες",
   "support.title": "Υποστήριξη",
   "support.thanks":
     "Ευχαριστούμε — το μήνυμά σας ελήφθη. Αν χρειαστεί απάντηση, θα χρησιμοποιήσουμε το email του λογαριασμού προσωπικού Shopify.",
@@ -637,7 +640,8 @@ export const el = {
   "connect.revoke": "Ανάκληση",
   "connect.proRequired":
     "Οι συνδέσεις βοηθών AI περιλαμβάνονται στο πρόγραμμα Pro (2 $/μήνα). Αναβαθμίστε για να συνδέσετε Claude, ChatGPT, Cursor ή άλλο MCP client.",
-  "billing.proF4": "Ακύρωση ή επιστροφή στο Δωρεάν ανά πάσα στιγμή",
+  "billing.proF4":
+    "Υποστήριξη email, βοηθοί AI (MCP) & ακύρωση ανά πάσα στιγμή",
   "offers.abTitle": "A/B δοκιμή",
   "offers.abHelp":
     "Διαχωρίστε τους αγοραστές μεταξύ των τρεχουσών επιπέδων σας (Παραλλαγή Α) και ενός δεύτερου συνόλου επιπέδων (Παραλλαγή Β). Κάθε επισκέπτης διατηρεί την ίδια παραλλαγή και το checkout εφαρμόζει την αντίστοιχη έκπτωση Shopify Function.",
@@ -676,4 +680,257 @@ export const el = {
   "report.dailyTitle": "Καθημερινές προβολές (τελευταίες 30 ημέρες)",
   "report.variantA": "Παραλλαγή Α",
   "report.viewsLower": "απόψεις",
+  "nav.storefront": "Βιτρίνα",
+  "nav.analytics": "Αναλυτικά",
+  "promotions.ai_recommendation": "Προτάσεις AI",
+  "promotions.aiRecommendationShort": "Προτάσεις AI",
+  "promotions.aiRecommendationDesc":
+    "Έξυπνες προτάσεις προϊόντων στις σελίδες προϊόντων, το καλάθι και την ολοκλήρωση αγοράς, με προαιρετικές εκπτώσεις.",
+  "promotions.aiRecommendationExample": "Ολοκληρώστε το look · 10% έκπτωση",
+  "promotions.add_on": "Πρόσθετα προϊόντων",
+  "promotions.addOnShort": "Πρόσθετα",
+  "promotions.addOnDesc":
+    "Πρόσθετα με ένα κλικ όπως περιτύλιγμα δώρου, επεξεργασία κατά προτεραιότητα, προστασία αποστολής, εγγυήσεις και αναβαθμίσεις συνδρομής.",
+  "promotions.addOnExample": "Περιτύλιγμα δώρου · $4.99",
+  "promotions.free_shipping": "Δωρεάν αποστολή",
+  "promotions.freeShippingShort": "Αποστολή",
+  "promotions.freeShippingDesc":
+    "Ξεκλειδώστε δωρεάν αποστολή όταν το καλάθι φτάσει όριο δαπάνης ή ειδών.",
+  "promotions.freeShippingExample": "Δωρεάν αποστολή άνω των $50",
+  "promotions.summaryAi": "{count} προτάσεις · {placement}",
+  "promotions.summaryAddOn": "Πρόσθετο {type}",
+  "promotions.summaryFreeShipping": "Προσφορά δωρεάν αποστολής",
+  "promotions.aiMode": "Στρατηγική προτάσεων",
+  "promotions.aiModeComplementary": "Συμπληρωματικά προϊόντα",
+  "promotions.aiModeFbt": "Συχνά αγοράζονται μαζί",
+  "promotions.aiModeTrending": "Τώρα σε τάση",
+  "promotions.placement": "Τοποθεσία",
+  "promotions.placementProduct": "Σελίδα προϊόντος",
+  "promotions.placementCart": "Συρτάρι καλαθιού",
+  "promotions.placementCheckout": "Ολοκλήρωση αγοράς / ευχαριστίες",
+  "promotions.maxRecommendations": "Μέγιστες προτάσεις",
+  "promotions.anchorProductsHelp":
+    "Προϊόντα όπου εμφανίζονται οι προτάσεις AI.",
+  "promotions.recommendedProductsHelp":
+    "Προϊόντα που προτείνει το AI μαζί με τα βασικά προϊόντα.",
+  "promotions.addonType": "Τύπος πρόσθετου",
+  "promotions.addonGiftWrap": "Περιτύλιγμα δώρου",
+  "promotions.addonPriorityProcessing": "Επεξεργασία κατά προτεραιότητα",
+  "promotions.addonShippingProtection": "Προστασία αποστολής",
+  "promotions.addonWarranty": "Εγγύηση",
+  "promotions.addonSubscriptionUpgrade": "Αναβάθμιση συνδρομής",
+  "promotions.addonHeadline": "Επικεφαλίδα πρόσθετου",
+  "promotions.addonDescription": "Περιγραφή πρόσθετου",
+  "promotions.addonHelper":
+    "Πρόσθετο με ένα κλικ στο καλάθι και την ολοκλήρωση αγοράς. Τα προϊόντα που επιλέχθηκαν παραπάνω είναι τα προϊόντα πρόσθετου.",
+  "promotions.freeShippingHeadline": "Επικεφαλίδα δωρεάν αποστολής",
+  "promotions.freeShippingProductsHelp":
+    "Προαιρετικά προϊόντα που απαιτούνται για δωρεάν αποστολή. Αφήστε κενό για όλο το κατάστημα.",
+  "promotions.freeShippingThresholdHelp":
+    "Ορίστε ελάχιστη δαπάνη, ελάχιστη ποσότητα ή και τα δύο. Αφήστε και τα δύο κενά για δωρεάν αποστολή σε κάθε παραγγελία.",
+  "storefront.title": "Προσαρμογή βιτρίνας",
+  "storefront.subtitle":
+    "Γραμμή ανακοινώσεων, συρτάρι καλαθιού, προωθήσεις στο ταμείο, προσαρμοσμένα CSS/HTML, αναδυόμενα παράθυρα, κολλητό καλάθι και προσαρμοσμένοι κανόνες.",
+  "storefront.proRequired":
+    "Η προσαρμογή βιτρίνας περιλαμβάνεται στο πλάνο Pro. Το τρέχον πλάνο σας είναι {current}.",
+  "storefront.intro":
+    "Διαμορφώστε την εμπειρία βιτρίνας Pro. Οι αλλαγές αποθηκεύονται στο BundleStack και συγχρονίζονται αμέσως με τη βιτρίνα και το ταμείο σας.",
+  "storefront.saved": "Οι ρυθμίσεις βιτρίνας αποθηκεύτηκαν.",
+  "storefront.save": "Αποθήκευση ρυθμίσεων βιτρίνας",
+  "storefront.previewNote":
+    "Οι λειτουργίες Pro κρύβονται στη βιτρίνα μέχρι το κατάστημα να περάσει στο πλάνο Pro.",
+  "storefront.announcementBar.title": "Γραμμή ανακοινώσεων",
+  "storefront.announcementBar.desc":
+    "Πανό στην κορυφή του καταστήματος με προαιρετικό σύνδεσμο, κουμπί κλεισίματος και στόχευση προϊόντων/καλαθιού.",
+  "storefront.enable": "Ενεργοποίηση αυτής της λειτουργίας",
+  "storefront.announcementBar.text": "Κείμενο ανακοίνωσης",
+  "storefront.announcementBar.linkText": "Κείμενο συνδέσμου",
+  "storefront.announcementBar.linkUrl": "URL συνδέσμου",
+  "storefront.announcementBar.backgroundColor": "Χρώμα φόντου",
+  "storefront.announcementBar.textColor": "Χρώμα κειμένου",
+  "storefront.announcementBar.dismissible": "Κλείνει",
+  "storefront.announcementBar.showOn": "Εμφάνιση σε",
+  "storefront.announcementBar.showAll": "Όλες οι σελίδες",
+  "storefront.announcementBar.showHome": "Αρχική σελίδα",
+  "storefront.announcementBar.showProduct": "Σελίδες προϊόντων",
+  "storefront.announcementBar.showCart": "Σελίδα καλαθιού",
+  "storefront.announcementBar.translations":
+    "Μεταφράσεις (τοποθεσία: κείμενο, μία ανά γραμμή)",
+  "storefront.announcementBar.translationsHelp":
+    "Παράδειγμα: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Γραμμή προόδου",
+  "storefront.progressBar.desc":
+    "Μετρητής δωρεάν αποστολής ή ξεκλειδώματος δώρου στη γραμμή ανακοινώσεων και στο συρτάρι καλαθιού.",
+  "storefront.progressBar.targetType": "Στόχος προόδου",
+  "storefront.progressBar.spend": "Δαπάνη καλαθιού",
+  "storefront.progressBar.quantity": "Ποσότητα ειδών",
+  "storefront.progressBar.threshold": "Όριο στόχου",
+  "storefront.progressBar.message": "Μήνυμα προόδου",
+  "storefront.progressBar.achievedMessage": "Μήνυμα ξεκλειδώματος",
+  "storefront.progressBar.showPercentage": "Εμφάνιση ποσοστού",
+  "storefront.cartDrawer.title": "Συρτάρι καλαθιού",
+  "storefront.cartDrawer.desc":
+    "Καλάθι slide-over του BundleStack με προωθήσεις, γραμμή προόδου και άνοιγμα κατά την προσθήκη.",
+  "storefront.cartDrawer.heading": "Τίτλος συρταριού",
+  "storefront.cartDrawer.subtitle": "Υπότιτλος συρταριού",
+  "storefront.cartDrawer.upsellTitle": "Τίτλος προώθησης",
+  "storefront.cartDrawer.showProgress": "Εμφάνιση γραμμής προόδου στο συρτάρι",
+  "storefront.cartDrawer.progressThreshold": "Όριο προόδου συρταριού",
+  "storefront.cartDrawer.emptyText": "Μήνυμα άδειου καλαθιού",
+  "storefront.cartDrawer.openOnAdd":
+    "Άνοιγμα συρταριού μετά την προσθήκη στο καλάθι",
+  "storefront.checkoutUpsell.title": "Προώθηση στο ταμείο",
+  "storefront.checkoutUpsell.desc":
+    "Προωθήσεις προϊόντων με ένα κλικ στη σελίδα ολοκλήρωσης αγοράς και στη σελίδα ευχαριστιών.",
+  "storefront.checkoutUpsell.heading": "Τίτλος προώθησης ταμείου",
+  "storefront.checkoutUpsell.description": "Περιγραφή προώθησης ταμείου",
+  "storefront.checkoutUpsell.productIds": "Προϊόντα προώθησης ταμείου",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Προϊόντα που προσφέρονται ως πρόσθετα με ένα κλικ κατά την ολοκλήρωση αγοράς.",
+  "storefront.checkoutUpsell.showInCheckout":
+    "Εμφάνιση κατά την ολοκλήρωση αγοράς",
+  "storefront.checkoutUpsell.showOnThankYou": "Εμφάνιση στη σελίδα ευχαριστιών",
+  "storefront.checkoutUpsell.thankYouTitle": "Τίτλος σελίδας ευχαριστιών",
+  "storefront.checkoutUpsell.thankYouDescription":
+    "Περιγραφή σελίδας ευχαριστιών",
+  "storefront.checkoutUpsell.thankYouProductIds":
+    "Προϊόντα σελίδας ευχαριστιών",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Προϊόντα που προσφέρονται ως προωθήσεις μετά την αγορά με ένα κλικ στη σελίδα ευχαριστιών.",
+  "storefront.customCss.title": "Προσαρμοσμένο CSS",
+  "storefront.customCss.desc":
+    "Στοχεύστε κλάσεις βιτρίνας του BundleStack για να ταιριάξετε το θέμα σας. Μη ασφαλές CSS αφαιρείται αυτόματα.",
+  "storefront.customCss.code": "Κανόνες CSS",
+  "storefront.customHtml.title": "Προσαρμοσμένο HTML",
+  "storefront.customHtml.desc":
+    "Ενσωματώστε προσαρμοσμένο HTML στη βιτρίνα. Σενάρια και χειριστές συμβάντων αφαιρούνται αυτόματα.",
+  "storefront.customHtml.code": "Απόσπασμα HTML",
+  "storefront.customHtml.placement": "Τοποθεσία HTML",
+  "storefront.customHtml.top": "Κορυφή σελίδας",
+  "storefront.customHtml.bottom": "Κάτω μέρος σελίδας",
+  "storefront.customHtml.afterAnnouncement": "Κάτω από τη γραμμή ανακοινώσεων",
+  "storefront.popup.title": "Αναδυόμενα παράθυρα",
+  "storefront.popup.desc":
+    "Χρονισμένο αναδυόμενο παράθυρο καμπάνιας με ρυθμιζόμενη συχνότητα και σύνδεσμο.",
+  "storefront.popup.heading": "Τίτλος αναδυόμενου",
+  "storefront.popup.body": "Σώμα αναδυόμενου",
+  "storefront.popup.buttonText": "Κείμενο κουμπιού",
+  "storefront.popup.buttonUrl": "URL κουμπιού",
+  "storefront.popup.delaySeconds": "Καθυστέρηση (δευτερόλεπτα)",
+  "storefront.popup.frequency": "Συχνότητα",
+  "storefront.popup.session": "Μία φορά ανά συνεδρία",
+  "storefront.popup.once": "Μία φορά ανά πελάτη",
+  "storefront.popup.always": "Κάθε επίσκεψη",
+  "storefront.stickyCart.title": "Κολλητό καλάθι",
+  "storefront.stickyCart.desc":
+    "Μόνιμο κουμπί καλαθιού στο κάτω μέρος της βιτρίνας.",
+  "storefront.stickyCart.text": "Κείμενο κουμπιού",
+  "storefront.customRules.title": "Προσαρμοσμένοι κανόνες",
+  "storefront.customRules.desc":
+    "Εμφάνιση ή απόκρυψη λειτουργιών βιτρίνας με βάση το σύνολο καλαθιού, την ποσότητα, το URL, το προϊόν, την τοποθεσία ή το νόμισμα.",
+  "storefront.customRules.addRule": "Προσθήκη κανόνα",
+  "storefront.customRules.remove": "Αφαίρεση κανόνα",
+  "storefront.customRules.feature": "Λειτουργία",
+  "storefront.customRules.condition": "Συνθήκη",
+  "storefront.customRules.operator": "Τελεστής",
+  "storefront.customRules.value": "Τιμή",
+  "storefront.customRules.ruleHelp":
+    "Όλοι οι κανόνες για μια λειτουργία πρέπει να ταιριάζουν. Χωρίς κανόνες, η λειτουργία είναι πάντα διαθέσιμη.",
+  "storefront.customRules.feature.announcementBar": "Γραμμή ανακοινώσεων",
+  "storefront.customRules.feature.progressBar": "Γραμμή προόδου",
+  "storefront.customRules.feature.cartDrawer": "Συρτάρι καλαθιού",
+  "storefront.customRules.feature.popup": "Αναδυόμενα παράθυρα",
+  "storefront.customRules.feature.stickyCart": "Κολλητό καλάθι",
+  "storefront.customRules.feature.checkoutUpsell": "Προώθηση στο ταμείο",
+  "storefront.customRules.condition.cart_total": "Σύνολο καλαθιού",
+  "storefront.customRules.condition.cart_quantity": "Ποσότητα καλαθιού",
+  "storefront.customRules.condition.url_contains": "Το URL περιέχει",
+  "storefront.customRules.condition.product_id": "ID προϊόντος",
+  "storefront.customRules.condition.locale": "Τοποθεσία",
+  "storefront.customRules.condition.currency": "Νόμισμα",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "ίσο με",
+  "storefront.customRules.operator.neq": "δεν είναι ίσο με",
+  "storefront.customRules.operator.contains": "περιέχει",
+  "storefront.multiCurrency.title": "Πολλαπλά νομίσματα",
+  "storefront.multiCurrency.desc":
+    "Μορφοποίηση τιμών στο ενεργό νόμισμα Shopify του αγοραστή.",
+  "storefront.multiLanguage.title": "Πολλαπλές γλώσσες",
+  "storefront.multiLanguage.desc":
+    "Προβολή μεταφρασμένου κειμένου γραμμής ανακοινώσεων ανά τοποθεσία βιτρίνας.",
+  "storefront.multiLanguage.locales": "Τοποθεσίες (χωρισμένες με κόμμα)",
+  "storefront.multiLanguage.translationsHint":
+    "Προσθέστε μεταφράσεις στις ρυθμίσεις της γραμμής ανακοινώσεων με γραμμές τοποθεσία: κείμενο.",
+  "analytics.title": "Αναλυτικά",
+  "analytics.subtitle":
+    "Απόδοση διοχέτευσης, απόδοση προτάσεων και προτάσεις βελτιστοποίησης από τη βιτρίνα και τις προωθήσεις σας.",
+  "analytics.proRequired":
+    "Τα προηγμένα αναλυτικά περιλαμβάνονται στο πλάνο Pro. Το τρέχον πλάνο σας είναι {current}.",
+  "analytics.days": "Τελευταίες {days} ημέρες",
+  "analytics.funnelTitle": "Απόδοση διοχέτευσης",
+  "analytics.funnelSubtitle":
+    "Εντυπώσεις → κλικ → προσθήκες στο καλάθι → ολοκληρώσεις αγοράς → εξαργυρώσεις.",
+  "analytics.impressions": "Εντυπώσεις",
+  "analytics.clicks": "Κλικ",
+  "analytics.addToCarts": "Προσθήκες στο καλάθι",
+  "analytics.checkouts": "Ολοκληρώσεις αγοράς",
+  "analytics.redemptions": "Εξαργυρώσεις",
+  "analytics.ctr": "Ποσοστό κλικ",
+  "analytics.atcRate": "Ποσοστό προσθήκης στο καλάθι",
+  "analytics.checkoutRate": "Ποσοστό ολοκλήρωσης αγοράς",
+  "analytics.redemptionRate": "Ποσοστό εξαργύρωσης",
+  "analytics.conversionRate": "Ποσοστό μετατροπής",
+  "analytics.funnelEmpty":
+    "Δεν υπάρχουν ακόμη συμβάντα διοχέτευσης. Τα συμβάντα εμφανίζονται καθώς οι αγοραστές αλληλεπιδρούν με προσφορές, προτάσεις, πρόσθετα και γραφικά στοιχεία βιτρίνας.",
+  "analytics.recommendationTitle": "Απόδοση προτάσεων",
+  "analytics.recommendationSubtitle":
+    "Απόδοση ανά τύπο προσφοράς, συμπεριλαμβανομένων προτάσεων AI, πρόσθετων, δωρεάν αποστολής και συχνά αγοραζόμενων μαζί.",
+  "analytics.recommendationEmpty":
+    "Δεν υπάρχουν ακόμη δεδομένα προτάσεων. Ενεργοποιήστε μια προσφορά πρότασης ή πρόσθετου Pro για να αρχίσετε τη συλλογή δεδομένων.",
+  "analytics.type": "Τύπος προσφοράς",
+  "analytics.revenue": "Αποδιδόμενα έσοδα",
+  "analytics.source": "Πηγή",
+  "analytics.storefrontWidgets": "Γραφικά στοιχεία βιτρίνας",
+  "analytics.suggestionsTitle": "Προτάσεις βελτιστοποίησης",
+  "analytics.suggestionsSubtitle":
+    "Αυτόματα επόμενα βήματα βάσει της απόδοσης της διοχέτευσης και των προσφορών σας.",
+  "analytics.suggestionsEmpty":
+    "Δεν υπάρχουν προτάσεις τώρα. Διατηρήστε ενεργές προσφορές για να συλλέξετε αρκετή δραστηριότητα.",
+  "analytics.severity.high": "Υψηλή προτεραιότητα",
+  "analytics.severity.medium": "Ευκαιρία",
+  "analytics.severity.low": "Συμβουλή",
+  "analytics.suggestion.lowCtr": "Βελτιώστε την προβολή της προσφοράς",
+  "analytics.suggestion.lowCtrDetail":
+    "Η προσφορά {label} λαμβάνει εντυπώσεις αλλά λίγα κλικ ({rate} CTR). Δοκιμάστε πιο έντονο σήμα κορδέλας ή σαφέστερη επικεφαλίδα.",
+  "analytics.suggestion.lowAtc": "Ενισχύστε την προσφορά",
+  "analytics.suggestion.lowAtcDetail":
+    "Η προσφορά {label} έχει ποσοστό προσθήκης στο καλάθι {rate}. Εξετάστε μεγαλύτερη έκπτωση ή πακέτο με συμπληρωματικό προϊόν.",
+  "analytics.suggestion.lowCheckout":
+    "Προσθέστε κίνητρα μετά την προσθήκη στο καλάθι",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Οι αγοραστές προσθέτουν στο καλάθι αλλά μόνο {rate} φτάνουν στην ολοκλήρωση αγοράς. Ενεργοποιήστε το συρτάρι καλαθιού με προώθηση ή όριο δωρεάν αποστολής.",
+  "analytics.suggestion.noAi": "Ενεργοποιήστε τις προτάσεις AI",
+  "analytics.suggestion.noAiDetail":
+    "Δεν υπάρχουν ενεργές προσφορές προτάσεων AI. Προσθέστε προτάσεις συμπληρωματικών προϊόντων για να αυξήσετε τη μέση αξία παραγγελίας.",
+  "analytics.suggestion.noAddOns": "Προσφέρετε πρόσθετα προϊόντων",
+  "analytics.suggestion.noAddOnsDetail":
+    "Προσθέστε πρόσθετα περιτυλίγματος δώρου, εγγύησης ή επεξεργασίας κατά προτεραιότητα για αύξηση αξίας παραγγελίας με ένα κλικ.",
+  "analytics.suggestion.noFreeShipping": "Προσθέστε όριο δωρεάν αποστολής",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Η δωρεάν αποστολή είναι αποδεδειγμένο κίνητρο ολοκλήρωσης καλαθιού. Δημιουργήστε μια προσφορά δωρεάν αποστολής Pro για να ενθαρρύνετε μεγαλύτερα καλάθια.",
+  "analytics.suggestion.bestType": "Κλιμακώστε την καλύτερη προσφορά σας",
+  "analytics.suggestion.bestTypeDetail":
+    "Η προσφορά {label} οδηγεί τις περισσότερες μετατροπές ({rate}). Προβάλετέ την στη γραμμή ανακοινώσεων ή στο συρτάρι καλαθιού.",
+  "analytics.suggestion.actionPromotions": "Διαχείριση προσφορών",
+  "analytics.suggestion.actionStorefront": "Άνοιγμα ρυθμίσεων βιτρίνας",
+  "analytics.suggestion.actionAddOffer": "Δημιουργία προσφοράς",
+  "report.checkouts": "Ολοκληρώσεις αγοράς",
+  "report.checkoutRate": "Ποσοστό ολοκλήρωσης αγοράς",
+  "report.funnelTitle": "Διοχέτευση μετατροπής",
+  "report.funnelImpressions": "Εντυπώσεις",
+  "report.funnelClicks": "Κλικ",
+  "report.funnelAddToCarts": "Προσθήκες στο καλάθι",
+  "report.funnelCheckouts": "Ολοκληρώσεις αγοράς",
+  "report.funnelRedemptions": "Εξαργυρώσεις",
 };

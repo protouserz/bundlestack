@@ -23,6 +23,7 @@ import {
   deletePromotionDiscounts,
 } from "../models/promotion-sync.server";
 import { assertPromotionPlanAccess } from "../models/promotion-access.server";
+import { syncStorefrontMetafieldsForShop } from "../models/storefront.server";
 import { promotionTypeFromSlug } from "../models/promotion-routes";
 import { PROMOTION_TYPE_META } from "../models/promotion.types";
 import {
@@ -39,6 +40,9 @@ const TYPE_LABEL = {
   mix_match: "promotions.mix",
   bundle_builder: "promotions.builder",
   fbt: "promotions.fbt",
+  ai_recommendation: "promotions.ai_recommendation",
+  add_on: "promotions.add_on",
+  free_shipping: "promotions.free_shipping",
 };
 
 import styles from "../components/offer-form/offer-form.module.css";
@@ -84,7 +88,11 @@ export const loader = async ({ request, params }) => {
           ]
         : [];
   const recommendedProductIds =
-    promotionType === "fbt" ? (config.recommendedProductIds ?? []) : [];
+    promotionType === "fbt"
+      ? (config.recommendedProductIds ?? [])
+      : promotionType === "ai_recommendation"
+        ? (config.recommendedProductIds ?? [])
+        : [];
   const allIds = [
     ...new Set([
       ...promotion.productIds,
@@ -156,6 +164,12 @@ export const action = async ({ request, params }) => {
     await deletePromotionDiscounts(admin, promotion);
     await removePromotionRecord(session.shop, params.id);
 
+    try {
+      await syncStorefrontMetafieldsForShop(admin, session.shop);
+    } catch {
+      // Checkout upsell metafields refresh best-effort.
+    }
+
     return redirect(listPath);
   }
 
@@ -175,6 +189,12 @@ export const action = async ({ request, params }) => {
     );
 
     await updatePromotionDiscountIds(session.shop, params.id, discountIds);
+
+    try {
+      await syncStorefrontMetafieldsForShop(admin, session.shop);
+    } catch {
+      // Checkout upsell metafields refresh best-effort.
+    }
 
     return redirect(listPath);
   } catch (error) {

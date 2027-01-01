@@ -54,7 +54,7 @@ export const sl = {
   "dashboard.reportingPeriod": "Obdobje poročila: {range}",
   "dashboard.promotionsAndCoupons": "Promocije in kuponi",
   "dashboard.promotionsPaid":
-    "Kupi enega, drugi brezplačno, darila, mešaj in kombiniraj, sestavljalniki paketov, pogosto kupljeno skupaj in kode za popust ob plačilu.",
+    "BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalniki paketov, pogosto kupljeno skupaj, priporočila AI, dodatki k izdelkom, brezplačno pošiljanje in kode za popust ob plačilu.",
   "dashboard.promotionsFree":
     "BOGO, brezplačna darila, mix and match, sestavljalniki paketov, pogosto kupljeno skupaj in kode za popust na blagajni so vključeni. Kupci izberejo vsak kos mix and match na strani izdelka.",
   "dashboard.refreshStats": "Osveži statistiko unovčitev",
@@ -481,7 +481,7 @@ export const sl = {
   "billing.hosted":
     "Spremembe paketa uporabljajo gostovano stran paketov Shopifyja. Odprite Podporo spodaj, da odobrite bremenitev $2/mesec v skrbništvu Shopifyja.",
   "billing.intro":
-    "Aplikacija je brezplačna za vsako vrsto ponudbe, poročanje in A/B testiranje. Pro dodaja podporo po e-pošti in dostop do pomočnika za umetno inteligenco (MCP) za 2 USD/mesec, zaračunano preko Shopify v 30-dnevnem ciklu. Prekliči kadar koli.",
+    "Brezplačno vključuje osnovne ponudbe, poročanje in A/B testiranje. Pro odklene nadprodaje v predalu košarice, nadprodaje pri zaključku nakupa, obvestilne vrstice, prilagojeni CSS/HTML, pojavna okna, pravila po meri, priporočila AI, dodatke k izdelkom, brezplačno pošiljanje, analitiko prodajnega lijaka, podporo po e-pošti in dostop do pomočnikov AI (MCP) za 2 USD/mesec, zaračunano preko Shopify v 30-dnevnem ciklu. Prekličite kadar koli.",
   "billing.current": "Trenutni paket",
   "billing.plan": "Paket",
   "billing.monthly": "Mesečna cena",
@@ -490,12 +490,12 @@ export const sl = {
   "billing.active": "Aktivno: {name}",
   "billing.plans": "Cenovni paketi",
   "billing.plansIntro":
-    "Brezplačno vključuje količinske popuste, BOGO, brezplačna darila, mešanje in povezovanje, sestavljalce svežnjev, dražje prodaje, kupone, značke s trakom, Subscribe & Save, progresivna darila, postavitve po meri, poročanje o ponudbi in A/B testiranje. Načrt Pro dodaja podporo po e-pošti in dostop do pomočnika z umetno inteligenco (MCP) – odobrite plačilo 2 USD/mesec v Shopify. Brez ponovne namestitve se lahko kadar koli vrnete na brezplačno.",
+    "Brezplačno vključuje količinske popuste, BOGO, brezplačna darila, mešaj in kombiniraj, sestavljalnike paketov, nadprodaje, kupone, značke s trakom, Subscribe & Save, postopna darila, postavitve po meri, poročanje o ponudbah in A/B testiranje. Pro dodaja prilagajanje izložbe (obvestilna vrstica, predal košarice, nadprodaja pri zaključku nakupa, prilagojeni CSS/HTML, pojavna okna, lepljiva košarica, pravila po meri), priporočila AI, dodatke k izdelkom, brezplačno pošiljanje, napredno analitiko prodajnega lijaka, podporo po e-pošti in dostop do pomočnikov AI (MCP) — odobrite plačilo 2 USD/mesec v Shopify.",
   "billing.how": "Kako deluje obračun",
   "billing.howFree":
     "Brezplačno vključuje neomejene količine, BOGO, brezplačna darila in ponudbe za ustvarjanje svežnjev, mešanje in ujemanje, dražje na strani izdelkov in v vozičku, kupone, značke s trakom, Subscribe & Save, progresivna darila, postavitve vrstic/zavitkov/naloženih z barvami blagovnih znamk, oznake fotografij, poročanje o ponudbi, A/B testiranje, samodejne Shopify popuste, razporejanje in monitor zdravja trgovine",
   "billing.howPro":
-    "Pro stane 2 USD/mesec in doda podporo strankam po e-pošti in dostop do MCP za pomočnike z umetno inteligenco — odobrite bremenitev v Shopify (ni zaračunano samodejno)",
+    "Pro stane 2 USD/mesec in dodaja prilagajanje izložbe, nadprodaje pri zaključku nakupa, priporočila AI, dodatke k izdelkom, brezplačno pošiljanje, napredno analitiko, podporo strankam po e-pošti in dostop do MCP za pomočnike AI — odobrite bremenitev v Shopify (ni zaračunano samodejno)",
   "billing.howReturn": "Na Brezplačno se lahko kadar koli vrnete s te strani",
   "billing.howRedemptions":
     "Unovčitve popustov se štejejo iz sinhroniziranih samodejnih popustov v Shopifyju",
@@ -512,7 +512,8 @@ export const sl = {
   "billing.currentBadge": "Trenutni paket",
   "billing.freeCap":
     "Osnovne ponudbe, poročanje in A/B testiranje, značke, naročnine, darila in postavitve",
-  "billing.proCap": "E-poštna podpora in pomočniki AI (MCP)",
+  "billing.proCap":
+    "Prilagajanje izložbe, nadprodaje pri zaključku nakupa, analitika, podpora po e-pošti in pomočniki AI (MCP)",
   "billing.freeF0":
     "Neomejena količina odmorov, BOGO, mešanje in povezovanje, sestavljalci paketov in brezplačna darila",
   "billing.freeF1":
@@ -526,9 +527,12 @@ export const sl = {
   "billing.freeF5":
     "Samodejna Shopify sinhronizacija popustov, razporejanje in spremljanje stanja trgovine",
   "billing.proF0": "Vse iz Brezplačnega",
-  "billing.proF1": "Podpora strankam po e-pošti",
-  "billing.proF2": "Povežite pomočnike UI (MCP)",
-  "billing.proF3": "Pomoč pri vprašanjih o nastavitvi ponudb",
+  "billing.proF1":
+    "Predal košarice, obvestilna vrstica, pojavna okna in prilagojeni CSS/HTML",
+  "billing.proF2":
+    "Nadprodaje pri zaključku nakupa, priporočila AI, dodatki in brezplačno pošiljanje",
+  "billing.proF3":
+    "Analitika prodajnega lijaka, atribucija priporočil in pravila po meri",
   "support.title": "Podpora",
   "support.thanks":
     "Hvala — vaše sporočilo smo prejeli. Če je potreben odgovor, bomo uporabili e-pošto z vašega računa osebja v Shopifyju.",
@@ -627,7 +631,8 @@ export const sl = {
   "connect.revoke": "Prekliči",
   "connect.proRequired":
     "Povezave s pomočniki UI so vključene v paket Pro (2 $/mesec). Nadgradite, da povežete Claude, ChatGPT, Cursor ali drugega odjemalca MCP.",
-  "billing.proF4": "Prekličite ali se vrnite na Brezplačno kadar koli",
+  "billing.proF4":
+    "Podpora po e-pošti, pomočniki AI (MCP) in preklic kadar koli",
   "offers.abTitle": "A/B test",
   "offers.abHelp":
     "Razdelite kupce med vaše trenutne ravni (različica A) in drugo skupino stopenj (različica B). Vsak obiskovalec obdrži isto različico, na blagajni pa se uporabi ustrezni popust Shopify Function.",
@@ -665,4 +670,255 @@ export const sl = {
   "report.dailyTitle": "Dnevni ogledi (zadnjih 30 dni)",
   "report.variantA": "Varianta A",
   "report.viewsLower": "pogledi",
+  "nav.storefront": "Izložba",
+  "nav.analytics": "Analitika",
+  "promotions.ai_recommendation": "Priporočila AI",
+  "promotions.aiRecommendationShort": "Pripor. AI",
+  "promotions.aiRecommendationDesc":
+    "Pametna priporočila izdelkov na straneh izdelkov, v košarici in ob zaključku nakupa z izbirnimi popusti.",
+  "promotions.aiRecommendationExample": "Dopolnite videz · −10 %",
+  "promotions.add_on": "Dodatki k izdelkom",
+  "promotions.addOnShort": "Dodatki",
+  "promotions.addOnDesc":
+    "Dodatki z enim klikom, kot so darilno pakiranje, prednostna obdelava, zaščita pošiljanja, garancije in nadgradnja naročnine.",
+  "promotions.addOnExample": "Darilno pakiranje · $4.99",
+  "promotions.free_shipping": "Brezplačno pošiljanje",
+  "promotions.freeShippingShort": "Pošiljanje",
+  "promotions.freeShippingDesc":
+    "Odklenite brezplačno pošiljanje, ko košarica doseže prag porabe ali količine izdelkov.",
+  "promotions.freeShippingExample": "Brezplačno pošiljanje nad $50",
+  "promotions.summaryAi": "{count} priporočil · {placement}",
+  "promotions.summaryAddOn": "Dodatek: {type}",
+  "promotions.summaryFreeShipping": "Ponudba brezplačnega pošiljanja",
+  "promotions.aiMode": "Strategija priporočil",
+  "promotions.aiModeComplementary": "Dopolnilni izdelki",
+  "promotions.aiModeFbt": "Pogosto kupljeno skupaj",
+  "promotions.aiModeTrending": "Pravkar trend",
+  "promotions.placement": "Umestitev",
+  "promotions.placementProduct": "Stran izdelka",
+  "promotions.placementCart": "Predal košarice",
+  "promotions.placementCheckout": "Zaključek nakupa / zahvala",
+  "promotions.maxRecommendations": "Najv. priporočil",
+  "promotions.anchorProductsHelp":
+    "Izdelki, za katere se prikazujejo priporočila AI.",
+  "promotions.recommendedProductsHelp":
+    "Izdelki, ki jih AI priporoča poleg izhodiščnih izdelkov.",
+  "promotions.addonType": "Vrsta dodatka",
+  "promotions.addonGiftWrap": "Darilno pakiranje",
+  "promotions.addonPriorityProcessing": "Prednostna obdelava",
+  "promotions.addonShippingProtection": "Zaščita pošiljanja",
+  "promotions.addonWarranty": "Garancija",
+  "promotions.addonSubscriptionUpgrade": "Nadgradnja naročnine",
+  "promotions.addonHeadline": "Naslov dodatka",
+  "promotions.addonDescription": "Opis dodatka",
+  "promotions.addonHelper":
+    "Dodatek z enim klikom, ponujen v košarici in ob zaključku nakupa. Zgoraj izbrani izdelki so izdelki dodatka.",
+  "promotions.freeShippingHeadline": "Naslov brezplačnega pošiljanja",
+  "promotions.freeShippingProductsHelp":
+    "Izbirni izdelki, potrebni za brezplačno pošiljanje. Pustite prazno za celotno trgovino.",
+  "promotions.freeShippingThresholdHelp":
+    "Nastavite najnižjo porabo, najnižjo količino ali oboje. Pustite oboje prazno za brezplačno pošiljanje pri vsakem naročilu.",
+  "storefront.title": "Prilagajanje izložbe",
+  "storefront.subtitle":
+    "Obvestilne vrstice, predal vozička, nadprodaje pri zaključku nakupa, prilagojeni CSS/HTML, pojavna okna, lepljiva košarica in pravila po meri.",
+  "storefront.proRequired":
+    "Prilagajanje izložbe je vključeno v paket Pro. Vaš trenutni paket je {current}.",
+  "storefront.intro":
+    "Nastavite izkušnjo izložbe Pro. Spremembe se shranijo v BundleStack in se takoj sinhronizirajo z vašo izložbo in zaključkom nakupa.",
+  "storefront.saved": "Nastavitve izložbe so shranjene.",
+  "storefront.save": "Shrani nastavitve izložbe",
+  "storefront.previewNote":
+    "Funkcije Pro so skrite na izložbi, dokler trgovina ni na paketu Pro.",
+  "storefront.announcementBar.title": "Obvestilna vrstica",
+  "storefront.announcementBar.desc":
+    "Pasica na vrhu trgovine z izbirno povezavo, gumbom za zapiranje in ciljanjem izdelkov/košarice.",
+  "storefront.enable": "Omogoči to funkcijo",
+  "storefront.announcementBar.text": "Besedilo obvestila",
+  "storefront.announcementBar.linkText": "Besedilo povezave",
+  "storefront.announcementBar.linkUrl": "URL povezave",
+  "storefront.announcementBar.backgroundColor": "Barva ozadja",
+  "storefront.announcementBar.textColor": "Barva besedila",
+  "storefront.announcementBar.dismissible": "Možno zapreti",
+  "storefront.announcementBar.showOn": "Prikaži na",
+  "storefront.announcementBar.showAll": "Vse strani",
+  "storefront.announcementBar.showHome": "Domača stran",
+  "storefront.announcementBar.showProduct": "Strani izdelkov",
+  "storefront.announcementBar.showCart": "Stran košarice",
+  "storefront.announcementBar.translations":
+    "Prevodi (jezik: besedilo, eno na vrstico)",
+  "storefront.announcementBar.translationsHelp":
+    "Primer: fr: Brezplačno pošiljanje od 50 €",
+  "storefront.progressBar.title": "Merilnik napredka",
+  "storefront.progressBar.desc":
+    "Merilnik brezplačnega pošiljanja ali odklenitve darila v obvestilni vrstici in predalu košarice.",
+  "storefront.progressBar.targetType": "Cilj napredka",
+  "storefront.progressBar.spend": "Poraba košarice",
+  "storefront.progressBar.quantity": "Količina izdelkov",
+  "storefront.progressBar.threshold": "Ciljni prag",
+  "storefront.progressBar.message": "Sporočilo napredka",
+  "storefront.progressBar.achievedMessage": "Sporočilo ob doseženem cilju",
+  "storefront.progressBar.showPercentage": "Prikaži odstotek",
+  "storefront.cartDrawer.title": "Predal košarice",
+  "storefront.cartDrawer.desc":
+    "Drsni predal košarice BundleStack z nadprodajami, merilnikom napredka in odpiranjem ob dodajanju.",
+  "storefront.cartDrawer.heading": "Naslov predala",
+  "storefront.cartDrawer.subtitle": "Podnaslov predala",
+  "storefront.cartDrawer.upsellTitle": "Naslov nadprodaje",
+  "storefront.cartDrawer.showProgress": "Prikaži merilnik napredka v predalu",
+  "storefront.cartDrawer.progressThreshold": "Prag napredka v predalu",
+  "storefront.cartDrawer.emptyText": "Sporočilo za prazno košarico",
+  "storefront.cartDrawer.openOnAdd": "Odpri predal po dodajanju v košarico",
+  "storefront.checkoutUpsell.title": "Nadprodaja pri zaključku nakupa",
+  "storefront.checkoutUpsell.desc":
+    "Nadprodaje izdelkov z enim klikom na strani plačila in strani zahvale.",
+  "storefront.checkoutUpsell.heading": "Naslov nadprodaje pri zaključku nakupa",
+  "storefront.checkoutUpsell.description":
+    "Opis nadprodaje pri zaključku nakupa",
+  "storefront.checkoutUpsell.productIds":
+    "Izdelki za nadprodajo pri zaključku nakupa",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Izdelki, ponujeni kot dodatek z enim klikom med plačilom.",
+  "storefront.checkoutUpsell.showInCheckout": "Prikaži med plačilom",
+  "storefront.checkoutUpsell.showOnThankYou": "Prikaži na strani zahvale",
+  "storefront.checkoutUpsell.thankYouTitle": "Naslov strani zahvale",
+  "storefront.checkoutUpsell.thankYouDescription": "Opis strani zahvale",
+  "storefront.checkoutUpsell.thankYouProductIds": "Izdelki na strani zahvale",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Izdelki, ponujeni kot nadprodaja z enim klikom po nakupu na strani zahvale.",
+  "storefront.customCss.title": "Prilagojeni CSS",
+  "storefront.customCss.desc":
+    "Ciljajte razrede izložbe BundleStack, da se ujemajo z vašo temo. Nevaren CSS se samodejno odstrani.",
+  "storefront.customCss.code": "Pravila CSS",
+  "storefront.customHtml.title": "Prilagojeni HTML",
+  "storefront.customHtml.desc":
+    "Vstavite prilagojeni HTML v izložbo. Skripte in obravnavalci dogodkov se samodejno odstranijo.",
+  "storefront.customHtml.code": "Delček HTML",
+  "storefront.customHtml.placement": "Umestitev HTML",
+  "storefront.customHtml.top": "Vrh strani",
+  "storefront.customHtml.bottom": "Dno strani",
+  "storefront.customHtml.afterAnnouncement": "Pod obvestilno vrstico",
+  "storefront.popup.title": "Pojavna okna",
+  "storefront.popup.desc":
+    "Pojavno okno kampanje z zamikom, nastavljivo pogostostjo in povezavo.",
+  "storefront.popup.heading": "Naslov pojavnega okna",
+  "storefront.popup.body": "Besedilo pojavnega okna",
+  "storefront.popup.buttonText": "Besedilo gumba",
+  "storefront.popup.buttonUrl": "URL gumba",
+  "storefront.popup.delaySeconds": "Zamik (sekunde)",
+  "storefront.popup.frequency": "Pogostost",
+  "storefront.popup.session": "Enkrat na sejo",
+  "storefront.popup.once": "Enkrat na kupca",
+  "storefront.popup.always": "Ob vsakem obisku",
+  "storefront.stickyCart.title": "Lepljiva košarica",
+  "storefront.stickyCart.desc": "Stalen gumb košarice na dnu izložbe.",
+  "storefront.stickyCart.text": "Besedilo gumba",
+  "storefront.customRules.title": "Pravila po meri",
+  "storefront.customRules.desc":
+    "Prikažite ali skrijte funkcije izložbe glede na vrednost košarice, količino, URL, izdelek, jezik ali valuto.",
+  "storefront.customRules.addRule": "Dodaj pravilo",
+  "storefront.customRules.remove": "Odstrani pravilo",
+  "storefront.customRules.feature": "Funkcija",
+  "storefront.customRules.condition": "Pogoj",
+  "storefront.customRules.operator": "Operator",
+  "storefront.customRules.value": "Vrednost",
+  "storefront.customRules.ruleHelp":
+    "Vsa pravila za funkcijo se morajo ujemati. Brez pravil je funkcija vedno upravičena.",
+  "storefront.customRules.feature.announcementBar": "Obvestilna vrstica",
+  "storefront.customRules.feature.progressBar": "Merilnik napredka",
+  "storefront.customRules.feature.cartDrawer": "Predal košarice",
+  "storefront.customRules.feature.popup": "Pojavna okna",
+  "storefront.customRules.feature.stickyCart": "Lepljiva košarica",
+  "storefront.customRules.feature.checkoutUpsell":
+    "Nadprodaja pri zaključku nakupa",
+  "storefront.customRules.condition.cart_total": "Vrednost košarice",
+  "storefront.customRules.condition.cart_quantity": "Količina v košarici",
+  "storefront.customRules.condition.url_contains": "URL vsebuje",
+  "storefront.customRules.condition.product_id": "ID izdelka",
+  "storefront.customRules.condition.locale": "Jezik",
+  "storefront.customRules.condition.currency": "Valuta",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "je enako",
+  "storefront.customRules.operator.neq": "ni enako",
+  "storefront.customRules.operator.contains": "vsebuje",
+  "storefront.multiCurrency.title": "Več valut",
+  "storefront.multiCurrency.desc":
+    "Oblikujte cene v kupčevi aktivni valuti Shopify.",
+  "storefront.multiLanguage.title": "Več jezikov",
+  "storefront.multiLanguage.desc":
+    "Prikažite prevedeno besedilo obvestilne vrstice glede na jezik izložbe.",
+  "storefront.multiLanguage.locales": "Jeziki (ločeni z vejico)",
+  "storefront.multiLanguage.translationsHint":
+    "Dodajte prevode v nastavitvah obvestilne vrstice v vrsticah »jezik: besedilo«.",
+  "analytics.title": "Analitika",
+  "analytics.subtitle":
+    "Uspešnost lijaka, atribucija priporočil in predlogi za optimizacijo iz vaše izložbe in akcij.",
+  "analytics.proRequired":
+    "Napredna analitika je vključena v paket Pro. Vaš trenutni paket je {current}.",
+  "analytics.days": "Zadnjih {days} dni",
+  "analytics.funnelTitle": "Uspešnost lijaka",
+  "analytics.funnelSubtitle":
+    "Prikazi → kliki → dodajanja v košarico → zaključki nakupa → odkupi.",
+  "analytics.impressions": "Prikazi",
+  "analytics.clicks": "Kliki",
+  "analytics.addToCarts": "Dodajanja v košarico",
+  "analytics.checkouts": "Zaključki nakupa",
+  "analytics.redemptions": "Odkupi",
+  "analytics.ctr": "Stopnja klikov",
+  "analytics.atcRate": "Stopnja dodajanja v košarico",
+  "analytics.checkoutRate": "Stopnja zaključka nakupa",
+  "analytics.redemptionRate": "Stopnja odkupa",
+  "analytics.conversionRate": "Stopnja konverzije",
+  "analytics.funnelEmpty":
+    "Ni še dogodkov lijaka. Pojavijo se, ko kupci sodelujejo s ponudbami, priporočili, dodatki in pripomočki izložbe.",
+  "analytics.recommendationTitle": "Uspešnost priporočil",
+  "analytics.recommendationSubtitle":
+    "Atribucija po vrsti ponudbe, vključno s priporočili AI, dodatki, brezplačnim pošiljanjem in pogosto kupljenim skupaj.",
+  "analytics.recommendationEmpty":
+    "Ni še podatkov o priporočilih. Vklopite ponudbo Pro ali dodatek, da začnete zbirati atribucijo.",
+  "analytics.type": "Vrsta ponudbe",
+  "analytics.revenue": "Pripisani prihodki",
+  "analytics.source": "Vir",
+  "analytics.storefrontWidgets": "Pripomočki izložbe",
+  "analytics.suggestionsTitle": "Predlogi za optimizacijo",
+  "analytics.suggestionsSubtitle":
+    "Samodejni naslednji koraki glede na uspešnost lijaka in ponudb.",
+  "analytics.suggestionsEmpty":
+    "Trenutno ni predlogov. Ohranjajte ponudbe aktivne, da zberete dovolj dejavnosti.",
+  "analytics.severity.high": "Visoka prioriteta",
+  "analytics.severity.medium": "Priložnost",
+  "analytics.severity.low": "Namig",
+  "analytics.suggestion.lowCtr": "Izboljšajte vidnost ponudbe",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} dobiva prikaze, a malo klikov (stopnja klikov {rate}). Poskusite z izrazitejšo značko traku ali jasnejšim naslovom.",
+  "analytics.suggestion.lowAtc": "Okrepite ponudbo",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} ima stopnjo dodajanja v košarico {rate}. Razmislite o večjem popustu ali paketu z dopolnilnim izdelkom.",
+  "analytics.suggestion.lowCheckout":
+    "Dodajte spodbude po dodajanju v košarico",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Kupci dodajajo v košarico, a le {rate} doseže zaključek nakupa. Omogočite predal košarice z nadprodajo ali pragom brezplačnega pošiljanja.",
+  "analytics.suggestion.noAi": "Omogočite priporočila AI",
+  "analytics.suggestion.noAiDetail":
+    "Ni aktivnih ponudb s priporočili AI. Dodajte priporočila dopolnilnih izdelkov za dvig povprečne vrednosti naročila.",
+  "analytics.suggestion.noAddOns": "Ponudite dodatke k izdelkom",
+  "analytics.suggestion.noAddOnsDetail":
+    "Dodajte darilno pakiranje, garancijo ali prednostno obdelavo za dvig vrednosti naročila z enim klikom.",
+  "analytics.suggestion.noFreeShipping": "Dodajte prag brezplačnega pošiljanja",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Brezplačno pošiljanje je preverjena spodbuda za dokončanje nakupa. Ustvarite ponudbo Pro brezplačnega pošiljanja za spodbujanje večjih košaric.",
+  "analytics.suggestion.bestType": "Povečajte najboljšo ponudbo",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} prinaša največ konverzij ({rate}). Predstavite ga v obvestilni vrstici ali predalu košarice.",
+  "analytics.suggestion.actionPromotions": "Upravljaj ponudbe",
+  "analytics.suggestion.actionStorefront": "Odpri nastavitve izložbe",
+  "analytics.suggestion.actionAddOffer": "Ustvari ponudbo",
+  "report.checkouts": "Zaključki nakupa",
+  "report.checkoutRate": "Stopnja zaključka nakupa",
+  "report.funnelTitle": "Konverzijski lijak",
+  "report.funnelImpressions": "Prikazi",
+  "report.funnelClicks": "Kliki",
+  "report.funnelAddToCarts": "Dodajanja v košarico",
+  "report.funnelCheckouts": "Zaključki nakupa",
+  "report.funnelRedemptions": "Odkupi",
 };

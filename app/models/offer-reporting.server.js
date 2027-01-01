@@ -140,12 +140,12 @@ export async function getOfferReport(shop, offerId, now = new Date()) {
     prisma.offerStat.groupBy({
       by: ["variant"],
       where: { shop, offerId, date: { gte: sinceDate } },
-      _sum: { views: true, clicks: true, addToCarts: true },
+      _sum: { views: true, clicks: true, addToCarts: true, checkouts: true },
     }),
     prisma.offerStat.groupBy({
       by: ["date"],
       where: { shop, offerId, date: { gte: sinceDate } },
-      _sum: { views: true, clicks: true, addToCarts: true },
+      _sum: { views: true, clicks: true, addToCarts: true, checkouts: true },
     }),
   ]);
   const variantTotals = new Map();
@@ -155,6 +155,7 @@ export async function getOfferReport(shop, offerId, now = new Date()) {
       views: group._sum.views ?? 0,
       clicks: group._sum.clicks ?? 0,
       addToCarts: group._sum.addToCarts ?? 0,
+      checkouts: group._sum.checkouts ?? 0,
     });
   }
 
@@ -178,6 +179,7 @@ export async function getOfferReport(shop, offerId, now = new Date()) {
       views: 0,
       clicks: 0,
       addToCarts: 0,
+      checkouts: 0,
     };
 
     return {
@@ -186,6 +188,7 @@ export async function getOfferReport(shop, offerId, now = new Date()) {
       ...totals,
       clickRate: rate(totals.clicks, totals.views),
       addToCartRate: rate(totals.addToCarts, totals.views),
+      checkoutRate: rate(totals.checkouts, totals.addToCarts),
     };
   });
   const totals = variants.reduce(
@@ -193,8 +196,9 @@ export async function getOfferReport(shop, offerId, now = new Date()) {
       views: sum.views + variant.views,
       clicks: sum.clicks + variant.clicks,
       addToCarts: sum.addToCarts + variant.addToCarts,
+      checkouts: sum.checkouts + variant.checkouts,
     }),
-    { views: 0, clicks: 0, addToCarts: 0 },
+    { views: 0, clicks: 0, addToCarts: 0, checkouts: 0 },
   );
   const days = dateKeys.map((date) => {
     const totalsForDay = dayTotals.get(date) ?? {
@@ -217,10 +221,511 @@ export async function getOfferReport(shop, offerId, now = new Date()) {
     ...totals,
     clickRate: rate(totals.clicks, totals.views),
     addToCartRate: rate(totals.addToCarts, totals.views),
+    checkoutRate: rate(totals.checkouts, totals.addToCarts),
     redemptions: offer.discountUses ?? 0,
     variants,
     days,
     winner: decision.winner,
     winnerMetric: decision.metric,
   };
+}
+
+export function normalizePromotionEvent(value) {
+  const event = String(value ?? "").trim();
+
+  if (
+    event === "impression" ||
+    event === "click" ||
+    event === "add_to_cart" ||
+    event === "checkout" ||
+    event === "redemption"
+  ) {
+    return event;
+  }
+
+  return null;
+}
+
+const PROMOTION_ID_PATTERN = /^[a-zA-Z0-9:_-]{1,140}$/;
+const PROMOTION_TYPE_PATTERN = /^[a-z0-9_:-]{1,60}$/;
+const WIDGET_EVENT_TYPES = {
+  "widget:announcement_bar": "announcement_bar",
+  "widget:progress_bar": "progress_bar",
+  "widget:popup": "popup",
+  "widget:sticky_cart": "sticky_cart",
+  "widget:cart_drawer": "cart_drawer",
+  "widget:cart_drawer_upsells": "cart_drawer",
+};
+
+export async function recordPromotionEvent(shop, input) {
+  const promotionId = String(input.promotionId ?? "").trim();
+  const promotionType = String(input.promotionType ?? "storefront")
+    .trim()
+    .toLowerCase();
+
+  if (!PROMOTION_ID_PATTERN.test(promotionId)) return false;
+  if (!PROMOTION_TYPE_PATTERN.test(promotionType)) return false;
+
+  if (
+    !Object.prototype.hasOwnProperty.call(PROMOTION_TYPE_LABELS, promotionType)
+  ) {
+    return false;
+  }
+
+  if (promotionId.startsWith("widget:")) {
+    if (WIDGET_EVENT_TYPES[promotionId] !== promotionType) return false;
+  } else {
+    const promotion = await prisma.promotion.findFirst({
+      where: { id: promotionId, shop },
+      select: { id: true },
+    });
+
+    if (!promotion) return false;
+  }
+
+  const date = utcDateKey(new Date());
+  const revenue = Number(input.revenue);
+  const safeRevenue =
+    Number.isFinite(revenue) && revenue > 0 ? Math.min(1_000_000, revenue) : 0;
+  const event = input.event;
+  const create = {
+    shop,
+    promotionId,
+    promotionType,
+    date,
+    impressions: event === "impression" ? 1 : 0,
+    clicks: event === "click" ? 1 : 0,
+    addToCarts: event === "add_to_cart" ? 1 : 0,
+    checkouts: event === "checkout" ? 1 : 0,
+    redemptions: event === "redemption" ? 1 : 0,
+    revenue: event === "redemption" ? safeRevenue : 0,
+  };
+  const update =
+    event === "impression"
+      ? { impressions: { increment: 1 } }
+      : event === "click"
+        ? { clicks: { increment: 1 } }
+        : event === "add_to_cart"
+          ? { addToCarts: { increment: 1 } }
+          : event === "checkout"
+            ? { checkouts: { increment: 1 } }
+            : {
+                redemptions: { increment: 1 },
+                ...(safeRevenue > 0
+                  ? { revenue: { increment: safeRevenue } }
+                  : {}),
+              };
+
+  await prisma.promotionStat.upsert({
+    where: {
+      shop_promotionId_date: { shop, promotionId, date },
+    },
+    create,
+    update,
+  });
+
+  return true;
+}
+
+const OFFER_TYPE_LABELS = {
+  quantity_break: "Quantity breaks",
+  bogo: "BOGO",
+  volume: "Volume discounts",
+  tiered: "Tiered discounts",
+  subscription: "Subscribe & save",
+};
+const PROMOTION_TYPE_LABELS = {
+  bogo: "BOGO",
+  free_gift: "Free gifts",
+  progressive_gifts: "Progressive gifts",
+  mix_match: "Mix & match",
+  bundle_builder: "Bundle builder",
+  fbt: "Frequently bought together",
+  ai_recommendation: "AI recommendations",
+  add_on: "Product add-ons",
+  free_shipping: "Free shipping",
+  announcement_bar: "Announcement bar",
+  progress_bar: "Progress bar",
+  cart_drawer: "Cart drawer",
+  popup: "Pop-ups",
+  sticky_cart: "Sticky cart",
+  checkout_upsell: "Checkout upsell",
+  storefront: "Storefront widgets",
+};
+
+function withRates(metrics) {
+  return { ...metrics, ...rateFields(metrics) };
+}
+
+function rateFields(input) {
+  const { impressions, clicks, addToCarts, checkouts, redemptions } = input;
+
+  return {
+    ctr: rate(clicks, impressions),
+    atcRate: rate(addToCarts, impressions || clicks),
+    checkoutRate: rate(checkouts, addToCarts),
+    redemptionRate: rate(redemptions, checkouts || addToCarts || clicks),
+    conversionRate: rate(redemptions, impressions),
+  };
+}
+
+function labelForBreakdown(key, source) {
+  if (source === "offer") return OFFER_TYPE_LABELS[key] ?? key;
+
+  return PROMOTION_TYPE_LABELS[key] ?? key;
+}
+
+export async function getFunnelReport(shop, now = new Date()) {
+  const dateKeys = reportDateKeys(now);
+  const sinceDate = dateKeys[0] ?? utcDateKey(now);
+  const [promotionGroups, offerGroups, offers, promotions] = await Promise.all([
+    prisma.promotionStat.groupBy({
+      by: ["promotionType"],
+      where: { shop, date: { gte: sinceDate } },
+      _sum: {
+        impressions: true,
+        clicks: true,
+        addToCarts: true,
+        checkouts: true,
+        redemptions: true,
+        revenue: true,
+      },
+    }),
+    prisma.offerStat.groupBy({
+      by: ["offerId"],
+      where: { shop, date: { gte: sinceDate } },
+      _sum: {
+        views: true,
+        clicks: true,
+        addToCarts: true,
+        checkouts: true,
+      },
+    }),
+    prisma.bundleOffer.findMany({
+      where: { shop },
+      select: {
+        id: true,
+        offerType: true,
+        discountUses: true,
+        revenueGenerated: true,
+      },
+    }),
+    prisma.promotion.findMany({
+      where: { shop },
+      select: {
+        id: true,
+        promotionType: true,
+        discountUses: true,
+        revenueGenerated: true,
+      },
+    }),
+  ]);
+  const offerMeta = new Map(offers.map((offer) => [offer.id, offer]));
+  const offerTypeTotals = new Map();
+  let offerRedemptions = 0;
+
+  for (const group of offerGroups) {
+    const meta = offerMeta.get(group.offerId);
+    const type = meta?.offerType ?? "quantity_break";
+    const current = offerTypeTotals.get(type) ?? {
+      impressions: 0,
+      clicks: 0,
+      addToCarts: 0,
+      checkouts: 0,
+      revenue: 0,
+    };
+
+    offerTypeTotals.set(type, {
+      impressions: current.impressions + (group._sum.views ?? 0),
+      clicks: current.clicks + (group._sum.clicks ?? 0),
+      addToCarts: current.addToCarts + (group._sum.addToCarts ?? 0),
+      checkouts: current.checkouts + (group._sum.checkouts ?? 0),
+      revenue: current.revenue,
+    });
+  }
+
+  const offerRedemptionsByType = new Map();
+
+  for (const offer of offers) {
+    const type = offer.offerType ?? "quantity_break";
+
+    offerRedemptions += offer.discountUses ?? 0;
+    offerRedemptionsByType.set(
+      type,
+      (offerRedemptionsByType.get(type) ?? 0) + (offer.discountUses ?? 0),
+    );
+  }
+
+  const promoRedemptionsByType = new Map();
+  let promoRedemptions = 0;
+
+  for (const promotion of promotions) {
+    const type = promotion.promotionType;
+
+    promoRedemptions += promotion.discountUses ?? 0;
+    promoRedemptionsByType.set(
+      type,
+      (promoRedemptionsByType.get(type) ?? 0) + (promotion.discountUses ?? 0),
+    );
+  }
+
+  const rows = [];
+
+  for (const group of promotionGroups) {
+    const sums = group._sum;
+    const redemptions = Math.max(
+      sums.redemptions ?? 0,
+      promoRedemptionsByType.get(group.promotionType) ?? 0,
+    );
+    const source = [
+      "bogo",
+      "free_gift",
+      "progressive_gifts",
+      "mix_match",
+      "bundle_builder",
+      "fbt",
+      "ai_recommendation",
+      "add_on",
+      "free_shipping",
+    ].includes(group.promotionType)
+      ? "promotion"
+      : "storefront";
+
+    rows.push({
+      key: group.promotionType,
+      label: labelForBreakdown(group.promotionType, source),
+      source,
+      ...withRates({
+        impressions: sums.impressions ?? 0,
+        clicks: sums.clicks ?? 0,
+        addToCarts: sums.addToCarts ?? 0,
+        checkouts: sums.checkouts ?? 0,
+        redemptions,
+        revenue: sums.revenue ?? 0,
+      }),
+    });
+  }
+
+  for (const [type, totals] of offerTypeTotals) {
+    rows.push({
+      key: type,
+      label: labelForBreakdown(type, "offer"),
+      source: "offer",
+      ...withRates({
+        impressions: totals.impressions,
+        clicks: totals.clicks,
+        addToCarts: totals.addToCarts,
+        checkouts: totals.checkouts,
+        redemptions: offerRedemptionsByType.get(type) ?? 0,
+        revenue: 0,
+      }),
+    });
+  }
+
+  rows.sort((a, b) => b.revenue - a.revenue || b.impressions - a.impressions);
+  const totalsRaw = rows.reduce(
+    (sum, row) => ({
+      impressions: sum.impressions + row.impressions,
+      clicks: sum.clicks + row.clicks,
+      addToCarts: sum.addToCarts + row.addToCarts,
+      checkouts: sum.checkouts + row.checkouts,
+      redemptions: sum.redemptions + row.redemptions,
+      revenue: sum.revenue + row.revenue,
+    }),
+    {
+      impressions: 0,
+      clicks: 0,
+      addToCarts: 0,
+      checkouts: 0,
+      redemptions: 0,
+      revenue: 0,
+    },
+  );
+  // Prefer synced Shopify discount uses for total redemptions (more complete than beacons).
+  const syncedRedemptions = offerRedemptions + promoRedemptions;
+
+  totalsRaw.redemptions = Math.max(totalsRaw.redemptions, syncedRedemptions);
+  const totals = withRates(totalsRaw);
+  const steps = [
+    {
+      key: "impressions",
+      count: totals.impressions,
+      rate: totals.impressions > 0 ? 1 : 0,
+    },
+    {
+      key: "clicks",
+      count: totals.clicks,
+      rate: rate(totals.clicks, totals.impressions),
+    },
+    {
+      key: "addToCarts",
+      count: totals.addToCarts,
+      rate: rate(totals.addToCarts, totals.clicks || totals.impressions),
+    },
+    {
+      key: "checkouts",
+      count: totals.checkouts,
+      rate: rate(totals.checkouts, totals.addToCarts),
+    },
+    {
+      key: "redemptions",
+      count: totals.redemptions,
+      rate: rate(
+        totals.redemptions,
+        totals.checkouts || totals.addToCarts || totals.clicks,
+      ),
+    },
+  ];
+
+  return { days: REPORT_DAYS, totals, steps, byType: rows };
+}
+
+export async function getRecommendationPerformance(shop, now = new Date()) {
+  const report = await getFunnelReport(shop, now);
+  const recommendedTypes = new Set([
+    "ai_recommendation",
+    "fbt",
+    "add_on",
+    "free_shipping",
+    "announcement_bar",
+    "cart_drawer",
+    "popup",
+    "sticky_cart",
+    "checkout_upsell",
+  ]);
+  const rows = report.byType
+    .filter((row) => recommendedTypes.has(row.key))
+    .sort((a, b) => b.revenue - a.revenue || b.redemptions - a.redemptions);
+
+  return { days: report.days, rows };
+}
+
+function formatRate(rateValue) {
+  const percent = Math.max(0, rateValue * 100);
+
+  return percent < 10 ? `${percent.toFixed(1)}%` : `${Math.round(percent)}%`;
+}
+
+export async function getOptimizationSuggestions(shop, now = new Date()) {
+  const [report, promotions] = await Promise.all([
+    getFunnelReport(shop, now),
+    prisma.promotion.findMany({
+      where: { shop },
+      select: { promotionType: true, status: true },
+    }),
+  ]);
+  const activeTypes = new Set(
+    promotions
+      .filter((promotion) => promotion.status === "active")
+      .map((promotion) => promotion.promotionType),
+  );
+  const suggestions = [];
+
+  for (const row of report.byType.slice(0, 8)) {
+    if (row.impressions >= 25 && row.ctr < 0.05) {
+      suggestions.push({
+        id: `low-ctr-${row.key}`,
+        severity: "high",
+        titleKey: "analytics.suggestion.lowCtr",
+        detailKey: "analytics.suggestion.lowCtrDetail",
+        detailVars: { label: row.label, rate: formatRate(row.ctr) },
+        actionHref: "/app/promotions",
+        actionKey: "analytics.suggestion.actionPromotions",
+      });
+    }
+
+    if (row.impressions >= 25 && row.atcRate < 0.06) {
+      suggestions.push({
+        id: `low-atc-${row.key}`,
+        severity: "medium",
+        titleKey: "analytics.suggestion.lowAtc",
+        detailKey: "analytics.suggestion.lowAtcDetail",
+        detailVars: { label: row.label, rate: formatRate(row.atcRate) },
+        actionHref: row.source === "offer" ? "/app/offers" : "/app/promotions",
+        actionKey:
+          row.source === "offer"
+            ? "analytics.suggestion.actionAddOffer"
+            : "analytics.suggestion.actionPromotions",
+      });
+    }
+  }
+
+  if (report.totals.addToCarts >= 5 && report.totals.checkoutRate < 0.5) {
+    suggestions.push({
+      id: "low-checkout",
+      severity: "high",
+      titleKey: "analytics.suggestion.lowCheckout",
+      detailKey: "analytics.suggestion.lowCheckoutDetail",
+      detailVars: { rate: formatRate(report.totals.checkoutRate) },
+      actionHref: "/app/storefront",
+      actionKey: "analytics.suggestion.actionStorefront",
+    });
+  }
+
+  if (!activeTypes.has("ai_recommendation")) {
+    suggestions.push({
+      id: "no-ai-recommendations",
+      severity: "medium",
+      titleKey: "analytics.suggestion.noAi",
+      detailKey: "analytics.suggestion.noAiDetail",
+      actionHref: "/app/promotions/ai-recommendations",
+      actionKey: "analytics.suggestion.actionAddOffer",
+    });
+  }
+
+  if (!activeTypes.has("add_on")) {
+    suggestions.push({
+      id: "no-add-ons",
+      severity: "medium",
+      titleKey: "analytics.suggestion.noAddOns",
+      detailKey: "analytics.suggestion.noAddOnsDetail",
+      actionHref: "/app/promotions/add-ons",
+      actionKey: "analytics.suggestion.actionAddOffer",
+    });
+  }
+
+  if (!activeTypes.has("free_shipping")) {
+    suggestions.push({
+      id: "no-free-shipping",
+      severity: "low",
+      titleKey: "analytics.suggestion.noFreeShipping",
+      detailKey: "analytics.suggestion.noFreeShippingDetail",
+      actionHref: "/app/promotions/free-shipping",
+      actionKey: "analytics.suggestion.actionAddOffer",
+    });
+  }
+
+  const best = [...report.byType]
+    .filter((row) => row.impressions >= 20 && row.conversionRate > 0)
+    .sort((a, b) => b.conversionRate - a.conversionRate)[0];
+
+  if (best) {
+    suggestions.unshift({
+      id: `best-${best.key}`,
+      severity: "low",
+      titleKey: "analytics.suggestion.bestType",
+      detailKey: "analytics.suggestion.bestTypeDetail",
+      detailVars: {
+        label: best.label,
+        rate: formatRate(best.conversionRate),
+      },
+      actionHref:
+        best.source === "storefront" ? "/app/storefront" : "/app/promotions",
+      actionKey:
+        best.source === "storefront"
+          ? "analytics.suggestion.actionStorefront"
+          : "analytics.suggestion.actionPromotions",
+    });
+  }
+
+  const seen = new Set();
+
+  return suggestions
+    .filter((suggestion) => {
+      if (seen.has(suggestion.id)) return false;
+      seen.add(suggestion.id);
+
+      return true;
+    })
+    .slice(0, 6);
 }

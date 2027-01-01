@@ -56,7 +56,7 @@ export const de = {
   "dashboard.reportingPeriod": "Berichtszeitraum: {range}",
   "dashboard.promotionsAndCoupons": "Aktionen und Gutscheine",
   "dashboard.promotionsPaid":
-    "BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, häufig zusammen gekauft und Rabattcodes an der Kasse.",
+    "BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, häufig zusammen gekauft, KI-Empfehlungen, Produkt-Add-ons, kostenloser Versand und Rabattcodes an der Kasse.",
   "dashboard.promotionsFree":
     "BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, häufig zusammen gekauft und Checkout-Rabattcodes sind enthalten. Käufer wählen jedes Mix-and-Match-Stück auf der Produktseite.",
   "dashboard.refreshStats": "Einlösestatistik aktualisieren",
@@ -484,7 +484,7 @@ export const de = {
   "billing.hosted":
     "Planwechsel nutzen die gehostete Planseite von Shopify. Öffnen Sie unten Support, um die Gebühr von $2/Monat im Shopify-Admin zu genehmigen.",
   "billing.intro":
-    "Die App ist für alle Angebotstypen, Berichte und A/B Tests kostenlos. Pro bietet E-Mail-Support und Zugang zum KI-Assistenten (MCP) für 2 $/Monat, die Abrechnung erfolgt über Shopify in einem 30-Tage-Zyklus. Jederzeit kündbar.",
+    "Kostenlos umfasst Kernangebote, Berichte und A/B-Tests. Pro schaltet Warenkorbschublade-Upsells, Checkout-Upsells, Ankündigungsleisten, benutzerdefiniertes CSS/HTML, Pop-ups, benutzerdefinierte Regeln, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, Trichteranalysen, E-Mail-Support und den Zugang zu KI-Assistenten (MCP) für 2 $/Monat frei – abgerechnet über Shopify in einem 30-Tage-Zyklus. Jederzeit kündbar.",
   "billing.current": "Aktueller Plan",
   "billing.plan": "Plan",
   "billing.monthly": "Monatspreis",
@@ -493,12 +493,12 @@ export const de = {
   "billing.active": "Aktiv: {name}",
   "billing.plans": "Preispläne",
   "billing.plansIntro":
-    "Kostenlos umfasst Mengenrabatte, BOGO, kostenlose Geschenke, Mix & Match, Bundle-Builder, Upsells, Coupons, Bandabzeichen, Subscribe & Save, progressive Geschenke, benutzerdefinierte Layouts, Angebotsberichte und A/B-Tests. Der Pro-Plan bietet E-Mail-Support und Zugang zum AI-Assistenten (MCP) – genehmigen Sie die Gebühr von 2 $/Monat in Shopify. Sie können jederzeit ohne Neuinstallation zu Free zurückkehren.",
+    "Kostenlos umfasst Mengenstaffeln, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, Upsells, Gutscheine, Bandabzeichen, Subscribe & Save, gestufte Geschenke, benutzerdefinierte Layouts, Angebotsberichte und A/B-Tests. Pro ergänzt die Storefront-Anpassung (Ankündigungsleiste, Warenkorbschublade, Checkout-Upsell, benutzerdefiniertes CSS/HTML, Pop-ups, Sticky Cart, benutzerdefinierte Regeln), KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, erweiterte Trichteranalysen, E-Mail-Support und den Zugang zu KI-Assistenten (MCP) – genehmigen Sie die Gebühr von 2 $/Monat in Shopify.",
   "billing.how": "So funktioniert die Abrechnung",
   "billing.howFree":
     "Kostenlos umfasst unbegrenzte Mengenrabatte, BOGO, Gratisgeschenke und Bundle-Builder-Angebote, Mix & Match, Produktseiten- und Einkaufswagen-Upsells, Coupons, Bandabzeichen, Subscribe & Save, progressive Geschenke, Reihen-/Umhüllungs-/gestapelte Layouts mit Markenfarben, Foto-Tags, Angebotsberichte, A/B-Tests, automatische Shopify-Rabatte, Terminplanung und den Ladenzustandsmonitor",
   "billing.howPro":
-    "Pro kostet 2 $/Monat und bietet zusätzlich E-Mail-Kundensupport und MCP Zugriff für KI-Assistenten – genehmigen Sie die Gebühr in Shopify (wird nicht automatisch in Rechnung gestellt)",
+    "Pro kostet 2 $/Monat und ergänzt Storefront-Anpassung, Checkout-Upsells, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, erweiterte Analysen, E-Mail-Kundensupport und MCP-Zugriff für KI-Assistenten – genehmigen Sie die Gebühr in Shopify (wird nicht automatisch abgerechnet)",
   "billing.howReturn":
     "Kehren Sie jederzeit von dieser Seite zu Kostenlos zurück",
   "billing.howRedemptions":
@@ -516,7 +516,8 @@ export const de = {
   "billing.currentBadge": "Aktueller Plan",
   "billing.freeCap":
     "Kernangebote, Berichte und A/B Tests, Abzeichen, Abonnements, Geschenke und Layouts",
-  "billing.proCap": "E-Mail-Support und KI-Assistenten (MCP)",
+  "billing.proCap":
+    "Storefront-Anpassung, Checkout-Upsells, Analysen, E-Mail-Support & KI-Assistenten (MCP)",
   "billing.freeF0":
     "Unbegrenzte Mengenrabatte, BOGO, Mix & Match, Bundle-Builder und kostenlose Geschenke",
   "billing.freeF1":
@@ -530,9 +531,12 @@ export const de = {
   "billing.freeF5":
     "Automatische Shopify Rabattsynchronisierung, Planung und Überwachung des Geschäftszustands",
   "billing.proF0": "Alles aus Kostenlos",
-  "billing.proF1": "E-Mail-Kundensupport",
-  "billing.proF2": "KI-Assistenten verbinden (MCP)",
-  "billing.proF3": "Hilfe bei Fragen zur Angebotseinrichtung",
+  "billing.proF1":
+    "Warenkorbschublade, Ankündigungsleiste, Pop-ups & benutzerdefiniertes CSS/HTML",
+  "billing.proF2":
+    "Checkout-Upsells, KI-Empfehlungen, Add-ons & kostenloser Versand",
+  "billing.proF3":
+    "Trichteranalysen, Empfehlungszuordnung & benutzerdefinierte Regeln",
   "support.title": "Support",
   "support.thanks":
     "Danke — Ihre Nachricht ist eingegangen. Falls eine Antwort nötig ist, nutzen wir die E-Mail Ihres Shopify-Mitarbeiterkontos.",
@@ -632,7 +636,7 @@ export const de = {
   "connect.revoke": "Widerrufen",
   "connect.proRequired":
     "Verbindungen zu KI-Assistenten sind im Pro-Plan (2 $/Monat) enthalten. Führe ein Upgrade durch, um Claude, ChatGPT, Cursor oder einen anderen MCP-Client zu verbinden.",
-  "billing.proF4": "Sie können jederzeit kündigen oder zu Free zurückkehren",
+  "billing.proF4": "E-Mail-Support, KI-Assistenten (MCP) & jederzeit kündbar",
   "offers.abTitle": "A/B-Test",
   "offers.abHelp":
     "Teilen Sie die Käufer zwischen Ihren aktuellen Stufen (Variante A) und einer zweiten Reihe von Stufen (Variante B) auf. Jeder Besucher behält die gleiche Variante und beim Bezahlen wird der entsprechende Shopify Function-Rabatt gewährt.",
@@ -671,4 +675,260 @@ export const de = {
   "report.dailyTitle": "Tägliche Aufrufe (letzte 30 Tage)",
   "report.variantA": "Variante A",
   "report.viewsLower": "Ansichten",
+  "nav.storefront": "Storefront",
+  "nav.analytics": "Analysen",
+  "promotions.ai_recommendation": "KI-Empfehlungen",
+  "promotions.aiRecommendationShort": "KI-Tipps",
+  "promotions.aiRecommendationDesc":
+    "Intelligente Produktempfehlungen auf Produktseiten, im Warenkorb und beim Checkout – optional mit Rabatten.",
+  "promotions.aiRecommendationExample": "Outfit vervollständigen · 10 % Rabatt",
+  "promotions.add_on": "Produkt-Add-ons",
+  "promotions.addOnShort": "Add-ons",
+  "promotions.addOnDesc":
+    "Ein-Klick-Add-ons wie Geschenkverpackung, Prioritätsbearbeitung, Versandschutz, Garantien und Abo-Upgrades.",
+  "promotions.addOnExample": "Geschenkverpackung · $4.99",
+  "promotions.free_shipping": "Kostenloser Versand",
+  "promotions.freeShippingShort": "Versand",
+  "promotions.freeShippingDesc":
+    "Kostenlosen Versand freischalten, sobald der Warenkorb einen Ausgaben- oder Mengenschwellenwert erreicht.",
+  "promotions.freeShippingExample": "Kostenloser Versand ab $50",
+  "promotions.summaryAi": "{count} Empfehlung(en) · {placement}",
+  "promotions.summaryAddOn": "{type}-Add-on",
+  "promotions.summaryFreeShipping": "Angebot für kostenlosen Versand",
+  "promotions.aiMode": "Empfehlungsstrategie",
+  "promotions.aiModeComplementary": "Ergänzende Produkte",
+  "promotions.aiModeFbt": "Häufig zusammen gekauft",
+  "promotions.aiModeTrending": "Derzeit im Trend",
+  "promotions.placement": "Platzierung",
+  "promotions.placementProduct": "Produktseite",
+  "promotions.placementCart": "Warenkorbschublade",
+  "promotions.placementCheckout": "Checkout / Dankeschön-Seite",
+  "promotions.maxRecommendations": "Max. Empfehlungen",
+  "promotions.anchorProductsHelp":
+    "Produkte, bei denen KI-Empfehlungen angezeigt werden.",
+  "promotions.recommendedProductsHelp":
+    "Produkte, die die KI zusätzlich zu den Ankerprodukten empfiehlt.",
+  "promotions.addonType": "Add-on-Typ",
+  "promotions.addonGiftWrap": "Geschenkverpackung",
+  "promotions.addonPriorityProcessing": "Prioritätsbearbeitung",
+  "promotions.addonShippingProtection": "Versandschutz",
+  "promotions.addonWarranty": "Garantie",
+  "promotions.addonSubscriptionUpgrade": "Abo-Upgrade",
+  "promotions.addonHeadline": "Add-on-Überschrift",
+  "promotions.addonDescription": "Add-on-Beschreibung",
+  "promotions.addonHelper":
+    "Ein-Klick-Add-on, das im Warenkorb und beim Checkout angeboten wird. Die oben ausgewählten Produkte sind die Add-on-Produkte.",
+  "promotions.freeShippingHeadline": "Überschrift für kostenlosen Versand",
+  "promotions.freeShippingProductsHelp":
+    "Optionale Produkte, die für kostenlosen Versand erforderlich sind. Leer lassen, um die Regel für den gesamten Shop anzuwenden.",
+  "promotions.freeShippingThresholdHelp":
+    "Legen Sie einen Mindestausgabenbetrag, eine Mindestmenge oder beides fest. Lassen Sie beide leer, um kostenlosen Versand für jede Bestellung anzubieten.",
+  "storefront.title": "Storefront-Anpassung",
+  "storefront.subtitle":
+    "Ankündigungsleisten, Warenkorbschublade, Checkout-Upsells, benutzerdefiniertes CSS/HTML, Pop-ups, Sticky Cart und benutzerdefinierte Regeln.",
+  "storefront.proRequired":
+    "Die Storefront-Anpassung ist im Pro-Plan enthalten. Ihr aktueller Plan ist {current}.",
+  "storefront.intro":
+    "Konfigurieren Sie das Pro-Storefront-Erlebnis. Änderungen werden in BundleStack gespeichert und sofort mit Ihrem Storefront und Checkout synchronisiert.",
+  "storefront.saved": "Storefront-Einstellungen gespeichert.",
+  "storefront.save": "Storefront-Einstellungen speichern",
+  "storefront.previewNote":
+    "Pro-Funktionen werden im Storefront ausgeblendet, bis der Shop im Pro-Plan ist.",
+  "storefront.announcementBar.title": "Ankündigungsleiste",
+  "storefront.announcementBar.desc":
+    "Banner oben im Shop mit optionalem Link, Schließen-Button und Ausrichtung auf Produkte oder Warenkorb.",
+  "storefront.enable": "Diese Funktion aktivieren",
+  "storefront.announcementBar.text": "Ankündigungstext",
+  "storefront.announcementBar.linkText": "Linktext",
+  "storefront.announcementBar.linkUrl": "Link-URL",
+  "storefront.announcementBar.backgroundColor": "Hintergrundfarbe",
+  "storefront.announcementBar.textColor": "Textfarbe",
+  "storefront.announcementBar.dismissible": "Schließbar",
+  "storefront.announcementBar.showOn": "Anzeigen auf",
+  "storefront.announcementBar.showAll": "Alle Seiten",
+  "storefront.announcementBar.showHome": "Startseite",
+  "storefront.announcementBar.showProduct": "Produktseiten",
+  "storefront.announcementBar.showCart": "Warenkorbseite",
+  "storefront.announcementBar.translations":
+    "Übersetzungen (Sprache: Text, eine pro Zeile)",
+  "storefront.announcementBar.translationsHelp":
+    "Beispiel: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Fortschrittsleiste",
+  "storefront.progressBar.desc":
+    "Fortschrittsanzeige für kostenlosen Versand oder Geschenk-Freischaltung in der Ankündigungsleiste und Warenkorbschublade.",
+  "storefront.progressBar.targetType": "Fortschrittsziel",
+  "storefront.progressBar.spend": "Warenkorbsumme",
+  "storefront.progressBar.quantity": "Artikelmenge",
+  "storefront.progressBar.threshold": "Zielschwellenwert",
+  "storefront.progressBar.message": "Fortschrittsnachricht",
+  "storefront.progressBar.achievedMessage": "Freischaltungsnachricht",
+  "storefront.progressBar.showPercentage": "Prozentsatz anzeigen",
+  "storefront.cartDrawer.title": "Warenkorbschublade",
+  "storefront.cartDrawer.desc":
+    "Slide-over-Warenkorb von BundleStack mit Upsells, Fortschrittsleiste und automatischem Öffnen beim Hinzufügen.",
+  "storefront.cartDrawer.heading": "Titel der Schublade",
+  "storefront.cartDrawer.subtitle": "Untertitel der Schublade",
+  "storefront.cartDrawer.upsellTitle": "Upsell-Titel",
+  "storefront.cartDrawer.showProgress":
+    "Fortschrittsleiste in der Schublade anzeigen",
+  "storefront.cartDrawer.progressThreshold":
+    "Fortschrittsschwellenwert der Schublade",
+  "storefront.cartDrawer.emptyText": "Nachricht bei leerem Warenkorb",
+  "storefront.cartDrawer.openOnAdd":
+    "Schublade nach dem Hinzufügen zum Warenkorb öffnen",
+  "storefront.checkoutUpsell.title": "Checkout-Upsell",
+  "storefront.checkoutUpsell.desc":
+    "Produkt-Upsells mit einem Klick auf der Checkout-Seite und der Dankeschön-Seite.",
+  "storefront.checkoutUpsell.heading": "Titel des Checkout-Upsells",
+  "storefront.checkoutUpsell.description": "Beschreibung des Checkout-Upsells",
+  "storefront.checkoutUpsell.productIds": "Checkout-Upsell-Produkte",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Produkte, die beim Checkout als Ein-Klick-Add-ons angeboten werden.",
+  "storefront.checkoutUpsell.showInCheckout": "Beim Checkout anzeigen",
+  "storefront.checkoutUpsell.showOnThankYou":
+    "Auf der Dankeschön-Seite anzeigen",
+  "storefront.checkoutUpsell.thankYouTitle": "Titel der Dankeschön-Seite",
+  "storefront.checkoutUpsell.thankYouDescription":
+    "Beschreibung der Dankeschön-Seite",
+  "storefront.checkoutUpsell.thankYouProductIds":
+    "Produkte für die Dankeschön-Seite",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Produkte, die nach dem Kauf als Ein-Klick-Upsells auf der Dankeschön-Seite angeboten werden.",
+  "storefront.customCss.title": "Benutzerdefiniertes CSS",
+  "storefront.customCss.desc":
+    "Passen Sie BundleStack-Storefront-Klassen an Ihr Theme an. Unsicheres CSS wird automatisch entfernt.",
+  "storefront.customCss.code": "CSS-Regeln",
+  "storefront.customHtml.title": "Benutzerdefiniertes HTML",
+  "storefront.customHtml.desc":
+    "Fügen Sie benutzerdefiniertes HTML in den Storefront ein. Skripte und Event-Handler werden automatisch entfernt.",
+  "storefront.customHtml.code": "HTML-Snippet",
+  "storefront.customHtml.placement": "HTML-Platzierung",
+  "storefront.customHtml.top": "Seitenanfang",
+  "storefront.customHtml.bottom": "Seitenende",
+  "storefront.customHtml.afterAnnouncement": "Unter der Ankündigungsleiste",
+  "storefront.popup.title": "Pop-ups",
+  "storefront.popup.desc":
+    "Zeitgesteuertes Kampagnen-Pop-up mit konfigurierbarer Häufigkeit und Link.",
+  "storefront.popup.heading": "Popup-Titel",
+  "storefront.popup.body": "Popup-Text",
+  "storefront.popup.buttonText": "Button-Text",
+  "storefront.popup.buttonUrl": "Button-URL",
+  "storefront.popup.delaySeconds": "Verzögerung (Sekunden)",
+  "storefront.popup.frequency": "Häufigkeit",
+  "storefront.popup.session": "Einmal pro Sitzung",
+  "storefront.popup.once": "Einmal pro Kunde",
+  "storefront.popup.always": "Bei jedem Besuch",
+  "storefront.stickyCart.title": "Sticky Cart",
+  "storefront.stickyCart.desc":
+    "Dauerhaft sichtbarer Warenkorb-Button am unteren Rand des Storefronts.",
+  "storefront.stickyCart.text": "Button-Text",
+  "storefront.customRules.title": "Benutzerdefinierte Regeln",
+  "storefront.customRules.desc":
+    "Storefront-Funktionen anhand von Warenkorbsumme, Menge, URL, Produkt, Locale oder Währung ein- oder ausblenden.",
+  "storefront.customRules.addRule": "Regel hinzufügen",
+  "storefront.customRules.remove": "Regel entfernen",
+  "storefront.customRules.feature": "Funktion",
+  "storefront.customRules.condition": "Bedingung",
+  "storefront.customRules.operator": "Operator",
+  "storefront.customRules.value": "Wert",
+  "storefront.customRules.ruleHelp":
+    "Alle Regeln einer Funktion müssen zutreffen. Ohne Regeln ist die Funktion immer zulässig.",
+  "storefront.customRules.feature.announcementBar": "Ankündigungsleiste",
+  "storefront.customRules.feature.progressBar": "Fortschrittsleiste",
+  "storefront.customRules.feature.cartDrawer": "Warenkorbschublade",
+  "storefront.customRules.feature.popup": "Pop-ups",
+  "storefront.customRules.feature.stickyCart": "Sticky Cart",
+  "storefront.customRules.feature.checkoutUpsell": "Checkout-Upsell",
+  "storefront.customRules.condition.cart_total": "Warenkorbsumme",
+  "storefront.customRules.condition.cart_quantity": "Warenkorbmenge",
+  "storefront.customRules.condition.url_contains": "URL enthält",
+  "storefront.customRules.condition.product_id": "Produkt-ID",
+  "storefront.customRules.condition.locale": "Sprache",
+  "storefront.customRules.condition.currency": "Währung",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "ist gleich",
+  "storefront.customRules.operator.neq": "ist nicht gleich",
+  "storefront.customRules.operator.contains": "enthält",
+  "storefront.multiCurrency.title": "Mehrere Währungen",
+  "storefront.multiCurrency.desc":
+    "Preise in der aktiven Shopify-Währung des Shoppers formatieren.",
+  "storefront.multiLanguage.title": "Mehrsprachigkeit",
+  "storefront.multiLanguage.desc":
+    "Übersetzte Texte der Ankündigungsleiste je nach Storefront-Sprache ausliefern.",
+  "storefront.multiLanguage.locales": "Sprachen (kommagetrennt)",
+  "storefront.multiLanguage.translationsHint":
+    "Fügen Sie Übersetzungen in den Einstellungen der Ankündigungsleiste als Zeilen im Format Sprache: Text hinzu.",
+  "analytics.title": "Analysen",
+  "analytics.subtitle":
+    "Funnel-Leistung, Empfehlungszuordnung und Optimierungsvorschläge aus Ihrem Storefront und Ihren Aktionen.",
+  "analytics.proRequired":
+    "Erweiterte Analysen sind im Pro-Plan enthalten. Ihr aktueller Plan ist {current}.",
+  "analytics.days": "Letzte {days} Tage",
+  "analytics.funnelTitle": "Funnel-Leistung",
+  "analytics.funnelSubtitle":
+    "Impressionen → Klicks → In den Warenkorb → Checkouts → Einlösungen.",
+  "analytics.impressions": "Impressionen",
+  "analytics.clicks": "Klicks",
+  "analytics.addToCarts": "In den Warenkorb",
+  "analytics.checkouts": "Checkouts",
+  "analytics.redemptions": "Einlösungen",
+  "analytics.ctr": "Klickrate",
+  "analytics.atcRate": "In-den-Warenkorb-Rate",
+  "analytics.checkoutRate": "Checkout-Rate",
+  "analytics.redemptionRate": "Einlösungsrate",
+  "analytics.conversionRate": "Konversionsrate",
+  "analytics.funnelEmpty":
+    "Noch keine Funnel-Ereignisse. Ereignisse erscheinen, sobald Shoppers mit Angeboten, Empfehlungen, Add-ons und Storefront-Widgets interagieren.",
+  "analytics.recommendationTitle": "Empfehlungsleistung",
+  "analytics.recommendationSubtitle":
+    "Zuordnung nach Angebotstyp, einschließlich KI-Empfehlungen, Add-ons, kostenlosem Versand und häufig zusammen gekauft.",
+  "analytics.recommendationEmpty":
+    "Noch keine Empfehlungsdaten. Aktivieren Sie ein Pro-Empfehlungs- oder Add-on-Angebot, um mit der Erfassung der Zuordnung zu beginnen.",
+  "analytics.type": "Angebotstyp",
+  "analytics.revenue": "Zugeordneter Umsatz",
+  "analytics.source": "Quelle",
+  "analytics.storefrontWidgets": "Storefront-Widgets",
+  "analytics.suggestionsTitle": "Optimierungsvorschläge",
+  "analytics.suggestionsSubtitle":
+    "Automatische nächste Schritte basierend auf Ihrer Funnel- und Angebotsleistung.",
+  "analytics.suggestionsEmpty":
+    "Derzeit keine Vorschläge. Halten Sie Angebote aktiv, um genügend Aktivität zu sammeln.",
+  "analytics.severity.high": "Hohe Priorität",
+  "analytics.severity.medium": "Chance",
+  "analytics.severity.low": "Tipp",
+  "analytics.suggestion.lowCtr": "Sichtbarkeit des Angebots verbessern",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} erhält Impressionen, aber wenige Klicks ({rate} CTR). Versuchen Sie ein auffälligeres Ribbon-Badge oder eine klarere Überschrift.",
+  "analytics.suggestion.lowAtc": "Angebot stärken",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} hat eine In-den-Warenkorb-Rate von {rate}. Erwägen Sie einen größeren Rabatt oder ein Bundle mit einem ergänzenden Produkt.",
+  "analytics.suggestion.lowCheckout":
+    "Anreize nach dem Hinzufügen zum Warenkorb schaffen",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Shoppers legen Artikel in den Warenkorb, aber nur {rate} erreichen den Checkout. Aktivieren Sie die Warenkorbschublade mit einem Upsell oder einem Schwellenwert für kostenlosen Versand.",
+  "analytics.suggestion.noAi": "KI-Empfehlungen aktivieren",
+  "analytics.suggestion.noAiDetail":
+    "Keine KI-Empfehlungsangebote aktiv. Fügen Sie Empfehlungen für ergänzende Produkte hinzu, um den durchschnittlichen Bestellwert zu steigern.",
+  "analytics.suggestion.noAddOns": "Produkt-Add-ons anbieten",
+  "analytics.suggestion.noAddOnsDetail":
+    "Fügen Sie Add-ons wie Geschenkverpackung, Garantie oder Prioritätsbearbeitung hinzu, um den Bestellwert mit einem Klick zu steigern.",
+  "analytics.suggestion.noFreeShipping":
+    "Schwellenwert für kostenlosen Versand hinzufügen",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Kostenloser Versand ist ein bewährter Anreiz zum Abschluss des Warenkorbs. Erstellen Sie ein Pro-Angebot für kostenlosen Versand, um größere Warenkörbe zu fördern.",
+  "analytics.suggestion.bestType": "Ihr bestes Angebot skalieren",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} erzielt die meisten Konversionen ({rate}). Heben Sie es in Ihrer Ankündigungsleiste oder Warenkorbschublade hervor.",
+  "analytics.suggestion.actionPromotions": "Angebote verwalten",
+  "analytics.suggestion.actionStorefront": "Storefront-Einstellungen öffnen",
+  "analytics.suggestion.actionAddOffer": "Angebot erstellen",
+  "report.checkouts": "Checkouts",
+  "report.checkoutRate": "Checkout-Rate",
+  "report.funnelTitle": "Konversionstrichter",
+  "report.funnelImpressions": "Impressionen",
+  "report.funnelClicks": "Klicks",
+  "report.funnelAddToCarts": "In den Warenkorb",
+  "report.funnelCheckouts": "Checkouts",
+  "report.funnelRedemptions": "Einlösungen",
 };

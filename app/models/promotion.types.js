@@ -5,6 +5,9 @@ export const PROMOTION_TYPES = [
   "mix_match",
   "bundle_builder",
   "fbt",
+  "ai_recommendation",
+  "add_on",
+  "free_shipping",
 ];
 export const PROMOTION_TYPE_META = {
   bogo: {
@@ -47,6 +50,27 @@ export const PROMOTION_TYPE_META = {
     description:
       "Upsells that discount complementary items on the product page and in the cart.",
     href: "/app/promotions/fbt",
+  },
+  ai_recommendation: {
+    label: "AI recommendations",
+    shortLabel: "AI recs",
+    description:
+      "Smart product recommendations that suggest complementary items on product, cart, and checkout surfaces with an optional bundle discount.",
+    href: "/app/promotions/ai-recommendations",
+  },
+  add_on: {
+    label: "Product add-ons",
+    shortLabel: "Add-ons",
+    description:
+      "One-click add-ons like gift wrap, priority processing, shipping protection, warranties, and subscription upgrades.",
+    href: "/app/promotions/add-ons",
+  },
+  free_shipping: {
+    label: "Free shipping",
+    shortLabel: "Shipping",
+    description:
+      "Unlock free shipping when the cart reaches a spend or quantity threshold.",
+    href: "/app/promotions/free-shipping",
   },
 };
 
@@ -128,6 +152,32 @@ export function defaultConfigForType(type) {
         requireAll: true,
         headline: "Frequently bought together",
       };
+    case "ai_recommendation":
+      return {
+        headline: "Recommended for you",
+        placement: "product",
+        mode: "complementary",
+        anchorProductIds: [],
+        recommendedProductIds: [],
+        discountType: "percentage",
+        discountValue: 10,
+        requireAll: false,
+        maxRecommendations: 4,
+      };
+    case "add_on":
+      return {
+        addonType: "gift_wrap",
+        headline: "Gift wrap",
+        description: "Add gift wrapping at checkout.",
+        discountType: "percentage",
+        discountValue: 0,
+      };
+    case "free_shipping":
+      return {
+        minSubtotal: 50,
+        minQuantity: null,
+        headline: "Free shipping unlocked",
+      };
   }
 }
 
@@ -189,6 +239,33 @@ export function summarizePromotionConfig(type, config) {
       const c = config;
 
       return `${c.recommendedProductIds.length} upsell(s) · ${formatDiscountOff(c.discountType, c.discountValue)}`;
+    }
+
+    case "ai_recommendation": {
+      const c = config;
+
+      return `${(c.recommendedProductIds ?? []).length} recommendation(s) · ${c.placement}${c.discountValue > 0 ? ` · ${formatDiscountOff(c.discountType, c.discountValue)}` : ""}`;
+    }
+
+    case "add_on": {
+      const c = config;
+      const label = c.addonType.replace(/_/g, " ");
+
+      return `${label}${c.discountValue > 0 ? ` · ${formatDiscountOff(c.discountType, c.discountValue)}` : ""}`;
+    }
+
+    case "free_shipping": {
+      const c = config;
+
+      if (c.minSubtotal != null && c.minSubtotal > 0) {
+        return `Free shipping over $${c.minSubtotal}`;
+      }
+
+      if (c.minQuantity != null && c.minQuantity > 0) {
+        return `Free shipping at ${c.minQuantity}+ items`;
+      }
+
+      return "Free shipping offer";
     }
   }
 }

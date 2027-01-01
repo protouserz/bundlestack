@@ -30,6 +30,7 @@ export function OfferReportPanel({ report }) {
     report.views > 0 ||
     report.clicks > 0 ||
     report.addToCarts > 0 ||
+    report.checkouts > 0 ||
     report.redemptions > 0;
   const maxViews = Math.max(...report.days.map((day) => day.views), 1);
 
@@ -68,6 +69,17 @@ export function OfferReportPanel({ report }) {
           </strong>
           <span className={styles.reportMetricHint}>
             {t("report.atcRate")}: {formatPercent(report.addToCartRate)}
+          </span>
+        </div>
+        <div className={styles.reportMetric}>
+          <span className={styles.reportMetricLabel}>
+            {t("report.checkouts")}
+          </span>
+          <strong className={styles.reportMetricValue}>
+            {report.checkouts}
+          </strong>
+          <span className={styles.reportMetricHint}>
+            {t("report.checkoutRate")}: {formatPercent(report.checkoutRate)}
           </span>
         </div>
         <div className={styles.reportMetric}>

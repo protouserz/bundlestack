@@ -51,7 +51,7 @@ export const ar = {
   "dashboard.reportingPeriod": "فترة التقرير: {range}",
   "dashboard.promotionsAndCoupons": "الترويجات والكوبونات",
   "dashboard.promotionsPaid":
-    "اشترِ واحدًا واحصل على آخر، هدايا مجانية، امزج وطابق، منشئ الحزم، يُشترى معًا غالبًا، ورموز خصم الدفع.",
+    "اشترِ واحدًا واحصل على آخر، هدايا مجانية، امزج وطابق، منشئو الحزم، يُشترى معًا غالبًا، توصيات الذكاء الاصطناعي، إضافات المنتجات، الشحن المجاني، ورموز خصم الدفع.",
   "dashboard.promotionsFree":
     "اشترِ واحدًا واحصل على آخر، والهدايا، والمزج والمطابقة، ومنشئو الحزم، والمشتراة معًا، ورموز خصم الدفع مشمولة. يختار المتسوق كل قطعة مزج في صفحة المنتج.",
   "dashboard.refreshStats": "تحديث إحصاءات الاستخدام",
@@ -463,7 +463,7 @@ export const ar = {
   "billing.hosted":
     "تغييرات الخطة تستخدم صفحة الخطة المستضافة لدى Shopify. افتح الدعم أدناه للموافقة على رسوم $2/شهر في لوحة إدارة Shopify.",
   "billing.intro":
-    "التطبيق مجاني مع كل نوع عرض وتقارير واختبار A/B. يضيف Pro دعمًا عبر البريد الإلكتروني ووصولاً لمساعد الذكاء الاصطناعي (MCP) مقابل 2 دولار شهريًا، ويتم إرسال الفاتورة من خلال Shopify في دورة مدتها 30 يومًا. إلغاء في أي وقت.",
+    "يتضمن المجاني العروض الأساسية والتقارير واختبار A/B. تفتح Pro درج العربة مع الترقيات، وترقيات الدفع، وأشرطة الإعلانات، وCSS/HTML المخصص، والنوافذ المنبثقة، والقواعد المخصصة، وتوصيات الذكاء الاصطناعي، وإضافات المنتجات، والشحن المجاني، وتحليلات المسار، ودعم البريد الإلكتروني، والوصول إلى مساعد الذكاء الاصطناعي (MCP) مقابل 2 دولار شهريًا، تُفوتر عبر Shopify في دورة مدتها 30 يومًا. ألغِ في أي وقت.",
   "billing.current": "الخطة الحالية",
   "billing.plan": "الخطة",
   "billing.monthly": "السعر الشهري",
@@ -472,12 +472,12 @@ export const ar = {
   "billing.active": "نشط: {name}",
   "billing.plans": "خطط الأسعار",
   "billing.plansIntro":
-    "يتضمن مجانًا فواصل الكمية، BOGO، والهدايا المجانية، والمزج والمطابقة، ومنشئي الحزم، وعمليات البيع الإضافية، والكوبونات، وشارات الشريط، Subscribe & Save، والهدايا التقدمية، والتخطيطات المخصصة، وتقارير العروض، واختبار A/B. تضيف الخطة الاحترافية دعمًا عبر البريد الإلكتروني ووصولاً لمساعد الذكاء الاصطناعي (MCP) — وافق على رسوم قدرها 2 دولار شهريًا في Shopify. يمكنك العودة إلى الإصدار المجاني في أي وقت دون إعادة التثبيت.",
+    "يتضمن المجاني فواصل الكمية، BOGO، والهدايا المجانية، والمزج والمطابقة، ومنشئي الحزم، والترقيات، والكوبونات، وشارات الشريط، Subscribe & Save، والهدايا التقدمية، والتخطيطات المخصصة، وتقارير العروض، واختبار A/B. تضيف Pro تخصيص واجهة المتجر (شريط الإعلانات، ودرج العربة، وترقية الدفع، وCSS/HTML المخصص، والنوافذ المنبثقة، والعربة الثابتة، والقواعد المخصصة)، وتوصيات الذكاء الاصطناعي، وإضافات المنتجات، والشحن المجاني، والتحليلات المتقدمة للمسار، ودعم البريد الإلكتروني، والوصول إلى مساعد الذكاء الاصطناعي (MCP) — وافق على رسوم 2 دولار شهريًا في Shopify.",
   "billing.how": "كيف تعمل الفوترة",
   "billing.howFree":
     "يتضمن العرض المجاني فاصلًا غير محدود للكميات، BOGO، وهدية مجانية، وعروض منشئ الحزم، والمزج والمطابقة، وعمليات بيع صفحة المنتج وعربة التسوق، والكوبونات، وشارات الشريط، Subscribe & Save، والهدايا التقدمية، وتخطيطات الصفوف/الالتفاف/المكدسة بألوان العلامة التجارية، وعلامات الصور، وتقارير العرض، واختبار A/B، وخصومات Shopify التلقائية، والجدولة، ومراقبة سلامة المتجر.",
   "billing.howPro":
-    "سعر Pro هو 2 دولار شهريًا ويضيف دعم العملاء عبر البريد الإلكتروني وإمكانية الوصول MCP لمساعدي الذكاء الاصطناعي - الموافقة على الرسوم في Shopify (لا يتم إصدار فاتورة بها تلقائيًا)",
+    "سعر Pro هو 2 دولار شهريًا ويضيف تخصيص واجهة المتجر، وترقيات الدفع، وتوصيات الذكاء الاصطناعي، وإضافات المنتجات، والشحن المجاني، والتحليلات المتقدمة، ودعم العملاء عبر البريد الإلكتروني، ووصول MCP لمساعدي الذكاء الاصطناعي — وافق على الرسوم في Shopify (لا تُفوتر تلقائيًا)",
   "billing.howReturn": "العودة إلى المجاني في أي وقت من هذه الصفحة",
   "billing.howRedemptions":
     "تُحسب استخدامات الخصم من خصومات Shopify التلقائية المزامَنة",
@@ -493,7 +493,8 @@ export const ar = {
   "billing.currentBadge": "الخطة الحالية",
   "billing.freeCap":
     "العروض الأساسية والتقارير واختبار A/B والشارات والاشتراكات والهدايا والتخطيطات",
-  "billing.proCap": "دعم البريد الإلكتروني ومساعدي الذكاء الاصطناعي (MCP)",
+  "billing.proCap":
+    "تخصيص واجهة المتجر، وترقيات الدفع، والتحليلات، ودعم البريد الإلكتروني، ومساعدو الذكاء الاصطناعي (MCP)",
   "billing.freeF0":
     "استراحات غير محدودة للكميات، BOGO، المزج والمطابقة، إنشاء الحزم والهدايا المجانية",
   "billing.freeF1": "شارات الشريط Subscribe & Save والهدايا المجانية التقدمية",
@@ -504,9 +505,11 @@ export const ar = {
   "billing.freeF4": "تقارير الأداء واختبار A/B وأكواد القسيمة عند الخروج",
   "billing.freeF5": "مزامنة الخصم التلقائي Shopify والجدولة ومراقبة صحة المتجر",
   "billing.proF0": "كل ما في المجاني",
-  "billing.proF1": "دعم العملاء عبر البريد",
-  "billing.proF2": "ربط مساعدي الذكاء الاصطناعي (MCP)",
-  "billing.proF3": "مساعدة في أسئلة إعداد العروض",
+  "billing.proF1":
+    "درج العربة، وشريط الإعلانات، والنوافذ المنبثقة، وCSS/HTML المخصص",
+  "billing.proF2":
+    "ترقيات الدفع، وتوصيات الذكاء الاصطناعي، والإضافات، والشحن المجاني",
+  "billing.proF3": "تحليلات المسار، وإسناد التوصيات، والقواعد المخصصة",
   "support.title": "الدعم",
   "support.thanks":
     "شكرًا — وصلت رسالتك. إذا لزم الرد، سنستخدم البريد في حساب موظفي Shopify الخاص بك.",
@@ -605,7 +608,8 @@ export const ar = {
   "connect.revoke": "إلغاء",
   "connect.proRequired":
     "اتصالات مساعدي الذكاء الاصطناعي متاحة ضمن خطة Pro (2 $/شهر). قم بالترقية للاتصال بـ Claude أو ChatGPT أو Cursor أو عميل MCP آخر.",
-  "billing.proF4": "قم بالإلغاء أو العودة إلى الإصدار المجاني في أي وقت",
+  "billing.proF4":
+    "دعم البريد الإلكتروني، ومساعدو الذكاء الاصطناعي (MCP)، والإلغاء في أي وقت",
   "offers.abTitle": "A/B اختبار",
   "offers.abHelp":
     "قم بتقسيم المتسوقين بين طبقاتك الحالية (الصيغة أ) ومجموعة ثانية من المستويات (الصيغة ب). يحتفظ كل زائر بنفس المتغير، ويطبق الخروج الخصم المطابق Shopify Function.",
@@ -643,4 +647,251 @@ export const ar = {
   "report.dailyTitle": "المشاهدات اليومية (آخر 30 يومًا)",
   "report.variantA": "البديل أ",
   "report.viewsLower": "وجهات النظر",
+  "nav.storefront": "واجهة المتجر",
+  "nav.analytics": "التحليلات",
+  "promotions.ai_recommendation": "توصيات الذكاء الاصطناعي",
+  "promotions.aiRecommendationShort": "توصيات AI",
+  "promotions.aiRecommendationDesc":
+    "توصيات منتجات ذكية في صفحات المنتج والعربة والدفع مع خصومات اختيارية.",
+  "promotions.aiRecommendationExample": "أكمل الإطلالة · خصم 10%",
+  "promotions.add_on": "إضافات المنتجات",
+  "promotions.addOnShort": "إضافات",
+  "promotions.addOnDesc":
+    "إضافات بنقرة واحدة مثل تغليف الهدايا والمعالجة ذات الأولوية وحماية الشحن والضمانات وترقيات الاشتراك.",
+  "promotions.addOnExample": "تغليف هدية · 4.99$",
+  "promotions.free_shipping": "شحن مجاني",
+  "promotions.freeShippingShort": "الشحن",
+  "promotions.freeShippingDesc":
+    "افتح الشحن المجاني عندما تصل العربة إلى حد الإنفاق أو عدد العناصر.",
+  "promotions.freeShippingExample": "شحن مجاني فوق 50$",
+  "promotions.summaryAi": "{count} توصية · {placement}",
+  "promotions.summaryAddOn": "إضافة {type}",
+  "promotions.summaryFreeShipping": "عرض شحن مجاني",
+  "promotions.aiMode": "استراتيجية التوصية",
+  "promotions.aiModeComplementary": "منتجات مكمّلة",
+  "promotions.aiModeFbt": "يُشترى معًا غالبًا",
+  "promotions.aiModeTrending": "الرائج الآن",
+  "promotions.placement": "الموضع",
+  "promotions.placementProduct": "صفحة المنتج",
+  "promotions.placementCart": "درج العربة",
+  "promotions.placementCheckout": "الدفع / الشكر",
+  "promotions.maxRecommendations": "الحد الأقصى للتوصيات",
+  "promotions.anchorProductsHelp":
+    "المنتجات التي تُعرض فيها توصيات الذكاء الاصطناعي.",
+  "promotions.recommendedProductsHelp":
+    "المنتجات التي يوصي بها الذكاء الاصطناعي إلى جانب المنتجات الأساسية.",
+  "promotions.addonType": "نوع الإضافة",
+  "promotions.addonGiftWrap": "تغليف هدية",
+  "promotions.addonPriorityProcessing": "معالجة ذات أولوية",
+  "promotions.addonShippingProtection": "حماية الشحن",
+  "promotions.addonWarranty": "ضمان",
+  "promotions.addonSubscriptionUpgrade": "ترقية الاشتراك",
+  "promotions.addonHeadline": "عنوان الإضافة",
+  "promotions.addonDescription": "وصف الإضافة",
+  "promotions.addonHelper":
+    "إضافة بنقرة واحدة تُعرض في العربة والدفع. المنتجات المختارة أعلاه هي منتجات الإضافة.",
+  "promotions.freeShippingHeadline": "عنوان الشحن المجاني",
+  "promotions.freeShippingProductsHelp":
+    "منتجات اختيارية مطلوبة للشحن المجاني. اتركه فارغًا للتطبيق على المتجر كله.",
+  "promotions.freeShippingThresholdHelp":
+    "عيّن حدًا أدنى للإنفاق أو للكمية أو كليهما. اتركهما فارغين للشحن المجاني على كل طلب.",
+  "storefront.title": "تخصيص واجهة المتجر",
+  "storefront.subtitle":
+    "أشرطة الإعلانات، درج العربة، ترقيات الدفع، CSS/HTML مخصص، النوافذ المنبثقة، العربة الثابتة، والقواعد المخصصة.",
+  "storefront.proRequired":
+    "تخصيص واجهة المتجر متضمن في خطة Pro. خطتك الحالية هي {current}.",
+  "storefront.intro":
+    "اضبط تجربة واجهة المتجر في Pro. تُحفظ التغييرات في BundleStack وتُزامَن مع واجهة متجرك والدفع فورًا.",
+  "storefront.saved": "تم حفظ إعدادات واجهة المتجر.",
+  "storefront.save": "حفظ إعدادات واجهة المتجر",
+  "storefront.previewNote":
+    "تُخفى ميزات Pro في واجهة المتجر حتى ينتقل المتجر إلى خطة Pro.",
+  "storefront.announcementBar.title": "شريط الإعلانات",
+  "storefront.announcementBar.desc":
+    "لافتة أعلى المتجر مع رابط اختياري وزر إغلاق واستهداف للمنتجات/العربة.",
+  "storefront.enable": "تفعيل هذه الميزة",
+  "storefront.announcementBar.text": "نص الإعلان",
+  "storefront.announcementBar.linkText": "نص الرابط",
+  "storefront.announcementBar.linkUrl": "رابط URL",
+  "storefront.announcementBar.backgroundColor": "لون الخلفية",
+  "storefront.announcementBar.textColor": "لون النص",
+  "storefront.announcementBar.dismissible": "قابل للإغلاق",
+  "storefront.announcementBar.showOn": "إظهار في",
+  "storefront.announcementBar.showAll": "كل الصفحات",
+  "storefront.announcementBar.showHome": "الصفحة الرئيسية",
+  "storefront.announcementBar.showProduct": "صفحات المنتج",
+  "storefront.announcementBar.showCart": "صفحة العربة",
+  "storefront.announcementBar.translations":
+    "الترجمات (اللغة: النص، سطر لكل لغة)",
+  "storefront.announcementBar.translationsHelp":
+    "مثال: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "شريط التقدم",
+  "storefront.progressBar.desc":
+    "مقياس الشحن المجاني أو فتح الهدية المعروض في شريط الإعلانات ودرج العربة.",
+  "storefront.progressBar.targetType": "هدف التقدم",
+  "storefront.progressBar.spend": "إنفاق العربة",
+  "storefront.progressBar.quantity": "كمية العناصر",
+  "storefront.progressBar.threshold": "حد الهدف",
+  "storefront.progressBar.message": "رسالة التقدم",
+  "storefront.progressBar.achievedMessage": "رسالة الفتح",
+  "storefront.progressBar.showPercentage": "إظهار النسبة المئوية",
+  "storefront.cartDrawer.title": "درج العربة",
+  "storefront.cartDrawer.desc":
+    "عربة BundleStack منزلقة مع ترقيات وشريط تقدم وسلوك الفتح عند الإضافة.",
+  "storefront.cartDrawer.heading": "عنوان الدرج",
+  "storefront.cartDrawer.subtitle": "العنوان الفرعي للدرج",
+  "storefront.cartDrawer.upsellTitle": "عنوان الترقية",
+  "storefront.cartDrawer.showProgress": "إظهار شريط التقدم في الدرج",
+  "storefront.cartDrawer.progressThreshold": "حد تقدم الدرج",
+  "storefront.cartDrawer.emptyText": "رسالة العربة الفارغة",
+  "storefront.cartDrawer.openOnAdd": "فتح الدرج بعد الإضافة إلى العربة",
+  "storefront.checkoutUpsell.title": "ترقية الدفع",
+  "storefront.checkoutUpsell.desc":
+    "ترقيات منتجات بنقرة واحدة في صفحة الدفع وصفحة الشكر.",
+  "storefront.checkoutUpsell.heading": "عنوان ترقية الدفع",
+  "storefront.checkoutUpsell.description": "وصف ترقية الدفع",
+  "storefront.checkoutUpsell.productIds": "منتجات ترقية الدفع",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "منتجات تُعرض كإضافات بنقرة واحدة أثناء الدفع.",
+  "storefront.checkoutUpsell.showInCheckout": "الإظهار أثناء الدفع",
+  "storefront.checkoutUpsell.showOnThankYou": "الإظهار في صفحة الشكر",
+  "storefront.checkoutUpsell.thankYouTitle": "عنوان صفحة الشكر",
+  "storefront.checkoutUpsell.thankYouDescription": "وصف صفحة الشكر",
+  "storefront.checkoutUpsell.thankYouProductIds": "منتجات صفحة الشكر",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "منتجات تُعرض كترقيات بعد الشراء بنقرة واحدة في صفحة الشكر.",
+  "storefront.customCss.title": "CSS مخصص",
+  "storefront.customCss.desc":
+    "استهدف فئات واجهة متجر BundleStack لتطابق قالبك. يُزال CSS غير الآمن تلقائيًا.",
+  "storefront.customCss.code": "قواعد CSS",
+  "storefront.customHtml.title": "HTML مخصص",
+  "storefront.customHtml.desc":
+    "أدخل HTML مخصصًا في واجهة المتجر. تُزال البرامج النصية ومعالجات الأحداث تلقائيًا.",
+  "storefront.customHtml.code": "مقطع HTML",
+  "storefront.customHtml.placement": "موضع HTML",
+  "storefront.customHtml.top": "أعلى الصفحة",
+  "storefront.customHtml.bottom": "أسفل الصفحة",
+  "storefront.customHtml.afterAnnouncement": "أسفل شريط الإعلانات",
+  "storefront.popup.title": "النوافذ المنبثقة",
+  "storefront.popup.desc":
+    "نافذة منبثقة لحملة مؤجلة مع تكرار ورابط قابلين للضبط.",
+  "storefront.popup.heading": "عنوان النافذة المنبثقة",
+  "storefront.popup.body": "نص النافذة المنبثقة",
+  "storefront.popup.buttonText": "نص الزر",
+  "storefront.popup.buttonUrl": "رابط الزر",
+  "storefront.popup.delaySeconds": "التأخير (بالثواني)",
+  "storefront.popup.frequency": "التكرار",
+  "storefront.popup.session": "مرة لكل جلسة",
+  "storefront.popup.once": "مرة لكل عميل",
+  "storefront.popup.always": "في كل زيارة",
+  "storefront.stickyCart.title": "العربة الثابتة",
+  "storefront.stickyCart.desc": "زر عربة دائم يظهر أسفل واجهة المتجر.",
+  "storefront.stickyCart.text": "نص الزر",
+  "storefront.customRules.title": "قواعد مخصصة",
+  "storefront.customRules.desc":
+    "إظهار أو إخفاء ميزات واجهة المتجر حسب إجمالي العربة أو الكمية أو URL أو المنتج أو اللغة أو العملة.",
+  "storefront.customRules.addRule": "إضافة قاعدة",
+  "storefront.customRules.remove": "إزالة القاعدة",
+  "storefront.customRules.feature": "الميزة",
+  "storefront.customRules.condition": "الشرط",
+  "storefront.customRules.operator": "المعامل",
+  "storefront.customRules.value": "القيمة",
+  "storefront.customRules.ruleHelp":
+    "يجب أن تتطابق كل قواعد الميزة. عدم وجود قواعد يعني أن الميزة مؤهلة دائمًا.",
+  "storefront.customRules.feature.announcementBar": "شريط الإعلانات",
+  "storefront.customRules.feature.progressBar": "شريط التقدم",
+  "storefront.customRules.feature.cartDrawer": "درج العربة",
+  "storefront.customRules.feature.popup": "النوافذ المنبثقة",
+  "storefront.customRules.feature.stickyCart": "العربة الثابتة",
+  "storefront.customRules.feature.checkoutUpsell": "ترقية الدفع",
+  "storefront.customRules.condition.cart_total": "إجمالي العربة",
+  "storefront.customRules.condition.cart_quantity": "كمية العربة",
+  "storefront.customRules.condition.url_contains": "URL يحتوي على",
+  "storefront.customRules.condition.product_id": "معرّف المنتج",
+  "storefront.customRules.condition.locale": "اللغة",
+  "storefront.customRules.condition.currency": "العملة",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "يساوي",
+  "storefront.customRules.operator.neq": "لا يساوي",
+  "storefront.customRules.operator.contains": "يحتوي على",
+  "storefront.multiCurrency.title": "عملات متعددة",
+  "storefront.multiCurrency.desc":
+    "تنسيق الأسعار بعملة Shopify النشطة للمتسوق.",
+  "storefront.multiLanguage.title": "لغات متعددة",
+  "storefront.multiLanguage.desc":
+    "تقديم نصوص شريط الإعلانات مترجمة حسب لغة واجهة المتجر.",
+  "storefront.multiLanguage.locales": "اللغات (مفصولة بفواصل)",
+  "storefront.multiLanguage.translationsHint":
+    "أضف الترجمات في إعدادات شريط الإعلانات باستخدام أسطر لغة: نص.",
+  "analytics.title": "التحليلات",
+  "analytics.subtitle":
+    "أداء المسار، إسناد التوصيات، واقتراحات التحسين من واجهة متجرك وترويجاتك.",
+  "analytics.proRequired":
+    "التحليلات المتقدمة متضمنة في خطة Pro. خطتك الحالية هي {current}.",
+  "analytics.days": "آخر {days} يومًا",
+  "analytics.funnelTitle": "أداء المسار",
+  "analytics.funnelSubtitle":
+    "مرات الظهور ← النقرات ← الإضافة إلى العربة ← عمليات الدفع ← الاستخدام.",
+  "analytics.impressions": "مرات الظهور",
+  "analytics.clicks": "النقرات",
+  "analytics.addToCarts": "الإضافة إلى العربة",
+  "analytics.checkouts": "عمليات الدفع",
+  "analytics.redemptions": "الاستخدامات",
+  "analytics.ctr": "معدل النقر",
+  "analytics.atcRate": "معدل الإضافة إلى العربة",
+  "analytics.checkoutRate": "معدل الدفع",
+  "analytics.redemptionRate": "معدل الاستخدام",
+  "analytics.conversionRate": "معدل التحويل",
+  "analytics.funnelEmpty":
+    "لا توجد أحداث مسار بعد. تظهر الأحداث عندما يتفاعل المتسوقون مع العروض والتوصيات والإضافات وأدوات واجهة المتجر.",
+  "analytics.recommendationTitle": "أداء التوصيات",
+  "analytics.recommendationSubtitle":
+    'الإسناد حسب نوع العرض، بما في ذلك توصيات الذكاء الاصطناعي والإضافات والشحن المجاني و"يُشترى معًا غالبًا".',
+  "analytics.recommendationEmpty":
+    "لا توجد بيانات توصيات بعد. فعّل عرض توصية أو إضافة Pro لبدء جمع الإسناد.",
+  "analytics.type": "نوع العرض",
+  "analytics.revenue": "الإيراد المنسوب",
+  "analytics.source": "المصدر",
+  "analytics.storefrontWidgets": "أدوات واجهة المتجر",
+  "analytics.suggestionsTitle": "اقتراحات التحسين",
+  "analytics.suggestionsSubtitle":
+    "خطوات تالية تلقائية بناءً على أداء المسار والعروض.",
+  "analytics.suggestionsEmpty":
+    "لا توجد اقتراحات الآن. أبقِ العروض نشطة لجمع نشاط كافٍ.",
+  "analytics.severity.high": "أولوية عالية",
+  "analytics.severity.medium": "فرصة",
+  "analytics.severity.low": "نصيحة",
+  "analytics.suggestion.lowCtr": "حسّن ظهور العرض",
+  "analytics.suggestion.lowCtrDetail":
+    "يحصل {label} على مرات ظهور لكن نقرات قليلة (معدل نقر {rate}). جرّب شارة أو عنوانًا أوضح.",
+  "analytics.suggestion.lowAtc": "عزّز العرض",
+  "analytics.suggestion.lowAtcDetail":
+    "معدل الإضافة إلى العربة لـ {label} هو {rate}. فكّر في خصم أكبر أو حزمة مع منتج مكمّل.",
+  "analytics.suggestion.lowCheckout": "أضف حوافز بعد الإضافة إلى العربة",
+  "analytics.suggestion.lowCheckoutDetail":
+    "يضيف المتسوقون إلى العربة لكن {rate} فقط يصلون إلى الدفع. فعّل درج العربة مع ترقية أو حد للشحن المجاني.",
+  "analytics.suggestion.noAi": "فعّل توصيات الذكاء الاصطناعي",
+  "analytics.suggestion.noAiDetail":
+    "لا توجد عروض توصيات ذكاء اصطناعي نشطة. أضف توصيات منتجات مكمّلة لرفع متوسط قيمة الطلب.",
+  "analytics.suggestion.noAddOns": "اعرض إضافات المنتجات",
+  "analytics.suggestion.noAddOnsDetail":
+    "أضف تغليف هدية أو ضمانًا أو معالجة ذات أولوية بنقرة واحدة لرفع قيمة الطلب.",
+  "analytics.suggestion.noFreeShipping": "أضف حدًا للشحن المجاني",
+  "analytics.suggestion.noFreeShippingDetail":
+    "الشحن المجاني حافز مجرّب لإكمال العربة. أنشئ عرض شحن مجاني Pro لتشجيع عربات أكبر.",
+  "analytics.suggestion.bestType": "وسّع أفضل عرض لديك",
+  "analytics.suggestion.bestTypeDetail":
+    "يحقق {label} أكبر عدد من التحويلات ({rate}). أبرزه في شريط الإعلانات أو درج العربة.",
+  "analytics.suggestion.actionPromotions": "إدارة العروض",
+  "analytics.suggestion.actionStorefront": "فتح إعدادات واجهة المتجر",
+  "analytics.suggestion.actionAddOffer": "إنشاء عرض",
+  "report.checkouts": "عمليات الدفع",
+  "report.checkoutRate": "معدل الدفع",
+  "report.funnelTitle": "مسار التحويل",
+  "report.funnelImpressions": "مرات الظهور",
+  "report.funnelClicks": "النقرات",
+  "report.funnelAddToCarts": "الإضافة إلى العربة",
+  "report.funnelCheckouts": "عمليات الدفع",
+  "report.funnelRedemptions": "الاستخدامات",
 };

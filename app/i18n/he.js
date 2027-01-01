@@ -51,7 +51,7 @@ export const he = {
   "dashboard.reportingPeriod": "תקופת הדיווח: {range}",
   "dashboard.promotionsAndCoupons": "קידומים וקופונים",
   "dashboard.promotionsPaid":
-    "קנה אחד קבל אחד, מתנות חינם, ערבוב והתאמה, בוני חבילות, נקנים יחד לעיתים קרובות, וקודי הנחה בקופה.",
+    "קנה אחד קבל אחד, מתנות חינם, ערבוב והתאמה, בוני חבילות, נקנים יחד לעיתים קרובות, המלצות AI, תוספות למוצר, משלוח חינם, וקודי הנחה בקופה.",
   "dashboard.promotionsFree":
     "BOGO, מתנות חינם, מיקס אנד מאץ׳, בוני חבילות, נקנים יחד לעיתים קרובות וקודי הנחה בקופה כלולים. הקונים בוחרים כל חלק במיקס אנד מאץ׳ בעמוד המוצר.",
   "dashboard.refreshStats": "רענון נתוני מימוש",
@@ -463,7 +463,7 @@ export const he = {
   "billing.hosted":
     "שינויי תוכנית משתמשים בדף התוכנית המתארח של Shopify. פתחו תמיכה למטה כדי לאשר את החיוב של $2 לחודש בניהול Shopify.",
   "billing.intro":
-    'האפליקציה בחינם עם כל סוג הצעה, דיווח ובדיקות A/B. Pro מוסיף תמיכה בדוא"ל וגישה לעוזר בינה מלאכותית (MCP) תמורת $2 לחודש, מחויב באמצעות Shopify במחזור של 30 יום. בטל בכל עת.',
+    'חינם כולל הצעות ליבה, דיווח ובדיקות A/B. Pro פותח מכירות נוספות במגירת העגלה, מכירות נוספות בקופה, סרגלי הכרזה, CSS/HTML מותאמים אישית, חלונות קופצים, כללים מותאמים, המלצות AI, תוספות למוצר, משלוח חינם, ניתוח משפך, תמיכה בדוא"ל וגישה לעוזר AI (MCP) תמורת $2 לחודש, בחיוב דרך Shopify במחזור של 30 יום. ביטול בכל עת.',
   "billing.current": "התוכנית הנוכחית",
   "billing.plan": "תוכנית",
   "billing.monthly": "מחיר חודשי",
@@ -472,12 +472,12 @@ export const he = {
   "billing.active": "פעיל: {name}",
   "billing.plans": "תוכניות תמחור",
   "billing.plansIntro":
-    "חינם כולל הפסקות כמות, BOGO, מתנות חינם, מיקס אנד מאץ', בוני חבילות, מכירה נוספת, קופונים, תגי סרט, Subscribe & Save, מתנות פרוגרסיביות, פריסות מותאמות אישית, דיווח על הצעות ובדיקות A/B. תוכנית ה-Pro מוסיפה תמיכה בדוא\"ל וגישה לעוזר AI (MCP) - אשר את החיוב של $2 לחודש ב-Shopify. אתה יכול לחזור ל-Free בכל עת מבלי להתקין מחדש.",
+    "חינם כולל מדרגות כמות, BOGO, מתנות חינם, מיקס אנד מאץ', בוני חבילות, מכירות נוספות, קופונים, תגי סרט, Subscribe & Save, מתנות מתקדמות, פריסות מותאמות אישית, דיווח על הצעות ובדיקות A/B. Pro מוסיפה התאמה אישית של החנות (סרגל הכרזה, מגירת עגלה, מכירה נוספת בקופה, CSS/HTML מותאמים אישית, חלונות קופצים, עגלה דביקה, כללים מותאמים), המלצות AI, תוספות למוצר, משלוח חינם, ניתוח משפך מתקדם, תמיכה בדוא\"ל וגישה לעוזר AI (MCP) — אשרו את החיוב של $2 לחודש ב-Shopify.",
   "billing.how": "איך החיוב עובד",
   "billing.howFree":
-    "חינם כולל הפסקת כמות בלתי מוגבלת, BOGO, מתנות חינם והצעות לבניית חבילות, שילוב והתאמה, מכירה נוספת של דפי מוצר ועגלה, קופונים, תגי סרט, Subscribe & Save, מתנות פרוגרסיביות, פריסות שורות/עטיפות/ערימות עם צבעי מותג, תגי תמונות, דיווח על מבצעים, {{24} הנחה אוטומטית, {{24} בדיקה, בדיקה אוטומטית, מוניטור בריאות החנות",
+    "חינם כולל הצעות מדרגות כמות, BOGO, מתנה חינם ובונה חבילות ללא הגבלה, מיקס אנד מאץ', מכירות נוספות בדף המוצר ובעגלה, קופונים, תגי סרט, Subscribe & Save, מתנות מתקדמות, פריסות שורה/גלישה/ערימה עם צבעי מותג, תגי תמונה, דיווח על הצעות, בדיקות A/B, הנחות Shopify אוטומטיות, תזמון וניטור בריאות החנות",
   "billing.howPro":
-    'Pro הוא $2 לחודש ומוסיף תמיכת לקוחות בדוא"ל וגישה ל-MCP עבור עוזרי AI - אשר את החיוב ב-Shopify (לא מחויב אוטומטית)',
+    'Pro הוא $2 לחודש ומוסיף התאמה אישית של החנות, מכירות נוספות בקופה, המלצות AI, תוספות למוצר, משלוח חינם, ניתוח מתקדם, תמיכה בדוא"ל ועוזרי AI עם גישה ל-MCP — אשרו את החיוב ב-Shopify (לא מחויב אוטומטית)',
   "billing.howReturn": "חזרו לחינם בכל עת מדף זה",
   "billing.howRedemptions":
     "מימושי הנחה נספרים מההנחות האוטומטיות המסונכרנות של Shopify",
@@ -493,7 +493,8 @@ export const he = {
   "billing.currentBadge": "התוכנית הנוכחית",
   "billing.freeCap":
     "הצעות ליבה, דיווח ובדיקות A/B, תגים, מנויים, מתנות ופריסות",
-  "billing.proCap": 'תמיכה בדוא"ל ועוזרי בינה מלאכותית (MCP)',
+  "billing.proCap":
+    'התאמה אישית של החנות, מכירות נוספות בקופה, ניתוח, תמיכה בדוא"ל ועוזרי AI (MCP)',
   "billing.freeF0":
     "הפסקות כמות בלתי מוגבלות, BOGO, מיקס והתאמה, בוני חבילות ומתנות בחינם",
   "billing.freeF1": "תגי סרט, Subscribe & Save ומתנות מתקדמות בחינם",
@@ -504,9 +505,10 @@ export const he = {
   "billing.freeF5":
     "סנכרון אוטומטי של Shopify הנחות, תזמון וניטור תקינות החנות",
   "billing.proF0": "כל מה שבחינם",
-  "billing.proF1": "תמיכת לקוחות באימייל",
-  "billing.proF2": "חיבור עוזרי AI (MCP)",
-  "billing.proF3": "עזרה בשאלות על הגדרת מבצעים",
+  "billing.proF1":
+    "מגירת עגלה, סרגל הכרזה, חלונות קופצים ו-CSS/HTML מותאמים אישית",
+  "billing.proF2": "מכירות נוספות בקופה, המלצות AI, תוספות ומשלוח חינם",
+  "billing.proF3": "ניתוח משפך, ייחוס המלצות וכללים מותאמים",
   "support.title": "תמיכה",
   "support.thanks":
     'תודה — ההודעה התקבלה. אם נדרשת תשובה, נשתמש בדוא"ל בחשבון הצוות של Shopify.',
@@ -604,7 +606,7 @@ export const he = {
   "connect.revoke": "ביטול",
   "connect.proRequired":
     "חיבורים לעוזרי AI כלולים בתוכנית Pro (2 $ לחודש). שדרגו כדי לחבר את Claude, ChatGPT, Cursor או לקוח MCP אחר.",
-  "billing.proF4": "בטל או חזור ל-Free בכל עת",
+  "billing.proF4": 'תמיכה בדוא"ל, עוזרי AI (MCP) וביטול בכל עת',
   "offers.abTitle": "מבחן A/B",
   "offers.abHelp":
     "פצל את הקונים בין השכבות הנוכחיות שלך (גרסה A) לקבוצה שנייה של שכבות (וריאנט B). כל מבקר שומר על אותה וריאציה, והתשלום מחיל את ההנחה התואמת Shopify Function.",
@@ -641,4 +643,249 @@ export const he = {
   "report.dailyTitle": "צפיות יומיות (30 הימים האחרונים)",
   "report.variantA": "וריאנט א",
   "report.viewsLower": "צפיות",
+  "nav.storefront": "התאמת החנות",
+  "nav.analytics": "אנליטיקה",
+  "promotions.ai_recommendation": "המלצות AI",
+  "promotions.aiRecommendationShort": "המלצות AI",
+  "promotions.aiRecommendationDesc":
+    "המלצות מוצרים חכמות בדפי מוצר, בעגלה ובקופה, עם הנחות אופציונליות.",
+  "promotions.aiRecommendationExample": "השלם את המראה · 10% הנחה",
+  "promotions.add_on": "תוספות למוצר",
+  "promotions.addOnShort": "תוספות",
+  "promotions.addOnDesc":
+    "תוספות בלחיצה אחת כמו עטיפת מתנה, עיבוד בעדיפות, הגנת משלוח, אחריות ושדרוגי מנוי.",
+  "promotions.addOnExample": "עטיפת מתנה · $4.99",
+  "promotions.free_shipping": "משלוח חינם",
+  "promotions.freeShippingShort": "משלוח",
+  "promotions.freeShippingDesc":
+    "פתחו משלוח חינם כשהעגלה מגיעה לסף הוצאה או כמות.",
+  "promotions.freeShippingExample": "משלוח חינם מעל $50",
+  "promotions.summaryAi": "{count} המלצות · {placement}",
+  "promotions.summaryAddOn": "תוספת {type}",
+  "promotions.summaryFreeShipping": "הצעת משלוח חינם",
+  "promotions.aiMode": "אסטרטגיית המלצה",
+  "promotions.aiModeComplementary": "מוצרים משלימים",
+  "promotions.aiModeFbt": "נקנים יחד לעיתים קרובות",
+  "promotions.aiModeTrending": "טרנד עכשיו",
+  "promotions.placement": "מיקום",
+  "promotions.placementProduct": "דף מוצר",
+  "promotions.placementCart": "מגירת עגלה",
+  "promotions.placementCheckout": "קופה / דף תודה",
+  "promotions.maxRecommendations": "מקסימום המלצות",
+  "promotions.anchorProductsHelp": "מוצרים שבהם מוצגות המלצות AI.",
+  "promotions.recommendedProductsHelp":
+    "מוצרים שה-AI ממליץ עליהם לצד מוצרי העוגן.",
+  "promotions.addonType": "סוג תוספת",
+  "promotions.addonGiftWrap": "עטיפת מתנה",
+  "promotions.addonPriorityProcessing": "עיבוד בעדיפות",
+  "promotions.addonShippingProtection": "הגנת משלוח",
+  "promotions.addonWarranty": "אחריות",
+  "promotions.addonSubscriptionUpgrade": "שדרוג מנוי",
+  "promotions.addonHeadline": "כותרת התוספת",
+  "promotions.addonDescription": "תיאור התוספת",
+  "promotions.addonHelper":
+    "תוספת בלחיצה אחת המוצעת בעגלה ובקופה. המוצרים שנבחרו למעלה הם מוצרי התוספת.",
+  "promotions.freeShippingHeadline": "כותרת משלוח חינם",
+  "promotions.freeShippingProductsHelp":
+    "מוצרים אופציונליים הנדרשים למשלוח חינם. השאירו ריק כדי להחיל על כל החנות.",
+  "promotions.freeShippingThresholdHelp":
+    "הגדירו סף הוצאה מינימלי, כמות מינימלית או שניהם. השאירו את שניהם ריקים למשלוח חינם בכל הזמנה.",
+  "storefront.title": "התאמה אישית של החנות",
+  "storefront.subtitle":
+    "סרגלי הכרזה, מגירת עגלה, מכירות נוספות בקופה, CSS/HTML מותאמים אישית, חלונות קופצים, עגלה דביקה וכללים מותאמים.",
+  "storefront.proRequired":
+    "התאמה אישית של החנות כלולה בתוכנית Pro. התוכנית הנוכחית שלכם היא {current}.",
+  "storefront.intro":
+    "הגדירו את חוויית החנות ב-Pro. השינויים נשמרים ב-BundleStack ומסתנכרנים לחנות ולקופה מיד.",
+  "storefront.saved": "הגדרות החנות נשמרו.",
+  "storefront.save": "שמירת הגדרות החנות",
+  "storefront.previewNote":
+    "תכונות Pro מוסתרות בחנות עד שהחנות עוברת לתוכנית Pro.",
+  "storefront.announcementBar.title": "סרגל הכרזה",
+  "storefront.announcementBar.desc":
+    "באנר בראש החנות עם קישור אופציונלי, כפתור סגירה ומיקוד למוצרים/עגלה.",
+  "storefront.enable": "הפעלת התכונה הזו",
+  "storefront.announcementBar.text": "טקסט ההכרזה",
+  "storefront.announcementBar.linkText": "טקסט הקישור",
+  "storefront.announcementBar.linkUrl": "כתובת URL של הקישור",
+  "storefront.announcementBar.backgroundColor": "צבע רקע",
+  "storefront.announcementBar.textColor": "צבע טקסט",
+  "storefront.announcementBar.dismissible": "ניתן לסגירה",
+  "storefront.announcementBar.showOn": "הצגה ב",
+  "storefront.announcementBar.showAll": "כל הדפים",
+  "storefront.announcementBar.showHome": "דף הבית",
+  "storefront.announcementBar.showProduct": "דפי מוצר",
+  "storefront.announcementBar.showCart": "דף העגלה",
+  "storefront.announcementBar.translations":
+    "תרגומים (שפה: טקסט, שורה אחת לכל שפה)",
+  "storefront.announcementBar.translationsHelp":
+    "דוגמה: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "סרגל התקדמות",
+  "storefront.progressBar.desc":
+    "מדד למשלוח חינם או פתיחת מתנה המוצג בסרגל ההכרזה ובמגירת העגלה.",
+  "storefront.progressBar.targetType": "יעד ההתקדמות",
+  "storefront.progressBar.spend": "הוצאת עגלה",
+  "storefront.progressBar.quantity": "כמות פריטים",
+  "storefront.progressBar.threshold": "סף היעד",
+  "storefront.progressBar.message": "הודעת התקדמות",
+  "storefront.progressBar.achievedMessage": "הודעת פתיחה",
+  "storefront.progressBar.showPercentage": "הצגת אחוזים",
+  "storefront.cartDrawer.title": "מגירת עגלה",
+  "storefront.cartDrawer.desc":
+    "עגלת BundleStack נפתחת מהצד עם מכירות נוספות, סרגל התקדמות ופתיחה אוטומטית בהוספה.",
+  "storefront.cartDrawer.heading": "כותרת המגירה",
+  "storefront.cartDrawer.subtitle": "כותרת משנה למגירה",
+  "storefront.cartDrawer.upsellTitle": "כותרת מכירה נוספת",
+  "storefront.cartDrawer.showProgress": "הצגת סרגל התקדמות במגירה",
+  "storefront.cartDrawer.progressThreshold": "סף התקדמות במגירה",
+  "storefront.cartDrawer.emptyText": "הודעה על עגלה ריקה",
+  "storefront.cartDrawer.openOnAdd": "פתיחת המגירה לאחר הוספה לעגלה",
+  "storefront.checkoutUpsell.title": "מכירה נוספת בקופה",
+  "storefront.checkoutUpsell.desc":
+    "מכירות נוספות של מוצר בלחיצה אחת בדף הקופה ובדף התודה.",
+  "storefront.checkoutUpsell.heading": "כותרת מכירה נוספת בקופה",
+  "storefront.checkoutUpsell.description": "תיאור מכירה נוספת בקופה",
+  "storefront.checkoutUpsell.productIds": "מוצרים למכירה נוספת בקופה",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "מוצרים המוצעים כתוספות בלחיצה אחת במהלך הקופה.",
+  "storefront.checkoutUpsell.showInCheckout": "הצגה במהלך הקופה",
+  "storefront.checkoutUpsell.showOnThankYou": "הצגה בדף התודה",
+  "storefront.checkoutUpsell.thankYouTitle": "כותרת דף התודה",
+  "storefront.checkoutUpsell.thankYouDescription": "תיאור דף התודה",
+  "storefront.checkoutUpsell.thankYouProductIds": "מוצרי דף התודה",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "מוצרים המוצעים כמכירות נוספות לאחר הרכישה בלחיצה אחת בדף התודה.",
+  "storefront.customCss.title": "CSS מותאם אישית",
+  "storefront.customCss.desc":
+    "כווננו מחלקות חנות של BundleStack להתאמה לתבנית. CSS לא בטוח מוסר אוטומטית.",
+  "storefront.customCss.code": "כללי CSS",
+  "storefront.customHtml.title": "HTML מותאם אישית",
+  "storefront.customHtml.desc":
+    "הזריקו HTML מותאם אישית לחנות. סקריפטים ומטפלי אירועים מוסרים אוטומטית.",
+  "storefront.customHtml.code": "קטע HTML",
+  "storefront.customHtml.placement": "מיקום HTML",
+  "storefront.customHtml.top": "ראש הדף",
+  "storefront.customHtml.bottom": "תחתית הדף",
+  "storefront.customHtml.afterAnnouncement": "מתחת לסרגל ההכרזה",
+  "storefront.popup.title": "חלונות קופצים",
+  "storefront.popup.desc":
+    "חלון קופץ מתוזמן לקמפיין עם תדירות וקישור הניתנים להגדרה.",
+  "storefront.popup.heading": "כותרת החלון הקופץ",
+  "storefront.popup.body": "גוף החלון הקופץ",
+  "storefront.popup.buttonText": "טקסט כפתור",
+  "storefront.popup.buttonUrl": "כתובת URL של הכפתור",
+  "storefront.popup.delaySeconds": "השהיה (שניות)",
+  "storefront.popup.frequency": "תדירות",
+  "storefront.popup.session": "פעם בכל הפעלה",
+  "storefront.popup.once": "פעם לכל לקוח",
+  "storefront.popup.always": "בכל ביקור",
+  "storefront.stickyCart.title": "עגלה דביקה",
+  "storefront.stickyCart.desc": "כפתור עגלה קבוע המוצג בתחתית החנות.",
+  "storefront.stickyCart.text": "טקסט כפתור",
+  "storefront.customRules.title": "כללים מותאמים",
+  "storefront.customRules.desc":
+    "הציגו או הסתירו תכונות חנות לפי סכום העגלה, כמות, URL, מוצר, שפה או מטבע.",
+  "storefront.customRules.addRule": "הוספת כלל",
+  "storefront.customRules.remove": "הסרת כלל",
+  "storefront.customRules.feature": "תכונה",
+  "storefront.customRules.condition": "תנאי",
+  "storefront.customRules.operator": "אופרטור",
+  "storefront.customRules.value": "ערך",
+  "storefront.customRules.ruleHelp":
+    "כל הכללים של תכונה חייבים להתאים. ללא כללים, התכונה זכאית תמיד.",
+  "storefront.customRules.feature.announcementBar": "סרגל הכרזה",
+  "storefront.customRules.feature.progressBar": "סרגל התקדמות",
+  "storefront.customRules.feature.cartDrawer": "מגירת עגלה",
+  "storefront.customRules.feature.popup": "חלונות קופצים",
+  "storefront.customRules.feature.stickyCart": "עגלה דביקה",
+  "storefront.customRules.feature.checkoutUpsell": "מכירה נוספת בקופה",
+  "storefront.customRules.condition.cart_total": "סכום העגלה",
+  "storefront.customRules.condition.cart_quantity": "כמות בעגלה",
+  "storefront.customRules.condition.url_contains": "ה-URL מכיל",
+  "storefront.customRules.condition.product_id": "מזהה מוצר",
+  "storefront.customRules.condition.locale": "שפה",
+  "storefront.customRules.condition.currency": "מטבע",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "שווה ל",
+  "storefront.customRules.operator.neq": "אינו שווה ל",
+  "storefront.customRules.operator.contains": "מכיל",
+  "storefront.multiCurrency.title": "רב-מטבע",
+  "storefront.multiCurrency.desc": "עיצוב מחירים במטבע Shopify הפעיל של הקונה.",
+  "storefront.multiLanguage.title": "רב-לשוני",
+  "storefront.multiLanguage.desc":
+    "הצגת טקסט סרגל ההכרזה מתורגם לפי שפת החנות.",
+  "storefront.multiLanguage.locales": "שפות (מופרדות בפסיקים)",
+  "storefront.multiLanguage.translationsHint":
+    "הוסיפו תרגומים בהגדרות סרגל ההכרזה בשורות של שפה: טקסט.",
+  "analytics.title": "אנליטיקה",
+  "analytics.subtitle":
+    "ביצועי משפך, ייחוס המלצות והצעות אופטימיזציה מהחנות והקידומים שלכם.",
+  "analytics.proRequired":
+    "אנליטיקה מתקדמת כלולה בתוכנית Pro. התוכנית הנוכחית שלכם היא {current}.",
+  "analytics.days": "{days} הימים האחרונים",
+  "analytics.funnelTitle": "ביצועי המשפך",
+  "analytics.funnelSubtitle":
+    "חשיפות ← קליקים ← הוספות לעגלה ← קופות ← מימושים.",
+  "analytics.impressions": "חשיפות",
+  "analytics.clicks": "קליקים",
+  "analytics.addToCarts": "הוספות לעגלה",
+  "analytics.checkouts": "קופות",
+  "analytics.redemptions": "מימושים",
+  "analytics.ctr": "שיעור קליקים",
+  "analytics.atcRate": "שיעור הוספה לעגלה",
+  "analytics.checkoutRate": "שיעור קופה",
+  "analytics.redemptionRate": "שיעור מימוש",
+  "analytics.conversionRate": "שיעור המרה",
+  "analytics.funnelEmpty":
+    "אין עדיין אירועי משפך. אירועים מופיעים כשקונים מגיבים להצעות, המלצות, תוספות ווידג'טים בחנות.",
+  "analytics.recommendationTitle": "ביצועי המלצות",
+  "analytics.recommendationSubtitle":
+    "ייחוס לפי סוג הצעה, כולל המלצות AI, תוספות, משלוח חינם ונקנים יחד לעיתים קרובות.",
+  "analytics.recommendationEmpty":
+    "אין עדיין נתוני המלצות. הפעילו הצעת המלצה או תוספת של Pro כדי להתחיל לאסוף ייחוס.",
+  "analytics.type": "סוג הצעה",
+  "analytics.revenue": "הכנסה מיוחסת",
+  "analytics.source": "מקור",
+  "analytics.storefrontWidgets": "וידג'טים בחנות",
+  "analytics.suggestionsTitle": "הצעות אופטימיזציה",
+  "analytics.suggestionsSubtitle":
+    "צעדים הבאים אוטומטיים לפי ביצועי המשפך וההצעות.",
+  "analytics.suggestionsEmpty":
+    "אין הצעות כרגע. השאירו הצעות פעילות כדי לאסוף מספיק פעילות.",
+  "analytics.severity.high": "עדיפות גבוהה",
+  "analytics.severity.medium": "הזדמנות",
+  "analytics.severity.low": "טיפ",
+  "analytics.suggestion.lowCtr": "שפרו את חשיפת ההצעה",
+  "analytics.suggestion.lowCtrDetail":
+    "ל-{label} יש חשיפות אבל מעט קליקים ({rate} CTR). נסו תג חזק יותר או כותרת ברורה יותר.",
+  "analytics.suggestion.lowAtc": "חזקו את ההצעה",
+  "analytics.suggestion.lowAtcDetail":
+    "ל-{label} יש שיעור הוספה לעגלה של {rate}. שקלו הנחה גדולה יותר או חבילה עם מוצר משלים.",
+  "analytics.suggestion.lowCheckout": "הוסיפו תמריצים לאחר הוספה לעגלה",
+  "analytics.suggestion.lowCheckoutDetail":
+    "קונים מוסיפים לעגלה אבל רק {rate} מגיעים לקופה. הפעילו את מגירת העגלה עם מכירה נוספת או סף משלוח חינם.",
+  "analytics.suggestion.noAi": "הפעילו המלצות AI",
+  "analytics.suggestion.noAiDetail":
+    "אין הצעות המלצת AI פעילות. הוסיפו המלצות למוצרים משלימים כדי להעלות את שווי ההזמנה הממוצע.",
+  "analytics.suggestion.noAddOns": "הציעו תוספות למוצר",
+  "analytics.suggestion.noAddOnsDetail":
+    "הוסיפו עטיפת מתנה, אחריות או עיבוד בעדיפות בלחיצה אחת להעלאת שווי ההזמנה.",
+  "analytics.suggestion.noFreeShipping": "הוסיפו סף משלוח חינם",
+  "analytics.suggestion.noFreeShippingDetail":
+    "משלוח חינם הוא תמריץ מוכח להשלמת עגלה. צרו הצעת משלוח חינם של Pro כדי לעודד עגלות גדולות יותר.",
+  "analytics.suggestion.bestType": "הרחיבו את ההצעה הטובה ביותר",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} מניב את מירב ההמרות ({rate}). הציגו אותו בסרגל ההכרזה או במגירת העגלה.",
+  "analytics.suggestion.actionPromotions": "ניהול הצעות",
+  "analytics.suggestion.actionStorefront": "פתיחת הגדרות החנות",
+  "analytics.suggestion.actionAddOffer": "יצירת הצעה",
+  "report.checkouts": "קופות",
+  "report.checkoutRate": "שיעור קופה",
+  "report.funnelTitle": "משפך המרות",
+  "report.funnelImpressions": "חשיפות",
+  "report.funnelClicks": "קליקים",
+  "report.funnelAddToCarts": "הוספות לעגלה",
+  "report.funnelCheckouts": "קופות",
+  "report.funnelRedemptions": "מימושים",
 };

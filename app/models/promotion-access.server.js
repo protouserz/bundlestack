@@ -4,7 +4,7 @@ import {
   resolveShopAccessPlan,
 } from "./plan-access.server";
 
-/** All promotion types, including bundle builders, stay on Free. */
+/** Core offer types stay included on Free. */
 export const FREE_PROMOTION_TYPES = [
   "bogo",
   "free_gift",
@@ -13,8 +13,17 @@ export const FREE_PROMOTION_TYPES = [
   "mix_match",
   "bundle_builder",
 ];
+/** Advanced recommendation, add-on, and free shipping offers are Pro-only. */
+export const PRO_PROMOTION_TYPES = [
+  "ai_recommendation",
+  "add_on",
+  "free_shipping",
+];
 
-/** Every promotion type is included on Free; Pro adds email support. */
+export function isProPromotionType(type) {
+  return PRO_PROMOTION_TYPES.includes(type);
+}
+
 export function planIncludesPromotionType(plan, type) {
   if (FREE_PROMOTION_TYPES.includes(type)) {
     return true;

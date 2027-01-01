@@ -54,7 +54,7 @@ export const hi = {
   "dashboard.reportingPeriod": "रिपोर्टिंग अवधि: {range}",
   "dashboard.promotionsAndCoupons": "प्रमोशन और कूपन",
   "dashboard.promotionsPaid":
-    "BOGO, मुफ़्त उपहार, मिक्स एंड मैच, बंडल बिल्डर, अक्सर साथ खरीदे जाने वाले, और चेकआउट छूट कोड।",
+    "BOGO, मुफ़्त उपहार, मिक्स एंड मैच, बंडल बिल्डर, अक्सर साथ खरीदे जाने वाले, AI सिफारिशें, उत्पाद ऐड-ऑन, मुफ़्त शिपिंग और चेकआउट छूट कोड।",
   "dashboard.promotionsFree":
     "BOGO, मुफ़्त उपहार, मिक्स एंड मैच, बंडल बिल्डर, अक्सर साथ खरीदे जाने वाले और चेकआउट डिस्काउंट कोड शामिल हैं। खरीदार उत्पाद पेज पर मिक्स एंड मैच का हर हिस्सा चुनते हैं।",
   "dashboard.refreshStats": "रिडेम्पशन आँकड़े रीफ़्रेश करें",
@@ -466,7 +466,7 @@ export const hi = {
   "billing.hosted":
     "प्लान बदलाव Shopify के होस्टेड प्लान पेज का उपयोग करते हैं। Shopify एडमिन में $2/माह शुल्क स्वीकृत करने के लिए नीचे सहायता खोलें।",
   "billing.intro":
-    "ऐप हर प्रकार के ऑफ़र, रिपोर्टिंग और A/B परीक्षण के साथ मुफ़्त है। प्रो $2/माह के लिए ईमेल समर्थन और एआई सहायक एक्सेस (MCP) जोड़ता है, जिसका बिल 30-दिन के चक्र पर Shopify के माध्यम से किया जाता है। किसी भी समय रद्द करें.",
+    "मुफ़्त में मुख्य ऑफ़र, रिपोर्टिंग और A/B परीक्षण शामिल हैं। Pro $2/माह में कार्ट ड्रॉअर अपसेल, चेकआउट अपसेल, घोषणा बार, कस्टम CSS/HTML, पॉप-अप, कस्टम नियम, AI सिफारिशें, उत्पाद ऐड-ऑन, मुफ़्त शिपिंग, फ़नल एनालिटिक्स, ईमेल समर्थन और AI सहायक पहुँच (MCP) अनलॉक करता है, जो Shopify के माध्यम से 30-दिन के चक्र में बिल किया जाता है। कभी भी रद्द करें।",
   "billing.current": "वर्तमान प्लान",
   "billing.plan": "प्लान",
   "billing.monthly": "मासिक कीमत",
@@ -475,12 +475,12 @@ export const hi = {
   "billing.active": "सक्रिय: {name}",
   "billing.plans": "मूल्य प्लान",
   "billing.plansIntro":
-    "मुफ़्त में मात्रा ब्रेक, BOGO, मुफ़्त उपहार, मिक्स एंड मैच, बंडल बिल्डर्स, अपसेल्स, कूपन, रिबन बैज, Subscribe & Save, प्रगतिशील उपहार, कस्टम लेआउट, ऑफ़र रिपोर्टिंग और A/B परीक्षण शामिल हैं। प्रो योजना ईमेल समर्थन और एआई सहायक एक्सेस (MCP) जोड़ती है - Shopify में $2/माह शुल्क स्वीकृत करें। आप पुनः इंस्टॉल किए बिना किसी भी समय फ्री में वापस आ सकते हैं।",
+    "मुफ़्त में मात्रा ब्रेक, BOGO, मुफ़्त उपहार, मिक्स एंड मैच, बंडल बिल्डर, अपसेल, कूपन, रिबन बैज, Subscribe & Save, प्रगतिशील उपहार, कस्टम लेआउट, ऑफ़र रिपोर्टिंग और A/B परीक्षण शामिल हैं। Pro में स्टोरफ्रंट अनुकूलन (घोषणा बार, कार्ट ड्रॉअर, चेकआउट अपसेल, कस्टम CSS/HTML, पॉप-अप, स्टिकी कार्ट, कस्टम नियम), AI सिफारिशें, उत्पाद ऐड-ऑन, मुफ़्त शिपिंग, उन्नत फ़नल एनालिटिक्स, ईमेल समर्थन और AI सहायक पहुँच (MCP) जोड़ता है — Shopify में $2/माह का शुल्क स्वीकृत करें।",
   "billing.how": "बिलिंग कैसे काम करती है",
   "billing.howFree":
     "मुफ़्त में असीमित मात्रा-विराम, BOGO, मुफ्त उपहार, और बंडल बिल्डर ऑफ़र, मिक्स एंड मैच, उत्पाद-पेज और कार्ट अपसेल, कूपन, रिबन बैज, Subscribe & Save, प्रगतिशील उपहार, ब्रांड रंगों के साथ पंक्ति/रैप/स्टैक्ड लेआउट, फोटो टैग, ऑफ़र रिपोर्टिंग, A/B परीक्षण, स्वचालित Shopify छूट, शेड्यूलिंग और स्टोर स्वास्थ्य मॉनिटर शामिल हैं।",
   "billing.howPro":
-    "प्रो $2/माह है और एआई सहायकों के लिए ईमेल ग्राहक सहायता और MCP एक्सेस जोड़ता है - शुल्क को Shopify में स्वीकृत करें (स्वचालित रूप से बिल नहीं किया जाएगा)",
+    "Pro $2/माह है और स्टोरफ्रंट अनुकूलन, चेकआउट अपसेल, AI सिफारिशें, उत्पाद ऐड-ऑन, मुफ़्त शिपिंग, उन्नत एनालिटिक्स, ईमेल ग्राहक सहायता और AI सहायकों के लिए MCP पहुँच जोड़ता है — Shopify में शुल्क स्वीकृत करें (स्वतः बिल नहीं होता)",
   "billing.howReturn": "इस पेज से कभी भी मुफ़्त पर लौटें",
   "billing.howRedemptions":
     "छूट रिडेम्पशन आपकी सिंक की गई Shopify स्वचालित छूट से गिने जाते हैं",
@@ -496,7 +496,8 @@ export const hi = {
   "billing.currentBadge": "वर्तमान प्लान",
   "billing.freeCap":
     "मुख्य ऑफ़र, रिपोर्टिंग और A/B परीक्षण, बैज, सदस्यता, उपहार और लेआउट",
-  "billing.proCap": "ईमेल समर्थन और एआई सहायक (MCP)",
+  "billing.proCap":
+    "स्टोरफ्रंट अनुकूलन, चेकआउट अपसेल, एनालिटिक्स, ईमेल समर्थन और AI सहायक (MCP)",
   "billing.freeF0":
     "असीमित मात्रा में ब्रेक, BOGO, मिक्स एंड मैच, बंडल बिल्डर्स और मुफ्त उपहार",
   "billing.freeF1": "रिबन बैज, Subscribe & Save और प्रगतिशील मुफ़्त उपहार",
@@ -505,9 +506,9 @@ export const hi = {
   "billing.freeF4": "चेकआउट पर प्रदर्शन रिपोर्ट, A/B परीक्षण और कूपन कोड",
   "billing.freeF5": "स्वचालित Shopify डिस्काउंट सिंक, शेड्यूलिंग और स्टोर स्वास्थ्य मॉनिटर",
   "billing.proF0": "मुफ़्त में सब कुछ",
-  "billing.proF1": "ईमेल ग्राहक सहायता",
-  "billing.proF2": "AI सहायक कनेक्ट करें (MCP)",
-  "billing.proF3": "ऑफ़र सेटअप प्रश्नों में मदद",
+  "billing.proF1": "कार्ट ड्रॉअर, घोषणा बार, पॉप-अप और कस्टम CSS/HTML",
+  "billing.proF2": "चेकआउट अपसेल, AI सिफारिशें, ऐड-ऑन और मुफ़्त शिपिंग",
+  "billing.proF3": "फ़नल एनालिटिक्स, सिफारिश एट्रिब्यूशन और कस्टम नियम",
   "support.title": "सहायता",
   "support.thanks":
     "धन्यवाद — आपका संदेश मिल गया। यदि उत्तर चाहिए, हम आपके Shopify स्टाफ़ खाते के ईमेल का उपयोग करेंगे।",
@@ -605,7 +606,7 @@ export const hi = {
   "connect.revoke": "रद्द करें",
   "connect.proRequired":
     "AI सहायक कनेक्शन Pro प्लान ($2/माह) में शामिल हैं। Claude, ChatGPT, Cursor या अन्य MCP क्लाइंट कनेक्ट करने के लिए अपग्रेड करें।",
-  "billing.proF4": "किसी भी समय रद्द करें या निःशुल्क पर वापस लौटें",
+  "billing.proF4": "ईमेल समर्थन, AI सहायक (MCP) और कभी भी रद्द करें",
   "offers.abTitle": "A/B परीक्षण",
   "offers.abHelp":
     "खरीदारों को अपने वर्तमान स्तरों (वेरिएंट ए) और स्तरों के दूसरे सेट (वेरिएंट बी) के बीच विभाजित करें। प्रत्येक विज़िटर एक ही प्रकार रखता है, और चेकआउट मिलान वाली छूट लागू करता है।",
@@ -642,4 +643,249 @@ export const hi = {
   "report.dailyTitle": "दैनिक दृश्य (पिछले 30 दिन)",
   "report.variantA": "वेरिएंट ए",
   "report.viewsLower": "दृश्य",
+  "nav.storefront": "स्टोरफ्रंट",
+  "nav.analytics": "एनालिटिक्स",
+  "promotions.ai_recommendation": "AI सिफारिशें",
+  "promotions.aiRecommendationShort": "AI सुझाव",
+  "promotions.aiRecommendationDesc":
+    "उत्पाद पेजों, कार्ट और चेकआउट पर स्मार्ट उत्पाद सिफारिशें, वैकल्पिक छूट के साथ।",
+  "promotions.aiRecommendationExample": "लुक पूरा करें · 10% छूट",
+  "promotions.add_on": "उत्पाद ऐड-ऑन",
+  "promotions.addOnShort": "ऐड-ऑन",
+  "promotions.addOnDesc":
+    "वन-क्लिक ऐड-ऑन जैसे गिफ़्ट रैप, प्राथमिकता प्रोसेसिंग, शिपिंग सुरक्षा, वारंटी और सदस्यता अपग्रेड।",
+  "promotions.addOnExample": "गिफ़्ट रैप · $4.99",
+  "promotions.free_shipping": "मुफ़्त शिपिंग",
+  "promotions.freeShippingShort": "शिपिंग",
+  "promotions.freeShippingDesc":
+    "कार्ट खर्च या आइटम सीमा तक पहुँचने पर मुफ़्त शिपिंग अनलॉक करें।",
+  "promotions.freeShippingExample": "$50 से अधिक पर मुफ़्त शिपिंग",
+  "promotions.summaryAi": "{count} सिफारिशें · {placement}",
+  "promotions.summaryAddOn": "{type} ऐड-ऑन",
+  "promotions.summaryFreeShipping": "मुफ़्त शिपिंग ऑफ़र",
+  "promotions.aiMode": "सिफारिश रणनीति",
+  "promotions.aiModeComplementary": "पूरक उत्पाद",
+  "promotions.aiModeFbt": "अक्सर साथ खरीदे जाने वाले",
+  "promotions.aiModeTrending": "अभी ट्रेंडिंग",
+  "promotions.placement": "प्लेसमेंट",
+  "promotions.placementProduct": "उत्पाद पेज",
+  "promotions.placementCart": "कार्ट ड्रॉअर",
+  "promotions.placementCheckout": "चेकआउट / थैंक-यू",
+  "promotions.maxRecommendations": "अधिकतम सिफारिशें",
+  "promotions.anchorProductsHelp": "वे उत्पाद जहाँ AI सिफारिशें दिखाई जाती हैं।",
+  "promotions.recommendedProductsHelp":
+    "वे उत्पाद जिन्हें AI एंकर उत्पादों के साथ सुझाता है।",
+  "promotions.addonType": "ऐड-ऑन प्रकार",
+  "promotions.addonGiftWrap": "गिफ़्ट रैप",
+  "promotions.addonPriorityProcessing": "प्राथमिकता प्रोसेसिंग",
+  "promotions.addonShippingProtection": "शिपिंग सुरक्षा",
+  "promotions.addonWarranty": "वारंटी",
+  "promotions.addonSubscriptionUpgrade": "सदस्यता अपग्रेड",
+  "promotions.addonHeadline": "ऐड-ऑन हेडलाइन",
+  "promotions.addonDescription": "ऐड-ऑन विवरण",
+  "promotions.addonHelper":
+    "कार्ट और चेकआउट में दिया जाने वाला वन-क्लिक ऐड-ऑन। ऊपर चुने गए उत्पाद ऐड-ऑन उत्पाद हैं।",
+  "promotions.freeShippingHeadline": "मुफ़्त शिपिंग हेडलाइन",
+  "promotions.freeShippingProductsHelp":
+    "मुफ़्त शिपिंग के लिए आवश्यक वैकल्पिक उत्पाद। पूरे स्टोर पर लागू करने के लिए खाली छोड़ें।",
+  "promotions.freeShippingThresholdHelp":
+    "न्यूनतम खर्च, न्यूनतम मात्रा या दोनों सेट करें। हर ऑर्डर पर मुफ़्त शिपिंग के लिए दोनों खाली छोड़ें।",
+  "storefront.title": "स्टोरफ्रंट अनुकूलन",
+  "storefront.subtitle":
+    "घोषणा बार, कार्ट ड्रॉअर, चेकआउट अपसेल, कस्टम CSS/HTML, पॉप-अप, स्टिकी कार्ट और कस्टम नियम।",
+  "storefront.proRequired":
+    "स्टोरफ्रंट अनुकूलन Pro प्लान में शामिल है। आपका वर्तमान प्लान {current} है।",
+  "storefront.intro":
+    "Pro स्टोरफ्रंट अनुभव कॉन्फ़िगर करें। बदलाव BundleStack में सहेजे जाते हैं और तुरंत आपके स्टोरफ्रंट और चेकआउट पर सिंक होते हैं।",
+  "storefront.saved": "स्टोरफ्रंट सेटिंग्स सहेजी गईं।",
+  "storefront.save": "स्टोरफ्रंट सेटिंग्स सहेजें",
+  "storefront.previewNote":
+    "जब तक शॉप Pro प्लान पर नहीं आता, तब तक Pro सुविधाएँ स्टोरफ्रंट पर छिपी रहती हैं।",
+  "storefront.announcementBar.title": "घोषणा बार",
+  "storefront.announcementBar.desc":
+    "स्टोर के शीर्ष पर बैनर, वैकल्पिक लिंक, डिसमिस बटन और उत्पाद/कार्ट टार्गेटिंग के साथ।",
+  "storefront.enable": "यह सुविधा सक्षम करें",
+  "storefront.announcementBar.text": "घोषणा टेक्स्ट",
+  "storefront.announcementBar.linkText": "लिंक टेक्स्ट",
+  "storefront.announcementBar.linkUrl": "लिंक URL",
+  "storefront.announcementBar.backgroundColor": "पृष्ठभूमि रंग",
+  "storefront.announcementBar.textColor": "टेक्स्ट रंग",
+  "storefront.announcementBar.dismissible": "बंद किया जा सकता है",
+  "storefront.announcementBar.showOn": "यहाँ दिखाएँ",
+  "storefront.announcementBar.showAll": "सभी पेज",
+  "storefront.announcementBar.showHome": "होम पेज",
+  "storefront.announcementBar.showProduct": "उत्पाद पेज",
+  "storefront.announcementBar.showCart": "कार्ट पेज",
+  "storefront.announcementBar.translations": "अनुवाद (लोकेल: टेक्स्ट, प्रति पंक्ति एक)",
+  "storefront.announcementBar.translationsHelp":
+    "उदाहरण: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "प्रगति बार",
+  "storefront.progressBar.desc":
+    "घोषणा बार और कार्ट ड्रॉअर में दिखाया जाने वाला मुफ़्त शिपिंग या गिफ़्ट-अनलॉक मीटर।",
+  "storefront.progressBar.targetType": "प्रगति लक्ष्य",
+  "storefront.progressBar.spend": "कार्ट खर्च",
+  "storefront.progressBar.quantity": "आइटम मात्रा",
+  "storefront.progressBar.threshold": "लक्ष्य सीमा",
+  "storefront.progressBar.message": "प्रगति संदेश",
+  "storefront.progressBar.achievedMessage": "अनलॉक संदेश",
+  "storefront.progressBar.showPercentage": "प्रतिशत दिखाएँ",
+  "storefront.cartDrawer.title": "कार्ट ड्रॉअर",
+  "storefront.cartDrawer.desc":
+    "अपसेल, प्रगति बार और जोड़ने पर खुलने वाले व्यवहार के साथ BundleStack स्लाइड-ओवर कार्ट।",
+  "storefront.cartDrawer.heading": "ड्रॉअर शीर्षक",
+  "storefront.cartDrawer.subtitle": "ड्रॉअर उपशीर्षक",
+  "storefront.cartDrawer.upsellTitle": "अपसेल शीर्षक",
+  "storefront.cartDrawer.showProgress": "ड्रॉअर में प्रगति बार दिखाएँ",
+  "storefront.cartDrawer.progressThreshold": "ड्रॉअर प्रगति सीमा",
+  "storefront.cartDrawer.emptyText": "खाली कार्ट संदेश",
+  "storefront.cartDrawer.openOnAdd": "कार्ट में जोड़ने के बाद ड्रॉअर खोलें",
+  "storefront.checkoutUpsell.title": "चेकआउट अपसेल",
+  "storefront.checkoutUpsell.desc":
+    "चेकआउट पेज और थैंक-यू पेज पर वन-क्लिक उत्पाद अपसेल।",
+  "storefront.checkoutUpsell.heading": "चेकआउट अपसेल शीर्षक",
+  "storefront.checkoutUpsell.description": "चेकआउट अपसेल विवरण",
+  "storefront.checkoutUpsell.productIds": "चेकआउट अपसेल उत्पाद",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "चेकआउट के दौरान वन-क्लिक ऐड-ऑन के रूप में दिए जाने वाले उत्पाद।",
+  "storefront.checkoutUpsell.showInCheckout": "चेकआउट के दौरान दिखाएँ",
+  "storefront.checkoutUpsell.showOnThankYou": "थैंक-यू पेज पर दिखाएँ",
+  "storefront.checkoutUpsell.thankYouTitle": "थैंक-यू पेज शीर्षक",
+  "storefront.checkoutUpsell.thankYouDescription": "थैंक-यू पेज विवरण",
+  "storefront.checkoutUpsell.thankYouProductIds": "थैंक-यू पेज उत्पाद",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "थैंक-यू पेज पर वन-क्लिक खरीद-पश्चात अपसेल के रूप में दिए जाने वाले उत्पाद।",
+  "storefront.customCss.title": "कस्टम CSS",
+  "storefront.customCss.desc":
+    "अपनी थीम से मेल खाने के लिए BundleStack स्टोरफ्रंट क्लासेस को लक्षित करें। असुरक्षित CSS अपने आप हटा दिया जाता है।",
+  "storefront.customCss.code": "CSS नियम",
+  "storefront.customHtml.title": "कस्टम HTML",
+  "storefront.customHtml.desc":
+    "स्टोरफ्रंट में कस्टम HTML इंजेक्ट करें। स्क्रिप्ट और इवेंट हैंडलर अपने आप हटा दिए जाते हैं।",
+  "storefront.customHtml.code": "HTML स्निपेट",
+  "storefront.customHtml.placement": "HTML प्लेसमेंट",
+  "storefront.customHtml.top": "पेज के शीर्ष पर",
+  "storefront.customHtml.bottom": "पेज के निचले भाग",
+  "storefront.customHtml.afterAnnouncement": "घोषणा बार के नीचे",
+  "storefront.popup.title": "पॉप-अप",
+  "storefront.popup.desc":
+    "कॉन्फ़िगर करने योग्य आवृत्ति और लिंक के साथ विलंबित कैंपेन पॉप-अप।",
+  "storefront.popup.heading": "पॉप-अप शीर्षक",
+  "storefront.popup.body": "पॉप-अप बॉडी",
+  "storefront.popup.buttonText": "बटन टेक्स्ट",
+  "storefront.popup.buttonUrl": "बटन URL",
+  "storefront.popup.delaySeconds": "विलंब (सेकंड)",
+  "storefront.popup.frequency": "आवृत्ति",
+  "storefront.popup.session": "प्रति सत्र एक बार",
+  "storefront.popup.once": "प्रति ग्राहक एक बार",
+  "storefront.popup.always": "हर विज़िट पर",
+  "storefront.stickyCart.title": "स्टिकी कार्ट",
+  "storefront.stickyCart.desc":
+    "स्टोरफ्रंट के निचले भाग में दिखाया जाने वाला स्थायी कार्ट बटन।",
+  "storefront.stickyCart.text": "बटन टेक्स्ट",
+  "storefront.customRules.title": "कस्टम नियम",
+  "storefront.customRules.desc":
+    "कार्ट कुल, मात्रा, URL, उत्पाद, लोकेल या मुद्रा के आधार पर स्टोरफ्रंट सुविधाएँ दिखाएँ या छिपाएँ।",
+  "storefront.customRules.addRule": "नियम जोड़ें",
+  "storefront.customRules.remove": "नियम हटाएँ",
+  "storefront.customRules.feature": "सुविधा",
+  "storefront.customRules.condition": "शर्त",
+  "storefront.customRules.operator": "ऑपरेटर",
+  "storefront.customRules.value": "मान",
+  "storefront.customRules.ruleHelp":
+    "किसी सुविधा के सभी नियमों का मेल होना चाहिए। कोई नियम न होने का अर्थ है सुविधा हमेशा योग्य है।",
+  "storefront.customRules.feature.announcementBar": "घोषणा बार",
+  "storefront.customRules.feature.progressBar": "प्रगति बार",
+  "storefront.customRules.feature.cartDrawer": "कार्ट ड्रॉअर",
+  "storefront.customRules.feature.popup": "पॉप-अप",
+  "storefront.customRules.feature.stickyCart": "स्टिकी कार्ट",
+  "storefront.customRules.feature.checkoutUpsell": "चेकआउट अपसेल",
+  "storefront.customRules.condition.cart_total": "कार्ट कुल",
+  "storefront.customRules.condition.cart_quantity": "कार्ट मात्रा",
+  "storefront.customRules.condition.url_contains": "URL में शामिल है",
+  "storefront.customRules.condition.product_id": "उत्पाद ID",
+  "storefront.customRules.condition.locale": "लोकेल",
+  "storefront.customRules.condition.currency": "मुद्रा",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "बराबर है",
+  "storefront.customRules.operator.neq": "बराबर नहीं है",
+  "storefront.customRules.operator.contains": "शामिल है",
+  "storefront.multiCurrency.title": "बहु-मुद्रा",
+  "storefront.multiCurrency.desc":
+    "खरीदार की सक्रिय Shopify मुद्रा में कीमतें फ़ॉर्मेट करें।",
+  "storefront.multiLanguage.title": "बहु-भाषा",
+  "storefront.multiLanguage.desc":
+    "स्टोरफ्रंट लोकेल के अनुसार अनुवादित घोषणा बार कॉपी दिखाएँ।",
+  "storefront.multiLanguage.locales": "लोकेल (कॉमा से अलग)",
+  "storefront.multiLanguage.translationsHint":
+    "घोषणा बार सेटिंग्स में लोकेल: टेक्स्ट पंक्तियों का उपयोग करके अनुवाद जोड़ें।",
+  "analytics.title": "एनालिटिक्स",
+  "analytics.subtitle":
+    "आपके स्टोरफ्रंट और प्रमोशन से फ़नल प्रदर्शन, सिफारिश एट्रिब्यूशन और अनुकूलन सुझाव।",
+  "analytics.proRequired":
+    "उन्नत एनालिटिक्स Pro प्लान में शामिल हैं। आपका वर्तमान प्लान {current} है।",
+  "analytics.days": "पिछले {days} दिन",
+  "analytics.funnelTitle": "फ़नल प्रदर्शन",
+  "analytics.funnelSubtitle": "इंप्रेशन → क्लिक → ऐड-टू-कार्ट → चेकआउट → रिडेम्पशन।",
+  "analytics.impressions": "इंप्रेशन",
+  "analytics.clicks": "क्लिक",
+  "analytics.addToCarts": "ऐड-टू-कार्ट",
+  "analytics.checkouts": "चेकआउट",
+  "analytics.redemptions": "रिडेम्पशन",
+  "analytics.ctr": "क्लिक-थ्रू दर",
+  "analytics.atcRate": "ऐड-टू-कार्ट दर",
+  "analytics.checkoutRate": "चेकआउट दर",
+  "analytics.redemptionRate": "रिडेम्पशन दर",
+  "analytics.conversionRate": "कन्वर्ज़न दर",
+  "analytics.funnelEmpty":
+    "अभी कोई फ़नल इवेंट नहीं। खरीदार जब ऑफ़र, सिफारिशों, ऐड-ऑन और स्टोरफ्रंट विजेट से इंटरैक्ट करते हैं तब इवेंट दिखते हैं।",
+  "analytics.recommendationTitle": "सिफारिश प्रदर्शन",
+  "analytics.recommendationSubtitle":
+    "ऑफ़र प्रकार के अनुसार एट्रिब्यूशन, जिसमें AI सिफारिशें, ऐड-ऑन, मुफ़्त शिपिंग और अक्सर साथ खरीदे जाने वाले शामिल हैं।",
+  "analytics.recommendationEmpty":
+    "अभी कोई सिफारिश डेटा नहीं। एट्रिब्यूशन एकत्र करना शुरू करने के लिए Pro सिफारिश या ऐड-ऑन ऑफ़र चालू करें।",
+  "analytics.type": "ऑफ़र प्रकार",
+  "analytics.revenue": "एट्रिब्यूटेड राजस्व",
+  "analytics.source": "स्रोत",
+  "analytics.storefrontWidgets": "स्टोरफ्रंट विजेट",
+  "analytics.suggestionsTitle": "अनुकूलन सुझाव",
+  "analytics.suggestionsSubtitle":
+    "आपके फ़नल और ऑफ़र प्रदर्शन के आधार पर स्वचालित अगले कदम।",
+  "analytics.suggestionsEmpty":
+    "अभी कोई सुझाव नहीं। पर्याप्त गतिविधि एकत्र करने के लिए ऑफ़र लाइव रखें।",
+  "analytics.severity.high": "उच्च प्राथमिकता",
+  "analytics.severity.medium": "अवसर",
+  "analytics.severity.low": "सुझाव",
+  "analytics.suggestion.lowCtr": "ऑफ़र की दृश्यता बढ़ाएँ",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} को इंप्रेशन मिलते हैं लेकिन क्लिक कम हैं ({rate} CTR)। अधिक आकर्षक रिबन बैज या स्पष्ट हेडलाइन आज़माएँ।",
+  "analytics.suggestion.lowAtc": "ऑफ़र को मज़बूत करें",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} की ऐड-टू-कार्ट दर {rate} है। बड़ी छूट या पूरक उत्पाद के साथ बंडल पर विचार करें।",
+  "analytics.suggestion.lowCheckout": "ऐड-टू-कार्ट के बाद प्रोत्साहन जोड़ें",
+  "analytics.suggestion.lowCheckoutDetail":
+    "खरीदार कार्ट में जोड़ते हैं लेकिन केवल {rate} चेकआउट तक पहुँचते हैं। अपसेल या मुफ़्त शिपिंग सीमा के साथ कार्ट ड्रॉअर सक्षम करें।",
+  "analytics.suggestion.noAi": "AI सिफारिशें सक्षम करें",
+  "analytics.suggestion.noAiDetail":
+    "कोई AI सिफारिश ऑफ़र सक्रिय नहीं है। औसत ऑर्डर मूल्य बढ़ाने के लिए पूरक उत्पाद सिफारिशें जोड़ें।",
+  "analytics.suggestion.noAddOns": "उत्पाद ऐड-ऑन पेश करें",
+  "analytics.suggestion.noAddOnsDetail":
+    "वन-क्लिक ऑर्डर मूल्य बढ़ाने के लिए गिफ़्ट रैप, वारंटी या प्राथमिकता प्रोसेसिंग ऐड-ऑन जोड़ें।",
+  "analytics.suggestion.noFreeShipping": "मुफ़्त शिपिंग सीमा जोड़ें",
+  "analytics.suggestion.noFreeShippingDetail":
+    "मुफ़्त शिपिंग कार्ट पूरा कराने वाला सिद्ध प्रोत्साहन है। बड़े कार्ट प्रोत्साहित करने के लिए Pro मुफ़्त शिपिंग ऑफ़र बनाएँ।",
+  "analytics.suggestion.bestType": "अपने सर्वश्रेष्ठ ऑफ़र को स्केल करें",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} सबसे अधिक कन्वर्ज़न चलाता है ({rate})। इसे अपने घोषणा बार या कार्ट ड्रॉअर में दिखाएँ।",
+  "analytics.suggestion.actionPromotions": "ऑफ़र प्रबंधित करें",
+  "analytics.suggestion.actionStorefront": "स्टोरफ्रंट सेटिंग्स खोलें",
+  "analytics.suggestion.actionAddOffer": "ऑफ़र बनाएँ",
+  "report.checkouts": "चेकआउट",
+  "report.checkoutRate": "चेकआउट दर",
+  "report.funnelTitle": "कन्वर्ज़न फ़नल",
+  "report.funnelImpressions": "इंप्रेशन",
+  "report.funnelClicks": "क्लिक",
+  "report.funnelAddToCarts": "ऐड-टू-कार्ट",
+  "report.funnelCheckouts": "चेकआउट",
+  "report.funnelRedemptions": "रिडेम्पशन",
 };

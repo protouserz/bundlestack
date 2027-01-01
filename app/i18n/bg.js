@@ -56,7 +56,7 @@ export const bg = {
   "dashboard.reportingPeriod": "Отчетен период: {range}",
   "dashboard.promotionsAndCoupons": "Промоции и купони",
   "dashboard.promotionsPaid":
-    "Купи едно, вземи едно безплатно, подаръци, комбинирай, конструктори на пакети, често купувани заедно и кодове за отстъпка при плащане.",
+    "BOGO, безплатни подаръци, комбинирай, конструктори на пакети, често купувани заедно, AI препоръки, продуктови добавки, безплатна доставка и кодове за отстъпка при плащане.",
   "dashboard.promotionsFree":
     "BOGO, безплатни подаръци, mix and match, конструктори на пакети, често купувани заедно и кодове за отстъпка при плащане са включени. Купувачите избират всяка част от mix and match на продуктовата страница.",
   "dashboard.refreshStats": "Обнови статистиката за използвания",
@@ -485,7 +485,7 @@ export const bg = {
   "billing.hosted":
     "Смяната на плана използва хостваната страница с планове на Shopify. Отворете Поддръжка по-долу, за да одобрите таксата от $2/месец в администрацията на Shopify.",
   "billing.intro":
-    "Приложението е безплатно с всеки тип оферта, отчитане и A/B тестване. Pro добавя поддръжка по имейл и достъп до AI асистент (MCP) за $2/месец, таксувани през Shopify на 30-дневен цикъл. Отказ по всяко време.",
+    "Безплатното включва основни оферти, отчитане и A/B тестване. Pro отключва upsell-и в чекмеджето на количката, upsell-и при плащане, ленти за съобщения, персонализирани CSS/HTML, изскачащи прозорци, персонализирани правила, AI препоръки, продуктови добавки, безплатна доставка, анализи на фунията, имейл поддръжка и достъп до AI асистенти (MCP) за $2/месец, таксувани през Shopify на 30-дневен цикъл. Отказ по всяко време.",
   "billing.current": "Текущ план",
   "billing.plan": "План",
   "billing.monthly": "Месечна цена",
@@ -494,12 +494,12 @@ export const bg = {
   "billing.active": "Активен: {name}",
   "billing.plans": "Ценови планове",
   "billing.plansIntro":
-    "Безплатното включва прекъсвания на количеството, BOGO, безплатни подаръци, смесване и съпоставяне, създатели на пакети, наддаване, купони, значки с лента, Subscribe & Save, прогресивни подаръци, персонализирани оформления, отчитане на оферти и A/B тестване. Планът Pro добавя поддръжка по имейл и достъп до AI асистент (MCP) — одобрете таксата от $2/месец в Shopify. Можете да се върнете към Free по всяко време, без да преинсталирате.",
+    "Безплатното включва количествени отстъпки, BOGO, безплатни подаръци, комбинирай, конструктори на пакети, upsell-и, купони, лентови значки, Subscribe & Save, постепенни подаръци, персонализирани оформления, отчитане на оферти и A/B тестване. Pro добавя персонализиране на витрината (лента за съобщения, чекмедже на количката, upsell при плащане, персонализирани CSS/HTML, изскачащи прозорци, лепкава количка, персонализирани правила), AI препоръки, продуктови добавки, безплатна доставка, разширени анализи на фунията, имейл поддръжка и достъп до AI асистенти (MCP) — одобрете таксата от $2/месец в Shopify.",
   "billing.how": "Как работи фактурирането",
   "billing.howFree":
     "Безплатното включва неограничено прекъсване на количеството, BOGO, безплатни подаръци и оферти за създаване на пакети, смесване и съпоставяне, продажби на продуктови страници и кошници, купони, значки с ленти, Subscribe & Save, прогресивни подаръци, редове/опаковане/подредени оформления с маркови цветове, етикети за снимки, отчитане на оферти, A/B тестване, автоматични Shopify отстъпки, планиране и мониторът за изправност на магазина",
   "billing.howPro":
-    "Pro е $2/месец и добавя поддръжка на клиенти по имейл и MCP достъп за AI асистенти — одобрете таксата в Shopify (не се таксува автоматично)",
+    "Pro е $2/месец и добавя персонализиране на витрината, upsell-и при плащане, AI препоръки, продуктови добавки, безплатна доставка, разширени анализи, имейл поддръжка за клиенти и MCP достъп за AI асистенти — одобрете таксата в Shopify (не се таксува автоматично)",
   "billing.howReturn":
     "Върнете се към Безплатен по всяко време от тази страница",
   "billing.howRedemptions":
@@ -517,7 +517,8 @@ export const bg = {
   "billing.currentBadge": "Текущ план",
   "billing.freeCap":
     "Основни оферти, отчитане и A/B тестване, значки, абонаменти, подаръци и оформления",
-  "billing.proCap": "Поддръжка по имейл и AI асистенти (MCP)",
+  "billing.proCap":
+    "Персонализиране на витрината, upsell-и при плащане, анализи, имейл поддръжка и AI асистенти (MCP)",
   "billing.freeF0":
     "Неограничено количество паузи, BOGO, смесване и съчетаване, създатели на пакети и безплатни подаръци",
   "billing.freeF1":
@@ -531,9 +532,12 @@ export const bg = {
   "billing.freeF5":
     "Автоматично Shopify синхронизиране на отстъпките, планиране и монитор на състоянието на магазина",
   "billing.proF0": "Всичко от Безплатен",
-  "billing.proF1": "Имейл поддръжка за клиенти",
-  "billing.proF2": "Свързване на AI асистенти (MCP)",
-  "billing.proF3": "Помощ с въпроси за настройка на оферти",
+  "billing.proF1":
+    "Чекмедже на количката, лента за съобщения, изскачащи прозорци и персонализирани CSS/HTML",
+  "billing.proF2":
+    "Upsell-и при плащане, AI препоръки, добавки и безплатна доставка",
+  "billing.proF3":
+    "Анализи на фунията, атрибуция на препоръките и персонализирани правила",
   "support.title": "Поддръжка",
   "support.thanks":
     "Благодарим — съобщението ви е получено. Ако е нужен отговор, ще използваме имейла от вашия служебен акаунт в Shopify.",
@@ -634,7 +638,7 @@ export const bg = {
   "connect.revoke": "Отмени",
   "connect.proRequired":
     "Връзките с AI асистенти са включени в плана Pro (2 $/месец). Надградете, за да свържете Claude, ChatGPT, Cursor или друг MCP клиент.",
-  "billing.proF4": "Отменете или се върнете към Безплатно по всяко време",
+  "billing.proF4": "Имейл поддръжка, AI асистенти (MCP) и отказ по всяко време",
   "offers.abTitle": "A/B тест",
   "offers.abHelp":
     "Разделете купувачите между текущите си нива (Вариант A) и втори набор от нива (Вариант B). Всеки посетител запазва един и същ вариант, а плащането прилага съответстващата отстъпка от Shopify Function.",
@@ -672,4 +676,259 @@ export const bg = {
   "report.dailyTitle": "Ежедневни показвания (последните 30 дни)",
   "report.variantA": "Вариант А",
   "report.viewsLower": "изгледи",
+  "nav.storefront": "Витрина",
+  "nav.analytics": "Анализи",
+  "promotions.ai_recommendation": "AI препоръки",
+  "promotions.aiRecommendationShort": "AI препор.",
+  "promotions.aiRecommendationDesc":
+    "Умни продуктови препоръки на продуктовите страници, в количката и при плащане с незадължителни отстъпки.",
+  "promotions.aiRecommendationExample": "Допълнете визията · -10%",
+  "promotions.add_on": "Продуктови добавки",
+  "promotions.addOnShort": "Добавки",
+  "promotions.addOnDesc":
+    "Добавки с едно кликване: подарична опаковка, приоритетна обработка, защита на доставката, гаранции и ъпгрейд на абонамент.",
+  "promotions.addOnExample": "Подарична опаковка · $4.99",
+  "promotions.free_shipping": "Безплатна доставка",
+  "promotions.freeShippingShort": "Доставка",
+  "promotions.freeShippingDesc":
+    "Отключете безплатна доставка, когато количката достигне праг на харчене или брой артикули.",
+  "promotions.freeShippingExample": "Безплатна доставка над $50",
+  "promotions.summaryAi": "{count} препоръка(и) · {placement}",
+  "promotions.summaryAddOn": "Добавка: {type}",
+  "promotions.summaryFreeShipping": "Оферта за безплатна доставка",
+  "promotions.aiMode": "Стратегия за препоръки",
+  "promotions.aiModeComplementary": "Допълващи продукти",
+  "promotions.aiModeFbt": "Често купувани заедно",
+  "promotions.aiModeTrending": "Тенденции сега",
+  "promotions.placement": "Разположение",
+  "promotions.placementProduct": "Продуктова страница",
+  "promotions.placementCart": "Чекмедже на количката",
+  "promotions.placementCheckout": "Плащане / благодарност",
+  "promotions.maxRecommendations": "Макс. препоръки",
+  "promotions.anchorProductsHelp":
+    "Продукти, за които се показват AI препоръки.",
+  "promotions.recommendedProductsHelp":
+    "Продукти, които AI препоръчва заедно с основните продукти.",
+  "promotions.addonType": "Тип добавка",
+  "promotions.addonGiftWrap": "Подарична опаковка",
+  "promotions.addonPriorityProcessing": "Приоритетна обработка",
+  "promotions.addonShippingProtection": "Защита на доставката",
+  "promotions.addonWarranty": "Гаранция",
+  "promotions.addonSubscriptionUpgrade": "Ъпгрейд на абонамент",
+  "promotions.addonHeadline": "Заглавие на добавката",
+  "promotions.addonDescription": "Описание на добавката",
+  "promotions.addonHelper":
+    "Добавка с едно кликване, предлагана в количката и при плащане. Избраните по-горе продукти са продуктите за добавка.",
+  "promotions.freeShippingHeadline": "Заглавие за безплатна доставка",
+  "promotions.freeShippingProductsHelp":
+    "Незадължителни продукти, необходими за безплатна доставка. Оставете празно, за да важи за целия магазин.",
+  "promotions.freeShippingThresholdHelp":
+    "Задайте минимално харчене, минимално количество или и двете. Оставете и двете празни за безплатна доставка на всяка поръчка.",
+  "storefront.title": "Персонализиране на витрината",
+  "storefront.subtitle":
+    "Ленти за съобщения, чекмедже на количката, upsell-и при плащане, персонализирани CSS/HTML, изскачащи прозорци, лепкава количка и персонализирани правила.",
+  "storefront.proRequired":
+    "Персонализирането на витрината е включено в плана Pro. Текущият ви план е {current}.",
+  "storefront.intro":
+    "Конфигурирайте витрината за Pro. Промените се запазват в BundleStack и се синхронизират незабавно с витрината и плащането.",
+  "storefront.saved": "Настройките на витрината са запазени.",
+  "storefront.save": "Запази настройките на витрината",
+  "storefront.previewNote":
+    "Функциите на Pro са скрити на витрината, докато магазинът не премине към план Pro.",
+  "storefront.announcementBar.title": "Лента за съобщения",
+  "storefront.announcementBar.desc":
+    "Банер в горната част на магазина с незадължителен линк, бутон за затваряне и таргетиране на продукт/количка.",
+  "storefront.enable": "Активирай тази функция",
+  "storefront.announcementBar.text": "Текст на съобщението",
+  "storefront.announcementBar.linkText": "Текст на линка",
+  "storefront.announcementBar.linkUrl": "URL на линка",
+  "storefront.announcementBar.backgroundColor": "Цвят на фона",
+  "storefront.announcementBar.textColor": "Цвят на текста",
+  "storefront.announcementBar.dismissible": "Може да се затваря",
+  "storefront.announcementBar.showOn": "Показвай на",
+  "storefront.announcementBar.showAll": "Всички страници",
+  "storefront.announcementBar.showHome": "Начална страница",
+  "storefront.announcementBar.showProduct": "Продуктови страници",
+  "storefront.announcementBar.showCart": "Страница на количката",
+  "storefront.announcementBar.translations":
+    "Преводи (локал: текст, по един на ред)",
+  "storefront.announcementBar.translationsHelp":
+    "Пример: fr: Безплатна доставка от 50 €",
+  "storefront.progressBar.title": "Индикатор за напредък",
+  "storefront.progressBar.desc":
+    "Мярка за безплатна доставка или отключване на подарък, показана в лентата за съобщения и чекмеджето на количката.",
+  "storefront.progressBar.targetType": "Цел на напредъка",
+  "storefront.progressBar.spend": "Стойност на количката",
+  "storefront.progressBar.quantity": "Брой артикули",
+  "storefront.progressBar.threshold": "Целеви праг",
+  "storefront.progressBar.message": "Съобщение за напредъка",
+  "storefront.progressBar.achievedMessage": "Съобщение при постигане",
+  "storefront.progressBar.showPercentage": "Показвай процент",
+  "storefront.cartDrawer.title": "Чекмедже на количката",
+  "storefront.cartDrawer.desc":
+    "Плъзгаща се количка на BundleStack с upsell-и, индикатор за напредък и отваряне при добавяне.",
+  "storefront.cartDrawer.heading": "Заглавие на чекмеджето",
+  "storefront.cartDrawer.subtitle": "Подзаглавие на чекмеджето",
+  "storefront.cartDrawer.upsellTitle": "Заглавие на upsell",
+  "storefront.cartDrawer.showProgress":
+    "Показвай индикатор за напредък в чекмеджето",
+  "storefront.cartDrawer.progressThreshold": "Праг за напредък в чекмеджето",
+  "storefront.cartDrawer.emptyText": "Съобщение за празна количка",
+  "storefront.cartDrawer.openOnAdd":
+    "Отваряй чекмеджето след добавяне в количката",
+  "storefront.checkoutUpsell.title": "Upsell при плащане",
+  "storefront.checkoutUpsell.desc":
+    "Продуктови upsell-и с едно кликване на страницата за плащане и страницата за благодарности.",
+  "storefront.checkoutUpsell.heading": "Заглавие на upsell при плащане",
+  "storefront.checkoutUpsell.description": "Описание на upsell при плащане",
+  "storefront.checkoutUpsell.productIds": "Продукти за upsell при плащане",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Продукти, предлагани като добавка с едно кликване по време на плащането.",
+  "storefront.checkoutUpsell.showInCheckout": "Показвай по време на плащане",
+  "storefront.checkoutUpsell.showOnThankYou":
+    "Показвай на страницата за благодарности",
+  "storefront.checkoutUpsell.thankYouTitle":
+    "Заглавие на страницата за благодарности",
+  "storefront.checkoutUpsell.thankYouDescription":
+    "Описание на страницата за благодарности",
+  "storefront.checkoutUpsell.thankYouProductIds":
+    "Продукти на страницата за благодарности",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Продукти, предлагани като upsell с едно кликване след покупка на страницата за благодарности.",
+  "storefront.customCss.title": "Персонализиран CSS",
+  "storefront.customCss.desc":
+    "Таргетирайте класовете на витрината на BundleStack, за да съвпадне с темата ви. Небезопасният CSS се премахва автоматично.",
+  "storefront.customCss.code": "CSS правила",
+  "storefront.customHtml.title": "Персонализиран HTML",
+  "storefront.customHtml.desc":
+    "Вмъкнете персонализиран HTML във витрината. Скриптовете и обработчиците на събития се премахват автоматично.",
+  "storefront.customHtml.code": "HTML фрагмент",
+  "storefront.customHtml.placement": "Разположение на HTML",
+  "storefront.customHtml.top": "Горна част на страницата",
+  "storefront.customHtml.bottom": "Долна част на страницата",
+  "storefront.customHtml.afterAnnouncement": "Под лентата за съобщения",
+  "storefront.popup.title": "Изскачащи прозорци",
+  "storefront.popup.desc":
+    "Кампаниен изскачащ прозорец със закъснение, конфигурируема честота и линк.",
+  "storefront.popup.heading": "Заглавие на изскачащия прозорец",
+  "storefront.popup.body": "Текст на изскачащия прозорец",
+  "storefront.popup.buttonText": "Текст на бутона",
+  "storefront.popup.buttonUrl": "URL на бутона",
+  "storefront.popup.delaySeconds": "Закъснение (секунди)",
+  "storefront.popup.frequency": "Честота",
+  "storefront.popup.session": "Веднъж на сесия",
+  "storefront.popup.once": "Веднъж на клиент",
+  "storefront.popup.always": "При всяко посещение",
+  "storefront.stickyCart.title": "Лепкава количка",
+  "storefront.stickyCart.desc":
+    "Постоянен бутон за количка в долната част на витрината.",
+  "storefront.stickyCart.text": "Текст на бутона",
+  "storefront.customRules.title": "Персонализирани правила",
+  "storefront.customRules.desc":
+    "Показвайте или скривайте функции на витрината въз основа на стойност на количката, количество, URL, продукт, локал или валута.",
+  "storefront.customRules.addRule": "Добави правило",
+  "storefront.customRules.remove": "Премахни правило",
+  "storefront.customRules.feature": "Функция",
+  "storefront.customRules.condition": "Условие",
+  "storefront.customRules.operator": "Оператор",
+  "storefront.customRules.value": "Стойност",
+  "storefront.customRules.ruleHelp":
+    "Всички правила за дадена функция трябва да съвпадат. Без правила функцията е винаги активна.",
+  "storefront.customRules.feature.announcementBar": "Лента за съобщения",
+  "storefront.customRules.feature.progressBar": "Индикатор за напредък",
+  "storefront.customRules.feature.cartDrawer": "Чекмедже на количката",
+  "storefront.customRules.feature.popup": "Изскачащи прозорци",
+  "storefront.customRules.feature.stickyCart": "Лепкава количка",
+  "storefront.customRules.feature.checkoutUpsell": "Upsell при плащане",
+  "storefront.customRules.condition.cart_total": "Стойност на количката",
+  "storefront.customRules.condition.cart_quantity": "Количество в количката",
+  "storefront.customRules.condition.url_contains": "URL съдържа",
+  "storefront.customRules.condition.product_id": "ID на продукт",
+  "storefront.customRules.condition.locale": "Локал",
+  "storefront.customRules.condition.currency": "Валута",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "равно на",
+  "storefront.customRules.operator.neq": "не е равно на",
+  "storefront.customRules.operator.contains": "съдържа",
+  "storefront.multiCurrency.title": "Мултивалута",
+  "storefront.multiCurrency.desc":
+    "Форматирайте цените в активната Shopify валута на купувача.",
+  "storefront.multiLanguage.title": "Многоезичност",
+  "storefront.multiLanguage.desc":
+    "Показвайте преведен текст на лентата за съобщения според локала на витрината.",
+  "storefront.multiLanguage.locales": "Локали (разделени със запетая)",
+  "storefront.multiLanguage.translationsHint":
+    "Добавете преводи в настройките на лентата за съобщения на редове „локал: текст“.",
+  "analytics.title": "Анализи",
+  "analytics.subtitle":
+    "Изпълнение на фунията, атрибуция на препоръките и предложения за оптимизация от вашата витрина и промоции.",
+  "analytics.proRequired":
+    "Разширените анализи са включени в плана Pro. Текущият ви план е {current}.",
+  "analytics.days": "Последни {days} дни",
+  "analytics.funnelTitle": "Изпълнение на фунията",
+  "analytics.funnelSubtitle":
+    "Показвания → кликвания → добавяния в количката → плащания → използвания.",
+  "analytics.impressions": "Показвания",
+  "analytics.clicks": "Кликвания",
+  "analytics.addToCarts": "Добавяния в количката",
+  "analytics.checkouts": "Плащания",
+  "analytics.redemptions": "Използвания",
+  "analytics.ctr": "Честота на кликване",
+  "analytics.atcRate": "Процент на добавяне в количката",
+  "analytics.checkoutRate": "Процент на плащанията",
+  "analytics.redemptionRate": "Процент на използване",
+  "analytics.conversionRate": "Процент на конверсия",
+  "analytics.funnelEmpty":
+    "Все още няма събития във фунията. Те се появяват, когато купувачите взаимодействат с оферти, препоръки, добавки и уиджети на витрината.",
+  "analytics.recommendationTitle": "Изпълнение на препоръките",
+  "analytics.recommendationSubtitle":
+    "Атрибуция по тип оферта, включително AI препоръки, добавки, безплатна доставка и често купувани заедно.",
+  "analytics.recommendationEmpty":
+    "Все още няма данни за препоръки. Активирайте Pro препоръка или добавка, за да започнете събиране на атрибуция.",
+  "analytics.type": "Тип оферта",
+  "analytics.revenue": "Атрибутирани приходи",
+  "analytics.source": "Източник",
+  "analytics.storefrontWidgets": "Уиджети на витрината",
+  "analytics.suggestionsTitle": "Предложения за оптимизация",
+  "analytics.suggestionsSubtitle":
+    "Автоматични следващи стъпки на база на фунията и изпълнението на офертите.",
+  "analytics.suggestionsEmpty":
+    "Няма предложения в момента. Поддържайте офертите активни, за да съберете достатъчно активност.",
+  "analytics.severity.high": "Висок приоритет",
+  "analytics.severity.medium": "Възможност",
+  "analytics.severity.low": "Съвет",
+  "analytics.suggestion.lowCtr": "Подобрете видимостта на офертата",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} получава показвания, но малко кликвания (CTR {rate}). Опитайте по-силна лентова значка или по-ясно заглавие.",
+  "analytics.suggestion.lowAtc": "Усилете офертата",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} има {rate} добавяне в количката. Обмислете по-голяма отстъпка или пакет с допълващ продукт.",
+  "analytics.suggestion.lowCheckout":
+    "Добавете стимули след добавяне в количката",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Купувачите добавят в количката, но само {rate} достигат до плащане. Активирайте чекмеджето на количката с upsell или праг за безплатна доставка.",
+  "analytics.suggestion.noAi": "Активирайте AI препоръките",
+  "analytics.suggestion.noAiDetail":
+    "Няма активни оферти с AI препоръки. Добавете препоръки за допълващи продукти, за да повишите средната стойност на поръчката.",
+  "analytics.suggestion.noAddOns": "Предложете продуктови добавки",
+  "analytics.suggestion.noAddOnsDetail":
+    "Добавете подарична опаковка, гаранция или приоритетна обработка за повишаване на стойността с едно кликване.",
+  "analytics.suggestion.noFreeShipping": "Добавете праг за безплатна доставка",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Безплатната доставка е доказан стимул за завършване на поръчка. Създайте Pro оферта за безплатна доставка, за да насърчите по-големи колички.",
+  "analytics.suggestion.bestType": "Увеличете най-добрата оферта",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} носи най-много конверсии ({rate}). Покажете го в лентата за съобщения или чекмеджето на количката.",
+  "analytics.suggestion.actionPromotions": "Управление на оферти",
+  "analytics.suggestion.actionStorefront": "Отвори настройките на витрината",
+  "analytics.suggestion.actionAddOffer": "Създай оферта",
+  "report.checkouts": "Плащания",
+  "report.checkoutRate": "Процент на плащанията",
+  "report.funnelTitle": "Фуния на конверсията",
+  "report.funnelImpressions": "Показвания",
+  "report.funnelClicks": "Кликвания",
+  "report.funnelAddToCarts": "Добавяния в количката",
+  "report.funnelCheckouts": "Плащания",
+  "report.funnelRedemptions": "Използвания",
 };

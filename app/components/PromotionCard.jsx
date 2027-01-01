@@ -15,6 +15,9 @@ const TYPE_SHORT = {
   mix_match: "promotions.mixShort",
   bundle_builder: "promotions.builderShort",
   fbt: "promotions.fbtShort",
+  ai_recommendation: "promotions.aiRecommendationShort",
+  add_on: "promotions.addOnShort",
+  free_shipping: "promotions.freeShippingShort",
 };
 
 export function PromotionCard({ promotion, showDelete = false }) {

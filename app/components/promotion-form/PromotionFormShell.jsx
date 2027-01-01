@@ -12,6 +12,9 @@ const TYPE_LABEL = {
   mix_match: "promotions.mix",
   bundle_builder: "promotions.builder",
   fbt: "promotions.fbt",
+  ai_recommendation: "promotions.ai_recommendation",
+  add_on: "promotions.add_on",
+  free_shipping: "promotions.free_shipping",
 };
 const TYPE_SHORT = {
   bogo: "promotions.bogoShort",
@@ -20,6 +23,9 @@ const TYPE_SHORT = {
   mix_match: "promotions.mixShort",
   bundle_builder: "promotions.builderShort",
   fbt: "promotions.fbtShort",
+  ai_recommendation: "promotions.aiRecommendationShort",
+  add_on: "promotions.addOnShort",
+  free_shipping: "promotions.freeShippingShort",
 };
 const TYPE_DESC = {
   bogo: "promotions.bogoDesc",
@@ -28,6 +34,9 @@ const TYPE_DESC = {
   mix_match: "promotions.mixDesc",
   bundle_builder: "promotions.builderDesc",
   fbt: "promotions.fbtDesc",
+  ai_recommendation: "promotions.aiRecommendationDesc",
+  add_on: "promotions.addOnDesc",
+  free_shipping: "promotions.freeShippingDesc",
 };
 
 export function PromotionFormShell({
@@ -186,7 +195,7 @@ export function PromotionFormShell({
 
           <section className={styles.card}>
             <h2 className={styles.cardTitle}>
-              {promotionType === "fbt"
+              {promotionType === "fbt" || promotionType === "ai_recommendation"
                 ? t("promotions.anchorProducts")
                 : promotionType === "mix_match"
                   ? t("promotions.mixTargeting")
@@ -273,7 +282,13 @@ export function PromotionFormShell({
                     ? t("promotions.productsHelpGift")
                     : promotionType === "fbt"
                       ? t("promotions.productsHelpFbt")
-                      : t("promotions.productsHelp")}
+                      : promotionType === "ai_recommendation"
+                        ? t("promotions.anchorProductsHelp")
+                        : promotionType === "add_on"
+                          ? t("promotions.addonHelper")
+                          : promotionType === "free_shipping"
+                            ? t("promotions.freeShippingProductsHelp")
+                            : t("promotions.productsHelp")}
                 </p>
                 <ProductPickerField
                   name="productIds"
@@ -321,13 +336,15 @@ export function PromotionFormShell({
             </section>
           ) : null}
 
-          {promotionType === "fbt" ? (
+          {promotionType === "fbt" || promotionType === "ai_recommendation" ? (
             <section className={styles.card}>
               <h2 className={styles.cardTitle}>
                 {t("promotions.recommended")}
               </h2>
               <p className={styles.cardDescription}>
-                {t("promotions.recommendedHelp")}
+                {promotionType === "ai_recommendation"
+                  ? t("promotions.recommendedProductsHelp")
+                  : t("promotions.recommendedHelp")}
               </p>
               <ProductPickerField
                 name="recommendedProductIds"
@@ -845,6 +862,290 @@ function ConfigEditor({ promotionType, config, giftProducts, onChange }) {
           />
         </label>
         <p className={styles.cardDescription}>{t("promotions.defaultSteps")}</p>
+        <PromoBadgeField
+          value={c.badge ?? ""}
+          onChange={(badge) => onChange({ ...c, badge })}
+        />
+      </div>
+    );
+  }
+
+  if (promotionType === "ai_recommendation") {
+    const c = config;
+
+    return (
+      <div className={styles.fieldGrid}>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>{t("promotions.headline")}</span>
+          <input
+            className={styles.input}
+            value={c.headline}
+            onChange={(event) =>
+              onChange({ ...c, headline: event.target.value })
+            }
+          />
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>{t("promotions.aiMode")}</span>
+          <select
+            className={styles.select}
+            value={c.mode}
+            onChange={(event) =>
+              onChange({
+                ...c,
+                mode: event.target.value,
+              })
+            }
+          >
+            <option value="complementary">
+              {t("promotions.aiModeComplementary")}
+            </option>
+            <option value="fbt">{t("promotions.aiModeFbt")}</option>
+            <option value="trending">{t("promotions.aiModeTrending")}</option>
+          </select>
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>{t("promotions.placement")}</span>
+          <select
+            className={styles.select}
+            value={c.placement}
+            onChange={(event) =>
+              onChange({
+                ...c,
+                placement: event.target.value,
+              })
+            }
+          >
+            <option value="product">{t("promotions.placementProduct")}</option>
+            <option value="cart">{t("promotions.placementCart")}</option>
+            <option value="checkout">
+              {t("promotions.placementCheckout")}
+            </option>
+          </select>
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>
+            {t("promotions.maxRecommendations")}
+          </span>
+          <input
+            className={styles.input}
+            type="number"
+            min={1}
+            max={12}
+            value={c.maxRecommendations}
+            onChange={(event) =>
+              onChange({
+                ...c,
+                maxRecommendations: Number(event.target.value) || 1,
+              })
+            }
+          />
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>
+            {t("promotions.discountType")}
+          </span>
+          <select
+            className={styles.select}
+            value={c.discountType}
+            onChange={(event) =>
+              onChange({
+                ...c,
+                discountType: event.target.value,
+              })
+            }
+          >
+            <option value="percentage">{t("promotions.percentage")}</option>
+            <option value="fixed">{t("promotions.fixedAmount")}</option>
+          </select>
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>
+            {t("promotions.discountValue")}
+          </span>
+          <input
+            className={styles.input}
+            type="number"
+            min={0}
+            value={c.discountValue}
+            onChange={(event) =>
+              onChange({ ...c, discountValue: Number(event.target.value) || 0 })
+            }
+          />
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>
+            {t("promotions.requireAll")}
+          </span>
+          <select
+            className={styles.select}
+            value={c.requireAll ? "true" : "false"}
+            onChange={(event) =>
+              onChange({ ...c, requireAll: event.target.value === "true" })
+            }
+          >
+            <option value="true">{t("common.yes")}</option>
+            <option value="false">{t("common.no")}</option>
+          </select>
+        </label>
+        <PromoBadgeField
+          value={c.badge ?? ""}
+          onChange={(badge) => onChange({ ...c, badge })}
+        />
+      </div>
+    );
+  }
+
+  if (promotionType === "add_on") {
+    const c = config;
+
+    return (
+      <div className={styles.fieldGrid}>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>{t("promotions.addonType")}</span>
+          <select
+            className={styles.select}
+            value={c.addonType}
+            onChange={(event) =>
+              onChange({
+                ...c,
+                addonType: event.target.value,
+              })
+            }
+          >
+            <option value="gift_wrap">{t("promotions.addonGiftWrap")}</option>
+            <option value="priority_processing">
+              {t("promotions.addonPriorityProcessing")}
+            </option>
+            <option value="shipping_protection">
+              {t("promotions.addonShippingProtection")}
+            </option>
+            <option value="warranty">{t("promotions.addonWarranty")}</option>
+            <option value="subscription_upgrade">
+              {t("promotions.addonSubscriptionUpgrade")}
+            </option>
+          </select>
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>
+            {t("promotions.addonHeadline")}
+          </span>
+          <input
+            className={styles.input}
+            value={c.headline}
+            onChange={(event) =>
+              onChange({ ...c, headline: event.target.value })
+            }
+          />
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>
+            {t("promotions.addonDescription")}
+          </span>
+          <input
+            className={styles.input}
+            value={c.description}
+            onChange={(event) =>
+              onChange({ ...c, description: event.target.value })
+            }
+          />
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>
+            {t("promotions.discountType")}
+          </span>
+          <select
+            className={styles.select}
+            value={c.discountType}
+            onChange={(event) =>
+              onChange({
+                ...c,
+                discountType: event.target.value,
+              })
+            }
+          >
+            <option value="percentage">{t("promotions.percentage")}</option>
+            <option value="fixed">{t("promotions.fixedAmount")}</option>
+          </select>
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>
+            {t("promotions.discountValue")}
+          </span>
+          <input
+            className={styles.input}
+            type="number"
+            min={0}
+            value={c.discountValue}
+            onChange={(event) =>
+              onChange({ ...c, discountValue: Number(event.target.value) || 0 })
+            }
+          />
+        </label>
+        <PromoBadgeField
+          value={c.badge ?? ""}
+          onChange={(badge) => onChange({ ...c, badge })}
+        />
+      </div>
+    );
+  }
+
+  if (promotionType === "free_shipping") {
+    const c = config;
+
+    return (
+      <div className={styles.fieldGrid}>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>
+            {t("promotions.freeShippingHeadline")}
+          </span>
+          <input
+            className={styles.input}
+            value={c.headline}
+            onChange={(event) =>
+              onChange({ ...c, headline: event.target.value })
+            }
+          />
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>
+            {t("promotions.minSubtotal")}
+          </span>
+          <input
+            className={styles.input}
+            type="number"
+            min={0}
+            value={c.minSubtotal ?? ""}
+            onChange={(event) =>
+              onChange({
+                ...c,
+                minSubtotal: event.target.value
+                  ? Number(event.target.value)
+                  : null,
+              })
+            }
+          />
+        </label>
+        <label className={styles.field}>
+          <span className={styles.fieldLabel}>{t("promotions.minQty")}</span>
+          <input
+            className={styles.input}
+            type="number"
+            min={1}
+            value={c.minQuantity ?? ""}
+            onChange={(event) =>
+              onChange({
+                ...c,
+                minQuantity: event.target.value
+                  ? Number(event.target.value)
+                  : null,
+              })
+            }
+          />
+        </label>
+        <p className={styles.cardDescription}>
+          {t("promotions.freeShippingThresholdHelp")}
+        </p>
         <PromoBadgeField
           value={c.badge ?? ""}
           onChange={(badge) => onChange({ ...c, badge })}

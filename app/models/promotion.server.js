@@ -117,6 +117,35 @@ function promotionAppliesToProduct(
       return anchors.includes(productId) || recommended.includes(productId);
     }
 
+    case "ai_recommendation": {
+      const rec = promotion.config;
+      const anchors =
+        rec.anchorProductIds?.length > 0
+          ? rec.anchorProductIds
+          : promotion.productIds;
+      const recommended = rec.recommendedProductIds ?? [];
+
+      if (rec.placement !== "product") return false;
+
+      return (
+        anchors.length === 0 ||
+        anchors.includes(productId) ||
+        recommended.includes(productId)
+      );
+    }
+
+    case "add_on": {
+      // Add-ons are surfaced in the cart drawer and checkout, not on product pages.
+      return false;
+    }
+
+    case "free_shipping": {
+      return (
+        promotion.productIds.length === 0 ||
+        promotion.productIds.includes(productId)
+      );
+    }
+
     default:
       return false;
   }
@@ -136,21 +165,43 @@ function fbtAnchorIds(promotion) {
     : promotion.productIds;
 }
 
-/** Active FBT promotions whose anchors are already in the cart. */
+/** Active upsell/recommendation/add-on promotions relevant to the cart. */
 export async function getActiveFbtPromotionsForCart(shop, productIds) {
   const cartIds = new Set(productIds.map(toProductGid));
 
   if (cartIds.size === 0) return [];
-  const promotions = await listPromotions(shop, "fbt");
+  const promotions = await listPromotions(shop);
 
   return promotions
     .filter((promotion) => {
       if (promotion.status !== "active") return false;
 
-      return fbtAnchorIds(promotion).some((id) => cartIds.has(id));
+      if (promotion.promotionType === "fbt") {
+        return fbtAnchorIds(promotion).some((id) => cartIds.has(id));
+      }
+
+      if (promotion.promotionType === "ai_recommendation") {
+        const rec = promotion.config;
+
+        // Checkout placements are rendered by the checkout UI extension instead.
+        if (rec.placement !== "cart") return false;
+        const anchors =
+          rec.anchorProductIds?.length > 0
+            ? rec.anchorProductIds
+            : promotion.productIds;
+
+        return anchors.length === 0 || anchors.some((id) => cartIds.has(id));
+      }
+
+      return promotion.promotionType === "add_on";
     })
     .map((promotion) => {
-      const fbt = promotion.config;
+      const recommendedProductIds =
+        promotion.promotionType === "fbt"
+          ? (promotion.config.recommendedProductIds ?? [])
+          : promotion.promotionType === "ai_recommendation"
+            ? (promotion.config.recommendedProductIds ?? [])
+            : promotion.productIds;
 
       return {
         id: promotion.id,
@@ -163,7 +214,7 @@ export async function getActiveFbtPromotionsForCart(shop, productIds) {
         config: promotion.config,
         productIds: promotion.productIds,
         collectionIds: promotion.collectionIds,
-        recommendedProductIds: fbt.recommendedProductIds ?? [],
+        recommendedProductIds,
       };
     });
 }
@@ -231,6 +282,12 @@ export async function getActivePromotionsForProduct(
         const fbt = promotion.config;
 
         base.recommendedProductIds = fbt.recommendedProductIds ?? [];
+      }
+
+      if (promotion.promotionType === "ai_recommendation") {
+        const rec = promotion.config;
+
+        base.recommendedProductIds = rec.recommendedProductIds ?? [];
       }
 
       if (promotion.promotionType === "bundle_builder") {
@@ -529,6 +586,116 @@ function validatePromotionConfig(expectedType, config) {
 
     assertDiscountBounds(fbt, "Frequently bought together");
   }
+
+  if (expectedType === "ai_recommendation") {
+    const rec = config;
+
+    if (
+      rec.placement !== "product" &&
+      rec.placement !== "cart" &&
+      rec.placement !== "checkout"
+    ) {
+      throw new Response("Invalid recommendation placement", { status: 400 });
+    }
+
+    if (
+      rec.mode !== "complementary" &&
+      rec.mode !== "fbt" &&
+      rec.mode !== "trending"
+    ) {
+      throw new Response("Invalid recommendation mode", { status: 400 });
+    }
+
+    const max = Number(rec.maxRecommendations);
+
+    rec.maxRecommendations = Number.isFinite(max)
+      ? Math.min(12, Math.max(1, Math.floor(max)))
+      : 4;
+    rec.headline =
+      (rec.headline ?? "Recommended for you").trim().slice(0, 80) ||
+      "Recommended for you";
+
+    if (Number(rec.discountValue) > 0) {
+      assertDiscountBounds(rec, "AI recommendations");
+    } else {
+      rec.discountValue = 0;
+
+      if (rec.discountType !== "percentage" && rec.discountType !== "fixed") {
+        rec.discountType = "percentage";
+      }
+    }
+
+    return;
+  }
+
+  if (expectedType === "add_on") {
+    const addon = config;
+    const validTypes = [
+      "gift_wrap",
+      "priority_processing",
+      "shipping_protection",
+      "warranty",
+      "subscription_upgrade",
+    ];
+
+    if (!validTypes.includes(addon.addonType)) {
+      throw new Response("Invalid add-on type", { status: 400 });
+    }
+
+    addon.headline = (addon.headline ?? "").trim().slice(0, 80);
+    addon.description = (addon.description ?? "").trim().slice(0, 240);
+
+    if (Number(addon.discountValue) > 0) {
+      assertDiscountBounds(addon, "Product add-on");
+    } else {
+      addon.discountValue = 0;
+
+      if (
+        addon.discountType !== "percentage" &&
+        addon.discountType !== "fixed"
+      ) {
+        addon.discountType = "percentage";
+      }
+    }
+
+    return;
+  }
+
+  if (expectedType === "free_shipping") {
+    const shipping = config;
+
+    shipping.headline =
+      (shipping.headline ?? "Free shipping unlocked").trim().slice(0, 80) ||
+      "Free shipping unlocked";
+
+    if (shipping.minSubtotal !== null && shipping.minSubtotal !== undefined) {
+      const minSubtotal = Number(shipping.minSubtotal);
+
+      if (!Number.isFinite(minSubtotal) || minSubtotal < 0) {
+        throw new Response("Minimum spend must be 0 or greater", {
+          status: 400,
+        });
+      }
+
+      shipping.minSubtotal = minSubtotal;
+    }
+
+    if (shipping.minQuantity !== null && shipping.minQuantity !== undefined) {
+      const minQuantity = Number(shipping.minQuantity);
+
+      if (!Number.isInteger(minQuantity) || minQuantity < 1) {
+        throw new Response(
+          "Minimum quantity must be a whole number of 1 or more",
+          {
+            status: 400,
+          },
+        );
+      }
+
+      shipping.minQuantity = minQuantity;
+    }
+    // Leaving both thresholds empty means free shipping on every order.
+  }
 }
 
 export function parsePromotionForm(formData, expectedType) {
@@ -643,6 +810,43 @@ export function parsePromotionForm(formData, expectedType) {
 
     assertProductGids(recommendedProductIds, "recommended product ID");
     fbt.recommendedProductIds = recommendedProductIds;
+  }
+
+  if (expectedType === "ai_recommendation") {
+    const rec = config;
+
+    rec.anchorProductIds = productIds;
+    const recommendedProductIds = parseIdList(recommendedProductIdsRaw);
+
+    assertProductGids(recommendedProductIds, "recommended product ID");
+    rec.recommendedProductIds = recommendedProductIds;
+
+    if (
+      String(formData.get("status") ?? "draft") === "active" &&
+      recommendedProductIds.length === 0
+    ) {
+      throw new Response(
+        "Select at least one recommended product for an active AI recommendation",
+        { status: 400 },
+      );
+    }
+  }
+
+  if (expectedType === "add_on") {
+    const addon = config;
+
+    if (
+      String(formData.get("status") ?? "draft") === "active" &&
+      productIds.length === 0
+    ) {
+      throw new Response("Select the add-on product to offer at checkout", {
+        status: 400,
+      });
+    }
+
+    if (!addon.headline) {
+      addon.headline = addon.addonType.replace(/_/g, " ");
+    }
   }
 
   let collectionIds = parseIdList(collectionIdsRaw);
@@ -1056,7 +1260,13 @@ export async function attachFbtRecommendations(admin, promotions) {
   const productIds = [];
 
   for (const promotion of promotions) {
-    if (promotion.promotionType !== "fbt") continue;
+    if (
+      promotion.promotionType !== "fbt" &&
+      promotion.promotionType !== "ai_recommendation" &&
+      promotion.promotionType !== "add_on"
+    ) {
+      continue;
+    }
 
     for (const id of promotion.recommendedProductIds ?? []) {
       if (id && !productIds.includes(id) && productIds.length < 16) {
@@ -1115,7 +1325,14 @@ export async function attachFbtRecommendations(admin, promotions) {
     }
 
     return promotions.map((promotion) => {
-      if (promotion.promotionType !== "fbt") return promotion;
+      if (
+        promotion.promotionType !== "fbt" &&
+        promotion.promotionType !== "ai_recommendation" &&
+        promotion.promotionType !== "add_on"
+      ) {
+        return promotion;
+      }
+
       const recommended = (promotion.recommendedProductIds ?? [])
         .map((id) => byProduct.get(id))
         .filter((item) => Boolean(item));

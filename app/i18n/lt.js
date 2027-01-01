@@ -55,7 +55,7 @@ export const lt = {
   "dashboard.reportingPeriod": "Ataskaitinis laikotarpis: {range}",
   "dashboard.promotionsAndCoupons": "Akcijos ir kuponai",
   "dashboard.promotionsPaid":
-    "BOGO, nemokamos dovanos, maišykite ir derinkite, rinkinių kūrėjai, dažnai perkami kartu ir atsiskaitymo nuolaidų kodai.",
+    "BOGO, nemokamos dovanos, maišyk ir derink, rinkinių kūrėjai, dažnai perkami kartu, DI rekomendacijos, produktų priedai, nemokamas pristatymas ir atsiskaitymo nuolaidų kodai.",
   "dashboard.promotionsFree":
     "BOGO, nemokamos dovanos, mix and match, rinkinių kūrimas, dažnai perkami kartu ir nuolaidų kodai atsiskaityme įtraukti. Pirkėjai produkto puslapyje pasirenka kiekvieną mix and match dalį.",
   "dashboard.refreshStats": "Atnaujinti panaudojimo statistiką",
@@ -481,7 +481,7 @@ export const lt = {
   "billing.hosted":
     "Plano keitimai naudoja Shopify talpinamą plano puslapį. Atidarykite Pagalbą žemiau, kad patvirtintumėte $2/mėn. mokestį Shopify administravime.",
   "billing.intro":
-    "Programa yra nemokama su visų tipų pasiūlymais, ataskaitomis ir A/B testavimu. Pro prideda palaikymą el. paštu ir AI asistento prieigą (MCP) už 2 USD per mėnesį, apmokestinama iki Shopify 30 dienų ciklu. Atšaukti bet kada.",
+    "Nemokama apima pagrindinius pasiūlymus, ataskaitas ir A/B testavimą. „Pro“ atrakina krepšelio stalčiaus papildomus pardavimus, papildomus pardavimus atsiskaityme, pranešimų juostas, pasirinktinį CSS/HTML, iššokančius langus, pasirinktines taisykles, DI rekomendacijas, produktų priedus, nemokamą pristatymą, piltuvo analizę, pagalbą el. paštu ir DI asistentų prieigą (MCP) už 2 USD/mėn., apmokestinama per Shopify 30 dienų ciklu. Atšaukti galima bet kada.",
   "billing.current": "Dabartinis planas",
   "billing.plan": "Planas",
   "billing.monthly": "Mėnesio kaina",
@@ -490,12 +490,12 @@ export const lt = {
   "billing.active": "Aktyvus: {name}",
   "billing.plans": "Kainų planai",
   "billing.plansIntro":
-    "Nemokama apima kiekio pertraukas, BOGO, nemokamas dovanas, mišinį ir atitikimą, rinkinių kūrėjus, papildomus pardavimus, kuponus, juostelės ženklelius, Subscribe & Save, laipsniškas dovanas, tinkintus išdėstymus, pasiūlymų ataskaitų teikimą ir A/B testavimą. Į „Pro“ planą įtrauktas palaikymas el. paštu ir AI asistento prieiga (MCP) – patvirtinkite 2 USD per mėnesį mokestį Shopify. Galite bet kada grįžti į nemokamą neįdiegę iš naujo.",
+    "Nemokama apima kiekio nuolaidas, BOGO, nemokamas dovanas, maišyk ir derink, rinkinių kūrėjus, papildomus pardavimus, kuponus, juostelių ženkliukus, Subscribe & Save, laipsniškas dovanas, pasirinktinius išdėstymus, pasiūlymų ataskaitas ir A/B testavimą. „Pro“ prideda vitrinos pritaikymą (pranešimų juosta, krepšelio stalčius, papildomi pardavimai atsiskaityme, pasirinktinis CSS/HTML, iššokantys langai, lipnus krepšelis, pasirinktinės taisyklės), DI rekomendacijas, produktų priedus, nemokamą pristatymą, išplėstinę piltuvo analizę, pagalbą el. paštu ir DI asistentų prieigą (MCP) — patvirtinkite 2 USD/mėn. mokestį Shopify.",
   "billing.how": "Kaip veikia atsiskaitymas",
   "billing.howFree":
-    "Nemokama apima neribotą kiekio pertrauką, BOGO, nemokamų dovanų ir rinkinių kūrėjo pasiūlymus, derinį ir atitikimą, produktų puslapių ir krepšelio papildymus, kuponus, juostelių ženklelius, Subscribe & Save, laipsniškas dovanas, eilučių/vyniojimo/sudėtus išdėstymus su prekės ženklo spalvomis, nuotraukų žymas, pasiūlymų ataskaitų teikimą, {{}, automatinį {{2} testavimą, testavimą sveikatos monitorius",
+    "Nemokama apima neribotas kiekio nuolaidas, BOGO, nemokamų dovanų ir rinkinių kūrėjo pasiūlymus, maišyk ir derink, papildomus pardavimus produktų puslapiuose ir krepšelyje, kuponus, juostelių ženkliukus, Subscribe & Save, laipsniškas dovanas, eilučių/vyniojimo/sudėtus išdėstymus su prekės ženklo spalvomis, nuotraukų žymas, pasiūlymų ataskaitas, A/B testavimą, automatines Shopify nuolaidas, planavimą ir parduotuvės būklės monitorių",
   "billing.howPro":
-    "„Pro“ kainuoja 2 USD per mėnesį ir prideda klientų aptarnavimo el. paštu bei MCP prieigą prie AI padėjėjų – patvirtinkite mokestį Shopify (neapmokestinama automatiškai)",
+    "„Pro“ kainuoja 2 USD/mėn. ir prideda vitrinos pritaikymą, papildomus pardavimus atsiskaityme, DI rekomendacijas, produktų priedus, nemokamą pristatymą, išplėstinę analizę, klientų pagalbą el. paštu ir MCP prieigą DI asistentams — patvirtinkite mokestį Shopify (neapmokestinama automatiškai)",
   "billing.howReturn": "Į Nemokamą galite grįžti bet kada iš šio puslapio",
   "billing.howRedemptions":
     "Nuolaidų panaudojimai skaičiuojami iš sinchronizuotų Shopify automatinių nuolaidų",
@@ -512,7 +512,8 @@ export const lt = {
   "billing.currentBadge": "Dabartinis planas",
   "billing.freeCap":
     "Pagrindiniai pasiūlymai, ataskaitos ir A/B testavimas, ženkleliai, prenumeratos, dovanos ir išdėstymai",
-  "billing.proCap": "Palaikymas el. paštu ir AI padėjėjai (MCP)",
+  "billing.proCap":
+    "Vitrinos pritaikymas, papildomi pardavimai atsiskaityme, analizė, pagalba el. paštu ir DI asistentai (MCP)",
   "billing.freeF0":
     "Neribotas pertraukų kiekis, BOGO, derinimas, rinkinių kūrėjai ir nemokamos dovanos",
   "billing.freeF1":
@@ -526,9 +527,12 @@ export const lt = {
   "billing.freeF5":
     "Automatinis Shopify nuolaidų sinchronizavimas, planavimas ir parduotuvės būklės stebėjimas",
   "billing.proF0": "Viskas iš Nemokamo",
-  "billing.proF1": "Klientų pagalba el. paštu",
-  "billing.proF2": "Prijungti DI asistentus (MCP)",
-  "billing.proF3": "Pagalba dėl pasiūlymų nustatymo klausimų",
+  "billing.proF1":
+    "Krepšelio stalčius, pranešimų juosta, iššokantys langai ir pasirinktinis CSS/HTML",
+  "billing.proF2":
+    "Papildomi pardavimai atsiskaityme, DI rekomendacijos, priedai ir nemokamas pristatymas",
+  "billing.proF3":
+    "Piltuvo analizė, rekomendacijų priskyrimas ir pasirinktinės taisyklės",
   "support.title": "Pagalba",
   "support.thanks":
     "Ačiū — jūsų žinutė gauta. Jei reikės atsakymo, naudosime el. paštą jūsų Shopify darbuotojo paskyroje.",
@@ -629,7 +633,8 @@ export const lt = {
   "connect.revoke": "Atšaukti",
   "connect.proRequired":
     "DI asistentų ryšiai įtraukti į Pro planą (2 $/mėn.). Atnaujinkite, kad prijungtumėte Claude, ChatGPT, Cursor ar kitą MCP klientą.",
-  "billing.proF4": "Atšaukite arba grįžkite į nemokamą bet kuriuo metu",
+  "billing.proF4":
+    "Pagalba el. paštu, DI asistentai (MCP) ir atšaukimas bet kada",
   "offers.abTitle": "A/B bandymas",
   "offers.abHelp":
     "Padalinkite pirkėjus į dabartinę pakopų rinkinį (A variantas) ir antrąjį pakopų rinkinį (B variantas). Kiekvienas lankytojas pasilieka tą patį variantą, o atsiskaitant taikoma atitinkama Shopify Function nuolaida.",
@@ -668,4 +673,256 @@ export const lt = {
   "report.dailyTitle": "Dienos peržiūros (pastarosios 30 dienų)",
   "report.variantA": "Variantas A",
   "report.viewsLower": "peržiūrų",
+  "nav.storefront": "Vitrina",
+  "nav.analytics": "Analizė",
+  "promotions.ai_recommendation": "DI rekomendacijos",
+  "promotions.aiRecommendationShort": "DI rekom.",
+  "promotions.aiRecommendationDesc":
+    "Išmanios produktų rekomendacijos produkto puslapiuose, krepšelyje ir atsiskaityme su pasirenkamomis nuolaidomis.",
+  "promotions.aiRecommendationExample": "Papildykite komplektą · -10 %",
+  "promotions.add_on": "Produktų priedai",
+  "promotions.addOnShort": "Priedai",
+  "promotions.addOnDesc":
+    "Priedai vienu paspaudimu: dovanų pakavimas, prioritetinis apdorojimas, pristatymo apsauga, garantijos ir prenumeratos atnaujinimas.",
+  "promotions.addOnExample": "Dovanų pakavimas · $4.99",
+  "promotions.free_shipping": "Nemokamas pristatymas",
+  "promotions.freeShippingShort": "Pristatymas",
+  "promotions.freeShippingDesc":
+    "Atrakinkite nemokamą pristatymą, kai krepšelis pasiekia išlaidų arba prekių kiekio ribą.",
+  "promotions.freeShippingExample": "Nemokamas pristatymas nuo $50",
+  "promotions.summaryAi": "{count} rekomendacija(-os) · {placement}",
+  "promotions.summaryAddOn": "Priedas: {type}",
+  "promotions.summaryFreeShipping": "Nemokamo pristatymo pasiūlymas",
+  "promotions.aiMode": "Rekomendavimo strategija",
+  "promotions.aiModeComplementary": "Papildomi produktai",
+  "promotions.aiModeFbt": "Dažnai perkami kartu",
+  "promotions.aiModeTrending": "Dabar populiariausi",
+  "promotions.placement": "Talpinimas",
+  "promotions.placementProduct": "Produkto puslapis",
+  "promotions.placementCart": "Krepšelio stalčius",
+  "promotions.placementCheckout": "Atsiskaitymas / padėka",
+  "promotions.maxRecommendations": "Maks. rekomendacijų",
+  "promotions.anchorProductsHelp":
+    "Produktai, kuriems rodomos DI rekomendacijos.",
+  "promotions.recommendedProductsHelp":
+    "Produktai, kuriuos DI rekomenduoja kartu su pagrindiniais produktais.",
+  "promotions.addonType": "Priedo tipas",
+  "promotions.addonGiftWrap": "Dovanų pakavimas",
+  "promotions.addonPriorityProcessing": "Prioritetinis apdorojimas",
+  "promotions.addonShippingProtection": "Pristatymo apsauga",
+  "promotions.addonWarranty": "Garantija",
+  "promotions.addonSubscriptionUpgrade": "Prenumeratos atnaujinimas",
+  "promotions.addonHeadline": "Priedo antraštė",
+  "promotions.addonDescription": "Priedo aprašymas",
+  "promotions.addonHelper":
+    "Vienu paspaudimu pridedamas priedas, siūlomas krepšelyje ir atsiskaityme. Aukščiau pasirinkti produktai yra priedo produktai.",
+  "promotions.freeShippingHeadline": "Nemokamo pristatymo antraštė",
+  "promotions.freeShippingProductsHelp":
+    "Pasirenkami produktai, reikalingi nemokamam pristatymui. Palikite tuščią, kad galiotų visai parduotuvei.",
+  "promotions.freeShippingThresholdHelp":
+    "Nustatykite minimalią sumą, minimalų kiekį arba abu. Palikite abu tuščius, kad nemokamas pristatymas galiotų visiems užsakymams.",
+  "storefront.title": "Vitrinos pritaikymas",
+  "storefront.subtitle":
+    "Pranešimų juostos, krepšelio stalčius, atsiskaitymo papildomi pardavimai, pasirinktinis CSS/HTML, iššokantys langai, lipnus krepšelis ir pasirinktinės taisyklės.",
+  "storefront.proRequired":
+    "Vitrinos pritaikymas įtrauktas į Pro planą. Jūsų dabartinis planas yra {current}.",
+  "storefront.intro":
+    "Konfigūruokite Pro vitrinos patirtį. Pakeitimai išsaugomi BundleStack ir nedelsiant sinchronizuojami su vitrina ir atsiskaitymu.",
+  "storefront.saved": "Vitrinos nustatymai išsaugoti.",
+  "storefront.save": "Išsaugoti vitrinos nustatymus",
+  "storefront.previewNote":
+    "Pro funkcijos paslėptos vitrinoje, kol parduotuvė neperėjo į Pro planą.",
+  "storefront.announcementBar.title": "Pranešimų juosta",
+  "storefront.announcementBar.desc":
+    "Viršutinė parduotuvės reklaminė juosta su pasirenkama nuoroda, uždarymo mygtuku ir produkto/krepšelio taikymu.",
+  "storefront.enable": "Įjungti šią funkciją",
+  "storefront.announcementBar.text": "Pranešimo tekstas",
+  "storefront.announcementBar.linkText": "Nuorodos tekstas",
+  "storefront.announcementBar.linkUrl": "Nuorodos URL",
+  "storefront.announcementBar.backgroundColor": "Fono spalva",
+  "storefront.announcementBar.textColor": "Teksto spalva",
+  "storefront.announcementBar.dismissible": "Galima uždaryti",
+  "storefront.announcementBar.showOn": "Rodyti",
+  "storefront.announcementBar.showAll": "Visuose puslapiuose",
+  "storefront.announcementBar.showHome": "Pagrindiniame puslapyje",
+  "storefront.announcementBar.showProduct": "Produktų puslapiuose",
+  "storefront.announcementBar.showCart": "Krepšelio puslapyje",
+  "storefront.announcementBar.translations":
+    "Vertimai (lokacija: tekstas, po vieną eilutėje)",
+  "storefront.announcementBar.translationsHelp":
+    "Pavyzdys: fr: Nemokamas pristatymas nuo 50 €",
+  "storefront.progressBar.title": "Pažangos juosta",
+  "storefront.progressBar.desc":
+    "Nemokamo pristatymo ar dovanos atrakinties matuoklis, rodomas pranešimų juostoje ir krepšelio stalčiuje.",
+  "storefront.progressBar.targetType": "Pažangos tikslas",
+  "storefront.progressBar.spend": "Krepšelio suma",
+  "storefront.progressBar.quantity": "Prekių kiekis",
+  "storefront.progressBar.threshold": "Tikslinė riba",
+  "storefront.progressBar.message": "Pažangos pranešimas",
+  "storefront.progressBar.achievedMessage": "Pasiekimo pranešimas",
+  "storefront.progressBar.showPercentage": "Rodyti procentus",
+  "storefront.cartDrawer.title": "Krepšelio stalčius",
+  "storefront.cartDrawer.desc":
+    "BundleStack slenkantis krepšelis su papildomais pardavimais, pažangos juosta ir atsidarymu įdėjus prekę.",
+  "storefront.cartDrawer.heading": "Stalčiaus antraštė",
+  "storefront.cartDrawer.subtitle": "Stalčiaus paantraštė",
+  "storefront.cartDrawer.upsellTitle": "Papildomo pardavimo antraštė",
+  "storefront.cartDrawer.showProgress": "Rodyti pažangos juostą stalčiuje",
+  "storefront.cartDrawer.progressThreshold": "Stalčiaus pažangos riba",
+  "storefront.cartDrawer.emptyText": "Tuščio krepšelio pranešimas",
+  "storefront.cartDrawer.openOnAdd": "Atidaryti stalčių įdėjus į krepšelį",
+  "storefront.checkoutUpsell.title": "Papildomi pardavimai atsiskaityme",
+  "storefront.checkoutUpsell.desc":
+    "Vieno paspaudimo produktų papildomi pardavimai atsiskaitymo ir padėkos puslapiuose.",
+  "storefront.checkoutUpsell.heading":
+    "Atsiskaitymo papildomo pardavimo antraštė",
+  "storefront.checkoutUpsell.description":
+    "Atsiskaitymo papildomo pardavimo aprašymas",
+  "storefront.checkoutUpsell.productIds":
+    "Atsiskaitymo papildomo pardavimo produktai",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Produktai, siūlomi vienu paspaudimu atsiskaitymo metu.",
+  "storefront.checkoutUpsell.showInCheckout": "Rodyti atsiskaitymo metu",
+  "storefront.checkoutUpsell.showOnThankYou": "Rodyti padėkos puslapyje",
+  "storefront.checkoutUpsell.thankYouTitle": "Padėkos puslapio antraštė",
+  "storefront.checkoutUpsell.thankYouDescription": "Padėkos puslapio aprašymas",
+  "storefront.checkoutUpsell.thankYouProductIds": "Padėkos puslapio produktai",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Produktai, siūlomi vienu paspaudimu po pirkimo padėkos puslapyje.",
+  "storefront.customCss.title": "Pasirinktinis CSS",
+  "storefront.customCss.desc":
+    "Taikykite BundleStack vitrinos klases, kad atitiktumėte savo temą. Nesaugus CSS pašalinamas automatiškai.",
+  "storefront.customCss.code": "CSS taisyklės",
+  "storefront.customHtml.title": "Pasirinktinis HTML",
+  "storefront.customHtml.desc":
+    "Įterpkite pasirinktinį HTML į vitriną. Scenarijai ir įvykių tvarkytojai pašalinami automatiškai.",
+  "storefront.customHtml.code": "HTML fragmentas",
+  "storefront.customHtml.placement": "HTML talpinimas",
+  "storefront.customHtml.top": "Puslapio viršuje",
+  "storefront.customHtml.bottom": "Puslapio apačioje",
+  "storefront.customHtml.afterAnnouncement": "Po pranešimų juosta",
+  "storefront.popup.title": "Iššokantys langai",
+  "storefront.popup.desc":
+    "Kampanijos iššokantis langas su konfigūruojamu dažniu ir nuoroda.",
+  "storefront.popup.heading": "Iššokančio lango antraštė",
+  "storefront.popup.body": "Iššokančio lango tekstas",
+  "storefront.popup.buttonText": "Mygtuko tekstas",
+  "storefront.popup.buttonUrl": "Mygtuko URL",
+  "storefront.popup.delaySeconds": "Vėlavimas (sekundės)",
+  "storefront.popup.frequency": "Dažnis",
+  "storefront.popup.session": "Kartą per sesiją",
+  "storefront.popup.once": "Kartą vienam klientui",
+  "storefront.popup.always": "Kiekvieno apsilankymo metu",
+  "storefront.stickyCart.title": "Lipnus krepšelis",
+  "storefront.stickyCart.desc":
+    "Nuolat rodomas krepšelio mygtukas vitrinos apačioje.",
+  "storefront.stickyCart.text": "Mygtuko tekstas",
+  "storefront.customRules.title": "Pasirinktinės taisyklės",
+  "storefront.customRules.desc":
+    "Rodykite arba slėpkite vitrinos funkcijas pagal krepšelio sumą, kiekį, URL, produktą, lokaciją ar valiutą.",
+  "storefront.customRules.addRule": "Pridėti taisyklę",
+  "storefront.customRules.remove": "Pašalinti taisyklę",
+  "storefront.customRules.feature": "Funkcija",
+  "storefront.customRules.condition": "Sąlyga",
+  "storefront.customRules.operator": "Operatorius",
+  "storefront.customRules.value": "Reikšmė",
+  "storefront.customRules.ruleHelp":
+    "Visos funkcijos taisyklės turi sutapti. Be taisyklių funkcija visada taikoma.",
+  "storefront.customRules.feature.announcementBar": "Pranešimų juosta",
+  "storefront.customRules.feature.progressBar": "Pažangos juosta",
+  "storefront.customRules.feature.cartDrawer": "Krepšelio stalčius",
+  "storefront.customRules.feature.popup": "Iššokantys langai",
+  "storefront.customRules.feature.stickyCart": "Lipnus krepšelis",
+  "storefront.customRules.feature.checkoutUpsell":
+    "Papildomi pardavimai atsiskaityme",
+  "storefront.customRules.condition.cart_total": "Krepšelio suma",
+  "storefront.customRules.condition.cart_quantity": "Krepšelio kiekis",
+  "storefront.customRules.condition.url_contains": "URL sudaro",
+  "storefront.customRules.condition.product_id": "Produkto ID",
+  "storefront.customRules.condition.locale": "Lokacija",
+  "storefront.customRules.condition.currency": "Valiuta",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "lygu",
+  "storefront.customRules.operator.neq": "nelygu",
+  "storefront.customRules.operator.contains": "sudėtyje yra",
+  "storefront.multiCurrency.title": "Kelių valiutų",
+  "storefront.multiCurrency.desc":
+    "Formatuokite kainas pirkėjo aktyvia Shopify valiuta.",
+  "storefront.multiLanguage.title": "Kelių kalbų",
+  "storefront.multiLanguage.desc":
+    "Rodykite išverstą pranešimų juostos tekstą pagal vitrinos lokaciją.",
+  "storefront.multiLanguage.locales": "Lokacijos (atskirtos kableliais)",
+  "storefront.multiLanguage.translationsHint":
+    "Pridėkite vertimus pranešimų juostos nustatymuose, eilutėse „lokacija: tekstas“.",
+  "analytics.title": "Analizė",
+  "analytics.subtitle":
+    "Piltuvo našumas, rekomendacijų priskyrimas ir optimizavimo pasiūlymai iš jūsų vitrinos ir akcijų.",
+  "analytics.proRequired":
+    "Išplėstinė analizė įtraukta į Pro planą. Jūsų dabartinis planas yra {current}.",
+  "analytics.days": "Paskutinės {days} d.",
+  "analytics.funnelTitle": "Piltuvo našumas",
+  "analytics.funnelSubtitle":
+    "Parodymai → paspaudimai → įdėjimai į krepšelį → atsiskaitymai → išpanaudojimai.",
+  "analytics.impressions": "Parodymai",
+  "analytics.clicks": "Paspaudimai",
+  "analytics.addToCarts": "Įdėjimai į krepšelį",
+  "analytics.checkouts": "Atsiskaitymai",
+  "analytics.redemptions": "Išpanaudojimai",
+  "analytics.ctr": "Paspaudimų rodiklis",
+  "analytics.atcRate": "Įdėjimo į krepšelį rodiklis",
+  "analytics.checkoutRate": "Atsiskaitymo rodiklis",
+  "analytics.redemptionRate": "Išpanaudojimo rodiklis",
+  "analytics.conversionRate": "Konversijos rodiklis",
+  "analytics.funnelEmpty":
+    "Piltuvo įvykių dar nėra. Jie atsiranda, kai pirkėjai naudojasi pasiūlymais, rekomendacijomis, priedais ir vitrinos valdikliais.",
+  "analytics.recommendationTitle": "Rekomendacijų našumas",
+  "analytics.recommendationSubtitle":
+    "Priskyrimas pagal pasiūlymo tipą, įskaitant DI rekomendacijas, priedus, nemokamą pristatymą ir dažnai perkamus kartu.",
+  "analytics.recommendationEmpty":
+    "Rekomendacijų duomenų dar nėra. Įjunkite Pro rekomendaciją arba priedą, kad pradėtumėte rinkti priskyrimą.",
+  "analytics.type": "Pasiūlymo tipas",
+  "analytics.revenue": "Priskirtos pajamos",
+  "analytics.source": "Šaltinis",
+  "analytics.storefrontWidgets": "Vitrinos valdikliai",
+  "analytics.suggestionsTitle": "Optimizavimo pasiūlymai",
+  "analytics.suggestionsSubtitle":
+    "Automatiniai kiti žingsniai pagal piltuvo ir pasiūlymų našumą.",
+  "analytics.suggestionsEmpty":
+    "Pasiūlymų dabar nėra. Palikite pasiūlymus aktyvius, kad surinktumėte pakankamai duomenų.",
+  "analytics.severity.high": "Aukštas prioritetas",
+  "analytics.severity.medium": "Galimybė",
+  "analytics.severity.low": "Patarimas",
+  "analytics.suggestion.lowCtr": "Didinkite pasiūlymo matomumą",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} gauna parodymų, bet mažai paspaudimų ({rate} paspaudimų rodiklis). Pabandykite ryškesnę juostos ženkliuką ar aiškesnę antraštę.",
+  "analytics.suggestion.lowAtc": "Stiprinkite pasiūlymą",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} įdėjimo į krepšelį rodiklis yra {rate}. Apsvarstykite didesnę nuolaidą arba rinkinį su papildomu produktu.",
+  "analytics.suggestion.lowCheckout": "Pridėkite paskatų po įdėjimo į krepšelį",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Pirkėjai prideda į krepšelį, bet tik {rate} pasiekia atsiskaitymą. Įjunkite krepšelio stalčių su papildomu pardavimu arba nemokamo pristatymo riba.",
+  "analytics.suggestion.noAi": "Įjunkite DI rekomendacijas",
+  "analytics.suggestion.noAiDetail":
+    "Nėra aktyvių DI rekomendacijų pasiūlymų. Pridėkite papildomų produktų rekomendacijas, kad padidintumėte vidutinę užsakymo vertę.",
+  "analytics.suggestion.noAddOns": "Siūlykite produktų priedus",
+  "analytics.suggestion.noAddOnsDetail":
+    "Pridėkite dovanų pakavimą, garantiją ar prioritetinį apdorojimą — užsakymo vertės didinimą vienu paspaudimu.",
+  "analytics.suggestion.noFreeShipping": "Pridėkite nemokamo pristatymo ribą",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Nemokamas pristatymas yra patikrinta paskata užbaigti pirkimą. Sukurkite Pro nemokamo pristatymo pasiūlymą, kad paskatintumėte didesnius krepšelius.",
+  "analytics.suggestion.bestType": "Didinkite geriausią pasiūlymą",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} generuoja daugiausiai konversijų ({rate}). Pateikite jį pranešimų juostoje arba krepšelio stalčiuje.",
+  "analytics.suggestion.actionPromotions": "Tvarkyti pasiūlymus",
+  "analytics.suggestion.actionStorefront": "Atidaryti vitrinos nustatymus",
+  "analytics.suggestion.actionAddOffer": "Sukurti pasiūlymą",
+  "report.checkouts": "Atsiskaitymai",
+  "report.checkoutRate": "Atsiskaitymo rodiklis",
+  "report.funnelTitle": "Konversijos piltuvas",
+  "report.funnelImpressions": "Parodymai",
+  "report.funnelClicks": "Paspaudimai",
+  "report.funnelAddToCarts": "Įdėjimai į krepšelį",
+  "report.funnelCheckouts": "Atsiskaitymai",
+  "report.funnelRedemptions": "Išpanaudojimai",
 };

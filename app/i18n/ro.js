@@ -57,7 +57,7 @@ export const ro = {
   "dashboard.reportingPeriod": "Perioada raportului: {range}",
   "dashboard.promotionsAndCoupons": "Promoții și cupoane",
   "dashboard.promotionsPaid":
-    "1+1, cadouri, mix and match, constructori de pachete, cumpărate împreună și coduri de reducere la finalizarea comenzii.",
+    "1+1, cadouri gratuite, mix and match, constructori de pachete, cumpărate frecvent împreună, recomandări AI, suplimente de produs, livrare gratuită și coduri de reducere la finalizarea comenzii.",
   "dashboard.promotionsFree":
     "BOGO, cadouri gratuite, mix and match, constructori de pachete, cumpărate frecvent împreună și coduri de reducere la checkout sunt incluse. Cumpărătorii aleg fiecare piesă mix and match pe pagina de produs.",
   "dashboard.refreshStats": "Actualizează utilizările",
@@ -486,7 +486,7 @@ export const ro = {
   "billing.hosted":
     "Schimbările de plan folosesc pagina de planuri găzduită de Shopify. Deschide Asistență mai jos pentru a aproba taxa de 2 $/lună în adminul Shopify.",
   "billing.intro":
-    "Aplicația este gratuită cu orice tip de ofertă, raportare și A/B testare. Pro adaugă asistență prin e-mail și acces la asistent AI (MCP) pentru 2 USD/lună, facturat prin Shopify pe un ciclu de 30 de zile. Anulați oricând.",
+    "Gratuit include oferte de bază, raportare și testare A/B. Pro deblochează upsell-uri în sertarul coșului, upsell-uri la finalizarea comenzii, bare de anunțuri, CSS/HTML personalizate, pop-up-uri, reguli personalizate, recomandări AI, suplimente de produs, livrare gratuită, analize de funnel, asistență prin e-mail și acces la asistentul AI (MCP) pentru 2$/lună, facturat prin Shopify pe un ciclu de 30 de zile. Anulați oricând.",
   "billing.current": "Planul actual",
   "billing.plan": "Plan",
   "billing.monthly": "Preț lunar",
@@ -495,12 +495,12 @@ export const ro = {
   "billing.active": "Activ: {name}",
   "billing.plans": "Planuri de preț",
   "billing.plansIntro":
-    "Gratuitul include pauze de cantitate, BOGO, cadouri gratuite, mix & potrivire, generatori de pachete, vânzări suplimentare, cupoane, insigne panglici, Subscribe & Save, cadouri progresive, machete personalizate, raportare oferte și A/B testare. Planul Pro adaugă asistență prin e-mail și acces la asistent AI (MCP) - aprobați taxa de 2 USD/lună în Shopify. Puteți reveni oricând la Free fără a reinstala.",
+    "Gratuit include reduceri pe praguri de cantitate, 1+1, cadouri gratuite, mix and match, constructori de pachete, upsell-uri, cupoane, insigne cu panglică, Subscribe & Save, cadouri progresive, machete personalizate, raportare oferte și testare A/B. Pro adaugă personalizarea vitrinei (bara de anunțuri, sertarul coșului, upsell la finalizarea comenzii, CSS/HTML personalizate, pop-up-uri, coș fix, reguli personalizate), recomandări AI, suplimente de produs, livrare gratuită, analize avansate de funnel, asistență prin e-mail și acces la asistentul AI (MCP) — aprobați taxa de 2$/lună în Shopify.",
   "billing.how": "Cum funcționează facturarea",
   "billing.howFree":
     "Gratuit include o cantitate nelimitată de pauză, BOGO, cadouri gratuite și oferte pentru generator de pachete, combinare și potrivire, vânzări suplimentare pentru pagina de produs și coș, cupoane, insigne panglici, Subscribe & Save, cadouri progresive, machete în rânduri/înfășurate/stivuite cu culori de marcă, etichete foto, raportare oferte, A/B, testare, monitorizare automată și reduceri",
   "billing.howPro":
-    "Pro costă 2 USD/lună și adaugă asistență pentru clienți prin e-mail și acces MCP pentru asistenții AI - aprobați taxa în Shopify (nu facturat automat)",
+    "Pro costă 2$/lună și adaugă personalizarea vitrinei, upsell-uri la finalizarea comenzii, recomandări AI, suplimente de produs, livrare gratuită, analize avansate, asistență clienți prin e-mail și acces MCP pentru asistenții AI — aprobați taxa în Shopify (nu se facturează automat)",
   "billing.howReturn": "Revino la Gratuit oricând din această pagină",
   "billing.howRedemptions":
     "Utilizările de reduceri sunt numărate din reducerile automate Shopify sincronizate",
@@ -517,7 +517,8 @@ export const ro = {
   "billing.currentBadge": "Planul actual",
   "billing.freeCap":
     "Oferte de bază, raportare și A/B testare, insigne, abonamente, cadouri și machete",
-  "billing.proCap": "Asistență prin e-mail și asistenți AI (MCP)",
+  "billing.proCap":
+    "Personalizarea vitrinei, upsell-uri la finalizarea comenzii, analize, asistență prin e-mail și asistenți AI (MCP)",
   "billing.freeF0":
     "Pauze nelimitate, BOGO, mix & potrivire, creatori de pachete și cadouri gratuite",
   "billing.freeF1":
@@ -531,9 +532,12 @@ export const ro = {
   "billing.freeF5":
     "Sincronizarea automată a reducerii Shopify, programarea și monitorizarea stării magazinului",
   "billing.proF0": "Tot ce e în Gratuit",
-  "billing.proF1": "Asistență clienți pe e-mail",
-  "billing.proF2": "Conectează asistenți IA (MCP)",
-  "billing.proF3": "Ajutor pentru întrebări despre configurarea ofertelor",
+  "billing.proF1":
+    "Sertarul coșului, bara de anunțuri, pop-up-uri și CSS/HTML personalizate",
+  "billing.proF2":
+    "Upsell-uri la finalizarea comenzii, recomandări AI, suplimente și livrare gratuită",
+  "billing.proF3":
+    "Analize de funnel, atribuirea recomandărilor și reguli personalizate",
   "support.title": "Asistență",
   "support.thanks":
     "Mulțumim — am primit mesajul tău. Dacă e nevoie de un răspuns, vom folosi e-mailul contului tău de personal Shopify.",
@@ -633,7 +637,8 @@ export const ro = {
   "connect.revoke": "Revocă",
   "connect.proRequired":
     "Conexiunile cu asistenții IA sunt incluse în planul Pro (2 $/lună). Fă upgrade pentru a conecta Claude, ChatGPT, Cursor sau alt client MCP.",
-  "billing.proF4": "Anulați sau reveniți la Free oricând",
+  "billing.proF4":
+    "Asistență prin e-mail, asistenți AI (MCP) și anulați oricând",
   "offers.abTitle": "A/B test",
   "offers.abHelp":
     "Împărțiți cumpărătorii între nivelurile actuale (varianta A) și un al doilea set de niveluri (varianta B). Fiecare vizitator păstrează aceeași variantă, iar checkout aplică reducerea potrivită Shopify Function.",
@@ -671,4 +676,259 @@ export const ro = {
   "report.dailyTitle": "Vizualizări zilnice (ultimele 30 de zile)",
   "report.variantA": "Varianta A",
   "report.viewsLower": "vederi",
+  "nav.storefront": "Vitrină",
+  "nav.analytics": "Analize",
+  "promotions.ai_recommendation": "Recomandări AI",
+  "promotions.aiRecommendationShort": "Rec. AI",
+  "promotions.aiRecommendationDesc":
+    "Recomandări inteligente de produse pe paginile de produs, în coș și la finalizarea comenzii, cu reduceri opționale.",
+  "promotions.aiRecommendationExample": "Completează ținuta · 10% reducere",
+  "promotions.add_on": "Suplimente de produs",
+  "promotions.addOnShort": "Suplimente",
+  "promotions.addOnDesc":
+    "Suplimente cu un clic precum ambalaj cadou, procesare prioritară, protecție livrare, garanții și upgrade-uri de abonament.",
+  "promotions.addOnExample": "Ambalaj cadou · $4.99",
+  "promotions.free_shipping": "Livrare gratuită",
+  "promotions.freeShippingShort": "Livrare",
+  "promotions.freeShippingDesc":
+    "Deblochează livrarea gratuită când coșul atinge un prag de valoare sau de articole.",
+  "promotions.freeShippingExample": "Livrare gratuită peste $50",
+  "promotions.summaryAi": "{count} recomandare/recomandări · {placement}",
+  "promotions.summaryAddOn": "Supliment: {type}",
+  "promotions.summaryFreeShipping": "Ofertă de livrare gratuită",
+  "promotions.aiMode": "Strategie de recomandare",
+  "promotions.aiModeComplementary": "Produse complementare",
+  "promotions.aiModeFbt": "Cumpărate frecvent împreună",
+  "promotions.aiModeTrending": "În tendințe acum",
+  "promotions.placement": "Amplasare",
+  "promotions.placementProduct": "Pagina produsului",
+  "promotions.placementCart": "Sertarul coșului",
+  "promotions.placementCheckout": "Finalizare / mulțumire",
+  "promotions.maxRecommendations": "Max. recomandări",
+  "promotions.anchorProductsHelp":
+    "Produse pe care sunt afișate recomandările AI.",
+  "promotions.recommendedProductsHelp":
+    "Produse pe care AI le recomandă alături de produsele principale.",
+  "promotions.addonType": "Tip de supliment",
+  "promotions.addonGiftWrap": "Ambalaj cadou",
+  "promotions.addonPriorityProcessing": "Procesare prioritară",
+  "promotions.addonShippingProtection": "Protecție livrare",
+  "promotions.addonWarranty": "Garanție",
+  "promotions.addonSubscriptionUpgrade": "Upgrade abonament",
+  "promotions.addonHeadline": "Titlul suplimentului",
+  "promotions.addonDescription": "Descrierea suplimentului",
+  "promotions.addonHelper":
+    "Supliment cu un clic oferit în coș și la finalizarea comenzii. Produsele selectate mai sus sunt produsele suplimentare.",
+  "promotions.freeShippingHeadline": "Titlul livrării gratuite",
+  "promotions.freeShippingProductsHelp":
+    "Produse opționale necesare pentru livrarea gratuită. Lasă gol pentru a se aplica în tot magazinul.",
+  "promotions.freeShippingThresholdHelp":
+    "Setează o sumă minimă, o cantitate minimă sau ambele. Lasă ambele goale pentru livrare gratuită la fiecare comandă.",
+  "storefront.title": "Personalizarea vitrinei",
+  "storefront.subtitle":
+    "Bare de anunțuri, sertarul coșului, upsell-uri la finalizarea comenzii, CSS/HTML personalizate, pop-up-uri, coș fix și reguli personalizate.",
+  "storefront.proRequired":
+    "Personalizarea vitrinei este inclusă în planul Pro. Planul tău actual este {current}.",
+  "storefront.intro":
+    "Configurează experiența Pro a vitrinei. Modificările sunt salvate în BundleStack și sincronizate imediat cu vitrina și finalizarea comenzii.",
+  "storefront.saved": "Setările vitrinei au fost salvate.",
+  "storefront.save": "Salvează setările vitrinei",
+  "storefront.previewNote":
+    "Funcțiile Pro sunt ascunse în vitrină până când magazinul trece pe planul Pro.",
+  "storefront.announcementBar.title": "Bara de anunțuri",
+  "storefront.announcementBar.desc":
+    "Banner în partea de sus a magazinului, cu link opțional, buton de închidere și direcționare pe produs/coș.",
+  "storefront.enable": "Activează această funcție",
+  "storefront.announcementBar.text": "Textul anunțului",
+  "storefront.announcementBar.linkText": "Textul linkului",
+  "storefront.announcementBar.linkUrl": "URL-ul linkului",
+  "storefront.announcementBar.backgroundColor": "Culoarea de fundal",
+  "storefront.announcementBar.textColor": "Culoarea textului",
+  "storefront.announcementBar.dismissible": "Se poate închide",
+  "storefront.announcementBar.showOn": "Afișează pe",
+  "storefront.announcementBar.showAll": "Toate paginile",
+  "storefront.announcementBar.showHome": "Pagina principală",
+  "storefront.announcementBar.showProduct": "Paginile de produs",
+  "storefront.announcementBar.showCart": "Pagina coșului",
+  "storefront.announcementBar.translations":
+    "Traduceri (limbă: text, una pe linie)",
+  "storefront.announcementBar.translationsHelp":
+    "Exemplu: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "Bara de progres",
+  "storefront.progressBar.desc":
+    "Indicator de livrare gratuită sau deblocare cadou afișat în bara de anunțuri și în sertarul coșului.",
+  "storefront.progressBar.targetType": "Ținta progresului",
+  "storefront.progressBar.spend": "Cheltuiala din coș",
+  "storefront.progressBar.quantity": "Cantitatea de articole",
+  "storefront.progressBar.threshold": "Pragul țintă",
+  "storefront.progressBar.message": "Mesajul de progres",
+  "storefront.progressBar.achievedMessage": "Mesajul de deblocare",
+  "storefront.progressBar.showPercentage": "Afișează procentul",
+  "storefront.cartDrawer.title": "Sertarul coșului",
+  "storefront.cartDrawer.desc":
+    "Coș glisant BundleStack cu upsell-uri, bară de progres și deschidere automată la adăugare.",
+  "storefront.cartDrawer.heading": "Titlul sertarului",
+  "storefront.cartDrawer.subtitle": "Subtitlul sertarului",
+  "storefront.cartDrawer.upsellTitle": "Titlul upsell-ului",
+  "storefront.cartDrawer.showProgress": "Afișează bara de progres în sertar",
+  "storefront.cartDrawer.progressThreshold": "Pragul de progres al sertarului",
+  "storefront.cartDrawer.emptyText": "Mesaj pentru coș gol",
+  "storefront.cartDrawer.openOnAdd": "Deschide sertarul după adăugarea în coș",
+  "storefront.checkoutUpsell.title": "Upsell la finalizarea comenzii",
+  "storefront.checkoutUpsell.desc":
+    "Upsell-uri de produs cu un clic pe pagina de finalizare a comenzii și pe pagina de mulțumire.",
+  "storefront.checkoutUpsell.heading":
+    "Titlul upsell-ului la finalizarea comenzii",
+  "storefront.checkoutUpsell.description":
+    "Descrierea upsell-ului la finalizarea comenzii",
+  "storefront.checkoutUpsell.productIds":
+    "Produsele pentru upsell la finalizarea comenzii",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Produse oferite ca suplimente cu un clic în timpul finalizării comenzii.",
+  "storefront.checkoutUpsell.showInCheckout":
+    "Afișează în timpul finalizării comenzii",
+  "storefront.checkoutUpsell.showOnThankYou": "Afișează pe pagina de mulțumire",
+  "storefront.checkoutUpsell.thankYouTitle": "Titlul paginii de mulțumire",
+  "storefront.checkoutUpsell.thankYouDescription":
+    "Descrierea paginii de mulțumire",
+  "storefront.checkoutUpsell.thankYouProductIds":
+    "Produsele de pe pagina de mulțumire",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Produse oferite ca upsell-uri post-cumpărare cu un clic pe pagina de mulțumire.",
+  "storefront.customCss.title": "CSS personalizat",
+  "storefront.customCss.desc":
+    "Vizează clasele de vitrină BundleStack pentru a se potrivi cu tema ta. CSS-ul nesigur este eliminat automat.",
+  "storefront.customCss.code": "Reguli CSS",
+  "storefront.customHtml.title": "HTML personalizat",
+  "storefront.customHtml.desc":
+    "Injectează HTML personalizat în vitrină. Scripturile și manipulatoarele de evenimente sunt eliminate automat.",
+  "storefront.customHtml.code": "Fragment HTML",
+  "storefront.customHtml.placement": "Amplasarea HTML",
+  "storefront.customHtml.top": "În partea de sus a paginii",
+  "storefront.customHtml.bottom": "În partea de jos a paginii",
+  "storefront.customHtml.afterAnnouncement": "Sub bara de anunțuri",
+  "storefront.popup.title": "Pop-up-uri",
+  "storefront.popup.desc":
+    "Pop-up de campanie cu întârziere, frecvență și link configurabile.",
+  "storefront.popup.heading": "Titlul pop-up-ului",
+  "storefront.popup.body": "Corpul pop-up-ului",
+  "storefront.popup.buttonText": "Textul butonului",
+  "storefront.popup.buttonUrl": "URL-ul butonului",
+  "storefront.popup.delaySeconds": "Întârziere (secunde)",
+  "storefront.popup.frequency": "Frecvență",
+  "storefront.popup.session": "O dată pe sesiune",
+  "storefront.popup.once": "O dată pe client",
+  "storefront.popup.always": "La fiecare vizită",
+  "storefront.stickyCart.title": "Coș fix",
+  "storefront.stickyCart.desc":
+    "Buton de coș persistent afișat în partea de jos a vitrinei.",
+  "storefront.stickyCart.text": "Textul butonului",
+  "storefront.customRules.title": "Reguli personalizate",
+  "storefront.customRules.desc":
+    "Afișează sau ascunde funcțiile vitrinei în funcție de totalul coșului, cantitate, URL, produs, limbă sau monedă.",
+  "storefront.customRules.addRule": "Adaugă regulă",
+  "storefront.customRules.remove": "Elimină regula",
+  "storefront.customRules.feature": "Funcție",
+  "storefront.customRules.condition": "Condiție",
+  "storefront.customRules.operator": "Operator de comparație",
+  "storefront.customRules.value": "Valoare",
+  "storefront.customRules.ruleHelp":
+    "Toate regulile pentru o funcție trebuie să se potrivească. Fără reguli, funcția este întotdeauna eligibilă.",
+  "storefront.customRules.feature.announcementBar": "Bara de anunțuri",
+  "storefront.customRules.feature.progressBar": "Bara de progres",
+  "storefront.customRules.feature.cartDrawer": "Sertarul coșului",
+  "storefront.customRules.feature.popup": "Pop-up-uri",
+  "storefront.customRules.feature.stickyCart": "Coș fix",
+  "storefront.customRules.feature.checkoutUpsell":
+    "Upsell la finalizarea comenzii",
+  "storefront.customRules.condition.cart_total": "Totalul coșului",
+  "storefront.customRules.condition.cart_quantity": "Cantitatea din coș",
+  "storefront.customRules.condition.url_contains": "URL conține",
+  "storefront.customRules.condition.product_id": "ID produs",
+  "storefront.customRules.condition.locale": "Limbă",
+  "storefront.customRules.condition.currency": "Monedă",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "este egal cu",
+  "storefront.customRules.operator.neq": "nu este egal cu",
+  "storefront.customRules.operator.contains": "conține",
+  "storefront.multiCurrency.title": "Multimonedă",
+  "storefront.multiCurrency.desc":
+    "Formatează prețurile în moneda Shopify activă a cumpărătorului.",
+  "storefront.multiLanguage.title": "Multilingv",
+  "storefront.multiLanguage.desc":
+    "Afișează textul tradus al barei de anunțuri în funcție de limba vitrinei.",
+  "storefront.multiLanguage.locales": "Limbi (separate prin virgulă)",
+  "storefront.multiLanguage.translationsHint":
+    "Adaugă traduceri în setările barei de anunțuri folosind linii limbă: text.",
+  "analytics.title": "Analize",
+  "analytics.subtitle":
+    "Performanța funnel-ului, atribuirea recomandărilor și sugestii de optimizare din vitrină și promoții.",
+  "analytics.proRequired":
+    "Analizele avansate sunt incluse în planul Pro. Planul tău actual este {current}.",
+  "analytics.days": "Ultimele {days} zile",
+  "analytics.funnelTitle": "Performanța funnel-ului",
+  "analytics.funnelSubtitle":
+    "Impresii → clicuri → adăugări în coș → finalizări de comandă → răscumpărări.",
+  "analytics.impressions": "Impresii",
+  "analytics.clicks": "Clicuri",
+  "analytics.addToCarts": "Adăugări în coș",
+  "analytics.checkouts": "Finalizări de comandă",
+  "analytics.redemptions": "Răscumpărări",
+  "analytics.ctr": "Rată de clic",
+  "analytics.atcRate": "Rată de adăugare în coș",
+  "analytics.checkoutRate": "Rată de finalizare",
+  "analytics.redemptionRate": "Rată de răscumpărare",
+  "analytics.conversionRate": "Rată de conversie",
+  "analytics.funnelEmpty":
+    "Încă nu există evenimente de funnel. Evenimentele apar când cumpărătorii interacționează cu oferte, recomandări, suplimente și widget-uri de vitrină.",
+  "analytics.recommendationTitle": "Performanța recomandărilor",
+  "analytics.recommendationSubtitle":
+    "Atribuire pe tip de ofertă, inclusiv recomandări AI, suplimente, livrare gratuită și cumpărate frecvent împreună.",
+  "analytics.recommendationEmpty":
+    "Încă nu există date de recomandare. Activează o ofertă Pro de recomandare sau un supliment pentru a începe colectarea atribuirii.",
+  "analytics.type": "Tip de ofertă",
+  "analytics.revenue": "Venit atribuit",
+  "analytics.source": "Sursă",
+  "analytics.storefrontWidgets": "Widget-uri de vitrină",
+  "analytics.suggestionsTitle": "Sugestii de optimizare",
+  "analytics.suggestionsSubtitle":
+    "Pași următori automați bazați pe performanța funnel-ului și a ofertelor.",
+  "analytics.suggestionsEmpty":
+    "Nicio sugestie momentan. Menține ofertele active pentru a colecta suficientă activitate.",
+  "analytics.severity.high": "Prioritate ridicată",
+  "analytics.severity.medium": "Oportunitate",
+  "analytics.severity.low": "Sfat",
+  "analytics.suggestion.lowCtr": "Îmbunătățește vizibilitatea ofertei",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} primește impresii, dar puține clicuri (CTR {rate}). Încearcă o etichetă panglică mai puternică sau un titlu mai clar.",
+  "analytics.suggestion.lowAtc": "Consolidează oferta",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} are o rată de adăugare în coș de {rate}. Ia în considerare o reducere mai mare sau un pachet cu un produs complementar.",
+  "analytics.suggestion.lowCheckout": "Adaugă stimulente după adăugarea în coș",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Cumpărătorii adaugă în coș, dar doar {rate} ajung la finalizarea comenzii. Activează sertarul coșului cu un upsell sau un prag de livrare gratuită.",
+  "analytics.suggestion.noAi": "Activează recomandările AI",
+  "analytics.suggestion.noAiDetail":
+    "Nu există oferte de recomandare AI active. Adaugă recomandări de produse complementare pentru a crește valoarea medie a comenzii.",
+  "analytics.suggestion.noAddOns": "Oferă suplimente de produs",
+  "analytics.suggestion.noAddOnsDetail":
+    "Adaugă suplimente de ambalaj cadou, garanție sau procesare prioritară pentru a crește valoarea comenzii cu un clic.",
+  "analytics.suggestion.noFreeShipping": "Adaugă un prag de livrare gratuită",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Livrarea gratuită este un stimulent dovedit pentru finalizarea coșului. Creează o ofertă Pro de livrare gratuită pentru a încuraja coșuri mai mari.",
+  "analytics.suggestion.bestType": "Extinde cea mai bună ofertă",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} generează cele mai multe conversii ({rate}). Evidențiaz-o în bara de anunțuri sau în sertarul coșului.",
+  "analytics.suggestion.actionPromotions": "Gestionează ofertele",
+  "analytics.suggestion.actionStorefront": "Deschide setările vitrinei",
+  "analytics.suggestion.actionAddOffer": "Creează ofertă",
+  "report.checkouts": "Finalizări de comandă",
+  "report.checkoutRate": "Rată de finalizare",
+  "report.funnelTitle": "Funnel de conversie",
+  "report.funnelImpressions": "Impresii",
+  "report.funnelClicks": "Clicuri",
+  "report.funnelAddToCarts": "Adăugări în coș",
+  "report.funnelCheckouts": "Finalizări de comandă",
+  "report.funnelRedemptions": "Răscumpărări",
 };

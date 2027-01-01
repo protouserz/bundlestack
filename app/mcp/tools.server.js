@@ -29,7 +29,7 @@ import { planIncludesPromotionType } from "../models/promotion-access.server";
 import { PROMOTION_TYPES } from "../models/promotion.types";
 import prisma from "../db.server";
 import { planAllowsMcp, shopAllowsMcp } from "./access.server";
-import { runAgentRequest } from "./agent.server";
+import { agentConfigured, runAgentRequest } from "./agent.server";
 import {
   asBoolean,
   asRecord,
@@ -323,6 +323,15 @@ export const MCP_TOOLS = [
     },
   },
 ];
+
+export function getMcpTools() {
+  if (agentConfigured()) {
+    return MCP_TOOLS;
+  }
+
+  return MCP_TOOLS.filter((tool) => tool.name !== "assistant");
+}
+
 const WRITE_TOOLS = new Set([
   "create_quantity_offer",
   "create_bogo_offer",

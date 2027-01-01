@@ -54,7 +54,7 @@ export const ja = {
   "dashboard.reportingPeriod": "集計期間: {range}",
   "dashboard.promotionsAndCoupons": "プロモーションとクーポン",
   "dashboard.promotionsPaid":
-    "まとめ買い特典、無料ギフト、ミックス＆マッチ、バンドルビルダー、よく一緒に購入される商品、チェックアウト割引コード。",
+    "BOGO、無料ギフト、ミックス＆マッチ、バンドルビルダー、よく一緒に購入される商品、AI レコメンデーション、商品アドオン、送料無料、チェックアウト割引コード。",
   "dashboard.promotionsFree":
     "BOGO、無料ギフト、ミックス＆マッチ、バンドルビルダー、よく一緒に購入、チェックアウト割引コードが含まれます。購入者は商品ページでミックス＆マッチの各商品を選びます。",
   "dashboard.refreshStats": "利用状況を更新",
@@ -478,7 +478,7 @@ export const ja = {
   "billing.hosted":
     "プラン変更は Shopify のホストされたプランページを使います。下のサポートを開き、Shopify 管理画面で月額 $2 の請求を承認してください。",
   "billing.intro":
-    "このアプリは、すべてのオファー タイプ、レポート、A/B のテストを無料で利用できます。 Pro ではメール サポートと AI アシスタント アクセス (MCP) が月額 2 ドルで追加され、Shopify を通じて 30 日サイクルで請求されます。いつでもキャンセルできます。",
+    "無料プランにはコアオファー、レポート、A/B テストが含まれます。Pro ではカートドロワーのアップセル、チェックアウトアップセル、アナウンスメントバー、カスタム CSS/HTML、ポップアップ、カスタムルール、AI レコメンデーション、商品アドオン、送料無料、ファネル分析、メールサポート、AI アシスタントアクセス（MCP）が月額 $2 で利用でき、Shopify を通じて 30 日サイクルで請求されます。いつでもキャンセルできます。",
   "billing.current": "現在のプラン",
   "billing.plan": "プラン",
   "billing.monthly": "月額料金",
@@ -487,12 +487,12 @@ export const ja = {
   "billing.active": "有効: {name}",
   "billing.plans": "料金プラン",
   "billing.plansIntro":
-    "無料には、数量制限、BOGO、無料ギフト、ミックス＆マッチ、バンドル ビルダー、アップセル、クーポン、リボン バッジ、Subscribe & Save、プログレッシブ ギフト、カスタム レイアウト、オファー レポート、および A/B のテストが含まれます。 Pro プランでは、メール サポートと AI アシスタント アクセス (MCP) が追加されます。Shopify で月額 2 ドルの請求を承認します。再インストールせずに、いつでも無料に戻すことができます。",
+    "無料には、数量割引、BOGO、無料ギフト、ミックス＆マッチ、バンドルビルダー、アップセル、クーポン、リボンバッジ、Subscribe & Save、プログレッシブギフト、カスタムレイアウト、オファーレポート、A/B テストが含まれます。Pro では、ストアフロントのカスタマイズ（アナウンスメントバー、カートドロワー、チェックアウトアップセル、カスタム CSS/HTML、ポップアップ、固定カート、カスタムルール）、AI レコメンデーション、商品アドオン、送料無料、高度なファネル分析、メールサポート、AI アシスタントアクセス（MCP）が追加されます — Shopify で月額 $2 の料金を承認してください。",
   "billing.how": "請求の仕組み",
   "billing.howFree":
     "無料には、無制限の数量ブレイク、BOGO、無料ギフト、バンドル ビルダー オファー、ミックス アンド マッチ、商品ページとカートのアップセル、クーポン、リボン バッジ、Subscribe & Save、プログレッシブ ギフト、ブランド カラーを使用した行/ラップ/積み重ねレイアウト、写真タグ、オファー レポート、A/B テスト、自動 Shopify 割引、スケジュール設定、店舗健全性モニターが含まれます。",
   "billing.howPro":
-    "Pro は月額 2 ドルで、電子メールによるカスタマー サポートと AI アシスタントへの MCP アクセスが追加されます — Shopify で請求を承認します（自動的に請求されません）",
+    "Pro は月額 $2 で、ストアフロントのカスタマイズ、チェックアウトアップセル、AI レコメンデーション、商品アドオン、送料無料、高度な分析、メールによるカスタマーサポート、AI アシスタント向け MCP アクセスが追加されます — Shopify で料金を承認してください（自動請求ではありません）",
   "billing.howReturn": "このページからいつでも無料プランに戻せます",
   "billing.howRedemptions":
     "割引の利用回数は、同期済みの Shopify 自動割引から集計されます",
@@ -510,7 +510,8 @@ export const ja = {
   "billing.currentBadge": "現在のプラン",
   "billing.freeCap":
     "コアオファー、レポートとA/Bのテスト、バッジ、サブスクリプション、ギフトとレイアウト",
-  "billing.proCap": "メールサポートと AI アシスタント (MCP)",
+  "billing.proCap":
+    "ストアフロントのカスタマイズ、チェックアウトアップセル、分析、メールサポート＆AI アシスタント（MCP）",
   "billing.freeF0":
     "数量無制限のブレイク、BOGO、組み合わせ、バンドルビルダー、無料ギフト",
   "billing.freeF1":
@@ -523,9 +524,12 @@ export const ja = {
   "billing.freeF5":
     "自動 Shopify 割引同期、スケジュール設定、店舗の健全性モニター",
   "billing.proF0": "無料プランのすべて",
-  "billing.proF1": "メールでのカスタマーサポート",
-  "billing.proF2": "AI アシスタントを接続（MCP）",
-  "billing.proF3": "オファー設定に関する質問へのサポート",
+  "billing.proF1":
+    "カートドロワー、アナウンスメントバー、ポップアップ＆カスタム CSS/HTML",
+  "billing.proF2":
+    "チェックアウトアップセル、AI レコメンデーション、アドオン＆送料無料",
+  "billing.proF3":
+    "ファネル分析、レコメンドのアトリビューション＆カスタムルール",
   "support.title": "サポート",
   "support.thanks":
     "ありがとうございます。メッセージを受け取りました。返信が必要な場合は、Shopify スタッフアカウントのメールアドレスを使います。",
@@ -624,7 +628,8 @@ export const ja = {
   "connect.revoke": "取り消す",
   "connect.proRequired":
     "AI アシスタントの接続は Pro プラン（月額 $2）に含まれています。アップグレードして Claude、ChatGPT、Cursor、その他の MCP クライアントを接続してください。",
-  "billing.proF4": "いつでもキャンセルまたは無料に戻ることができます",
+  "billing.proF4":
+    "メールサポート、AI アシスタント（MCP）＆いつでもキャンセル可能",
   "offers.abTitle": "A/B テスト",
   "offers.abHelp":
     "買い物客を現在の階層 (バリアント A) と 2 番目の階層セット (バリアント B) に分割します。各訪問者は同じバリアントを保持し、チェックアウトでは一致する Shopify Function 割引が適用されます。",
@@ -663,4 +668,251 @@ export const ja = {
   "report.dailyTitle": "毎日の閲覧数 (過去 30 日間)",
   "report.variantA": "バリアント A",
   "report.viewsLower": "ビュー",
+  "nav.storefront": "ストアフロント",
+  "nav.analytics": "分析",
+  "promotions.ai_recommendation": "AI レコメンデーション",
+  "promotions.aiRecommendationShort": "AI レコメンド",
+  "promotions.aiRecommendationDesc":
+    "商品ページ、カート、チェックアウトでスマートな商品レコメンドを表示。割引の追加も可能です。",
+  "promotions.aiRecommendationExample": "コーデを完成させる · 10% オフ",
+  "promotions.add_on": "商品アドオン",
+  "promotions.addOnShort": "アドオン",
+  "promotions.addOnDesc":
+    "ギフトラッピング、優先処理、配送補償、保証、サブスクリプションのアップグレードなどのワンクリックアドオン。",
+  "promotions.addOnExample": "ギフトラッピング · $4.99",
+  "promotions.free_shipping": "送料無料",
+  "promotions.freeShippingShort": "送料",
+  "promotions.freeShippingDesc":
+    "カートの金額または商品数が基準に達すると送料無料が適用されます。",
+  "promotions.freeShippingExample": "$50 以上で送料無料",
+  "promotions.summaryAi": "レコメンド {count} 件 · {placement}",
+  "promotions.summaryAddOn": "{type} アドオン",
+  "promotions.summaryFreeShipping": "送料無料オファー",
+  "promotions.aiMode": "レコメンド戦略",
+  "promotions.aiModeComplementary": "補完商品",
+  "promotions.aiModeFbt": "よく一緒に購入される商品",
+  "promotions.aiModeTrending": "人気上昇中",
+  "promotions.placement": "配置",
+  "promotions.placementProduct": "商品ページ",
+  "promotions.placementCart": "カートドロワー",
+  "promotions.placementCheckout": "チェックアウト / サンキュー",
+  "promotions.maxRecommendations": "最大レコメンド数",
+  "promotions.anchorProductsHelp": "AI レコメンデーションを表示する商品。",
+  "promotions.recommendedProductsHelp":
+    "基準商品と一緒に AI がレコメンドする商品。",
+  "promotions.addonType": "アドオンの種類",
+  "promotions.addonGiftWrap": "ギフトラッピング",
+  "promotions.addonPriorityProcessing": "優先処理",
+  "promotions.addonShippingProtection": "配送補償",
+  "promotions.addonWarranty": "保証",
+  "promotions.addonSubscriptionUpgrade": "サブスクリプションのアップグレード",
+  "promotions.addonHeadline": "アドオンの見出し",
+  "promotions.addonDescription": "アドオンの説明",
+  "promotions.addonHelper":
+    "カートとチェックアウトで提供するワンクリックアドオン。上で選択した商品がアドオン商品です。",
+  "promotions.freeShippingHeadline": "送料無料の見出し",
+  "promotions.freeShippingProductsHelp":
+    "送料無料に必要な任意の商品。空欄にするとストア全体に適用されます。",
+  "promotions.freeShippingThresholdHelp":
+    "最低金額、最低数量、またはその両方を設定します。両方空欄にするとすべての注文で送料無料になります。",
+  "storefront.title": "ストアフロントのカスタマイズ",
+  "storefront.subtitle":
+    "アナウンスメントバー、カートドロワー、チェックアウトアップセル、カスタム CSS/HTML、ポップアップ、固定カート、カスタムルール。",
+  "storefront.proRequired":
+    "ストアフロントのカスタマイズは Pro プランに含まれます。現在のプランは {current} です。",
+  "storefront.intro":
+    "Pro のストアフロント体験を設定します。変更は BundleStack に保存され、ストアフロントとチェックアウトにすぐ同期されます。",
+  "storefront.saved": "ストアフロント設定を保存しました。",
+  "storefront.save": "ストアフロント設定を保存",
+  "storefront.previewNote":
+    "ショップが Pro プランになるまで、Pro 機能はストアフロントに表示されません。",
+  "storefront.announcementBar.title": "アナウンスメントバー",
+  "storefront.announcementBar.desc":
+    "ストア上部のバナー。任意のリンク、閉じるボタン、商品/カートターゲティングに対応。",
+  "storefront.enable": "この機能を有効にする",
+  "storefront.announcementBar.text": "お知らせテキスト",
+  "storefront.announcementBar.linkText": "リンクテキスト",
+  "storefront.announcementBar.linkUrl": "リンク URL",
+  "storefront.announcementBar.backgroundColor": "背景色",
+  "storefront.announcementBar.textColor": "文字色",
+  "storefront.announcementBar.dismissible": "閉じるボタン付き",
+  "storefront.announcementBar.showOn": "表示場所",
+  "storefront.announcementBar.showAll": "すべてのページ",
+  "storefront.announcementBar.showHome": "ホームページ",
+  "storefront.announcementBar.showProduct": "商品ページ",
+  "storefront.announcementBar.showCart": "カートページ",
+  "storefront.announcementBar.translations":
+    "翻訳（ロケール: テキスト、1 行に 1 件）",
+  "storefront.announcementBar.translationsHelp":
+    "例: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "プログレスバー",
+  "storefront.progressBar.desc":
+    "アナウンスメントバーとカートドロワーに表示される送料無料またはギフト解除のメーター。",
+  "storefront.progressBar.targetType": "進捗の対象",
+  "storefront.progressBar.spend": "カート金額",
+  "storefront.progressBar.quantity": "商品数",
+  "storefront.progressBar.threshold": "目標値",
+  "storefront.progressBar.message": "進捗メッセージ",
+  "storefront.progressBar.achievedMessage": "達成メッセージ",
+  "storefront.progressBar.showPercentage": "パーセンテージを表示",
+  "storefront.cartDrawer.title": "カートドロワー",
+  "storefront.cartDrawer.desc":
+    "アップセル、プログレスバー、追加時に開く動作を備えた BundleStack のスライドオーバーカート。",
+  "storefront.cartDrawer.heading": "ドロワーのタイトル",
+  "storefront.cartDrawer.subtitle": "ドロワーのサブタイトル",
+  "storefront.cartDrawer.upsellTitle": "アップセルのタイトル",
+  "storefront.cartDrawer.showProgress": "ドロワーにプログレスバーを表示",
+  "storefront.cartDrawer.progressThreshold": "ドロワーの進捗目標値",
+  "storefront.cartDrawer.emptyText": "空のカートメッセージ",
+  "storefront.cartDrawer.openOnAdd": "カートに追加後にドロワーを開く",
+  "storefront.checkoutUpsell.title": "チェックアウトアップセル",
+  "storefront.checkoutUpsell.desc":
+    "チェックアウトページとサンキューページでのワンクリック商品アップセル。",
+  "storefront.checkoutUpsell.heading": "チェックアウトアップセルのタイトル",
+  "storefront.checkoutUpsell.description": "チェックアウトアップセルの説明",
+  "storefront.checkoutUpsell.productIds": "チェックアウトアップセル商品",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "チェックアウト中にワンクリック追加商品として提供される商品。",
+  "storefront.checkoutUpsell.showInCheckout": "チェックアウト中に表示",
+  "storefront.checkoutUpsell.showOnThankYou": "サンキューページに表示",
+  "storefront.checkoutUpsell.thankYouTitle": "サンキューページのタイトル",
+  "storefront.checkoutUpsell.thankYouDescription": "サンキューページの説明",
+  "storefront.checkoutUpsell.thankYouProductIds": "サンキューページの商品",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "サンキューページで購入後ワンクリックアップセルとして提供される商品。",
+  "storefront.customCss.title": "カスタム CSS",
+  "storefront.customCss.desc":
+    "テーマに合わせて BundleStack ストアフロントのクラスを指定します。安全でない CSS は自動的に削除されます。",
+  "storefront.customCss.code": "CSS ルール",
+  "storefront.customHtml.title": "カスタム HTML",
+  "storefront.customHtml.desc":
+    "ストアフロントにカスタム HTML を挿入します。スクリプトとイベントハンドラーは自動的に削除されます。",
+  "storefront.customHtml.code": "HTML スニペット",
+  "storefront.customHtml.placement": "HTML の配置",
+  "storefront.customHtml.top": "ページ上部",
+  "storefront.customHtml.bottom": "ページ下部",
+  "storefront.customHtml.afterAnnouncement": "アナウンスメントバーの下",
+  "storefront.popup.title": "ポップアップ",
+  "storefront.popup.desc":
+    "表示頻度とリンクを設定できる、遅延表示型のキャンペーンポップアップ。",
+  "storefront.popup.heading": "ポップアップのタイトル",
+  "storefront.popup.body": "ポップアップ本文",
+  "storefront.popup.buttonText": "ボタンテキスト",
+  "storefront.popup.buttonUrl": "ボタン URL",
+  "storefront.popup.delaySeconds": "遅延（秒）",
+  "storefront.popup.frequency": "表示頻度",
+  "storefront.popup.session": "セッションごとに 1 回",
+  "storefront.popup.once": "顧客ごとに 1 回",
+  "storefront.popup.always": "毎回の訪問時",
+  "storefront.stickyCart.title": "固定カート",
+  "storefront.stickyCart.desc":
+    "ストアフロントの下部に常時表示されるカートボタン。",
+  "storefront.stickyCart.text": "ボタンテキスト",
+  "storefront.customRules.title": "カスタムルール",
+  "storefront.customRules.desc":
+    "カート合計、数量、URL、商品、ロケール、通貨に基づいてストアフロント機能の表示/非表示を切り替えます。",
+  "storefront.customRules.addRule": "ルールを追加",
+  "storefront.customRules.remove": "ルールを削除",
+  "storefront.customRules.feature": "機能",
+  "storefront.customRules.condition": "条件",
+  "storefront.customRules.operator": "演算子",
+  "storefront.customRules.value": "値",
+  "storefront.customRules.ruleHelp":
+    "機能のすべてのルールが一致する必要があります。ルールがない場合、機能は常に対象になります。",
+  "storefront.customRules.feature.announcementBar": "アナウンスメントバー",
+  "storefront.customRules.feature.progressBar": "プログレスバー",
+  "storefront.customRules.feature.cartDrawer": "カートドロワー",
+  "storefront.customRules.feature.popup": "ポップアップ",
+  "storefront.customRules.feature.stickyCart": "固定カート",
+  "storefront.customRules.feature.checkoutUpsell": "チェックアウトアップセル",
+  "storefront.customRules.condition.cart_total": "カート合計",
+  "storefront.customRules.condition.cart_quantity": "カート数量",
+  "storefront.customRules.condition.url_contains": "URL に含む文字列",
+  "storefront.customRules.condition.product_id": "商品 ID",
+  "storefront.customRules.condition.locale": "ロケール",
+  "storefront.customRules.condition.currency": "通貨",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "一致",
+  "storefront.customRules.operator.neq": "不一致",
+  "storefront.customRules.operator.contains": "含む",
+  "storefront.multiCurrency.title": "マルチ通貨",
+  "storefront.multiCurrency.desc":
+    "買い物客の有効な Shopify 通貨で価格をフォーマットします。",
+  "storefront.multiLanguage.title": "多言語",
+  "storefront.multiLanguage.desc":
+    "ストアフロントのロケールに応じて翻訳されたアナウンスメントバーの文言を配信します。",
+  "storefront.multiLanguage.locales": "ロケール（カンマ区切り）",
+  "storefront.multiLanguage.translationsHint":
+    "アナウンスメントバー設定で「ロケール: テキスト」の行を追加して翻訳を設定します。",
+  "analytics.title": "分析",
+  "analytics.subtitle":
+    "ストアフロントとプロモーションからのファネルパフォーマンス、レコメンドのアトリビューション、最適化の提案。",
+  "analytics.proRequired":
+    "高度な分析は Pro プランに含まれます。現在のプランは {current} です。",
+  "analytics.days": "過去 {days} 日間",
+  "analytics.funnelTitle": "ファネルのパフォーマンス",
+  "analytics.funnelSubtitle":
+    "インプレッション → クリック → カート追加 → チェックアウト → 利用回数。",
+  "analytics.impressions": "インプレッション",
+  "analytics.clicks": "クリック数",
+  "analytics.addToCarts": "カート追加",
+  "analytics.checkouts": "チェックアウト",
+  "analytics.redemptions": "利用回数",
+  "analytics.ctr": "クリック率",
+  "analytics.atcRate": "カート追加率",
+  "analytics.checkoutRate": "チェックアウト率",
+  "analytics.redemptionRate": "利用率",
+  "analytics.conversionRate": "コンバージョン率",
+  "analytics.funnelEmpty":
+    "ファネルイベントはまだありません。買い物客がオファー、レコメンド、アドオン、ストアフロントウィジェットを操作するとイベントが表示されます。",
+  "analytics.recommendationTitle": "レコメンドのパフォーマンス",
+  "analytics.recommendationSubtitle":
+    "AI レコメンデーション、アドオン、送料無料、よく一緒に購入される商品など、オファーの種類別のアトリビューション。",
+  "analytics.recommendationEmpty":
+    "レコメンドデータはまだありません。Pro のレコメンドまたはアドオンオファーを有効にしてアトリビューションの収集を開始してください。",
+  "analytics.type": "オファーの種類",
+  "analytics.revenue": "アトリビューション売上",
+  "analytics.source": "ソース",
+  "analytics.storefrontWidgets": "ストアフロントウィジェット",
+  "analytics.suggestionsTitle": "最適化の提案",
+  "analytics.suggestionsSubtitle":
+    "ファネルとオファーのパフォーマンスに基づく自動の次のステップ。",
+  "analytics.suggestionsEmpty":
+    "現在提案はありません。オファーを公開したままにして十分なアクティビティを収集してください。",
+  "analytics.severity.high": "優先度: 高",
+  "analytics.severity.medium": "改善のチャンス",
+  "analytics.severity.low": "ヒント",
+  "analytics.suggestion.lowCtr": "オファーの露出を改善",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} はインプレッションはありますがクリックが少ないです（CTR {rate}）。より目立つリボンバッジや明確な見出しを試してください。",
+  "analytics.suggestion.lowAtc": "オファーを強化",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} のカート追加率は {rate} です。割引率を上げるか、補完商品とのバンドルを検討してください。",
+  "analytics.suggestion.lowCheckout": "カート追加後のインセンティブを追加",
+  "analytics.suggestion.lowCheckoutDetail":
+    "買い物客はカートに追加しますが、チェックアウトに進むのは {rate} のみです。アップセル付きのカートドロワーまたは送料無料のしきい値を有効にしてください。",
+  "analytics.suggestion.noAi": "AI レコメンデーションを有効にする",
+  "analytics.suggestion.noAiDetail":
+    "有効な AI レコメンデーションオファーがありません。補完商品のレコメンドを追加して平均注文額を高めましょう。",
+  "analytics.suggestion.noAddOns": "商品アドオンを提供",
+  "analytics.suggestion.noAddOnsDetail":
+    "ギフトラッピング、保証、優先処理などのアドオンを追加して、ワンクリックで注文額をアップ。",
+  "analytics.suggestion.noFreeShipping": "送料無料のしきい値を追加",
+  "analytics.suggestion.noFreeShippingDetail":
+    "送料無料はカート完了率を高める実績あるインセンティブです。Pro の送料無料オファーを作成して、より大きなカートを促しましょう。",
+  "analytics.suggestion.bestType": "最も成果の高いオファーを拡大",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} が最も多くのコンバージョンを生んでいます（{rate}）。アナウンスメントバーやカートドロワーで目立たせましょう。",
+  "analytics.suggestion.actionPromotions": "オファーを管理",
+  "analytics.suggestion.actionStorefront": "ストアフロント設定を開く",
+  "analytics.suggestion.actionAddOffer": "オファーを作成",
+  "report.checkouts": "チェックアウト",
+  "report.checkoutRate": "チェックアウト率",
+  "report.funnelTitle": "コンバージョンファネル",
+  "report.funnelImpressions": "インプレッション",
+  "report.funnelClicks": "クリック数",
+  "report.funnelAddToCarts": "カート追加",
+  "report.funnelCheckouts": "チェックアウト",
+  "report.funnelRedemptions": "利用回数",
 };

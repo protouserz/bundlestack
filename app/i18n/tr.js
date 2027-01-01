@@ -55,7 +55,7 @@ export const tr = {
   "dashboard.reportingPeriod": "Raporlama dönemi: {range}",
   "dashboard.promotionsAndCoupons": "Promosyonlar ve kuponlar",
   "dashboard.promotionsPaid":
-    "BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucular, sık birlikte alınanlar ve ödeme indirim kodları.",
+    "BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucular, sık birlikte alınanlar, yapay zeka önerileri, ürün eklentileri, ücretsiz kargo ve ödeme indirim kodları.",
   "dashboard.promotionsFree":
     "BOGO, ücretsiz hediyeler, mix and match, paket oluşturucular, sıkça birlikte alınanlar ve ödeme indirim kodları dahildir. Alıcılar ürün sayfasında her mix and match parçasını seçer.",
   "dashboard.refreshStats": "Kullanım istatistiklerini yenile",
@@ -478,7 +478,7 @@ export const tr = {
   "billing.hosted":
     "Plan değişiklikleri Shopify'ın barındırılan plan sayfasını kullanır. Shopify yönetiminde $2/ay ücreti onaylamak için aşağıdaki Destek'i açın.",
   "billing.intro":
-    "Uygulama, her türlü teklif türü, raporlama ve A/B test ile ücretsizdir. Pro, ayda 2 ABD Doları karşılığında e-posta desteği ve AI asistanı erişimi (MCP) ekler ve 30 günlük bir döngüyle Shopify üzerinden faturalandırılır. İstediğiniz zaman iptal edin.",
+    "Ücretsiz; temel teklifleri, raporlamayı ve A/B testini içerir. Pro, sepette ek satışlı sepet çekmecesini, ödeme ek satışlarını, duyuru çubuklarını, özel CSS/HTML'yi, açılır pencereleri, özel kuralları, yapay zeka önerilerini, ürün eklentilerini, ücretsiz kargoyu, huni analitiğini, e-posta desteğini ve yapay zeka asistanı erişimini (MCP) ayda $2 karşılığında açar; ödeme Shopify üzerinden 30 günlük döngüyle faturalandırılır. İstediğiniz zaman iptal edin.",
   "billing.current": "Mevcut plan",
   "billing.plan": "Plan",
   "billing.monthly": "Aylık fiyat",
@@ -487,12 +487,12 @@ export const tr = {
   "billing.active": "Aktif: {name}",
   "billing.plans": "Fiyat planları",
   "billing.plansIntro":
-    "Ücretsiz; adet aralarını, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucular, ek satışlar, kuponlar, şerit rozetler, Subscribe & Save, aşamalı hediyeler, özel düzenler, teklif raporlama ve A/B testlerini içerir. Profesyonel plan, e-posta desteği ve AI asistanı erişimi (MCP) ekler; Shopify cinsinden aylık 2 ABD doları tutarındaki ücreti onaylayın. Yeniden yüklemeye gerek kalmadan istediğiniz zaman Ücretsiz'e dönebilirsiniz.",
+    "Ücretsiz; miktar aralıklarını, BOGO, ücretsiz hediyeler, karıştır ve eşleştir, paket oluşturucular, ek satışlar, kuponlar, şerit rozetler, Subscribe & Save, aşamalı hediyeler, özel düzenler, teklif raporlama ve A/B testini içerir. Pro; vitrin özelleştirmesi (duyuru çubuğu, sepet çekmecesi, ödeme ek satışı, özel CSS/HTML, açılır pencereler, yapışkan sepet, özel kurallar), yapay zeka önerileri, ürün eklentileri, ücretsiz kargo, gelişmiş huni analitiği, e-posta desteği ve yapay zeka asistanı erişimi (MCP) ekler — aylık $2 ücretini Shopify üzerinden onaylayın.",
   "billing.how": "Faturalama nasıl çalışır",
   "billing.howFree":
     "Ücretsiz, sınırsız sayıda ara, BOGO, ücretsiz hediye ve paket oluşturucu teklifleri, karıştır ve eşleştir, ürün sayfası ve sepette ek satışlar, kuponlar, şerit rozetler, Subscribe & Save, aşamalı hediyeler, marka renkleriyle sıra/sarma/yığılmış düzenler, fotoğraf etiketleri, teklif raporlama, A/B testi, otomatik Shopify indirimleri, planlama ve mağaza sağlığı izlemeyi içerir",
   "billing.howPro":
-    "Pro, ayda 2 ABD dolarıdır ve AI asistanları için e-postayla müşteri desteği ve MCP erişimi ekler; ücreti Shopify olarak onaylayın (otomatik olarak faturalandırılmaz)",
+    "Pro ayda $2'dır ve vitrin özelleştirmesi, ödeme ek satışları, yapay zeka önerileri, ürün eklentileri, ücretsiz kargo, gelişmiş analitik, e-postayla müşteri desteği ve AI asistanları için MCP erişimi ekler — ücreti Shopify olarak onaylayın (otomatik olarak faturalandırılmaz)",
   "billing.howReturn": "Bu sayfadan istediğiniz zaman Ücretsiz'e dönün",
   "billing.howRedemptions":
     "İndirim kullanımları senkronize Shopify otomatik indirimlerinden sayılır",
@@ -509,7 +509,8 @@ export const tr = {
   "billing.currentBadge": "Mevcut plan",
   "billing.freeCap":
     "Temel teklifler, raporlama ve A/B testleri, rozetler, abonelikler, hediyeler ve düzenler",
-  "billing.proCap": "E-posta desteği ve yapay zeka asistanları (MCP)",
+  "billing.proCap":
+    "Vitrin özelleştirmesi, ödeme ek satışları, analitik, e-posta desteği ve yapay zeka asistanları (MCP)",
   "billing.freeF0":
     "Sınırsız sayıda mola, BOGO, karıştır ve eşleştir, paket oluşturucular ve ücretsiz hediyeler",
   "billing.freeF1":
@@ -523,9 +524,11 @@ export const tr = {
   "billing.freeF5":
     "Otomatik Shopify indirim senkronizasyonu, planlama ve mağaza durumu izleme",
   "billing.proF0": "Ücretsiz'deki her şey",
-  "billing.proF1": "E-posta müşteri desteği",
-  "billing.proF2": "Yapay zeka asistanlarını bağla (MCP)",
-  "billing.proF3": "Teklif kurulumu sorularında yardım",
+  "billing.proF1":
+    "Sepet çekmecesi, duyuru çubuğu, açılır pencereler ve özel CSS/HTML",
+  "billing.proF2":
+    "Ödeme ek satışları, yapay zeka önerileri, eklentiler ve ücretsiz kargo",
+  "billing.proF3": "Huni analitiği, öneri atıfları ve özel kurallar",
   "support.title": "Destek",
   "support.thanks":
     "Teşekkürler — mesajınız alındı. Yanıt gerekirse Shopify personel hesabınızdaki e-postayı kullanacağız.",
@@ -624,7 +627,8 @@ export const tr = {
   "connect.revoke": "İptal et",
   "connect.proRequired":
     "Yapay zeka asistanı bağlantıları Pro planına dahildir (ayda 2 $). Claude, ChatGPT, Cursor veya başka bir MCP istemcisini bağlamak için yükseltin.",
-  "billing.proF4": "İstediğiniz zaman iptal edin veya Ücretsiz'e dönün",
+  "billing.proF4":
+    "E-posta desteği, yapay zeka asistanları (MCP) ve istediğiniz zaman iptal",
   "offers.abTitle": "A/B testi",
   "offers.abHelp":
     "Alışveriş yapanları mevcut katmanlarınız (Varyant A) ve ikinci katman grubu (Varyant B) arasında bölün. Her ziyaretçi aynı çeşidi korur ve ödeme işleminde eşleşen Shopify Function indirim uygulanır.",
@@ -662,4 +666,252 @@ export const tr = {
   "report.dailyTitle": "Günlük görüntülemeler (son 30 gün)",
   "report.variantA": "A Varyantı",
   "report.viewsLower": "görünümler",
+  "nav.storefront": "Vitrin",
+  "nav.analytics": "Analitik",
+  "promotions.ai_recommendation": "Yapay zeka önerileri",
+  "promotions.aiRecommendationShort": "AI önerileri",
+  "promotions.aiRecommendationDesc":
+    "Ürün sayfalarında, sepette ve ödemede isteğe bağlı indirimlerle akıllı ürün önerileri.",
+  "promotions.aiRecommendationExample": "Görünümü tamamla · %10 indirim",
+  "promotions.add_on": "Ürün eklentileri",
+  "promotions.addOnShort": "Eklentiler",
+  "promotions.addOnDesc":
+    "Hediye paketi, öncelikli işlem, kargo koruması, garanti ve abonelik yükseltmeleri gibi tek tıkla eklentiler.",
+  "promotions.addOnExample": "Hediye paketi · $4.99",
+  "promotions.free_shipping": "Ücretsiz kargo",
+  "promotions.freeShippingShort": "Kargo",
+  "promotions.freeShippingDesc":
+    "Sepet harcama veya ürün adedi eşiğine ulaştığında ücretsiz kargo açın.",
+  "promotions.freeShippingExample": "$50 üzeri ücretsiz kargo",
+  "promotions.summaryAi": "{count} öneri · {placement}",
+  "promotions.summaryAddOn": "{type} eklentisi",
+  "promotions.summaryFreeShipping": "Ücretsiz kargo teklifi",
+  "promotions.aiMode": "Öneri stratejisi",
+  "promotions.aiModeComplementary": "Tamamlayıcı ürünler",
+  "promotions.aiModeFbt": "Sık birlikte alınanlar",
+  "promotions.aiModeTrending": "Şu an popüler",
+  "promotions.placement": "Yerleşim",
+  "promotions.placementProduct": "Ürün sayfası",
+  "promotions.placementCart": "Sepet çekmecesi",
+  "promotions.placementCheckout": "Ödeme / teşekkür sayfası",
+  "promotions.maxRecommendations": "Maks. öneri",
+  "promotions.anchorProductsHelp": "AI önerilerinin gösterildiği ürünler.",
+  "promotions.recommendedProductsHelp":
+    "AI'nın ana ürünlerin yanında önerdiği ürünler.",
+  "promotions.addonType": "Eklenti türü",
+  "promotions.addonGiftWrap": "Hediye paketi",
+  "promotions.addonPriorityProcessing": "Öncelikli işlem",
+  "promotions.addonShippingProtection": "Kargo koruması",
+  "promotions.addonWarranty": "Garanti",
+  "promotions.addonSubscriptionUpgrade": "Abonelik yükseltmesi",
+  "promotions.addonHeadline": "Eklenti başlığı",
+  "promotions.addonDescription": "Eklenti açıklaması",
+  "promotions.addonHelper":
+    "Sepette ve ödemede sunulan tek tıkla eklenti. Yukarıda seçilen ürünler eklenti ürünleridir.",
+  "promotions.freeShippingHeadline": "Ücretsiz kargo başlığı",
+  "promotions.freeShippingProductsHelp":
+    "Ücretsiz kargo için gerekli isteğe bağlı ürünler. Mağaza genelinde uygulamak için boş bırakın.",
+  "promotions.freeShippingThresholdHelp":
+    "Minimum harcama, minimum adet veya ikisini birden ayarlayın. Her siparişte ücretsiz kargo için ikisini de boş bırakın.",
+  "storefront.title": "Vitrin özelleştirmesi",
+  "storefront.subtitle":
+    "Duyuru çubukları, sepet çekmecesi, ödeme ek satışları, özel CSS/HTML, açılır pencereler, yapışkan sepet ve özel kurallar.",
+  "storefront.proRequired":
+    "Vitrin özelleştirmesi Pro planına dahildir. Mevcut planınız {current}.",
+  "storefront.intro":
+    "Pro vitrin deneyimini yapılandırın. Değişiklikler BundleStack'e kaydedilir ve vitrininize ve ödemeye hemen senkronize edilir.",
+  "storefront.saved": "Vitrin ayarları kaydedildi.",
+  "storefront.save": "Vitrin ayarlarını kaydet",
+  "storefront.previewNote":
+    "Pro özellikleri, mağaza Pro planına geçene kadar vitrinde gizlenir.",
+  "storefront.announcementBar.title": "Duyuru çubuğu",
+  "storefront.announcementBar.desc":
+    "İsteğe bağlı bağlantı, kapatma düğmesi ve ürün/sepet hedeflemesi içeren mağaza üstü başlık.",
+  "storefront.enable": "Bu özelliği etkinleştir",
+  "storefront.announcementBar.text": "Duyuru metni",
+  "storefront.announcementBar.linkText": "Bağlantı metni",
+  "storefront.announcementBar.linkUrl": "Bağlantı URL'si",
+  "storefront.announcementBar.backgroundColor": "Arka plan rengi",
+  "storefront.announcementBar.textColor": "Metin rengi",
+  "storefront.announcementBar.dismissible": "Kapatılabilir",
+  "storefront.announcementBar.showOn": "Gösterilecek yer",
+  "storefront.announcementBar.showAll": "Tüm sayfalar",
+  "storefront.announcementBar.showHome": "Ana sayfa",
+  "storefront.announcementBar.showProduct": "Ürün sayfaları",
+  "storefront.announcementBar.showCart": "Sepet sayfası",
+  "storefront.announcementBar.translations":
+    "Çeviriler (dil: metin, her satırda bir tane)",
+  "storefront.announcementBar.translationsHelp":
+    "Örnek: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "İlerleme çubuğu",
+  "storefront.progressBar.desc":
+    "Duyuru çubuğunda ve sepet çekmecesinde gösterilen ücretsiz kargo veya hediye açma ölçer.",
+  "storefront.progressBar.targetType": "İlerleme hedefi",
+  "storefront.progressBar.spend": "Sepet harcaması",
+  "storefront.progressBar.quantity": "Ürün adedi",
+  "storefront.progressBar.threshold": "Hedef eşiği",
+  "storefront.progressBar.message": "İlerleme mesajı",
+  "storefront.progressBar.achievedMessage": "Açıldı mesajı",
+  "storefront.progressBar.showPercentage": "Yüzdeyi göster",
+  "storefront.cartDrawer.title": "Sepet çekmecesi",
+  "storefront.cartDrawer.desc":
+    "Ek satışlar, ilerleme çubuğu ve sepete ekleyince açılma davranışı içeren BundleStack yandan açılır sepet.",
+  "storefront.cartDrawer.heading": "Çekmece başlığı",
+  "storefront.cartDrawer.subtitle": "Çekmece alt başlığı",
+  "storefront.cartDrawer.upsellTitle": "Ek satış başlığı",
+  "storefront.cartDrawer.showProgress": "Çekmecede ilerleme çubuğunu göster",
+  "storefront.cartDrawer.progressThreshold": "Çekmece ilerleme eşiği",
+  "storefront.cartDrawer.emptyText": "Boş sepet mesajı",
+  "storefront.cartDrawer.openOnAdd": "Sepete ekledikten sonra çekmeceyi aç",
+  "storefront.checkoutUpsell.title": "Ödeme ek satışı",
+  "storefront.checkoutUpsell.desc":
+    "Ödeme sayfasında ve teşekkür sayfasında tek tıkla ürün ek satışları.",
+  "storefront.checkoutUpsell.heading": "Ödeme ek satışı başlığı",
+  "storefront.checkoutUpsell.description": "Ödeme ek satışı açıklaması",
+  "storefront.checkoutUpsell.productIds": "Ödeme ek satış ürünleri",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Ödeme sırasında tek tıkla eklenti olarak sunulan ürünler.",
+  "storefront.checkoutUpsell.showInCheckout": "Ödeme sırasında göster",
+  "storefront.checkoutUpsell.showOnThankYou": "Teşekkür sayfasında göster",
+  "storefront.checkoutUpsell.thankYouTitle": "Teşekkür sayfası başlığı",
+  "storefront.checkoutUpsell.thankYouDescription":
+    "Teşekkür sayfası açıklaması",
+  "storefront.checkoutUpsell.thankYouProductIds": "Teşekkür sayfası ürünleri",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Teşekkür sayfasında satın alma sonrası tek tıkla ek satış olarak sunulan ürünler.",
+  "storefront.customCss.title": "Özel CSS",
+  "storefront.customCss.desc":
+    "Temanıza uyması için BundleStack vitrin sınıflarını hedefleyin. Güvenli olmayan CSS otomatik olarak temizlenir.",
+  "storefront.customCss.code": "CSS kuralları",
+  "storefront.customHtml.title": "Özel HTML",
+  "storefront.customHtml.desc":
+    "Vitrine özel HTML ekleyin. Komut dosyaları ve olay işleyicileri otomatik olarak temizlenir.",
+  "storefront.customHtml.code": "HTML parçacığı",
+  "storefront.customHtml.placement": "HTML yerleşimi",
+  "storefront.customHtml.top": "Sayfa üstü",
+  "storefront.customHtml.bottom": "Sayfa altı",
+  "storefront.customHtml.afterAnnouncement": "Duyuru çubuğunun altı",
+  "storefront.popup.title": "Açılır pencereler",
+  "storefront.popup.desc":
+    "Yapılandırılabilir sıklık ve bağlantıya sahip gecikmeli kampanya açılır penceresi.",
+  "storefront.popup.heading": "Açılır pencere başlığı",
+  "storefront.popup.body": "Açılır pencere gövdesi",
+  "storefront.popup.buttonText": "Düğme metni",
+  "storefront.popup.buttonUrl": "Düğme URL'si",
+  "storefront.popup.delaySeconds": "Gecikme (saniye)",
+  "storefront.popup.frequency": "Sıklık",
+  "storefront.popup.session": "Oturum başına bir kez",
+  "storefront.popup.once": "Müşteri başına bir kez",
+  "storefront.popup.always": "Her ziyarette",
+  "storefront.stickyCart.title": "Yapışkan sepet",
+  "storefront.stickyCart.desc":
+    "Vitrinin altında gösterilen kalıcı sepet düğmesi.",
+  "storefront.stickyCart.text": "Düğme metni",
+  "storefront.customRules.title": "Özel kurallar",
+  "storefront.customRules.desc":
+    "Sepet toplamı, adet, URL, ürün, dil veya para birimine göre vitrin özelliklerini gösterin veya gizleyin.",
+  "storefront.customRules.addRule": "Kural ekle",
+  "storefront.customRules.remove": "Kuralı kaldır",
+  "storefront.customRules.feature": "Özellik",
+  "storefront.customRules.condition": "Koşul",
+  "storefront.customRules.operator": "Operatör",
+  "storefront.customRules.value": "Değer",
+  "storefront.customRules.ruleHelp":
+    "Bir özelliğin tüm kuralları eşleşmelidir. Kural yoksa özellik her zaman uygundur.",
+  "storefront.customRules.feature.announcementBar": "Duyuru çubuğu",
+  "storefront.customRules.feature.progressBar": "İlerleme çubuğu",
+  "storefront.customRules.feature.cartDrawer": "Sepet çekmecesi",
+  "storefront.customRules.feature.popup": "Açılır pencereler",
+  "storefront.customRules.feature.stickyCart": "Yapışkan sepet",
+  "storefront.customRules.feature.checkoutUpsell": "Ödeme ek satışı",
+  "storefront.customRules.condition.cart_total": "Sepet toplamı",
+  "storefront.customRules.condition.cart_quantity": "Sepet adedi",
+  "storefront.customRules.condition.url_contains": "URL içerir",
+  "storefront.customRules.condition.product_id": "Ürün kimliği",
+  "storefront.customRules.condition.locale": "Dil",
+  "storefront.customRules.condition.currency": "Para birimi",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "eşittir",
+  "storefront.customRules.operator.neq": "eşit değildir",
+  "storefront.customRules.operator.contains": "içerir",
+  "storefront.multiCurrency.title": "Çoklu para birimi",
+  "storefront.multiCurrency.desc":
+    "Fiyatları alışveriş yapanın etkin Shopify para biriminde biçimlendirin.",
+  "storefront.multiLanguage.title": "Çoklu dil",
+  "storefront.multiLanguage.desc":
+    "Çevrilmiş duyuru çubuğu metnini vitrin diline göre sunun.",
+  "storefront.multiLanguage.locales": "Diller (virgülle ayrılmış)",
+  "storefront.multiLanguage.translationsHint":
+    "Çevirileri duyuru çubuğu ayarlarında dil: metin satırları kullanarak ekleyin.",
+  "analytics.title": "Analitik",
+  "analytics.subtitle":
+    "Vitrininizden ve promosyonlarınızdan huni performansı, öneri atıfları ve optimizasyon önerileri.",
+  "analytics.proRequired":
+    "Gelişmiş analitik Pro planına dahildir. Mevcut planınız {current}.",
+  "analytics.days": "Son {days} gün",
+  "analytics.funnelTitle": "Huni performansı",
+  "analytics.funnelSubtitle":
+    "Gösterimler → tıklamalar → sepete eklemeler → ödemeler → kullanımlar.",
+  "analytics.impressions": "Gösterimler",
+  "analytics.clicks": "Tıklamalar",
+  "analytics.addToCarts": "Sepete eklemeler",
+  "analytics.checkouts": "Ödemeler",
+  "analytics.redemptions": "Kullanımlar",
+  "analytics.ctr": "Tıklama oranı",
+  "analytics.atcRate": "Sepete ekleme oranı",
+  "analytics.checkoutRate": "Ödeme oranı",
+  "analytics.redemptionRate": "Kullanım oranı",
+  "analytics.conversionRate": "Dönüşüm oranı",
+  "analytics.funnelEmpty":
+    "Henüz huni olayı yok. Olaylar, alışveriş yapanlar teklifler, öneriler, eklentiler ve vitrin widget'larıyla etkileştiğinde görünür.",
+  "analytics.recommendationTitle": "Öneri performansı",
+  "analytics.recommendationSubtitle":
+    "AI önerileri, eklentiler, ücretsiz kargo ve sık birlikte alınanlar dahil teklif türüne göre atıf.",
+  "analytics.recommendationEmpty":
+    "Henüz öneri verisi yok. Atıf toplamaya başlamak için bir Pro öneri veya eklenti teklifini etkinleştirin.",
+  "analytics.type": "Teklif türü",
+  "analytics.revenue": "Atfedilen gelir",
+  "analytics.source": "Kaynak",
+  "analytics.storefrontWidgets": "Vitrin widget'ları",
+  "analytics.suggestionsTitle": "Optimizasyon önerileri",
+  "analytics.suggestionsSubtitle":
+    "Huni ve teklif performansınıza göre otomatik sonraki adımlar.",
+  "analytics.suggestionsEmpty":
+    "Şu an öneri yok. Yeterli etkinlik toplamak için teklifleri yayında tutun.",
+  "analytics.severity.high": "Yüksek öncelik",
+  "analytics.severity.medium": "Fırsat",
+  "analytics.severity.low": "İpucu",
+  "analytics.suggestion.lowCtr": "Teklif görünürlüğünü artırın",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} gösterim alıyor ancak az tıklanıyor ({rate} CTR). Daha güçlü bir şerit rozeti veya daha net bir başlık deneyin.",
+  "analytics.suggestion.lowAtc": "Teklifi güçlendirin",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} için sepete ekleme oranı {rate}. Daha büyük bir indirim veya tamamlayıcı ürünle paket düşünün.",
+  "analytics.suggestion.lowCheckout": "Sepete ekleme sonrası teşvikler ekleyin",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Alışveriş yapanlar sepete ekliyor ancak yalnızca {rate} ödemeye ulaşıyor. Ek satışlı sepet çekmecesini veya ücretsiz kargo eşiğini etkinleştirin.",
+  "analytics.suggestion.noAi": "AI önerilerini etkinleştirin",
+  "analytics.suggestion.noAiDetail":
+    "Etkin AI öneri teklifi yok. Ortalama sipariş değerini artırmak için tamamlayıcı ürün önerileri ekleyin.",
+  "analytics.suggestion.noAddOns": "Ürün eklentileri sunun",
+  "analytics.suggestion.noAddOnsDetail":
+    "Tek tıkla sipariş değeri artışı için hediye paketi, garanti veya öncelikli işlem eklentileri ekleyin.",
+  "analytics.suggestion.noFreeShipping": "Ücretsiz kargo eşiği ekleyin",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Ücretsiz kargo kanıtlanmış bir sepet tamamlama teşvikidir. Daha büyük sepetleri teşvik etmek için Pro ücretsiz kargo teklifi oluşturun.",
+  "analytics.suggestion.bestType": "En iyi teklifinizi ölçekleyin",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} en çok dönüşümü sağlıyor ({rate}). Bunu duyuru çubuğunuzda veya sepet çekmecesinde öne çıkarın.",
+  "analytics.suggestion.actionPromotions": "Teklifleri yönet",
+  "analytics.suggestion.actionStorefront": "Vitrin ayarlarını aç",
+  "analytics.suggestion.actionAddOffer": "Teklif oluştur",
+  "report.checkouts": "Ödemeler",
+  "report.checkoutRate": "Ödeme oranı",
+  "report.funnelTitle": "Dönüşüm hunisi",
+  "report.funnelImpressions": "Gösterimler",
+  "report.funnelClicks": "Tıklamalar",
+  "report.funnelAddToCarts": "Sepete eklemeler",
+  "report.funnelCheckouts": "Ödemeler",
+  "report.funnelRedemptions": "Kullanımlar",
 };

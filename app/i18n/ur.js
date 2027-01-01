@@ -54,7 +54,7 @@ export const ur = {
   "dashboard.reportingPeriod": "رپورٹنگ مدت: {range}",
   "dashboard.promotionsAndCoupons": "پروموشنز اور کوپن",
   "dashboard.promotionsPaid":
-    "ایک خریدیں ایک مفت، مفت تحائف، مکس اینڈ میچ، بنڈل بلڈر، اکثر ساتھ خریدے جانے والے، اور چیک آؤٹ رعایت کوڈز۔",
+    "ایک خریدیں ایک مفت، مفت تحائف، مکس اینڈ میچ، بنڈل بلڈرز، اکثر ساتھ خریدے جانے والے، AI سفارشات، پروڈکٹ ایڈ آنز، مفت شپنگ، اور چیک آؤٹ رعایت کوڈز۔",
   "dashboard.promotionsFree":
     "BOGO، مفت تحائف، مکس اینڈ میچ، بنڈل بلڈرز، اکثر ساتھ خریدے جانے والے اور چیک آؤٹ ڈسکاؤنٹ کوڈز شامل ہیں۔ خریدار پروڈکٹ صفحے پر مکس اینڈ میچ کا ہر حصہ منتخب کرتے ہیں۔",
   "dashboard.refreshStats": "استعمال کے اعداد تازہ کریں",
@@ -477,7 +477,7 @@ export const ur = {
   "billing.hosted":
     "پلان تبدیلیاں Shopify کے ہوسٹڈ پلان صفحے کا استعمال کرتی ہیں۔ Shopify ایڈمن میں $2/ماہ چارج منظور کرنے کے لیے نیچے سپورٹ کھولیں۔",
   "billing.intro":
-    "ایپ ہر پیشکش کی قسم، رپورٹنگ، اور A/B جانچ کے ساتھ مفت ہے۔ پرو $2/ماہ کے لیے ای میل سپورٹ اور AI اسسٹنٹ رسائی (MCP) کو شامل کرتا ہے، جس کا بل 30 دن کے چکر پر Shopify سے ہوتا ہے۔ کسی بھی وقت منسوخ کریں۔",
+    "مفت میں بنیادی آفرز، رپورٹنگ، اور A/B ٹیسٹنگ شامل ہیں۔ Pro $2/ماہ میں کارٹ ڈراور اپ سیلز، چیک آؤٹ اپ سیلز، اعلان کی باریں، کسٹم CSS/HTML، پاپ اپس، کسٹم قواعد، AI سفارشات، پروڈکٹ ایڈ آنز، مفت شپنگ، فنل اینالٹکس، ای میل سپورٹ، اور AI اسسٹنٹ رسائی (MCP) کھولتا ہے، جس کا بل Shopify کے ذریعے 30 دن کے چکر پر ہوتا ہے۔ کسی بھی وقت منسوخ کریں۔",
   "billing.current": "موجودہ پلان",
   "billing.plan": "پلان",
   "billing.monthly": "ماہانہ قیمت",
@@ -486,12 +486,12 @@ export const ur = {
   "billing.active": "فعال: {name}",
   "billing.plans": "قیمت کے پلان",
   "billing.plansIntro":
-    "مفت میں مقدار کے وقفے، BOGO، مفت تحائف، مکس اینڈ میچ، بنڈل بنانے والے، اپ سیلز، کوپن، ربن بیجز، Subscribe & Save، ترقی پسند تحائف، حسب ضرورت ترتیب، پیشکش کی رپورٹنگ، اور A/B ٹیسٹنگ شامل ہیں۔ پرو پلان ای میل سپورٹ اور AI اسسٹنٹ رسائی (MCP) کو شامل کرتا ہے — Shopify میں $2/ماہ کے چارج کو منظور کریں۔ آپ دوبارہ انسٹال کیے بغیر کسی بھی وقت مفت میں واپس جا سکتے ہیں۔",
+    "مفت میں مقداری وقفے، BOGO، مفت تحائف، مکس اینڈ میچ، بنڈل بلڈرز، اپ سیلز، کوپن، ربن بیجز، Subscribe & Save، بتدریج تحائف، حسب ضرورت لے آؤٹ، آفر رپورٹنگ، اور A/B ٹیسٹنگ شامل ہیں۔ Pro میں اسٹور فرنٹ تخصیص (اعلان کی بار، کارٹ ڈراور، چیک آؤٹ اپ سیل، کسٹم CSS/HTML، پاپ اپس، اسٹکی کارٹ، کسٹم قواعد)، AI سفارشات، پروڈکٹ ایڈ آنز، مفت شپنگ، اعلیٰ درجے کا فنل اینالٹکس، ای میل سپورٹ، اور AI اسسٹنٹ رسائی (MCP) شامل کرتا ہے — Shopify میں $2/ماہ کا چارج منظور کریں۔",
   "billing.how": "بلنگ کیسے کام کرتی ہے",
   "billing.howFree":
-    "مفت میں لامحدود مقدار کا وقفہ، BOGO، مفت تحفہ، اور بنڈل بلڈر پیشکش، مکس اینڈ میچ، پروڈکٹ پیج اور کارٹ اپ سیلز، کوپن، ربن بیجز، Subscribe & Save، پروگریسو گفٹ، برانڈ کے رنگوں کے ساتھ قطار/لپیٹ/اسٹیکڈ لے آؤٹ، فوٹو ٹیگز، آٹو میٹک رپورٹ {2}، پیشکش {2} {4} چھوٹ، شیڈولنگ، اور اسٹور ہیلتھ مانیٹر",
+    "مفت میں لامحدود مقداری وقفہ، BOGO، مفت تحفہ، اور بنڈل بلڈر آفرز، مکس اینڈ میچ، پروڈکٹ صفحہ اور کارٹ اپ سیلز، کوپن، ربن بیجز، Subscribe & Save، بتدریج تحائف، برانڈ رنگوں کے ساتھ قطار/لپیٹ/اسٹیکڈ لے آؤٹ، فوٹو ٹیگز، آفر رپورٹنگ، A/B ٹیسٹنگ، خودکار Shopify رعایتیں، شیڈولنگ، اور اسٹور ہیلتھ مانیٹر شامل ہیں",
   "billing.howPro":
-    "پرو $2/مہینہ ہے اور AI معاونین کے لیے ای میل کسٹمر سپورٹ اور MCP رسائی شامل کرتا ہے — چارج کو Shopify میں منظور کریں (خود بخود بل نہیں کیا جاتا)",
+    "Pro $2/ماہ ہے اور اسٹور فرنٹ تخصیص، چیک آؤٹ اپ سیلز، AI سفارشات، پروڈکٹ ایڈ آنز، مفت شپنگ، اعلیٰ درجے کے اینالٹکس، ای میل کسٹمر سپورٹ، اور AI اسسٹنٹس کے لیے MCP رسائی شامل کرتا ہے — Shopify میں چارج منظور کریں (خود بخود بل نہیں کیا جاتا)",
   "billing.howReturn": "اس صفحے سے کبھی بھی مفت پر واپس جائیں",
   "billing.howRedemptions":
     "رعایت کا استعمال آپ کی ہم آہنگ Shopify خودکار رعایتوں سے گنا جاتا ہے",
@@ -508,7 +508,8 @@ export const ur = {
   "billing.currentBadge": "موجودہ پلان",
   "billing.freeCap":
     "بنیادی پیشکشیں، رپورٹنگ اور A/B ٹیسٹنگ، بیجز، سبسکرپشنز، تحائف اور ترتیب",
-  "billing.proCap": "ای میل سپورٹ اور AI معاونین (MCP)",
+  "billing.proCap":
+    "اسٹور فرنٹ تخصیص، چیک آؤٹ اپ سیلز، اینالٹکس، ای میل سپورٹ اور AI اسسٹنٹس (MCP)",
   "billing.freeF0":
     "لامحدود مقدار میں وقفے، BOGO، مکس اینڈ میچ، بنڈل بنانے والے اور مفت تحائف",
   "billing.freeF1": "ربن بیجز، Subscribe & Save اور ترقی پسند مفت تحائف",
@@ -520,9 +521,9 @@ export const ur = {
   "billing.freeF5":
     "خودکار Shopify ڈسکاؤنٹ مطابقت پذیری، شیڈولنگ اور اسٹور ہیلتھ مانیٹر",
   "billing.proF0": "مفت میں سب کچھ",
-  "billing.proF1": "ای میل کسٹمر سپورٹ",
-  "billing.proF2": "AI معاونین منسلک کریں (MCP)",
-  "billing.proF3": "آفر سیٹ اپ سوالات میں مدد",
+  "billing.proF1": "کارٹ ڈراور، اعلان کی بار، پاپ اپس اور کسٹم CSS/HTML",
+  "billing.proF2": "چیک آؤٹ اپ سیلز، AI سفارشات، ایڈ آنز اور مفت شپنگ",
+  "billing.proF3": "فنل اینالٹکس، سفارش کی اسناد اور کسٹم قواعد",
   "support.title": "سپورٹ",
   "support.thanks":
     "شکریہ — آپ کا پیغام موصول ہو گیا۔ اگر جواب درکار ہو تو ہم آپ کے Shopify عملے کے اکاؤنٹ کے ای میل کا استعمال کریں گے۔",
@@ -621,7 +622,7 @@ export const ur = {
   "connect.revoke": "منسوخ کریں",
   "connect.proRequired":
     "AI معاونین کے کنکشنز Pro پلان ($2/ماہ) میں شامل ہیں۔ Claude، ChatGPT، Cursor یا کسی دوسرے MCP کلائنٹ کو منسلک کرنے کے لیے اپ گریڈ کریں۔",
-  "billing.proF4": "منسوخ کریں یا کسی بھی وقت مفت پر واپس جائیں۔",
+  "billing.proF4": "ای میل سپورٹ، AI اسسٹنٹس (MCP) اور کسی بھی وقت منسوخی",
   "offers.abTitle": "A/B ٹیسٹ",
   "offers.abHelp":
     "خریداروں کو اپنے موجودہ درجات (ویرینٹ A) اور ٹائرز کے دوسرے سیٹ (ویرینٹ B) کے درمیان تقسیم کریں۔ ہر آنے والا ایک ہی قسم رکھتا ہے، اور چیک آؤٹ مماثل Shopify Function رعایت کا اطلاق کرتا ہے۔",
@@ -659,4 +660,252 @@ export const ur = {
   "report.dailyTitle": "یومیہ ملاحظات (گزشتہ 30 دن)",
   "report.variantA": "ویرینٹ اے",
   "report.viewsLower": "مناظر",
+  "nav.storefront": "اسٹور فرنٹ",
+  "nav.analytics": "اینالٹکس",
+  "promotions.ai_recommendation": "AI سفارشات",
+  "promotions.aiRecommendationShort": "AI سفارشات",
+  "promotions.aiRecommendationDesc":
+    "پروڈکٹ صفحات، کارٹ اور چیک آؤٹ پر اختیاری رعایتوں کے ساتھ سمارٹ پروڈکٹ سفارشات۔",
+  "promotions.aiRecommendationExample": "لُک مکمل کریں · 10% رعایت",
+  "promotions.add_on": "پروڈکٹ ایڈ آنز",
+  "promotions.addOnShort": "ایڈ آنز",
+  "promotions.addOnDesc":
+    "ایک کلک ایڈ آنز جیسے گفٹ ریپ، ترجیحی پروسیسنگ، شپنگ پروٹیکشن، وارنٹیاں، اور سبسکرپشن اپ گریڈز۔",
+  "promotions.addOnExample": "گفٹ ریپ · $4.99",
+  "promotions.free_shipping": "مفت شپنگ",
+  "promotions.freeShippingShort": "شپنگ",
+  "promotions.freeShippingDesc":
+    "جب کارٹ خرچ یا آئٹم کی حد پر پہنچے تو مفت شپنگ کھولیں۔",
+  "promotions.freeShippingExample": "$50 سے زیادہ پر مفت شپنگ",
+  "promotions.summaryAi": "{count} سفارش(یں) · {placement}",
+  "promotions.summaryAddOn": "{type} ایڈ آن",
+  "promotions.summaryFreeShipping": "مفت شپنگ آفر",
+  "promotions.aiMode": "سفارش کی حکمت عملی",
+  "promotions.aiModeComplementary": "تکمیلی پروڈکٹس",
+  "promotions.aiModeFbt": "اکثر ساتھ خریدے جانے والے",
+  "promotions.aiModeTrending": "ابھی رجحان میں",
+  "promotions.placement": "جگہ",
+  "promotions.placementProduct": "پروڈکٹ صفحہ",
+  "promotions.placementCart": "کارٹ ڈراور",
+  "promotions.placementCheckout": "چیک آؤٹ / شکریہ",
+  "promotions.maxRecommendations": "زیادہ سے زیادہ سفارشات",
+  "promotions.anchorProductsHelp":
+    "وہ پروڈکٹس جہاں AI سفارشات دکھائی جاتی ہیں۔",
+  "promotions.recommendedProductsHelp":
+    "وہ پروڈکٹس جنہیں AI مرکزی پروڈکٹس کے ساتھ تجویز کرتا ہے۔",
+  "promotions.addonType": "ایڈ آن کی قسم",
+  "promotions.addonGiftWrap": "گفٹ ریپ",
+  "promotions.addonPriorityProcessing": "ترجیحی پروسیسنگ",
+  "promotions.addonShippingProtection": "شپنگ پروٹیکشن",
+  "promotions.addonWarranty": "وارنٹی",
+  "promotions.addonSubscriptionUpgrade": "سبسکرپشن اپ گریڈ",
+  "promotions.addonHeadline": "ایڈ آن سرخی",
+  "promotions.addonDescription": "ایڈ آن کی تفصیل",
+  "promotions.addonHelper":
+    "کارٹ اور چیک آؤٹ میں پیش کردہ ایک کلک ایڈ آن۔ اوپر منتخب کردہ پروڈکٹس ایڈ آن پروڈکٹس ہیں۔",
+  "promotions.freeShippingHeadline": "مفت شپنگ سرخی",
+  "promotions.freeShippingProductsHelp":
+    "مفت شپنگ کے لیے ضروری اختیاری پروڈکٹس۔ پورے اسٹور پر لاگو کرنے کے لیے خالی چھوڑ دیں۔",
+  "promotions.freeShippingThresholdHelp":
+    "کم از کم خرچ، کم از کم مقدار، یا دونوں مقرر کریں۔ ہر آرڈر پر مفت شپنگ کے لیے دونوں خالی چھوڑ دیں۔",
+  "storefront.title": "اسٹور فرنٹ تخصیص",
+  "storefront.subtitle":
+    "اعلان کی باریں، کارٹ ڈراور، چیک آؤٹ اپ سیلز، کسٹم CSS/HTML، پاپ اپس، اسٹکی کارٹ، اور کسٹم قواعد۔",
+  "storefront.proRequired":
+    "اسٹور فرنٹ تخصیص Pro پلان میں شامل ہے۔ آپ کا موجودہ پلان {current} ہے۔",
+  "storefront.intro":
+    "Pro اسٹور فرنٹ تجربہ ترتیب دیں۔ تبدیلیاں BundleStack میں محفوظ ہوتی ہیں اور فوراً آپ کے اسٹور فرنٹ اور چیک آؤٹ سے ہم آہنگ ہو جاتی ہیں۔",
+  "storefront.saved": "اسٹور فرنٹ کی ترتیبات محفوظ ہو گئیں۔",
+  "storefront.save": "اسٹور فرنٹ ترتیبات محفوظ کریں",
+  "storefront.previewNote":
+    "Pro خصوصیات اسٹور فرنٹ پر اس وقت تک پوشیدہ رہتی ہیں جب تک دکان Pro پلان پر نہ آئے۔",
+  "storefront.announcementBar.title": "اعلان کی بار",
+  "storefront.announcementBar.desc":
+    "اختیاری لنک، بند کرنے کا بٹن، اور پروڈکٹ/کارٹ ہدف بندی کے ساتھ اسٹور کے اوپر بینر۔",
+  "storefront.enable": "یہ خصوصیت فعال کریں",
+  "storefront.announcementBar.text": "اعلان کا متن",
+  "storefront.announcementBar.linkText": "لنک کا متن",
+  "storefront.announcementBar.linkUrl": "لنک URL",
+  "storefront.announcementBar.backgroundColor": "پس منظر کا رنگ",
+  "storefront.announcementBar.textColor": "متن کا رنگ",
+  "storefront.announcementBar.dismissible": "قابلِ بندش",
+  "storefront.announcementBar.showOn": "یہاں دکھائیں",
+  "storefront.announcementBar.showAll": "تمام صفحات",
+  "storefront.announcementBar.showHome": "ہوم صفحہ",
+  "storefront.announcementBar.showProduct": "پروڈکٹ صفحات",
+  "storefront.announcementBar.showCart": "کارٹ صفحہ",
+  "storefront.announcementBar.translations":
+    "تراجم (زبان: متن، ہر سطر میں ایک)",
+  "storefront.announcementBar.translationsHelp":
+    "مثال: fr: Livraison gratuite dès 50 €",
+  "storefront.progressBar.title": "پروگریس بار",
+  "storefront.progressBar.desc":
+    "اعلان کی بار اور کارٹ ڈراور میں دکھایا جانے والا مفت شپنگ یا تحفہ کھولنے کا میٹر۔",
+  "storefront.progressBar.targetType": "پیش رفت کا ہدف",
+  "storefront.progressBar.spend": "کارٹ خرچ",
+  "storefront.progressBar.quantity": "آئٹمز کی مقدار",
+  "storefront.progressBar.threshold": "ہدف کی حد",
+  "storefront.progressBar.message": "پیش رفت کا پیغام",
+  "storefront.progressBar.achievedMessage": "کھلنے کا پیغام",
+  "storefront.progressBar.showPercentage": "فیصد دکھائیں",
+  "storefront.cartDrawer.title": "کارٹ ڈراور",
+  "storefront.cartDrawer.desc":
+    "اپ سیلز، پروگریس بار، اور شامل کرنے پر کھلنے کے طرز عمل کے ساتھ BundleStack سلائیڈ اوور کارٹ۔",
+  "storefront.cartDrawer.heading": "ڈراور کا عنوان",
+  "storefront.cartDrawer.subtitle": "ڈراور کا ذیلی عنوان",
+  "storefront.cartDrawer.upsellTitle": "اپ سیل کا عنوان",
+  "storefront.cartDrawer.showProgress": "ڈراور میں پروگریس بار دکھائیں",
+  "storefront.cartDrawer.progressThreshold": "ڈراور پیش رفت کی حد",
+  "storefront.cartDrawer.emptyText": "خالی کارٹ کا پیغام",
+  "storefront.cartDrawer.openOnAdd": "کارٹ میں شامل کرنے کے بعد ڈراور کھولیں",
+  "storefront.checkoutUpsell.title": "چیک آؤٹ اپ سیل",
+  "storefront.checkoutUpsell.desc":
+    "چیک آؤٹ صفحے اور شکریہ صفحے پر ایک کلک پروڈکٹ اپ سیلز۔",
+  "storefront.checkoutUpsell.heading": "چیک آؤٹ اپ سیل کا عنوان",
+  "storefront.checkoutUpsell.description": "چیک آؤٹ اپ سیل کی تفصیل",
+  "storefront.checkoutUpsell.productIds": "چیک آؤٹ اپ سیل پروڈکٹس",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "چیک آؤٹ کے دوران ایک کلک ایڈ آن کے طور پر پیش کردہ پروڈکٹس۔",
+  "storefront.checkoutUpsell.showInCheckout": "چیک آؤٹ کے دوران دکھائیں",
+  "storefront.checkoutUpsell.showOnThankYou": "شکریہ صفحے پر دکھائیں",
+  "storefront.checkoutUpsell.thankYouTitle": "شکریہ صفحے کا عنوان",
+  "storefront.checkoutUpsell.thankYouDescription": "شکریہ صفحے کی تفصیل",
+  "storefront.checkoutUpsell.thankYouProductIds": "شکریہ صفحے کے پروڈکٹس",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "شکریہ صفحے پر خریداری کے بعد ایک کلک اپ سیل کے طور پر پیش کردہ پروڈکٹس۔",
+  "storefront.customCss.title": "کسٹم CSS",
+  "storefront.customCss.desc":
+    "اپنی تھیم سے مطابقت کے لیے BundleStack اسٹور فرنٹ کلاسز کو ہدف بنائیں۔ غیر محفوظ CSS خود بخود ہٹا دیا جاتا ہے۔",
+  "storefront.customCss.code": "CSS قواعد",
+  "storefront.customHtml.title": "کسٹم HTML",
+  "storefront.customHtml.desc":
+    "اسٹور فرنٹ میں کسٹم HTML شامل کریں۔ اسکرپٹس اور ایونٹ ہینڈلرز خود بخود ہٹا دیے جاتے ہیں۔",
+  "storefront.customHtml.code": "HTML اسنیپٹ",
+  "storefront.customHtml.placement": "HTML کی جگہ",
+  "storefront.customHtml.top": "صفحے کا اوپر",
+  "storefront.customHtml.bottom": "صفحے کا نیچے",
+  "storefront.customHtml.afterAnnouncement": "اعلان کی بار کے نیچے",
+  "storefront.popup.title": "پاپ اپس",
+  "storefront.popup.desc":
+    "قابلِ ترتیب تکرار اور لنک کے ساتھ تاخیر والا مہماتی پاپ اپ۔",
+  "storefront.popup.heading": "پاپ اپ کا عنوان",
+  "storefront.popup.body": "پاپ اپ کا متن",
+  "storefront.popup.buttonText": "بٹن کا متن",
+  "storefront.popup.buttonUrl": "بٹن URL",
+  "storefront.popup.delaySeconds": "تاخیر (سیکنڈ)",
+  "storefront.popup.frequency": "تکرار",
+  "storefront.popup.session": "فی سیشن ایک بار",
+  "storefront.popup.once": "فی گاہک ایک بار",
+  "storefront.popup.always": "ہر وزٹ پر",
+  "storefront.stickyCart.title": "اسٹکی کارٹ",
+  "storefront.stickyCart.desc":
+    "اسٹور فرنٹ کے نیچے دکھایا جانے والا مستقل کارٹ بٹن۔",
+  "storefront.stickyCart.text": "بٹن کا متن",
+  "storefront.customRules.title": "کسٹم قواعد",
+  "storefront.customRules.desc":
+    "کارٹ کل، مقدار، URL، پروڈکٹ، زبان، یا کرنسی کی بنیاد پر اسٹور فرنٹ خصوصیات دکھائیں یا چھپائیں۔",
+  "storefront.customRules.addRule": "قاعدہ شامل کریں",
+  "storefront.customRules.remove": "قاعدہ ہٹائیں",
+  "storefront.customRules.feature": "خصوصیت",
+  "storefront.customRules.condition": "شرط",
+  "storefront.customRules.operator": "آپریٹر",
+  "storefront.customRules.value": "قدر",
+  "storefront.customRules.ruleHelp":
+    "کسی خصوصیت کے تمام قواعد کا میل کھانا ضروری ہے۔ کوئی قاعدہ نہ ہو تو خصوصیت ہمیشہ اہل ہوتی ہے۔",
+  "storefront.customRules.feature.announcementBar": "اعلان کی بار",
+  "storefront.customRules.feature.progressBar": "پروگریس بار",
+  "storefront.customRules.feature.cartDrawer": "کارٹ ڈراور",
+  "storefront.customRules.feature.popup": "پاپ اپس",
+  "storefront.customRules.feature.stickyCart": "اسٹکی کارٹ",
+  "storefront.customRules.feature.checkoutUpsell": "چیک آؤٹ اپ سیل",
+  "storefront.customRules.condition.cart_total": "کارٹ کل",
+  "storefront.customRules.condition.cart_quantity": "کارٹ مقدار",
+  "storefront.customRules.condition.url_contains": "URL میں شامل ہے",
+  "storefront.customRules.condition.product_id": "پروڈکٹ ID",
+  "storefront.customRules.condition.locale": "زبان",
+  "storefront.customRules.condition.currency": "کرنسی",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "برابر ہے",
+  "storefront.customRules.operator.neq": "برابر نہیں",
+  "storefront.customRules.operator.contains": "شامل ہے",
+  "storefront.multiCurrency.title": "کثیر کرنسی",
+  "storefront.multiCurrency.desc":
+    "قیمتیں خریدار کی فعال Shopify کرنسی میں فارمیٹ کریں۔",
+  "storefront.multiLanguage.title": "کثیر زبان",
+  "storefront.multiLanguage.desc":
+    "اسٹور فرنٹ زبان کے مطابق ترجمہ شدہ اعلان بار متن پیش کریں۔",
+  "storefront.multiLanguage.locales": "زبانیں (کوما سے الگ)",
+  "storefront.multiLanguage.translationsHint":
+    "اعلان بار کی ترتیبات میں زبان: متن کی سطروں سے تراجم شامل کریں۔",
+  "analytics.title": "اینالٹکس",
+  "analytics.subtitle":
+    "آپ کے اسٹور فرنٹ اور پروموشنز سے فنل کارکردگی، سفارش کی اسناد، اور اصلاح کی تجاویز۔",
+  "analytics.proRequired":
+    "اعلیٰ درجے کے اینالٹکس Pro پلان میں شامل ہیں۔ آپ کا موجودہ پلان {current} ہے۔",
+  "analytics.days": "آخری {days} دن",
+  "analytics.funnelTitle": "فنل کی کارکردگی",
+  "analytics.funnelSubtitle":
+    "امپریشنز → کلکس → ایڈ ٹو کارٹس → چیک آؤٹس → ریڈیمشنز۔",
+  "analytics.impressions": "امپریشنز",
+  "analytics.clicks": "کلکس",
+  "analytics.addToCarts": "ایڈ ٹو کارٹس",
+  "analytics.checkouts": "چیک آؤٹس",
+  "analytics.redemptions": "ریڈیمشنز",
+  "analytics.ctr": "کلک تھرو ریٹ",
+  "analytics.atcRate": "ایڈ ٹو کارٹ ریٹ",
+  "analytics.checkoutRate": "چیک آؤٹ ریٹ",
+  "analytics.redemptionRate": "ریڈیمپشن ریٹ",
+  "analytics.conversionRate": "تبدیلی کی شرح",
+  "analytics.funnelEmpty":
+    "ابھی کوئی فنل ایونٹ نہیں۔ جب خریدار آفرز، سفارشات، ایڈ آنز، اور اسٹور فرنٹ ویجٹس سے تعامل کریں تو ایونٹس ظاہر ہوتے ہیں۔",
+  "analytics.recommendationTitle": "سفارشات کی کارکردگی",
+  "analytics.recommendationSubtitle":
+    "آفر کی قسم کے مطابق اسناد، بشمول AI سفارشات، ایڈ آنز، مفت شپنگ، اور اکثر ساتھ خریدے جانے والے۔",
+  "analytics.recommendationEmpty":
+    "ابھی سفارش کا ڈیٹا نہیں۔ اسناد جمع کرنا شروع کرنے کے لیے Pro سفارش یا ایڈ آن آفر فعال کریں۔",
+  "analytics.type": "آفر کی قسم",
+  "analytics.revenue": "منسوب آمدنی",
+  "analytics.source": "ذریعہ",
+  "analytics.storefrontWidgets": "اسٹور فرنٹ ویجٹس",
+  "analytics.suggestionsTitle": "اصلاح کی تجاویز",
+  "analytics.suggestionsSubtitle":
+    "آپ کے فنل اور آفر کی کارکردگی پر مبنی خودکار اگلے اقدامات۔",
+  "analytics.suggestionsEmpty":
+    "اس وقت کوئی تجویز نہیں۔ کافی سرگرمی جمع کرنے کے لیے آفرز لائیو رکھیں۔",
+  "analytics.severity.high": "اعلیٰ ترجیح",
+  "analytics.severity.medium": "موقع",
+  "analytics.severity.low": "ٹپ",
+  "analytics.suggestion.lowCtr": "آفر کی نمائش بہتر بنائیں",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} کو امپریشنز ملتے ہیں مگر کلکس کم ہیں ({rate} CTR)۔ زیادہ مضبوط ربن بیج یا واضح سرخی آزمائیں۔",
+  "analytics.suggestion.lowAtc": "آفر کو مضبوط کریں",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} کا ایڈ ٹو کارٹ ریٹ {rate} ہے۔ بڑی رعایت یا تکمیلی پروڈکٹ کے ساتھ بنڈل پر غور کریں۔",
+  "analytics.suggestion.lowCheckout": "ایڈ ٹو کارٹ کے بعد مراعات شامل کریں",
+  "analytics.suggestion.lowCheckoutDetail":
+    "خریدار کارٹ میں شامل کرتے ہیں مگر صرف {rate} چیک آؤٹ تک پہنچتے ہیں۔ اپ سیل یا مفت شپنگ حد کے ساتھ کارٹ ڈراور فعال کریں۔",
+  "analytics.suggestion.noAi": "AI سفارشات فعال کریں",
+  "analytics.suggestion.noAiDetail":
+    "کوئی AI سفارش آفر فعال نہیں۔ اوسط آرڈر ویلیو بڑھانے کے لیے تکمیلی پروڈکٹ سفارشات شامل کریں۔",
+  "analytics.suggestion.noAddOns": "پروڈکٹ ایڈ آنز پیش کریں",
+  "analytics.suggestion.noAddOnsDetail":
+    "ایک کلک آرڈر ویلیو اضافے کے لیے گفٹ ریپ، وارنٹی، یا ترجیحی پروسیسنگ ایڈ آنز شامل کریں۔",
+  "analytics.suggestion.noFreeShipping": "مفت شپنگ کی حد شامل کریں",
+  "analytics.suggestion.noFreeShippingDetail":
+    "مفت شپنگ کارٹ مکمل کرنے کا ثابت شدہ محرک ہے۔ بڑی گاڑیوں کی حوصلہ افزائی کے لیے Pro مفت شپنگ آفر بنائیں۔",
+  "analytics.suggestion.bestType": "اپنی بہترین آفر کو بڑھائیں",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} سب سے زیادہ تبدیلیاں لاتا ہے ({rate})۔ اسے اعلان کی بار یا کارٹ ڈراور میں نمایاں کریں۔",
+  "analytics.suggestion.actionPromotions": "آفرز کا انتظام",
+  "analytics.suggestion.actionStorefront": "اسٹور فرنٹ ترتیبات کھولیں",
+  "analytics.suggestion.actionAddOffer": "آفر بنائیں",
+  "report.checkouts": "چیک آؤٹس",
+  "report.checkoutRate": "چیک آؤٹ ریٹ",
+  "report.funnelTitle": "تبدیلی کا فنل",
+  "report.funnelImpressions": "امپریشنز",
+  "report.funnelClicks": "کلکس",
+  "report.funnelAddToCarts": "ایڈ ٹو کارٹس",
+  "report.funnelCheckouts": "چیک آؤٹس",
+  "report.funnelRedemptions": "ریڈیمشنز",
 };

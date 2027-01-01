@@ -56,7 +56,7 @@ export const pl = {
   "dashboard.reportingPeriod": "Okres raportu: {range}",
   "dashboard.promotionsAndCoupons": "Promocje i kupony",
   "dashboard.promotionsPaid":
-    "Kup jeden, drugi gratis, prezenty, mieszaj i łącz, kreatory zestawów, często kupowane razem oraz kody rabatowe przy kasie.",
+    "BOGO, darmowe prezenty, mix & match, kreatory zestawów, często kupowane razem, rekomendacje AI, dodatki do produktów, darmowa wysyłka i kody rabatowe przy kasie.",
   "dashboard.promotionsFree":
     "BOGO, darmowe prezenty, mix and match, kreatory zestawów, często kupowane razem i kody rabatowe przy kasie są w zestawie. Kupujący wybierają każdą część mix and match na stronie produktu.",
   "dashboard.refreshStats": "Odśwież statystyki wykorzystań",
@@ -481,7 +481,7 @@ export const pl = {
   "billing.hosted":
     "Zmiany planu korzystają z hostowanej strony planów Shopify. Otwórz Pomoc poniżej, aby zatwierdzić opłatę $2/miesiąc w panelu Shopify.",
   "billing.intro":
-    "Aplikacja jest bezpłatna i obejmuje każdy rodzaj oferty, raportowanie i A/B testowanie. Pro dodaje obsługę poczty e-mail i dostęp do asystenta AI (MCP) za 2 USD miesięcznie, rozliczane przez Shopify w cyklu 30-dniowym. Anuluj w dowolnym momencie.",
+    "Bezpłatny obejmuje podstawowe oferty, raportowanie i testy A/B. Pro odblokowuje upselle w szufladzie koszyka, upselle przy kasie, paski ogłoszeń, niestandardowe CSS/HTML, wyskakujące okienka, niestandardowe zasady, rekomendacje AI, dodatki do produktów, darmową wysyłkę, analitykę lejka, wsparcie e-mailowe i dostęp do asystenta AI (MCP) za 2 USD/mies., rozliczane przez Shopify w cyklu 30-dniowym. Anuluj w dowolnym momencie.",
   "billing.current": "Obecny plan",
   "billing.plan": "Plan",
   "billing.monthly": "Cena miesięczna",
@@ -490,12 +490,12 @@ export const pl = {
   "billing.active": "Aktywna: {name}",
   "billing.plans": "Plany cenowe",
   "billing.plansIntro":
-    "Bezpłatność obejmuje podziały ilościowe, BOGO, bezpłatne prezenty, mix & match, narzędzia do tworzenia pakietów, sprzedaż dodatkową, kupony, plakietki wstążkowe, Subscribe & Save, prezenty progresywne, niestandardowe układy, raportowanie ofert i testowanie A/B. Plan Pro dodaje obsługę poczty e-mail i dostęp do asystenta AI (MCP) — zatwierdź opłatę w wysokości 2 USD miesięcznie w Shopify. Możesz wrócić do wersji bezpłatnej w dowolnym momencie, bez konieczności ponownej instalacji.",
+    "Bezpłatny obejmuje progi ilościowe, BOGO, darmowe prezenty, mix & match, kreatory zestawów, upselle, kupony, plakietki wstążkowe, Subscribe & Save, prezenty progresywne, niestandardowe układy, raportowanie ofert i testy A/B. Pro dodaje dostosowanie witryny (pasek ogłoszeń, szuflada koszyka, upsell przy kasie, niestandardowe CSS/HTML, wyskakujące okienka, przyklejany koszyk, niestandardowe zasady), rekomendacje AI, dodatki do produktów, darmową wysyłkę, zaawansowaną analitykę lejka, wsparcie e-mailowe i dostęp do asystenta AI (MCP) — zatwierdź opłatę 2 USD/mies. w Shopify.",
   "billing.how": "Jak działają płatności",
   "billing.howFree":
     "Bezpłatnie obejmuje nieograniczone podziały ilościowe, BOGO, bezpłatne prezenty i oferty tworzenia pakietów, mix & match, dodatkową sprzedaż na stronie produktu i w koszyku, kupony, plakietki wstążkowe, Subscribe & Save, prezenty progresywne, układy rzędów/zawijań/układanych w stosy z kolorami marki, tagi fotograficzne, raportowanie ofert, testowanie A/B, automatyczne Shopify rabaty, planowanie i monitorowanie stanu sklepu",
   "billing.howPro":
-    "Wersja Pro kosztuje 2 USD miesięcznie i zapewnia obsługę klienta przez e-mail oraz dostęp MCP dla asystentów AI — zatwierdź opłatę w Shopify (nie jest naliczana automatycznie)",
+    "Pro kosztuje 2 USD/mies. i dodaje dostosowanie witryny, upselle przy kasie, rekomendacje AI, dodatki do produktów, darmową wysyłkę, zaawansowaną analitykę, e-mailowe wsparcie klienta i dostęp MCP dla asystentów AI — zatwierdź opłatę w Shopify (nie jest naliczana automatycznie)",
   "billing.howReturn": "Wróć do planu bezpłatnego w każdej chwili z tej strony",
   "billing.howRedemptions":
     "Wykorzystania rabatów są liczone z zsynchronizowanych automatycznych rabatów Shopify",
@@ -511,7 +511,8 @@ export const pl = {
   "billing.currentBadge": "Obecny plan",
   "billing.freeCap":
     "Oferty podstawowe, raportowanie i A/B testowanie, odznaki, subskrypcje, prezenty i układy",
-  "billing.proCap": "Pomoc e-mailowa i asystenci AI (MCP)",
+  "billing.proCap":
+    "Dostosowanie witryny, upselle przy kasie, analityka, wsparcie e-mailowe i asystenci AI (MCP)",
   "billing.freeF0":
     "Nieograniczone przerwy ilościowe, BOGO, mix & match, narzędzia do tworzenia pakietów i bezpłatne prezenty",
   "billing.freeF1":
@@ -524,9 +525,12 @@ export const pl = {
   "billing.freeF5":
     "Automatyczna synchronizacja rabatów, planowanie i monitorowanie stanu sklepu Shopify",
   "billing.proF0": "Wszystko z planu bezpłatnego",
-  "billing.proF1": "Obsługa klienta e-mail",
-  "billing.proF2": "Połącz asystentów AI (MCP)",
-  "billing.proF3": "Pomoc w pytaniach o konfigurację ofert",
+  "billing.proF1":
+    "Szuflada koszyka, pasek ogłoszeń, wyskakujące okienka i niestandardowe CSS/HTML",
+  "billing.proF2":
+    "Upselle przy kasie, rekomendacje AI, dodatki do produktów i darmowa wysyłka",
+  "billing.proF3":
+    "Analityka lejka, atrybucja rekomendacji i niestandardowe zasady",
   "support.title": "Pomoc",
   "support.thanks":
     "Dziękujemy — otrzymaliśmy Twoją wiadomość. Jeśli potrzebna będzie odpowiedź, użyjemy e-maila z konta pracownika Shopify.",
@@ -626,7 +630,8 @@ export const pl = {
   "connect.revoke": "Odwołaj",
   "connect.proRequired":
     "Połączenia z asystentami AI są zawarte w planie Pro (2 $/miesiąc). Ulepsz plan, aby połączyć Claude, ChatGPT, Cursor lub innego klienta MCP.",
-  "billing.proF4": "Anuluj lub wróć do wersji bezpłatnej w dowolnym momencie",
+  "billing.proF4":
+    "Wsparcie e-mailowe, asystenci AI (MCP) i anulowanie w dowolnym momencie",
   "offers.abTitle": "A/B testu",
   "offers.abHelp":
     "Podziel kupujących pomiędzy obecne poziomy (wariant A) i drugi zestaw poziomów (wariant B). Każdy odwiedzający zachowuje ten sam wariant, a przy kasie obowiązuje odpowiadający mu rabat Shopify Function.",
@@ -666,4 +671,254 @@ export const pl = {
   "report.dailyTitle": "Dzienne wyświetlenia (ostatnie 30 dni)",
   "report.variantA": "Wariant A",
   "report.viewsLower": "widoki",
+  "nav.storefront": "Witryna",
+  "nav.analytics": "Analityka",
+  "promotions.ai_recommendation": "Rekomendacje AI",
+  "promotions.aiRecommendationShort": "Rek. AI",
+  "promotions.aiRecommendationDesc":
+    "Inteligentne rekomendacje produktów na stronach produktów, w koszyku i przy kasie, z opcjonalnymi rabatami.",
+  "promotions.aiRecommendationExample": "Dopełnij stylizację · -10%",
+  "promotions.add_on": "Dodatki do produktów",
+  "promotions.addOnShort": "Dodatki",
+  "promotions.addOnDesc":
+    "Dodatki jednym kliknięciem, takie jak pakowanie na prezent, priorytetowa realizacja, ochrona wysyłki, gwarancje i ulepszenia subskrypcji.",
+  "promotions.addOnExample": "Pakowanie na prezent · 4,99 $",
+  "promotions.free_shipping": "Darmowa wysyłka",
+  "promotions.freeShippingShort": "Wysyłka",
+  "promotions.freeShippingDesc":
+    "Odblokuj darmową wysyłkę, gdy koszyk osiągnie próg kwoty lub liczby produktów.",
+  "promotions.freeShippingExample": "Darmowa wysyłka od 50 $",
+  "promotions.summaryAi": "{count} rekomendacja(e) · {placement}",
+  "promotions.summaryAddOn": "Dodatek: {type}",
+  "promotions.summaryFreeShipping": "Oferta darmowej wysyłki",
+  "promotions.aiMode": "Strategia rekomendacji",
+  "promotions.aiModeComplementary": "Produkty uzupełniające",
+  "promotions.aiModeFbt": "Często kupowane razem",
+  "promotions.aiModeTrending": "Teraz popularne",
+  "promotions.placement": "Miejsce wyświetlania",
+  "promotions.placementProduct": "Strona produktu",
+  "promotions.placementCart": "Szuflada koszyka",
+  "promotions.placementCheckout": "Kasa / podziękowanie",
+  "promotions.maxRecommendations": "Maks. liczba rekomendacji",
+  "promotions.anchorProductsHelp":
+    "Produkty, na których wyświetlane są rekomendacje AI.",
+  "promotions.recommendedProductsHelp":
+    "Produkty, które AI poleca razem z produktami głównymi.",
+  "promotions.addonType": "Typ dodatku",
+  "promotions.addonGiftWrap": "Pakowanie na prezent",
+  "promotions.addonPriorityProcessing": "Priorytetowa realizacja",
+  "promotions.addonShippingProtection": "Ochrona wysyłki",
+  "promotions.addonWarranty": "Gwarancja",
+  "promotions.addonSubscriptionUpgrade": "Ulepszenie subskrypcji",
+  "promotions.addonHeadline": "Nagłówek dodatku",
+  "promotions.addonDescription": "Opis dodatku",
+  "promotions.addonHelper":
+    "Dodatek jednym kliknięciem oferowany w koszyku i przy kasie. Produkty wybrane powyżej to produkty dodatku.",
+  "promotions.freeShippingHeadline": "Nagłówek darmowej wysyłki",
+  "promotions.freeShippingProductsHelp":
+    "Opcjonalne produkty wymagane do darmowej wysyłki. Pozostaw puste, aby działało w całym sklepie.",
+  "promotions.freeShippingThresholdHelp":
+    "Ustaw minimalną kwotę, minimalną ilość lub obie wartości. Pozostaw oba puste, aby darmowa wysyłka obowiązywała przy każdym zamówieniu.",
+  "storefront.title": "Dostosowanie witryny",
+  "storefront.subtitle":
+    "Paski ogłoszeń, szuflada koszyka, upselle przy kasie, niestandardowe CSS/HTML, wyskakujące okienka, przyklejany koszyk i niestandardowe zasady.",
+  "storefront.proRequired":
+    "Dostosowanie witryny jest dostępne w planie Pro. Twój obecny plan to {current}.",
+  "storefront.intro":
+    "Skonfiguruj środowisko witryny Pro. Zmiany są zapisywane w BundleStack i natychmiast synchronizowane z witryną i kasą.",
+  "storefront.saved": "Zapisano ustawienia witryny.",
+  "storefront.save": "Zapisz ustawienia witryny",
+  "storefront.previewNote":
+    "Funkcje Pro są ukryte w witrynie, dopóki sklep nie korzysta z planu Pro.",
+  "storefront.announcementBar.title": "Pasek ogłoszeń",
+  "storefront.announcementBar.desc":
+    "Baner u góry sklepu z opcjonalnym linkiem, przyciskiem zamknięcia i ukierunkowaniem na produkty/koszyk.",
+  "storefront.enable": "Włącz tę funkcję",
+  "storefront.announcementBar.text": "Tekst ogłoszenia",
+  "storefront.announcementBar.linkText": "Tekst linku",
+  "storefront.announcementBar.linkUrl": "Adres URL linku",
+  "storefront.announcementBar.backgroundColor": "Kolor tła",
+  "storefront.announcementBar.textColor": "Kolor tekstu",
+  "storefront.announcementBar.dismissible": "Można zamknąć",
+  "storefront.announcementBar.showOn": "Pokaż na",
+  "storefront.announcementBar.showAll": "Wszystkie strony",
+  "storefront.announcementBar.showHome": "Strona główna",
+  "storefront.announcementBar.showProduct": "Strony produktów",
+  "storefront.announcementBar.showCart": "Strona koszyka",
+  "storefront.announcementBar.translations":
+    "Tłumaczenia (język: tekst, po jednym w wierszu)",
+  "storefront.announcementBar.translationsHelp":
+    "Przykład: pl: Darmowa wysyłka od 50 zł",
+  "storefront.progressBar.title": "Pasek postępu",
+  "storefront.progressBar.desc":
+    "Miernik darmowej wysyłki lub odblokowania prezentu wyświetlany na pasku ogłoszeń i w szufladzie koszyka.",
+  "storefront.progressBar.targetType": "Cel postępu",
+  "storefront.progressBar.spend": "Wartość koszyka",
+  "storefront.progressBar.quantity": "Liczba produktów",
+  "storefront.progressBar.threshold": "Próg docelowy",
+  "storefront.progressBar.message": "Komunikat postępu",
+  "storefront.progressBar.achievedMessage": "Komunikat po odblokowaniu",
+  "storefront.progressBar.showPercentage": "Pokaż procent",
+  "storefront.cartDrawer.title": "Szuflada koszyka",
+  "storefront.cartDrawer.desc":
+    "Wysuwany koszyk BundleStack z upsellami, paskiem postępu i otwieraniem po dodaniu produktu.",
+  "storefront.cartDrawer.heading": "Tytuł szuflady",
+  "storefront.cartDrawer.subtitle": "Podtytuł szuflady",
+  "storefront.cartDrawer.upsellTitle": "Tytuł upselli",
+  "storefront.cartDrawer.showProgress": "Pokaż pasek postępu w szufladzie",
+  "storefront.cartDrawer.progressThreshold": "Próg postępu szuflady",
+  "storefront.cartDrawer.emptyText": "Komunikat pustego koszyka",
+  "storefront.cartDrawer.openOnAdd": "Otwieraj szufladę po dodaniu do koszyka",
+  "storefront.checkoutUpsell.title": "Upsell przy kasie",
+  "storefront.checkoutUpsell.desc":
+    "Upselle produktów jednym kliknięciem na stronie kasy i stronie podziękowania.",
+  "storefront.checkoutUpsell.heading": "Tytuł upsella przy kasie",
+  "storefront.checkoutUpsell.description": "Opis upsella przy kasie",
+  "storefront.checkoutUpsell.productIds": "Produkty upsella przy kasie",
+  "storefront.checkoutUpsell.productIdsHelp":
+    "Produkty oferowane jako dodatki jednym kliknięciem podczas kasy.",
+  "storefront.checkoutUpsell.showInCheckout": "Pokaż podczas kasy",
+  "storefront.checkoutUpsell.showOnThankYou": "Pokaż na stronie podziękowania",
+  "storefront.checkoutUpsell.thankYouTitle": "Tytuł strony podziękowania",
+  "storefront.checkoutUpsell.thankYouDescription": "Opis strony podziękowania",
+  "storefront.checkoutUpsell.thankYouProductIds":
+    "Produkty na stronie podziękowania",
+  "storefront.checkoutUpsell.thankYouProductIdsHelp":
+    "Produkty oferowane jako upselle po zakupie jednym kliknięciem na stronie podziękowania.",
+  "storefront.customCss.title": "Niestandardowy CSS",
+  "storefront.customCss.desc":
+    "Kieruj się klasami witryny BundleStack, aby dopasować motyw. Niebezpieczny CSS jest usuwany automatycznie.",
+  "storefront.customCss.code": "Reguły CSS",
+  "storefront.customHtml.title": "Niestandardowy HTML",
+  "storefront.customHtml.desc":
+    "Wstrzykuj niestandardowy HTML do witryny. Skrypty i obsługujące zdarzenia są usuwane automatycznie.",
+  "storefront.customHtml.code": "Fragment HTML",
+  "storefront.customHtml.placement": "Miejsce HTML",
+  "storefront.customHtml.top": "Góra strony",
+  "storefront.customHtml.bottom": "Dół strony",
+  "storefront.customHtml.afterAnnouncement": "Pod paskiem ogłoszeń",
+  "storefront.popup.title": "Wyskakujące okienka",
+  "storefront.popup.desc":
+    "Opóźnione okienko kampanii z konfigurowalną częstotliwością i linkiem.",
+  "storefront.popup.heading": "Tytuł okienka",
+  "storefront.popup.body": "Treść okienka",
+  "storefront.popup.buttonText": "Tekst przycisku",
+  "storefront.popup.buttonUrl": "Adres URL przycisku",
+  "storefront.popup.delaySeconds": "Opóźnienie (sekundy)",
+  "storefront.popup.frequency": "Częstotliwość",
+  "storefront.popup.session": "Raz na sesję",
+  "storefront.popup.once": "Raz na klienta",
+  "storefront.popup.always": "Przy każdej wizycie",
+  "storefront.stickyCart.title": "Przyklejany koszyk",
+  "storefront.stickyCart.desc":
+    "Stały przycisk koszyka wyświetlany na dole witryny.",
+  "storefront.stickyCart.text": "Tekst przycisku",
+  "storefront.customRules.title": "Niestandardowe zasady",
+  "storefront.customRules.desc":
+    "Pokazuj lub ukrywaj funkcje witryny według wartości koszyka, ilości, adresu URL, produktu, języka lub waluty.",
+  "storefront.customRules.addRule": "Dodaj zasadę",
+  "storefront.customRules.remove": "Usuń zasadę",
+  "storefront.customRules.feature": "Funkcja",
+  "storefront.customRules.condition": "Warunek",
+  "storefront.customRules.operator": "Operator",
+  "storefront.customRules.value": "Wartość",
+  "storefront.customRules.ruleHelp":
+    "Wszystkie zasady dla funkcji muszą pasować. Brak zasad oznacza, że funkcja jest zawsze dostępna.",
+  "storefront.customRules.feature.announcementBar": "Pasek ogłoszeń",
+  "storefront.customRules.feature.progressBar": "Pasek postępu",
+  "storefront.customRules.feature.cartDrawer": "Szuflada koszyka",
+  "storefront.customRules.feature.popup": "Wyskakujące okienka",
+  "storefront.customRules.feature.stickyCart": "Przyklejany koszyk",
+  "storefront.customRules.feature.checkoutUpsell": "Upsell przy kasie",
+  "storefront.customRules.condition.cart_total": "Wartość koszyka",
+  "storefront.customRules.condition.cart_quantity":
+    "Liczba produktów w koszyku",
+  "storefront.customRules.condition.url_contains": "URL zawiera",
+  "storefront.customRules.condition.product_id": "ID produktu",
+  "storefront.customRules.condition.locale": "Język",
+  "storefront.customRules.condition.currency": "Waluta",
+  "storefront.customRules.operator.gte": ">=",
+  "storefront.customRules.operator.lte": "<=",
+  "storefront.customRules.operator.eq": "równa się",
+  "storefront.customRules.operator.neq": "nie równa się",
+  "storefront.customRules.operator.contains": "zawiera",
+  "storefront.multiCurrency.title": "Wiele walut",
+  "storefront.multiCurrency.desc":
+    "Formatuj ceny w aktywnej walucie Shopify klienta.",
+  "storefront.multiLanguage.title": "Wiele języków",
+  "storefront.multiLanguage.desc":
+    "Wyświetlaj przetłumaczony tekst paska ogłoszeń według języka witryny.",
+  "storefront.multiLanguage.locales": "Języki (oddzielone przecinkami)",
+  "storefront.multiLanguage.translationsHint":
+    "Dodaj tłumaczenia w ustawieniach paska ogłoszeń, używając wierszy język: tekst.",
+  "analytics.title": "Analityka",
+  "analytics.subtitle":
+    "Wyniki lejka, atrybucja rekomendacji i sugestie optymalizacji z witryny i promocji.",
+  "analytics.proRequired":
+    "Zaawansowana analityka jest dostępna w planie Pro. Twój obecny plan to {current}.",
+  "analytics.days": "Ostatnie {days} dni",
+  "analytics.funnelTitle": "Wyniki lejka",
+  "analytics.funnelSubtitle":
+    "Wyświetlenia → kliknięcia → dodania do koszyka → kasy → realizacje.",
+  "analytics.impressions": "Wyświetlenia",
+  "analytics.clicks": "Kliknięcia",
+  "analytics.addToCarts": "Dodania do koszyka",
+  "analytics.checkouts": "Kasy",
+  "analytics.redemptions": "Realizacje",
+  "analytics.ctr": "Współczynnik klikalności",
+  "analytics.atcRate": "Współczynnik dodania do koszyka",
+  "analytics.checkoutRate": "Współczynnik przejścia do kasy",
+  "analytics.redemptionRate": "Współczynnik wykorzystania",
+  "analytics.conversionRate": "Współczynnik konwersji",
+  "analytics.funnelEmpty":
+    "Brak zdarzeń lejka. Pojawią się, gdy klienci wejdą w interakcję z ofertami, rekomendacjami, dodatkami i widżetami witryny.",
+  "analytics.recommendationTitle": "Wyniki rekomendacji",
+  "analytics.recommendationSubtitle":
+    "Atrybucja według typu oferty, w tym rekomendacje AI, dodatki, darmowa wysyłka i często kupowane razem.",
+  "analytics.recommendationEmpty":
+    "Brak danych o rekomendacjach. Włącz ofertę rekomendacji lub dodatku Pro, aby zacząć zbierać atrybucję.",
+  "analytics.type": "Typ oferty",
+  "analytics.revenue": "Przypisany przychód",
+  "analytics.source": "Źródło",
+  "analytics.storefrontWidgets": "Widżety witryny",
+  "analytics.suggestionsTitle": "Sugestie optymalizacji",
+  "analytics.suggestionsSubtitle":
+    "Automatyczne kolejne kroki na podstawie wyników lejka i ofert.",
+  "analytics.suggestionsEmpty":
+    "Brak sugestii. Utrzymuj aktywne oferty, aby zebrać wystarczającą aktywność.",
+  "analytics.severity.high": "Wysoki priorytet",
+  "analytics.severity.medium": "Szansa",
+  "analytics.severity.low": "Wskazówka",
+  "analytics.suggestion.lowCtr": "Popraw widoczność oferty",
+  "analytics.suggestion.lowCtrDetail":
+    "{label} ma wyświetlenia, ale mało kliknięć (CTR {rate}). Spróbuj mocniejszej plakietki wstążkowej lub wyraźniejszego nagłówka.",
+  "analytics.suggestion.lowAtc": "Wzmocnij ofertę",
+  "analytics.suggestion.lowAtcDetail":
+    "{label} ma współczynnik dodania do koszyka {rate}. Rozważ większy rabat lub pakiet z produktem uzupełniającym.",
+  "analytics.suggestion.lowCheckout": "Dodaj zachęty po dodaniu do koszyka",
+  "analytics.suggestion.lowCheckoutDetail":
+    "Klienci dodają do koszyka, ale tylko {rate} przechodzi do kasy. Włącz szufladę koszyka z upsellem lub progiem darmowej wysyłki.",
+  "analytics.suggestion.noAi": "Włącz rekomendacje AI",
+  "analytics.suggestion.noAiDetail":
+    "Brak aktywnych ofert rekomendacji AI. Dodaj rekomendacje produktów uzupełniających, aby zwiększyć średnią wartość zamówienia.",
+  "analytics.suggestion.noAddOns": "Zaproponuj dodatki do produktów",
+  "analytics.suggestion.noAddOnsDetail":
+    "Dodaj dodatki: pakowanie na prezent, gwarancję lub priorytetową realizację, aby zwiększyć wartość zamówienia jednym kliknięciem.",
+  "analytics.suggestion.noFreeShipping": "Dodaj próg darmowej wysyłki",
+  "analytics.suggestion.noFreeShippingDetail":
+    "Darmowa wysyłka to sprawdzona zachęta do finalizacji koszyka. Utwórz ofertę darmowej wysyłki Pro, aby zachęcić do większych koszyków.",
+  "analytics.suggestion.bestType": "Rozwijaj najlepszą ofertę",
+  "analytics.suggestion.bestTypeDetail":
+    "{label} generuje najwięcej konwersji ({rate}). Wyróżnij ją na pasku ogłoszeń lub w szufladzie koszyka.",
+  "analytics.suggestion.actionPromotions": "Zarządzaj ofertami",
+  "analytics.suggestion.actionStorefront": "Otwórz ustawienia witryny",
+  "analytics.suggestion.actionAddOffer": "Utwórz ofertę",
+  "report.checkouts": "Kasy",
+  "report.checkoutRate": "Współczynnik przejścia do kasy",
+  "report.funnelTitle": "Lejek konwersji",
+  "report.funnelImpressions": "Wyświetlenia",
+  "report.funnelClicks": "Kliknięcia",
+  "report.funnelAddToCarts": "Dodania do koszyka",
+  "report.funnelCheckouts": "Kasy",
+  "report.funnelRedemptions": "Realizacje",
 };

@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import type { ActionFunctionArgs, LoaderFunctionArgs } from "react-router";
 import prisma from "../db.server";
 import { authenticate, unauthenticated } from "../shopify.server";
@@ -20,9 +21,13 @@ import {
 import { planIncludesPromotionType } from "../models/promotion-access.server";
 import {
   PROXY_CACHE_CONTROL,
+  STOREFRONT_CACHE_TTL_MS,
+  computeProxyEtag,
+  etagMatches,
   readProxyCache,
   writeProxyCache,
 } from "../models/proxy-cache.server";
+import { allowRateLimit, claimUnique } from "../mcp/rate-limit.server";
 import { ensureShopDiscountFunctionMetafields } from "../models/discount.server";
 import {
   normalizeOfferEvent,
@@ -52,24 +57,114 @@ async function resolveAdmin(shop: string, proxyAdmin?: AdminClient | null) {
   }
 }
 
-function cachedJson(body: string) {
-  return new Response(body, {
-    headers: {
-      "Content-Type": "application/json",
-      "Cache-Control": PROXY_CACHE_CONTROL,
-      Vary: "Cookie",
-    },
-  });
+function cachedJson(body: string, request?: Request) {
+  const etag = computeProxyEtag(body);
+  const headers = {
+    "Content-Type": "application/json",
+    "Cache-Control": PROXY_CACHE_CONTROL,
+    ETag: etag,
+    Vary: "Cookie",
+  };
+  if (request && etagMatches(request.headers.get("if-none-match"), etag)) {
+    return new Response(null, { status: 304, headers });
+  }
+  return new Response(body, { headers });
 }
 
-function uncachedJson(body: string, status = 200) {
+function uncachedJson(
+  body: string,
+  status = 200,
+  extraHeaders: Record<string, string> = {},
+) {
   return new Response(body, {
     status,
     headers: {
       "Content-Type": "application/json",
       "Cache-Control": "no-store",
+      ...extraHeaders,
     },
   });
+}
+
+const ATTRIBUTION_DAY_MS = 24 * 60 * 60 * 1000;
+const MAX_BATCH_EVENTS = 25;
+const MAX_BODY_BYTES = 64 * 1024;
+const VISITOR_ID_PATTERN = /^[A-Za-z0-9._:-]{1,80}$/;
+const PROMOTION_ID_PATTERN = /^[a-zA-Z0-9:_-]{1,140}$/;
+const OFFER_ID_PATTERN = /^[A-Za-z0-9_-]{1,140}$/;
+
+function clientIp(request: Request): string {
+  const forwarded = request.headers.get("x-forwarded-for");
+  if (forwarded) {
+    const first = forwarded.split(",")[0]?.trim();
+    if (first) return first.slice(0, 64);
+  }
+  const realIp = request.headers.get("x-real-ip")?.trim();
+  if (realIp) return realIp.slice(0, 64);
+  return "unknown";
+}
+
+function resolveVisitorId(raw: unknown, request: Request): string {
+  const value = String(raw ?? "").trim();
+  if (VISITOR_ID_PATTERN.test(value)) return value;
+  const fingerprint = `${clientIp(request)}|${request.headers.get("user-agent") ?? ""}`;
+  return `anon:${createHash("sha1").update(fingerprint).digest("hex").slice(0, 16)}`;
+}
+
+function utcDateKey(now = new Date()): string {
+  return now.toISOString().slice(0, 10);
+}
+
+type TrackResult = { ok: boolean; deduped?: boolean };
+
+async function processPromotionEvent(
+  shop: string,
+  raw: Record<string, unknown>,
+  visitorId: string,
+): Promise<TrackResult | null> {
+  const promotionId = String(raw.promotionId ?? "").trim();
+  const promotionType = String(raw.promotionType ?? "storefront").trim();
+  const event = normalizePromotionEvent(raw.event);
+  if (!promotionId || !event || !PROMOTION_ID_PATTERN.test(promotionId)) {
+    return null;
+  }
+  if (event === "impression") {
+    const first = await claimUnique(
+      `impression:promo:${shop}:${promotionId}:${utcDateKey()}:${visitorId}`,
+      ATTRIBUTION_DAY_MS,
+    );
+    if (!first) return { ok: true, deduped: true };
+  }
+  const ok = await recordPromotionEvent(shop, {
+    promotionId,
+    promotionType,
+    event,
+    revenue: typeof raw.revenue === "number" ? raw.revenue : null,
+  });
+  return { ok };
+}
+
+async function processOfferEvent(
+  shop: string,
+  raw: Record<string, unknown>,
+  visitorId: string,
+): Promise<TrackResult | null> {
+  const offerId = String(raw.offerId ?? "").trim();
+  const event = normalizeOfferEvent(raw.event);
+  if (!offerId || !event || !OFFER_ID_PATTERN.test(offerId)) return null;
+  const variant =
+    typeof raw.variant === "string" && raw.variant.toUpperCase() === "B"
+      ? "B"
+      : "A";
+  if (event === "view") {
+    const first = await claimUnique(
+      `impression:offer:${shop}:${offerId}:${variant}:${utcDateKey()}:${visitorId}`,
+      ATTRIBUTION_DAY_MS,
+    );
+    if (!first) return { ok: true, deduped: true };
+  }
+  const ok = await recordOfferEvent(shop, { offerId, event, variant });
+  return { ok };
 }
 
 const COLLECTION_GID = /^gid:\/\/shopify\/Collection\/\d+$/;
@@ -133,6 +228,9 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
   }
 
   if (url.searchParams.get("storefront") === "1") {
+    const cacheKey = `${shop}:storefront`;
+    const cached = await readProxyCache(cacheKey);
+    if (cached) return cachedJson(cached, request);
     try {
       const [shopPlan, config, promotionRows] = await Promise.all([
         getShopBillingPlan(shop),
@@ -153,13 +251,15 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
         shopPlan,
         promotionRows,
       );
-      return uncachedJson(
-        JSON.stringify({
-          plan: payload.plan,
-          storefront: payload.config,
-          recommendations: payload.recommendations,
-        }),
-      );
+      const body = JSON.stringify({
+        plan: payload.plan,
+        storefront: payload.config,
+        recommendations: payload.recommendations,
+      });
+      await writeProxyCache(cacheKey, body, {
+        ttlMs: STOREFRONT_CACHE_TTL_MS,
+      });
+      return cachedJson(body, request);
     } catch {
       return uncachedJson(
         JSON.stringify({ error: "storefront_unavailable" }),
@@ -180,7 +280,7 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
     }
 
     try {
-      const cached = readProxyCache(`${shop}:product:${productId}`);
+      const cached = await readProxyCache(`${shop}:product:${productId}`);
       if (cached) {
         try {
           return uncachedJson(
@@ -242,16 +342,16 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
 
   if (url.searchParams.get("badges") === "1") {
     const cacheKey = `${shop}:badges`;
-    const cached = readProxyCache(cacheKey);
-    if (cached) return cachedJson(cached);
+    const cached = await readProxyCache(cacheKey);
+    if (cached) return cachedJson(cached, request);
 
     try {
       const admin = await resolveAdmin(shop, proxyAdmin);
       const badges = admin ? await getActiveOfferBadges(shop, admin) : [];
       const catalog = badges.find((badge) => badge.catalog) ?? null;
       const body = JSON.stringify({ badges, catalog });
-      writeProxyCache(cacheKey, body);
-      return cachedJson(body);
+      await writeProxyCache(cacheKey, body);
+      return cachedJson(body, request);
     } catch {
       return new Response(JSON.stringify({ badges: [], error: "badge_lookup_failed" }), {
         headers: {
@@ -265,8 +365,8 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
   if (url.searchParams.get("cart") === "1") {
     const productIds = parseCartProductIds(url.searchParams.get("product_ids"));
     const cacheKey = `${shop}:cart:${productIds.join(",")}`;
-    const cached = readProxyCache(cacheKey);
-    if (cached) return cachedJson(cached);
+    const cached = await readProxyCache(cacheKey);
+    if (cached) return cachedJson(cached, request);
 
     try {
       const shopPlan = await getShopBillingPlan(shop);
@@ -279,8 +379,8 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
         ? await attachFbtRecommendations(admin, active)
         : active;
       const body = JSON.stringify({ promotions });
-      writeProxyCache(cacheKey, body);
-      return cachedJson(body);
+      await writeProxyCache(cacheKey, body);
+      return cachedJson(body, request);
     } catch {
       return new Response(JSON.stringify({ promotions: [] }), {
         headers: {
@@ -301,8 +401,8 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
   }
 
   const cacheKey = `${shop}:product:${productId}`;
-  const cached = readProxyCache(cacheKey);
-  if (cached) return cachedJson(cached);
+  const cached = await readProxyCache(cacheKey);
+  if (cached) return cachedJson(cached, request);
 
   const adminForCollections = await resolveAdmin(shop, proxyAdmin);
   let productCollectionIds: string[] = [];
@@ -367,13 +467,15 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
   ]);
 
   const body = JSON.stringify({ offers, promotions });
-  writeProxyCache(cacheKey, body);
-  return cachedJson(body);
+  await writeProxyCache(cacheKey, body);
+  return cachedJson(body, request);
 };
 
 /**
  * Storefront analytics beacon: POST /apps/bundlestack/offers
- * Body: { intent: "track", offerId, event: "view" | "click" | "add_to_cart", variant?: "A" | "B" }
+ * Single: { intent: "track", offerId, event, variant?, visitorId? }
+ * Batch:  { intent: "track_batch", events: [...], visitorId? }
+ * Promo:  { intent: "track_promo" | "track_promo_batch", ... }
  */
 export const action = async ({ request }: ActionFunctionArgs) => {
   if (request.method !== "POST") {
@@ -397,31 +499,82 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     return uncachedJson(JSON.stringify({ ok: false, error: "unauthorized" }), 401);
   }
 
+  const ip = clientIp(request);
+  const [ipAllowed, shopAllowed] = await Promise.all([
+    allowRateLimit(`attribution:ip:${shop}:${ip}`, 120, 60_000),
+    allowRateLimit(`attribution:shop:${shop}`, 1_200, 60_000),
+  ]);
+  if (!ipAllowed || !shopAllowed) {
+    return uncachedJson(
+      JSON.stringify({ ok: false, error: "rate_limited" }),
+      429,
+      { "Retry-After": "60" },
+    );
+  }
+
+  const contentLength = Number(request.headers.get("content-length") ?? "0");
+  if (Number.isFinite(contentLength) && contentLength > MAX_BODY_BYTES) {
+    return uncachedJson(
+      JSON.stringify({ ok: false, error: "payload_too_large" }),
+      413,
+    );
+  }
+
   let body: Record<string, unknown>;
   try {
-    body = (await request.json()) as Record<string, unknown>;
+    const parsed = (await request.json()) as unknown;
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+      throw new Error("invalid body");
+    }
+    body = parsed as Record<string, unknown>;
   } catch {
     return uncachedJson(JSON.stringify({ ok: false, error: "invalid_json" }), 400);
   }
 
-  if (body.intent === "track_promo") {
-    const promotionId = String(body.promotionId ?? "").trim();
-    const promotionType = String(body.promotionType ?? "storefront").trim();
-    const event = normalizePromotionEvent(body.event);
-    if (!promotionId || !event) {
-      return uncachedJson(
-        JSON.stringify({ ok: false, error: "invalid_event" }),
-        400,
-      );
+  const visitorId = resolveVisitorId(body.visitorId, request);
+
+  if (body.intent === "track_promo_batch" || body.intent === "track_batch") {
+    const isPromo = body.intent === "track_promo_batch";
+    const events = Array.isArray(body.events)
+      ? body.events.slice(0, MAX_BATCH_EVENTS)
+      : [];
+    let processed = 0;
+    let failed = 0;
+    for (const rawEvent of events) {
+      if (!rawEvent || typeof rawEvent !== "object") continue;
+      const event = rawEvent as Record<string, unknown>;
+      try {
+        const result = isPromo
+          ? await processPromotionEvent(shop, event, visitorId)
+          : await processOfferEvent(shop, event, visitorId);
+        if (!result) continue;
+        if (result.ok) processed += 1;
+        else failed += 1;
+      } catch {
+        failed += 1;
+      }
     }
+    return uncachedJson(
+      JSON.stringify({ ok: failed === 0, processed, failed }),
+    );
+  }
+
+  if (body.intent === "track_promo") {
     try {
-      const ok = await recordPromotionEvent(shop, {
-        promotionId,
-        promotionType,
-        event,
-        revenue: typeof body.revenue === "number" ? body.revenue : null,
-      });
-      return uncachedJson(JSON.stringify({ ok }));
+      const result = await processPromotionEvent(shop, body, visitorId);
+      if (!result) {
+        return uncachedJson(
+          JSON.stringify({ ok: false, error: "invalid_event" }),
+          400,
+        );
+      }
+      return uncachedJson(
+        JSON.stringify(
+          result.deduped
+            ? { ok: result.ok, deduped: true }
+            : { ok: result.ok },
+        ),
+      );
     } catch {
       return uncachedJson(
         JSON.stringify({ ok: false, error: "tracking_failed" }),
@@ -434,20 +587,23 @@ export const action = async ({ request }: ActionFunctionArgs) => {
     return uncachedJson(JSON.stringify({ ok: false, error: "unknown_intent" }), 400);
   }
 
-  const offerId = String(body.offerId ?? "").trim();
-  const event = normalizeOfferEvent(body.event);
-  if (!offerId || !event) {
-    return uncachedJson(JSON.stringify({ ok: false, error: "invalid_event" }), 400);
-  }
-
   try {
-    const ok = await recordOfferEvent(shop, {
-      offerId,
-      event,
-      variant: typeof body.variant === "string" ? body.variant : "A",
-    });
-    return uncachedJson(JSON.stringify({ ok }));
+    const result = await processOfferEvent(shop, body, visitorId);
+    if (!result) {
+      return uncachedJson(
+        JSON.stringify({ ok: false, error: "invalid_event" }),
+        400,
+      );
+    }
+    return uncachedJson(
+      JSON.stringify(
+        result.deduped ? { ok: result.ok, deduped: true } : { ok: result.ok },
+      ),
+    );
   } catch {
-    return uncachedJson(JSON.stringify({ ok: false, error: "tracking_failed" }), 500);
+    return uncachedJson(
+      JSON.stringify({ ok: false, error: "tracking_failed" }),
+      500,
+    );
   }
 };

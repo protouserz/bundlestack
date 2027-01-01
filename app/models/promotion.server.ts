@@ -1,5 +1,6 @@
 import prisma from "../db.server";
 import { safeJsonParse } from "../utils/json.server";
+import { invalidateShopProxyCache } from "./proxy-cache.server";
 import {
   PROMOTION_TYPES,
   defaultConfigForType,
@@ -376,6 +377,7 @@ export async function createPromotion(shop: string, input: PromotionInput) {
       discountIds: "[]",
     },
   });
+  await invalidateShopProxyCache(shop);
   return serializePromotion(row);
 }
 
@@ -406,6 +408,7 @@ export async function updatePromotion(
     },
   });
 
+  await invalidateShopProxyCache(shop);
   return serializePromotion(row);
 }
 
@@ -441,6 +444,7 @@ export async function removePromotionRecord(shop: string, id: string) {
   if (result.count === 0) {
     throw new Response("Not found", { status: 404 });
   }
+  await invalidateShopProxyCache(shop);
 }
 
 export async function deletePromotionsByType(shop: string, type: PromotionType) {
@@ -450,6 +454,7 @@ export async function deletePromotionsByType(shop: string, type: PromotionType) 
   await prisma.promotion.deleteMany({
     where: { shop, promotionType: type },
   });
+  await invalidateShopProxyCache(shop);
   return rows.map(serializePromotion);
 }
 

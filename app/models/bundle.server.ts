@@ -1,5 +1,6 @@
 import prisma from "../db.server";
 import { isBillingPlan, type BillingPlan } from "../billing.server";
+import { invalidateShopProxyCache } from "./proxy-cache.server";
 import { SUPPORT_PLAN } from "../billing.plans";
 import { getTierForShopifyPlan } from "../billing.shopify";
 import { safeJsonParse } from "../utils/json.server";
@@ -144,7 +145,7 @@ export async function createOffer(shop: string, input: BundleOfferInput) {
       discountIds: "[]",
     },
   });
-
+  await invalidateShopProxyCache(shop);
   return serializeOffer(offer);
 }
 
@@ -214,7 +215,7 @@ export async function updateOffer(
         : {}),
     },
   });
-
+  await invalidateShopProxyCache(shop);
   return serializeOffer(offer);
 }
 
@@ -230,6 +231,7 @@ export async function deleteOffer(shop: string, id: string) {
 export async function deleteAllOffers(shop: string) {
   const offers = await listOffers(shop);
   await prisma.bundleOffer.deleteMany({ where: { shop } });
+  await invalidateShopProxyCache(shop);
   return offers;
 }
 
@@ -240,6 +242,7 @@ export async function removeOfferRecord(shop: string, id: string) {
   if (result.count === 0) {
     throw new Response("Not found", { status: 404 });
   }
+  await invalidateShopProxyCache(shop);
 }
 
 type AdminGraphql = {
@@ -784,11 +787,13 @@ export async function getShopBillingPlan(shop: string): Promise<BillingPlan> {
 }
 
 export async function setShopBillingPlan(shop: string, plan: BillingPlan) {
-  return prisma.shopSettings.upsert({
+  const settings = await prisma.shopSettings.upsert({
     where: { shop },
     create: { shop, billingPlan: plan, pendingBillingPlan: "" },
     update: { billingPlan: plan },
   });
+  await invalidateShopProxyCache(shop);
+  return settings;
 }
 
 export async function setPendingBillingPlan(shop: string, plan: BillingPlan | "") {
@@ -1215,6 +1220,7 @@ export async function cleanupShopData(shop: string) {
   await prisma.promotion.deleteMany({ where: { shop } });
   await prisma.coupon.deleteMany({ where: { shop } });
   await prisma.shopSettings.deleteMany({ where: { shop } });
+  await invalidateShopProxyCache(shop);
 }
 
 /** Drop OAuth sessions only — keep offers/settings for a possible reinstall. */

@@ -38,28 +38,79 @@
     }
   }
 
+  var VISITOR_KEY = "_bs_ab_visitor";
+  function visitorId() {
+    try {
+      var id = window.localStorage.getItem(VISITOR_KEY);
+      if (!id) {
+        id =
+          (window.crypto && window.crypto.randomUUID && window.crypto.randomUUID()) ||
+          Date.now().toString(36) + "-" + Math.random().toString(36).slice(2);
+        window.localStorage.setItem(VISITOR_KEY, id);
+      }
+      return id;
+    } catch (e) {
+      return "";
+    }
+  }
+
+  var pendingEvents = [];
+  var flushTimer = null;
+
+  function flushEvents(useBeacon) {
+    if (flushTimer) {
+      clearTimeout(flushTimer);
+      flushTimer = null;
+    }
+    if (!pendingEvents.length) return;
+    var batch = pendingEvents.slice(0, 25);
+    pendingEvents = pendingEvents.slice(batch.length);
+    var body = JSON.stringify({
+      intent: "track_promo_batch",
+      visitorId: visitorId(),
+      events: batch,
+    });
+    try {
+      if (useBeacon && navigator.sendBeacon) {
+        if (navigator.sendBeacon(PROXY, new Blob([body], { type: "application/json" }))) {
+          return;
+        }
+      }
+      fetch(PROXY, {
+        method: "POST",
+        credentials: "same-origin",
+        headers: { "Content-Type": "application/json" },
+        body: body,
+        keepalive: true,
+      }).catch(function () { /* ignore network errors */ });
+    } catch (e) { /* ignore storage errors */ }
+  }
+
+  function scheduleFlush() {
+    if (flushTimer) return;
+    flushTimer = setTimeout(function () {
+      flushTimer = null;
+      flushEvents(false);
+    }, 1200);
+  }
+
   function track(promotionId, promotionType, event, revenue) {
     try {
-      var body = JSON.stringify({
-        intent: "track_promo",
+      pendingEvents.push({
         promotionId: promotionId,
         promotionType: promotionType,
         event: event,
         revenue: revenue || 0,
       });
-      if (navigator.sendBeacon) {
-        navigator.sendBeacon(PROXY, new Blob([body], { type: "application/json" }));
-      } else {
-        fetch(PROXY, {
-          method: "POST",
-          credentials: "same-origin",
-          headers: { "Content-Type": "application/json" },
-          body: body,
-          keepalive: true,
-        }).catch(function () { /* ignore network errors */ });
-      }
+      if (pendingEvents.length >= 25) flushEvents(false);
+      else scheduleFlush();
     } catch (e) { /* ignore storage errors */ }
   }
+
+  window.addEventListener("pagehide", function () { flushEvents(true); });
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") flushEvents(true);
+  });
 
   var tracked = {};
   function trackOnce(promotionId, promotionType) {

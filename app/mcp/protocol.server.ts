@@ -107,7 +107,7 @@ export async function handleMcpHttp(request: Request): Promise<Response> {
   if (!auth) {
     return mcpUnauthorized(request);
   }
-  if (!allowMcpRequest(`${auth.shop}:${auth.tokenId}`)) {
+  if (!(await allowMcpRequest(`${auth.shop}:${auth.tokenId}`))) {
     return withMcpCors(
       Response.json(
         { error: "rate_limited", error_description: "Too many MCP requests" },

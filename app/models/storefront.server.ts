@@ -2,6 +2,7 @@ import type { AdminApiContext } from "@shopify/shopify-app-react-router/server";
 import prisma from "../db.server";
 import { isPaidPlan, type BillingPlan } from "../billing.plans";
 import { getShopBillingPlan } from "./bundle.server";
+import { invalidateShopProxyCache } from "./proxy-cache.server";
 import {
   gateStorefrontConfigForPlan,
   parseStorefrontConfig,
@@ -35,6 +36,7 @@ export async function saveStorefrontConfig(
     create: { shop, storefrontConfig: JSON.stringify(config) },
     update: { storefrontConfig: JSON.stringify(config) },
   });
+  await invalidateShopProxyCache(shop);
   return config;
 }
 
@@ -322,6 +324,7 @@ export async function syncStorefrontMetafields(
   if (errors.length > 0) {
     throw new Error(errors.map((error) => error.message).join(", "));
   }
+  await invalidateShopProxyCache(shop);
 }
 
 

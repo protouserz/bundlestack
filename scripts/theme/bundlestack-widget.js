@@ -58,6 +58,67 @@
     return hashString(`${id}:${offer.id}`) % 100 < split ? "B" : "A";
   }
 
+  const pendingOfferEvents = [];
+  let offerFlushTimer = null;
+
+  function flushOfferEvents(useBeacon) {
+    if (offerFlushTimer) {
+      clearTimeout(offerFlushTimer);
+      offerFlushTimer = null;
+    }
+    if (!pendingOfferEvents.length) return;
+    const queued = pendingOfferEvents.splice(0, 25);
+    const byPath = new Map();
+    for (const item of queued) {
+      const list = byPath.get(item.proxyPath) || [];
+      list.push({
+        offerId: item.offerId,
+        variant: item.variant,
+        event: item.event,
+      });
+      byPath.set(item.proxyPath, list);
+    }
+    for (const [proxyPath, events] of byPath) {
+      const payload = JSON.stringify({
+        intent: "track_batch",
+        visitorId: visitorId(),
+        events,
+      });
+      try {
+        if (useBeacon && navigator.sendBeacon) {
+          const blob = new Blob([payload], { type: "application/json" });
+          if (navigator.sendBeacon(proxyPath, blob)) continue;
+        }
+      } catch {
+        // fall through to fetch
+      }
+      try {
+        fetch(proxyPath, {
+          method: "POST",
+          keepalive: true,
+          credentials: "same-origin",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: payload,
+        }).catch(() => {});
+      } catch {
+        // ignore tracking failures
+      }
+    }
+  }
+
+  function scheduleOfferFlush() {
+    if (offerFlushTimer) return;
+    offerFlushTimer = setTimeout(() => {
+      offerFlushTimer = null;
+      flushOfferEvents(false);
+    }, 1200);
+  }
+
+  window.addEventListener("pagehide", () => flushOfferEvents(true));
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") flushOfferEvents(true);
+  });
+
   function trackOfferEvent(root, event) {
     const offerId = root.dataset.bsOfferId;
     const proxyPath = root.dataset.proxyPath;
@@ -66,28 +127,15 @@
       if (root.dataset.bsViewTracked === "1") return;
       root.dataset.bsViewTracked = "1";
     }
-    const payload = JSON.stringify({
-      intent: "track",
-      offerId,
-      variant: root.dataset.bsVariant || "A",
-      event,
-    });
     try {
-      if (navigator.sendBeacon) {
-        const blob = new Blob([payload], { type: "application/json" });
-        if (navigator.sendBeacon(proxyPath, blob)) return;
-      }
-    } catch {
-      // fall through to fetch
-    }
-    try {
-      fetch(proxyPath, {
-        method: "POST",
-        keepalive: true,
-        credentials: "same-origin",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: payload,
-      }).catch(() => {});
+      pendingOfferEvents.push({
+        proxyPath,
+        offerId,
+        variant: root.dataset.bsVariant || "A",
+        event,
+      });
+      if (pendingOfferEvents.length >= 25) flushOfferEvents(false);
+      else scheduleOfferFlush();
     } catch {
       // ignore tracking failures
     }

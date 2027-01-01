@@ -12,8 +12,8 @@ const SOFTWARE_ID = `${SITE_URL}/#software`;
 const VIDEO_ID = `${SITE_URL}/#demo-video`;
 
 // Keep these in sync with /public/bundlestack-listing.mp4.
-const DEMO_VIDEO_UPLOAD_DATE = "2026-12-29";
-const DEMO_VIDEO_DURATION = "PT2M14S";
+const DEMO_VIDEO_UPLOAD_DATE = "2027-01-01";
+const DEMO_VIDEO_DURATION = "PT3M28S";
 
 export type SchemaCopy = {
   readonly meta: {
@@ -98,10 +98,11 @@ export function softwareApplicationSchema(
     image: `${SITE_URL}/marketing/og.jpg`,
     screenshot: [
       `${SITE_URL}/marketing/storefront.jpg`,
-      `${SITE_URL}/marketing/dashboard.jpg`,
+      `${SITE_URL}/marketing/storefront-features.jpg`,
+      `${SITE_URL}/marketing/analytics.jpg`,
+      `${SITE_URL}/marketing/storefront-studio.jpg`,
       `${SITE_URL}/marketing/offers.jpg`,
       `${SITE_URL}/marketing/layouts-colors.jpg`,
-      `${SITE_URL}/marketing/storefront-features.jpg`,
     ],
     applicationCategory: "BusinessApplication",
     applicationSubCategory: "Shopify app",

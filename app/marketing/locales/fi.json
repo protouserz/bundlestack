@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Määräalennukset ja määräalennukset",
-    "description": "BundleStack tuo Shopifyyn määräalennukset, BOGO:n, ilmaislahjat, mix & matchin ja Subscribe & Saven. Nauhamerkit, porrastetut lahjat, omat asettelut. Ilmainen."
+    "description": "Ydintarjoukset, paketit, ostoskorin laatikko, ostoskori-/kassa myyntitarjoukset, tekoälysuositukset ja putkianalytiikka kohteelle Shopify. Ilmainen; Pro 2 $/kk."
   },
   "hero": {
     "titleBefore": "Muuta yksittäiset tilaukset ",
     "titleHighlight": "isommiksi kärryiksi",
-    "text": "Määräalennukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja ja ostoskori lisää myyntiä Ilmainen-suunnitelmassa – osta 2, säästä 10 %, osta 3, säästä 15 % – tuotesivun widgetin, valokuvatunnisteiden ja automaattisen Shopify alennussynkronoinnin avulla. Pro on 2 $/kk hintaan sähköpostituki.",
+    "text": "Ydintarjoukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja ja ostoskorin lisämyynnit Ilmainen-suunnitelmassa — Osta 2, säästä 10 %, Osta 3, säästä 15 % — tuotteen sivun widgetillä, kuvamerkeillä ja automaattisella Shopify alennussynkronoinnilla. Pro on 2 dollaria kuukaudessa ilmoituspalkkia, ostoskorin laatikkoa, ponnahdusikkunoita, kiinteää ostoskoria, mukautettua CSS, HTML sekä sääntöjä, kassasivun ja kiitossivun lisämyyntiä, tekoälysuosituksia, tuotteen lisäosia, ilmaista toimitusta ja putkianalytiikkaa varten.",
     "imageAlt": "Tuotesivu, jossa on Osta 2 ja Osta 3 määräalennukset tasot ja sekoitus-valitsin",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Kaikki mitä tarvitset kasvuun AOV",
-    "subheading": "BundleStack pitää määräalennukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja ja usein yhdessä ostetut Ilmainen-suunnitelmassa. Pro on 2 $/kk hintaan sähköpostituki.",
+    "subheading": "BundleStack säilyttää ydintarjoukset, BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja ja usein yhdessä ostetut Ilmainen-suunnitelmassa. Pro on 2 $/kk ilmoituspalkkeja, ostoskorin laatikkoa, ponnahdusikkunoita, mukautettua CSS ja HTML, mukautettuja sääntöjä, kassasivun ja kiitossivun lisämyyntiä, tekoälysuosituksia, lisäosia, ilmaista toimitusta ja putkianalytiikkaa varten.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widget, asettelut ja valokuvatunnisteet",
-        "text": "Pudota BundleStack-lohko tuotesivulle. Ostajat valitsevat tason yhdellä napsautuksella. Valitse pinottu, rivi- tai rivitysasettelu, muotoile tarjoukset omilla merkkiväreilläsi ja näytä tarjoustunnisteet kokoelma- ja tuotekuvissa."
+        "title": "Ilmoituspalkki, ostoskori-paneeli ja mukautettu myymälä",
+        "text": "Vedä BundleStack-lohko tuotesivulle ja mukauta koko ostosprosessi — suljettavat ilmoituspalkit edistysmittareilla, liukuvat ostoskori-paneelit, ponnahdusikkunat, tarttuva ostoskori, mukautettu CSS, HTML, mukautetut säännöt sekä monivaluutta- ja monikielinen sisältö."
       },
       {
         "icon": "🛒",
-        "title": "Sekoita, yhdistä, rakentajia ja lisää myyntiä",
-        "text": "BOGO, ilmaiset lahjat, yhdistele ja sovita, paketin rakentaja, usein yhdessä ostetut ja kupongit pysyvät Ilmainen-paketissa. Ostajat voivat lisätä vastaavan lisämyynnin tuotesivulta tai ostoskoriin."
+        "title": "Kassahallinnan lisämyynnit, tekoälysuositukset ja putki-analytiikka",
+        "text": "Perustarjouksiin kuuluvat yhdistele ja sovita, paketin rakentaja, usein yhdessä ostetut ja kupongit. Pro lisää kassasivun ja kiitossivun lisämyynnit, tekoälysuositukset, tuotelisäosat, ilmaiset toimitustarjoukset sekä putki- ja suositusanalytiikan optimointiehdotuksineen."
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack hallintapaneeli, jossa on myymälän kunto ja tarjouksen esikatselu",
-        "caption": "Kojelauta, myymälän kunto ja tarjouksen esikatselu"
+        "alt": "BundleStack Analytiikkapöytä näyttää putken vaiheet, suositusten attribuution ja optimointiehdotukset",
+        "caption": "Putki- ja suositusanalytiikka optimointivinkeillä"
       },
       {
-        "alt": "Tarjousluettelo, jossa on kokoelmakohdistus ja asetteluvaihtoehtoja",
-        "caption": "Kokoelman kohdistus- ja asetteluvaihtoehdot"
+        "alt": "BundleStack Verkkokaupan ulkoasun räätälöintiasetukset, joissa on ilmoituspalkki, mukautettu CSS ja HTML, sekä ostoskorin valikkoasetukset",
+        "caption": "Verkkokaupan ulkoasun räätälöinti: ilmoituspalkki, ostoskorin valikko ja kassasivun lisämyynnit"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Uutta: merkit, tilaukset ja progressiiviset lahjat",
-    "subheading": "Muuta tuotesivut konversiomoottoriksi nauhamerkeillä, Tilaa & säästä -toiminnolla ja ilmaislahjojen välitavoitteilla — kaikki määritetään BundleStackissa ja alennetaan automaattisesti kassalla.",
+    "subheading": "Räätälöi koko ostokokemus BundleStack Pro — suljettavat ilmoituspalkit edistysmittareilla, ponnahdusikkunat, kiinteä ostoskori, liukuvan ostoskorin valikko, mukautettu CSS, HTML ja säännöt, kassasivun ja kiitossivun lisäosat, tekoälyn suositukset, ilmainen toimitus ja konversiokanavan raportointi.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Merkit Suosituin, Myydyin & Trendaava",
-        "text": "Lisää nauhamerkit mihin tahansa määräporrastukseen tai kampanjakorttiin, jotta asiakkaat näkevät parhaan tarjouksesi heti."
+        "title": "Ilmoituspalkki, ponnahdusikkunat ja kiinteä ostoskori",
+        "text": "Näytä suljettava ilmoituspalkki kulutus- tai määrän edistysmittarilla, ajastetut ponnahdusikkunat, kiinteä ostoskoripainike sekä mukautetut säännöt, jotka kohdistuvat sivuihin, tuotteisiin ja ostoskoreihin. Lisää käännökset jokaiseen kieliversioon."
       },
       {
         "icon": "🔁",
-        "title": "Tilaa & säästä",
-        "text": "Asiakkaat valitsevat toistuvat toimitukset tiheysvalitsimella ja saavat lisätilausalennuksen määräalennusten päälle."
+        "title": "Liukuvan ostoskorin valikko lisämyynneillä",
+        "text": "Korvaa ostoskorisivu liukuvalla laatikolla, joka näyttää usein yhdessä ostetut lisämyyntiä, ilmaisen toimituksen edistymisen ja avautuu automaattisesti, kun asiakkaat lisäävät tuotteen ostoskoriin."
       },
       {
-        "icon": "🎁",
-        "title": "Progressiiviset lahjat",
-        "text": "Avaa ilmainen lahja kullakin kulutusrajalla. Lahjat lisätään automaattisesti ostoskoriin ja nollataan kassalla."
+        "icon": "💳",
+        "title": "Slide-over cart drawer with upsells",
+        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+      },
+      {
+        "icon": "🎨",
+        "title": "Mukautettu CSS, HTML ja monivaluuttaisuus",
+        "text": "Lisää mukautetut CSS ja HTML epävarma merkintä automaattisesti poistettuna, muotoile hinnat asiakkaan aktiivisessa valuutassa ja räätälöi kaupan tekstit kielen mukaan."
+      },
+      {
+        "icon": "🤖",
+        "title": "AI-suositukset, lisäosat ja ilmainen toimitus",
+        "text": "Näytä AI-suosituksia ja tuotteen lisäosia tuotesivuilla, ostoskorissa ja kassalla sekä avaa ilmainen toimitus kulutus- tai määräkynnyksen saavuttamisen jälkeen."
+      },
+      {
+        "icon": "📊",
+        "title": "Myyntiputki- ja suositusanalytiikka",
+        "text": "Seuraa näyttökertoja, klikkauksia, ostoskoriin lisäyksiä, kassalle siirtymisiä ja lunastuksia; tarkastele suositusten kohdentumista tarjoustyypin mukaan ja saa automaattisia optimointiehdotuksia."
       }
     ],
-    "figureAlt": "Tuotesivu, jossa nauhamerkki Suosituin, Tilaa & säästä -valinta ja progressiivisten lahjojen välitavoitteet"
+    "figureAlt": "BundleStack Pro myymäläasetusta ilmoituspalkilla, mukautetulla CSS ja HTML, ostoskoriluukulla ja myymäläanalytiikalla"
   },
   "pricing": {
     "heading": "Hinnoittelu",
-    "subheading": "Aloita Free. Päivitä versioon Pro sähköpostitukea ja tekoälyavustajia varten (MCP).",
+    "subheading": "Aloita Ilmainen-suunnitelmasta. Päivitä Pro-suunnitelmaan myymälän mukauttamista, kassalla tapahtuvia lisämyyntejä, tekoälysuosituksia, tuotelisäosia, ilmaista toimitusta, myymäläanalytiikkaa, sähköpostitukea ja tekoälyavustajia (MCP}) varten.",
     "forever": "ikuisesti",
     "month": "kuukausi",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Säilytä kaikki Free ominaisuudet ja lisää sähköpostituki ja tekoälyavustajat (MCP).",
+        "blurb": "Pidä kaikki Ilmainen-ominaisuudet ja lisää myymälän mukauttaminen, kassalla tapahtuvat lisämyynnit, tekoälysuositukset, tuotelisäosat, ilmainen toimitus, myymäläanalytiikka, sähköpostituki ja tekoälyavustajat (MCP).",
         "features": [
           "Kaikki ilmaisesta",
-          "Yhdistä AI-avustajat (MCP)",
-          "Sähköpostiasiakastuki",
-          "Apua tarjouksen määrityskysymyksissä"
+          "Ilmoituspalkki, ponnahdusikkunat, kiinteä ostoskori & ostoskoriluukku",
+          "Slide-over cart drawer with upsells",
+          "Mukautettu CSS, HTML, mukautetut säännöt & monivaluutta",
+          "Monikielinen myymäläsisältö",
+          "Tekoälysuositukset, tuotelisäosat & ilmainen toimitus",
+          "Myymäläanalytiikka, attribuutio & optimointivinkit",
+          "Sähköpostituki & tekoälyavustajat (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Miten vertaamme muihin sovelluksiin",
-    "subheading": "Bundler, Pumper ja Kaching ovat tärkeimmät määräalennussovellukset, kun taas Bold ja Rebuy kattavat laajemman myynnin. Jotkut rajaavat ilmaisia ​​suunnitelmia tulojen mukaan tai veloittavat enemmän joka kuukausi. BundleStack pitää ydintarjoustyyppinsä – sekä perusraportoinnin ja A/B-testauksen – ilmaiseksi, Pro-paketilla 2 $/kk vain sähköpostitukea varten.",
+    "subheading": "Bundler, Pumper ja Kaching johtavat ydintarjoukset:a, kun taas Bold ja Rebuy kattavat laajemman myynninedistämisen. Jotkut rajoittavat ilmaiset suunnitelmat tulon perusteella tai veloittavat enemmän kuukaudessa. BundleStack pitää ydintarjouksensa — plus perusraportointi ja A/B-testaus — ilmaisina, ja Pro maksaa 2 $/kk ilmoituspalkkien, ostoskorin, mukautetun CSS ja HTML, kassan lisämyyntien, tekoälysuositusten, lisäosien, ilmaisen toimituksen ja myyntiputki-analytiikan vuoksi.",
     "columns": {
       "whatYouGet": "Mitä saat",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Tyypillinen hinta",
-        "us": "Ilmainen suunnitelma; Pro-suunnitelma 2 dollaria/kk",
+        "us": "Ilmainen ydintarjoukset ikuisesti; Pro 2 $/kk myymälälle, kassalle ja analytiikalle",
         "specialists": "Bundler: Ilmainen sopimus (Premium 9,99 $/kk, Executive 19,99 $/kk); Pumper: Ilmainen suunnitelma jopa 300 $ lisätuloon asti, maksetaan 9,99 $–49,99 $/kk; Kaching: 14,99–59,99 $/kk",
         "suites": "Bold Bundles: mukautettu hinnoittelu, usein 29–129 $/kk; täysi AOV sviitti maksaa enemmän"
       },
       {
         "label": "Ilmainen suunnitelma ja tulorajat",
-        "us": "Ilmaiset ydintarjoukset ilman tulorajaa",
+        "us": "Ydintarjoukset Ilmainen-suunnitelmassa ilman tulorajoitusta; Pro on kiinteä 2 $/kk",
         "specialists": "Käyttäjän Bundler ilmaisessa paketissa ei ole tulorajaa; Käyttäjän Pumper ilmainen paketti on rajoitettu 300 dollariin; Kaching:lla ei ole ilmaista sopimusta live-myymälöille",
         "suites": "Yleensä vain kokeiluversio tai maksullinen"
       },
@@ -200,8 +219,8 @@
         "suites": "Kyllä, muiden promootiotyyppien ohella"
       },
       {
-        "label": "Tuotesivujen ja kärryjen lisämyynti",
-        "us": "Mukana ilmaiseksi",
+        "label": "Tuotesivun, ostoskorin ja kassapisteen lisämyynnit",
+        "us": "Tuotesivun ja ostoskorin lisämyynnit Ilmainen-suunnitelmassa; ostoskorin laatikko, kassa ja kiitossivun lisämyynnit Pro:ssa",
         "specialists": "Bundler:n ilmaisessa paketissa on tuotesivun lisämyyntiä; Pumper ja Kaching rajoittavat usein lisämyynnin maksullisiin suunnitelmiin",
         "suites": "Yleensä lippulaivaominaisuus"
       },
@@ -218,39 +237,51 @@
         "suites": "Yleensä mukana"
       },
       {
-        "label": "Raportointi ja A/B-testaus",
-        "us": "Sisältyy ilmaiseksi: tarjouksen katselukerrat, klikkaukset, ostoskoriin lisääminen, lunastukset ja tason A/B testit",
+        "label": "Raportointi, A/B-testaus ja myyntiputken analytiikka",
+        "us": "Sisältyy Ilmainen suunnitelmaan: tarjouksia katselut, klikkaukset, lisäykset ostoskoriin, lunastukset ja taso A/B-testit. Pro lisää suppiloanalytiikan, suositusten attribuution ja optimointiehdotukset.",
         "specialists": "Kaching sisältää A/B-testauksen; Bundler analytics on Executive (19,99 $/kk); muut vaihtelevat",
         "suites": "Yleensä analytiikkaa, ja A/B testataan korkeammissa suunnitelmissa"
       },
       {
+        "label": "Kaupan etusivun mukautus",
+        "us": "Ilmoituspalkki, ponnahdusikkunat, tarttuva kori, ostoskorilaatikko, mukautettu CSS & HTML, ja mukautetut säännöt Pro:ssa",
+        "specialists": "Vaihtelee; usein rajoitettu tai lukittu korkeampiin suunnitelmiin",
+        "suites": "Yleensä osa korkeamman tason AOV paketteja"
+      },
+      {
+        "label": "AI-suositukset, lisäosat ja ilmainen toimitus",
+        "us": "AI-suositukset, tuotteen lisäosat ja ilmainen toimitustarjoukset Pro:ssa",
+        "specialists": "Harvoin sisältyy määrään perustuvissa alennussovelluksissa",
+        "suites": "Usein osa laajemmista AOV paketeista"
+      },
+      {
         "label": "Kassalla alennukset",
-        "us": "Shopify Function – automaattinen, koodia ei tarvita",
-        "specialists": "Shopify Toiminnot joissakin suunnitelmissa; toiset luottavat edelleen alennuskoodeihin",
+        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
+        "specialists": "Varies; often limited or locked to higher plans",
         "suites": "Yleensä automaattinen"
       },
       {
-        "label": "Tuotesivun widget ja merkit",
-        "us": "Teemalohko, sovelluksen upotus, nauhamerkit ja valokuvatunnisteet",
-        "specialists": "Yleensä; vähemmän asettelu- ja merkkivaihtoehtoja",
+        "label": "AI recommendations, add-ons & free shipping",
+        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
+        "specialists": "Rarely included in quantity-break apps",
         "suites": "Yleensä usein enemmän malleja"
       },
       {
-        "label": "Shopify POS",
-        "us": "Ei vielä",
-        "specialists": "Bundler ja Pumper tukevat Shopify POS; Kaching vaihtelee",
-        "suites": "Sisältyy usein korkeampiin suunnitelmiin"
+        "label": "Kassalla alennukset",
+        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
+        "specialists": "Varies; often limited or locked to higher plans",
+        "suites": "Yleensä automaattinen"
       },
       {
-        "label": "Sähköpostituki",
-        "us": "Pro-paketti (2 dollaria/kk)",
-        "specialists": "Yleensä maksetaan; Bundler tuki perustuu sähköpostiin",
-        "suites": "Yleensä korkeammat tasot"
+        "label": "AI recommendations, add-ons & free shipping",
+        "us": "Pro ($2/kk) etusivun mukautuksella, kassalla tapahtuvilla lisämyynnillä, AI-suosituksilla, lisäosilla, ilmaisella toimituksella, suppiloanalytiikalla ja AI-avustajilla (MCP)",
+        "specialists": "Rarely included in quantity-break apps",
+        "suites": "Yleensä usein enemmän malleja"
       },
       {
         "label": "Arvostelut ja asennukset",
-        "us": "Uusi listaus – julkiset arvostelut kasvavat edelleen",
-        "specialists": "Bundler 4,9★ (2 800+), Pumper 4,9 ★ (3 700+), Kaching 5,0 ★ (7 200+)",
+        "us": "Shopify Function – automaattinen, koodia ei tarvita",
+        "specialists": "Shopify Toiminnot joissakin suunnitelmissa; toiset luottavat edelleen alennuskoodeihin",
         "suites": "Usein tuhansia arvosteluja"
       }
     ],
@@ -259,7 +290,7 @@
     "winsTitle": "Missä BundleStack voittaa",
     "wins": [
       "Ilmainen paketti ilman tulorajaa määräkatkoille, BOGO, ilmaislahjoille, mix & matchille, nippujen rakentajille, kärryjen lisämyynnille ja kupongeille.",
-      "Pro on 2 dollaria kuukaudessa sähköpostituesta – pienempi kuin Bundler Premium ($9,99), Pumper ($9,99 - $49,99) ja Kaching ($14,99 - $59,99).",
+      "Pro maksaa $2/kuukausi myymälän mukautuksesta, kassalisämyynneistä, tekoälysuosituksista, tuotelisäosista, ilmaisesta toimituksesta, myyntisuppiloanalytiikasta, sähköpostituen ja tekoälyavustajien (MCP) — vähemmän kuin Bundler Premium ($9,99), Pumper ($9,99–$49,99) ja Kaching ($14,99–$59,99).",
       "Tarjoustason raportointi ja A/B-perustestaus sisältyvät maksuttomaan, ei ylemmän tason taakse.",
       "Alennukset tulevat voimaan automaattisesti kassalla Shopify Function:n kautta, ei koodia, jota ostajan tarvitse syöttää.",
       "Järjestelmänvalvoja pysyy pienenä: valitse tuotteet, aseta tasot, julkaise – ja asennuksen poistaminen poistaa luodut alennukset BundleStack."

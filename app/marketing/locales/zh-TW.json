@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack：數量折扣與大量折扣",
-    "description": "BundleStack 為 Shopify 新增數量折扣、BOGO、免費贈品、混搭與訂閱優惠。支援緞帶徽章、階梯贈品和自訂版面。提供免費方案。"
+    "description": "核心優惠，組合優惠，購物車抽屜，購物車/結帳加購，AI 推薦與Shopify的漏斗分析。免費版；Pro每月 $2。"
   },
   "hero": {
     "titleBefore": "將單一訂單變成",
     "titleHighlight": "更大的購物車",
-    "text": "數量折扣、BOGO、贈品、混搭、套裝組合和免費版計劃的購物車追加銷售 — 購買 2 節省 10%，購買 3 節省 15% — 具有產品頁面小部件、照片標籤和自動Shopify折扣同步。Pro的價格為電子郵件支援每月 2 美元。",
+    "text": "核心優惠，BOGO，贈品，混搭，套裝組合以及免費版計劃中的購物車加購 — 買 2 省 10%，買 3 省 15% — 搭配商品頁小工具、圖片標籤，以及自動Shopify折扣同步。Pro每月 $2，用於公告欄、購物車抽屜、彈出窗口、固定購物車、自訂CSS、HTML和規則、結帳與感謝頁面加購、AI 推薦、商品附加功能、免運費及漏斗分析。",
     "imageAlt": "包含 Buy 2 和 Buy 3數量折扣圖層以及混合搭配選擇器的產品頁面",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "成長所需的一切AOV",
-    "subheading": "BundleStack將數量折扣、BOGO、贈品、混搭、套裝組合和經常一起購買保留在免費版計畫中。Pro的價格為電子郵件支援每月 2 美元。",
+    "subheading": "BundleStack保持核心優惠，BOGO，贈品，混搭，套裝組合以及經常一起購買在免費版計劃上。Pro每月 $2，用於公告欄、購物車抽屜、彈出窗口、自訂CSS和HTML、自訂規則、結帳與感謝頁面加購、AI 推薦、附加功能、免運費及漏斗分析。",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "小工具、版面和照片標籤",
-        "text": "將BundleStack區塊拖曳到產品頁面上。購物者只需點擊一下即可選擇一個級別。選擇堆疊式、行式或環繞式佈局，使用您自己的品牌顏色設計優惠，並在系列和產品照片上顯示優惠標籤。"
+        "title": "公告欄、購物車抽屜與自訂商店頁面",
+        "text": "將BundleStack模組放在產品頁面上，並自訂整個購物流程 — 可關閉的公告欄搭配進度條、滑出式購物車抽屜、彈出視窗、固定購物車、自訂CSS、HTML、自訂規則，以及多貨幣、多語言文案。"
       },
       {
         "icon": "🛒",
-        "title": "混合、匹配、建造和追加銷售",
-        "text": "BOGO、贈品、混搭、套裝組合、經常一起購買和優惠券保留在免費版計畫中。購物者可以從產品頁面或購物車添加相符的追加銷售。"
+        "title": "結帳加購、AI 推薦與漏斗分析",
+        "text": "核心功能包括混搭、套裝組合、經常一起購買及折扣券。Pro增加結帳與感謝頁面加購、AI 推薦、產品附加選項、免運費優惠，以及漏斗與推薦分析，並提供優化建議。"
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack儀表板，包含商店健康狀況和即時優惠預覽",
-        "caption": "儀表板、商店運作狀況和優惠預覽"
+        "alt": "BundleStack分析儀表板顯示漏斗步驟、推薦歸因及優化建議",
+        "caption": "漏斗與推薦分析並提供優化建議"
       },
       {
-        "alt": "提供包含集合定位和版面選項的列表",
-        "caption": "集合定位和佈局選項"
+        "alt": "BundleStack商店前台自訂設定，包括公告欄、自訂CSS和HTML以及購物車抽屜選項",
+        "caption": "商店前台自訂：公告欄、購物車抽屜與結帳加購"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "新功能：徽章、訂閱和階梯贈品",
-    "subheading": "用緞帶徽章、訂閱並省錢和免費贈品里程碑，把商品頁變成轉換引擎——全部在 BundleStack 中設定，並在結帳時自動套用折扣。",
+    "subheading": "在BundleStackPro中自訂整個購物旅程 — 可關閉的公告欄帶進度計、彈出視窗、固定購物車、滑出式購物車抽屜、自訂CSS、HTML和規則、結帳及感謝頁面附加功能、AI 推薦、免費運送，以及銷售漏斗報告。",
     "items": [
       {
         "icon": "🔥",
-        "title": "最受歡迎、暢銷和熱門徽章",
-        "text": "為任何數量檔位或促銷卡片加上緞帶徽章，讓顧客一眼看到你的主推優惠。"
+        "title": "公告欄、彈出視窗與固定購物車",
+        "text": "顯示可關閉的公告欄，顯示消費或數量進度、定時彈出視窗、固定購物車按鈕，以及針對頁面、產品和購物車的自訂規則。為每個語系新增翻譯。"
       },
       {
         "icon": "🔁",
-        "title": "訂閱並省錢",
-        "text": "讓顧客透過頻率選擇器選擇定期配送，並在數量折扣上疊加額外訂閱折扣。"
+        "title": "滑出式購物車抽屜及加購",
+        "text": "將購物車頁面替換為一個滑出式抽屜，顯示經常一起購買個追加銷售、免運進度，並在購物者加入購物車時自動打開。"
       },
       {
-        "icon": "🎁",
-        "title": "階梯贈品",
-        "text": "在每個消費門檻解鎖免費贈品。贈品會自動加入購物車，並在結帳時降為 $0。"
+        "icon": "💳",
+        "title": "Slide-over cart drawer with upsells",
+        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+      },
+      {
+        "icon": "🎨",
+        "title": "自訂CSS、HTML與多重貨幣",
+        "text": "自動移除不安全標記來注入自訂CSS和HTML，以購物者的有效貨幣格式化價格，並根據語言調整商店文案。"
+      },
+      {
+        "icon": "🤖",
+        "title": "AI 推薦、附加產品與免運",
+        "text": "在產品頁、購物車和結帳頁顯示 AI 推薦和產品附加項目，並在達到消費或數量門檻時解鎖免運。"
+      },
+      {
+        "icon": "📊",
+        "title": "銷售漏斗與推薦分析",
+        "text": "追蹤曝光、點擊、加入購物車、結帳及兌換；按優惠類型檢視推薦歸因，並獲取自動優化建議。"
       }
     ],
-    "figureAlt": "帶有最受歡迎緞帶徽章、訂閱並省錢選項和階梯贈品里程碑的商品頁"
+    "figureAlt": "BundleStackPro商店前台設置包含公告欄、自訂CSS和HTML、購物車抽屜及漏斗分析"
   },
   "pricing": {
     "heading": "定價",
-    "subheading": "從 Free 開始。升級到 Pro 以取得電子郵件支援和 AI 助理 (MCP)。",
+    "subheading": "從免費版計劃開始。升級到Pro以獲得商店前台自訂、結帳加購、AI 推薦、產品附加項、免運費、漏斗分析、電子郵件支援及 AI 助手 (MCP)。",
     "forever": "永遠",
     "month": "月",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "保留所有 Free 功能並新增電子郵件支援和 AI 助理 (MCP)。",
+        "blurb": "保留所有免費版功能，並新增商店前台自訂、結帳加購、AI 推薦、產品附加項、免運費、漏斗分析、電子郵件支援及 AI 助手 (MCP)。",
         "features": [
           "包含免費版全部功能",
-          "連接 AI 助手 (MCP)",
-          "電子郵件顧客支援",
-          "幫助解決優惠設定問題"
+          "公告欄、彈跳視窗、固定購物車 & 購物車抽屜",
+          "Slide-over cart drawer with upsells",
+          "自訂CSS、HTML、自訂規則 & 多幣別",
+          "多語言商店前台內容",
+          "AI 推薦、產品附加項 & 免運費",
+          "漏斗分析、歸因 & 優化建議",
+          "電子郵件支援 & AI 助手 (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "我們與其他應用程式的比較",
-    "subheading": "Bundler、Pumper 和 Kaching 是主要的數量折扣應用，而 Bold 和 Rebuy 則涵蓋更廣泛的商品推銷。有些免費方案按收入設定上限或每月收取更多費用。 BundleStack 保持其核心優惠類型 - 加上基本報告和 A/B 測試 - 免費，專業版計劃為每月 2 美元，僅提供電子郵件支援。",
+    "subheading": "Bundler、Pumper和Kaching主導核心優惠，而Bold和Rebuy則涵蓋更廣泛的商品銷售。有些免費方案會以收入作為上限，或每月收取更多費用。BundleStack保持其核心提供類型 —— 加上基本報告和 A/B 測試 —— 免費，而Pro每月 $2，用於公告欄、購物車抽屜、自訂CSS和HTML、結帳加購、AI 推薦、附加功能、免運費，以及漏斗分析。",
     "columns": {
       "whatYouGet": "你得到什麼",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "典型價格",
-        "us": "免費方案；專業方案 2 美元/月",
+        "us": "免費版核心提供永久免費；Pro每月 $2，涵蓋商店首頁、結帳及分析",
         "specialists": "Bundler：免費計劃（Premium 9.99 美元/月，Executive 19.99 美元/月）； Pumper：免費計劃，最多可增加 300 美元的收入，每月支付 9.99-49.99 美元； Kaching：$14.99–$199–$199–$596}}}：$14.99–$59–$59–$59",
         "suites": "Bold Bundles：自訂定價，通常為 29-129 美元/月；全套 AOV 套房價格較高"
       },
       {
         "label": "免費方案和收入上限",
-        "us": "免費核心優惠，無收入上限",
+        "us": "免費版計畫的核心提供無收入上限；Pro固定每月 $2",
         "specialists": "Bundler的免費方案沒有收入上限； Pumper 的免費套餐上限為 300 美元； Kaching 沒有免費的直播商店計劃",
         "suites": "通常只試用或付費"
       },
@@ -200,8 +219,8 @@
         "suites": "是的，與其他促銷類型一起"
       },
       {
-        "label": "產品頁面及購物車追加銷售",
-        "us": "包含在免費版中",
+        "label": "產品頁面、購物車及結帳加購",
+        "us": "免費版計畫的產品頁面及購物車加購；Pro的購物車抽屜、結帳及感謝頁加購",
         "specialists": "Bundler 的免費方案包含產品頁面追加銷售； Pumper 和 Kaching 通常將追加銷售限制為付費方案",
         "suites": "通常是旗艦功能"
       },
@@ -218,39 +237,51 @@
         "suites": "通常包括在內"
       },
       {
-        "label": "報告和A/B測試",
-        "us": "免費包含：優惠瀏覽次數、點擊次數、新增至購物車、兌換與等級 A/B 測試",
+        "label": "報告、A/B 測試及漏斗分析",
+        "us": "包含在免費版方案中：提供瀏覽量、點擊量、加入購物車、人為兌換以及A/B測試。Pro則增加了銷售漏斗分析、推薦歸因和優化建議。",
         "specialists": "Kaching 包括 A/B 測試； Bundler 分析在 Executive 上進行（19.99 美元/月）；其他各不同",
         "suites": "通常是分析，對更高的計劃進行 A/B 測試"
       },
       {
+        "label": "店面自訂",
+        "us": "公告欄、彈出窗口、固定購物車、購物車抽屜、自訂CSS和HTML，以及在Pro上的自訂規則",
+        "specialists": "視情況而定；通常受限或僅對高級方案開放",
+        "suites": "通常是高級AOV套件的一部分"
+      },
+      {
+        "label": "AI 推薦、附加產品與免運",
+        "us": "AI推薦、產品附加項以及Pro上的免運費優惠",
+        "specialists": "數量折扣應用中很少包括",
+        "suites": "通常是更廣泛AOV套件的一部分"
+      },
+      {
         "label": "結帳折扣",
-        "us": "Shopify Function — 自動，無程式碼",
-        "specialists": "Shopify 某些計劃的功能；其他人仍然依賴折扣代碼",
+        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
+        "specialists": "Varies; often limited or locked to higher plans",
         "suites": "通常是自動的"
       },
       {
-        "label": "產品頁面小部件和徽章",
-        "us": "主題區塊、應用程式嵌入、功能區徽章和照片標籤",
-        "specialists": "通常;更少的佈局和徽章選項",
+        "label": "AI recommendations, add-ons & free shipping",
+        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
+        "specialists": "Rarely included in quantity-break apps",
         "suites": "通常，往往有更多的模板"
       },
       {
-        "label": "Shopify POS",
-        "us": "還沒有",
-        "specialists": "Bundler 和 Pumper 支持 Shopify POS； Kaching 有所不同",
-        "suites": "通常包含在更高的計劃中"
+        "label": "結帳折扣",
+        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
+        "specialists": "Varies; often limited or locked to higher plans",
+        "suites": "通常是自動的"
       },
       {
-        "label": "電子郵件支援",
-        "us": "專業計劃（2 美元/月）",
-        "specialists": "通常是付費的； Bundler 支援基於電子郵件",
-        "suites": "通常等級較高"
+        "label": "AI recommendations, add-ons & free shipping",
+        "us": "Pro（每月2美元）包含店面自訂、結帳追加銷售、AI推薦、附加項、免運費、銷售漏斗分析以及AI助手（MCP）",
+        "specialists": "Rarely included in quantity-break apps",
+        "suites": "通常，往往有更多的模板"
       },
       {
         "label": "評論和安裝",
-        "us": "新上市—公眾評論仍在增長",
-        "specialists": "Bundler 4.9★ (2,800+), Pumper 4.9★ (3,700+), Kaching 5.0★ (7,200+)",
+        "us": "Shopify Function — 自動，無程式碼",
+        "specialists": "Shopify 某些計劃的功能；其他人仍然依賴折扣代碼",
         "suites": "通常有數千條評論"
       }
     ],
@@ -259,7 +290,7 @@
     "winsTitle": "BundleStack 獲勝",
     "wins": [
       "免費計劃，對於數量折扣、BOGO、免費禮品、混合搭配、捆綁建造器、購物車追加銷售和優惠券沒有收入上限。",
-      "Pro 版的電子郵件支援費用為 2 美元/月 — 低於 Bundler Premium (9.99 美元)、Pumper (9.99-49.99 美元) 和 Kaching (14.99-59.99 美元)。",
+      "Pro每月 $2，用於商店自訂、結帳追加銷售、AI 推薦、產品附加項、免運費、銷售漏斗分析、電子郵件支援以及 AI 助手 (MCP) — 比BundlerPremium ($9.99)、Pumper($9.99–$49.99) 和Kaching($14.99–$59.99) 便宜。",
       "免費包含報價等級的報告和基本的 A/B 測試，而不是鎖定在更高的等級之後。",
       "折扣在結帳時透過 Shopify Function 自動套用，無需購物者輸入代碼。",
       "管理員保持小規模：選擇產品、設定層級、上線 - 卸載會刪除已建立的折扣 BundleStack。"

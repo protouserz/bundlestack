@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Descontos por quantidade e descontos por volume",
-    "description": "BundleStack adiciona descontos por quantidade, BOGO, brindes, mix & match, Subscribe & Save no Shopify. Faixas, brindes progressivos e layouts próprios. Grátis."
+    "description": "Ofertas principais, pacotes, gaveta do carrinho, upsells no carrinho/checkout, recomendações de IA e análise de funil para Shopify. Grátis; Pro $2/mês."
   },
   "hero": {
     "titleBefore": "Transforme pedidos individuais em ",
     "titleHighlight": "carrinhos maiores",
-    "text": "Descontos por quantidade, BOGO, brindes, mix and match, montador de kits e upsell de carrinho no plano Grátis — Compre 2 e economize 10%, Compre 3, economize 15% — com um widget de página de produto, tags de fotos e sincronização automática de desconto de Shopify. Pro custa US$ 2/mês por suporte por e-mail.",
+    "text": "Ofertas principais, BOGO, brindes, mix and match, montador de kits e upsells no carrinho no plano Grátis — Compre 2, economize 10%, Compre 3, economize 15% — com um widget na página do produto, tags de fotos e sincronização automática de desconto Shopify. Pro custa $2/mês para barra de anúncios, gaveta do carrinho, pop-ups, carrinho fixo, CSS personalizado, HTML e regras, upsells na página de checkout e de agradecimento, recomendações de IA, complementos de produto, frete grátis e análise de funil.",
     "imageAlt": "Página do produto com níveis Compre 2 e Compre 3 descontos por quantidade e um seletor de combinação",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Tudo que você precisa para crescer AOV",
-    "subheading": "BundleStack mantém descontos por quantidade, BOGO, brindes, mix and match, montador de kits e comprados juntos com frequência no plano Grátis. Pro custa US$ 2/mês por suporte por e-mail.",
+    "subheading": "BundleStack mantém ofertas principais, BOGO, brindes, mix and match, montador de kits e comprados juntos com frequência no plano Grátis. Pro custa $2/mês para barras de anúncios, gaveta do carrinho, pop-ups, CSS e HTML personalizados, regras personalizadas, upsells no checkout e na página de agradecimento, recomendações de IA, complementos, frete grátis e análise de funil.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widget, layouts e tags de fotos",
-        "text": "Solte o bloco BundleStack na página do produto. Os compradores escolhem um nível com um clique. Escolha layouts empilhados, em linha ou embrulhados, estilize as ofertas com as cores de sua própria marca e mostre tags de oferta nas fotos da coleção e do produto."
+        "title": "Barra de anúncios, painel de carrinho e vitrine personalizada",
+        "text": "Adicione o bloco BundleStack na página do produto e personalize toda a jornada — barras de anúncios descartáveis com medidores de progresso, painel de carrinho deslizante, pop-ups, carrinho fixo, CSS personalizado, HTML, regras personalizadas e textos em múltiplas moedas e idiomas."
       },
       {
         "icon": "🛒",
-        "title": "Misture, combine, construtores e upsell",
-        "text": "BOGO, brindes, mix and match, montador de kits, comprados juntos com frequência e cupons permanecem no plano Grátis. Os compradores podem adicionar o upsell correspondente na página do produto ou no carrinho."
+        "title": "Upsells no checkout, recomendações de IA e análises de funil",
+        "text": "As ofertas principais incluem mix and match, montador de kits, comprados juntos com frequência e cupons. Pro adiciona upsells na página de checkout e de agradecimento, recomendações de IA, complementos de produtos, ofertas de frete grátis e análises de funil e recomendações com sugestões de otimização."
       }
     ],
     "shots": [
       {
-        "alt": "Painel BundleStack com a integridade da loja e uma visualização da oferta ao vivo",
-        "caption": "Painel, integridade da loja e visualização da oferta"
+        "alt": "Painel de análise BundleStack mostrando etapas do funil, atribuição de recomendações e sugestões de otimização",
+        "caption": "Análises de funil e recomendações com dicas de otimização"
       },
       {
-        "alt": "Lista de ofertas com segmentação de coleção e opções de layout",
-        "caption": "Opções de segmentação e layout da coleção"
+        "alt": "BundleStack Configurações de personalização da vitrine com barra de anúncio, CSS e HTML personalizados e opções de gaveta de carrinho",
+        "caption": "Personalização da vitrine: barra de anúncio, gaveta de carrinho e upsells no checkout"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Novo: selos, assinaturas e brindes progressivos",
-    "subheading": "Transforme páginas de produto em motor de conversão com selos de fita, Assine e economize e marcos de brindes grátis — tudo configurado no BundleStack e com desconto automático no checkout.",
+    "subheading": "Personalize toda a jornada de compra em BundleStack Pro — barras de anúncio descartáveis com medidores de progresso, pop-ups, carrinho fixo, uma gaveta de carrinho deslizante, CSS personalizado, HTML e regras, complementos da página de checkout e de agradecimento, recomendações de IA, frete grátis e relatórios de funil.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Selos Mais popular, Mais vendido e Em alta",
-        "text": "Adicione selos de fita a qualquer faixa de quantidade ou card de promoção para destacar sua melhor oferta."
+        "title": "Barra de anúncio, pop-ups e carrinho fixo",
+        "text": "Mostre uma barra de anúncio descartável com progresso de gasto ou quantidade, pop-ups temporizados, um botão de carrinho fixo e regras personalizadas que segmentam páginas, produtos e carrinhos. Adicione traduções para cada localidade."
       },
       {
         "icon": "🔁",
-        "title": "Assine e economize",
-        "text": "Clientes escolhem entregas recorrentes com seletor de frequência e desconto extra acumulado às faixas de quantidade."
+        "title": "Gaveta de carrinho deslizante com upsells",
+        "text": "Substitua a página do carrinho por uma gaveta deslizante que mostra comprados juntos com frequência upsells, progresso de frete grátis e abre automaticamente quando os clientes adicionam produtos ao carrinho."
       },
       {
-        "icon": "🎁",
-        "title": "Brindes progressivos",
-        "text": "Desbloqueie um brinde grátis em cada meta de gasto. Os brindes entram no carrinho e são zerados no checkout."
+        "icon": "💳",
+        "title": "Slide-over cart drawer with upsells",
+        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+      },
+      {
+        "icon": "🎨",
+        "title": "Personalizado CSS, HTML e multi-moeda",
+        "text": "Injete CSS e HTML personalizados com marcação insegura removida automaticamente, formate preços na moeda ativa do cliente e adapte o texto da loja por idioma."
+      },
+      {
+        "icon": "🤖",
+        "title": "Recomendações de IA, complementos e frete grátis",
+        "text": "Mostre recomendações de IA e complementos de produtos nas páginas de produtos, carrinho e checkout, e desbloqueie frete grátis ao atingir um valor ou quantidade mínima."
+      },
+      {
+        "icon": "📊",
+        "title": "Análise de funil e recomendações",
+        "text": "Acompanhe impressões, cliques, adições ao carrinho, checkouts e resgates; revise a atribuição de recomendações por tipo de oferta e obtenha sugestões de otimização automatizadas."
       }
     ],
-    "figureAlt": "Página de produto com selo de fita Mais popular, opção Assine e economize e marcos de brindes progressivos"
+    "figureAlt": "BundleStack Pro configurações de vitrine com barra de anúncio, CSS e HTML personalizados, gaveta de carrinho e análise de funil"
   },
   "pricing": {
     "heading": "Preços",
-    "subheading": "Comece em Free. Atualize para Pro para suporte por e-mail e assistentes de IA (MCP).",
+    "subheading": "Comece no plano Grátis. Faça upgrade para Pro para personalização da vitrine, upsells no checkout, recomendações de IA, complementos de produto, frete grátis, análise de funil, suporte por e-mail e assistentes de IA (MCP).",
     "forever": "para sempre",
     "month": "mês",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Mantenha todos os recursos do Free e adicione suporte por e-mail e assistentes de IA (MCP).",
+        "blurb": "Mantenha todos os recursos do Grátis e adicione personalização da vitrine, upsells no checkout, recomendações de IA, complementos de produto, frete grátis, análise de funil, suporte por e-mail e assistentes de IA (MCP).",
         "features": [
           "Tudo do Grátis",
-          "Conecte assistentes de IA (MCP)",
-          "Suporte ao cliente por e-mail",
-          "Ajuda com dúvidas sobre configuração de ofertas"
+          "Barra de anúncio, pop-ups, carrinho fixo e gaveta de carrinho",
+          "Slide-over cart drawer with upsells",
+          "CSS e HTML personalizados, regras personalizadas e múltiplas moedas",
+          "Conteúdo da vitrine em vários idiomas",
+          "Recomendações de IA, complementos de produto e frete grátis",
+          "Análise de funil, atribuição e dicas de otimização",
+          "Suporte por e-mail e assistentes de IA (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Como nos comparamos a outros aplicativos",
-    "subheading": "Bundler, Pumper e Kaching são os principais aplicativos de desconto por quantidade, enquanto Bold e Rebuy cobrem merchandising mais amplo. Alguns planos sem limite de receita ou cobram mais a cada mês. BundleStack mantém seus principais tipos de ofertas — além de relatórios básicos e A/B testes — gratuitos, com o plano Pro por US$ 2/mês apenas para suporte por e-mail.",
+    "subheading": "Bundler, Pumper e Kaching lideram ofertas principais, enquanto Bold e Rebuy abrangem merchandising mais amplo. Alguns limitam planos gratuitos pela receita ou cobram mais a cada mês. BundleStack mantém seus tipos principais de oferta — além de relatórios básicos e testes A/B — gratuitos, com Pro a $2/mês para barras de anúncio, gaveta de carrinho, CSS e HTML personalizados, upsells no checkout, recomendações de IA, complementos, frete grátis e análises de funil.",
     "columns": {
       "whatYouGet": "O que você ganha",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Preço típico",
-        "us": "Plano gratuito; Plano Pro $ 2/mês",
+        "us": "Grátis ofertas principais para sempre; Pro $2/mês para vitrine, checkout e análises",
         "specialists": "Bundler: plano gratuito (Premium US$ 9,99/mês, Executive US$ 19,99/mês); Pumper: plano gratuito com receita adicional de até US$ 300, pagamento entre US$ 9,99 e US$ 49,99/mês; Kaching: US$ 14,99–US$ 59,99/mês",
         "suites": "Bold Bundles: preços personalizados, geralmente entre US$ 29 e US$ 129/mês; AOV suítes completas custam mais"
       },
       {
         "label": "Plano gratuito e limites de receita",
-        "us": "Ofertas principais gratuitas, sem limite de receita",
+        "us": "Ofertas principais no plano Grátis sem limite de receita; Pro é um valor fixo de $2/mês",
         "specialists": "O plano gratuito de Bundler não tem limite de receita; O plano gratuito de Pumper é limitado a US$ 300; Kaching não tem plano gratuito para lojas ativas",
         "suites": "Geralmente apenas teste ou pago"
       },
@@ -200,8 +219,8 @@
         "suites": "Sim, juntamente com outros tipos de promoção"
       },
       {
-        "label": "Upsells da página do produto e do carrinho",
-        "us": "Incluído no Grátis",
+        "label": "Upsells na página do produto, carrinho e checkout",
+        "us": "Upsells na página do produto e no carrinho no plano Grátis; gaveta de carrinho, checkout e upsells de agradecimento no Pro",
         "specialists": "O plano gratuito de Bundler oferece upsell na página do produto; Pumper e Kaching muitas vezes limitam vendas adicionais a planos pagos",
         "suites": "Geralmente um recurso principal"
       },
@@ -218,39 +237,51 @@
         "suites": "Geralmente incluído"
       },
       {
-        "label": "Relatórios e A/B testes",
-        "us": "Incluído no Grátis: visualizações de ofertas, cliques, adição ao carrinho, resgates e testes de nível A/B",
+        "label": "Relatórios, testes A/B e análises de funil",
+        "us": "Incluído no plano Grátis: visualizações de ofertas, cliques, adições ao carrinho, resgates e testes de nível A/B. Pro adiciona análise de funil, atribuição de recomendações e sugestões de otimização.",
         "specialists": "Kaching inclui A/B testes; Bundler análises estão em Executive (US$ 19,99/mês); outros variam",
         "suites": "Geralmente analíticos, com A/B testes em planos superiores"
       },
       {
+        "label": "Personalização da vitrine",
+        "us": "Barra de anúncios, pop-ups, carrinho fixo, gaveta de carrinho, CSS & HTML personalizados e regras personalizadas em Pro",
+        "specialists": "Varia; frequentemente limitado ou bloqueado para planos superiores",
+        "suites": "Normalmente parte de suítes AOV de nível mais alto"
+      },
+      {
+        "label": "Recomendações de IA, complementos e frete grátis",
+        "us": "Recomendações de IA, complementos de produtos e ofertas de frete grátis em Pro",
+        "specialists": "Raramente incluído em aplicativos de desconto por quantidade",
+        "suites": "Frequentemente parte de suítes AOV mais amplas"
+      },
+      {
         "label": "Descontos de finalização de compra",
-        "us": "Shopify Function — automático, sem necessidade de código",
-        "specialists": "Shopify Funções em alguns planos; outros ainda dependem de códigos de desconto",
+        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
+        "specialists": "Varies; often limited or locked to higher plans",
         "suites": "Geralmente automático"
       },
       {
-        "label": "Widget e emblemas da página do produto",
-        "us": "Bloco de tema, incorporação de aplicativo, emblemas de fita e tags de fotos",
-        "specialists": "Geralmente; menos opções de layout e emblema",
+        "label": "AI recommendations, add-ons & free shipping",
+        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
+        "specialists": "Rarely included in quantity-break apps",
         "suites": "Normalmente, muitas vezes mais modelos"
       },
       {
-        "label": "Shopify POS",
-        "us": "Ainda não",
-        "specialists": "Bundler e Pumper suportam Shopify POS; Kaching varia",
-        "suites": "Frequentemente incluído em planos superiores"
+        "label": "Descontos de finalização de compra",
+        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
+        "specialists": "Varies; often limited or locked to higher plans",
+        "suites": "Geralmente automático"
       },
       {
-        "label": "Suporte por e-mail",
-        "us": "Plano Pro (US$ 2/mês)",
-        "specialists": "Geralmente pago; Bundler suporte é baseado em e-mail",
-        "suites": "Geralmente níveis mais altos"
+        "label": "AI recommendations, add-ons & free shipping",
+        "us": "Pro ($2/mês) com personalização da vitrine, upsells no checkout, recomendações de IA, complementos, frete grátis, análise de funil e assistentes de IA (MCP)",
+        "specialists": "Rarely included in quantity-break apps",
+        "suites": "Normalmente, muitas vezes mais modelos"
       },
       {
         "label": "Avaliações e instalações",
-        "us": "Nova listagem – as avaliações públicas ainda estão crescendo",
-        "specialists": "Bundler 4,9★ (2.800+), Pumper 4,9★ (3.700+), Kaching 5,0★ (7.200+)",
+        "us": "Shopify Function — automático, sem necessidade de código",
+        "specialists": "Shopify Funções em alguns planos; outros ainda dependem de códigos de desconto",
         "suites": "Muitas vezes milhares de comentários"
       }
     ],
@@ -259,7 +290,7 @@
     "winsTitle": "Onde BundleStack vence",
     "wins": [
       "Plano gratuito sem limite de receita para descontos por quantidade, BOGO, brindes, mix & match, criadores de pacotes, vendas adicionais de carrinho e cupons.",
-      "O Pro custa US$ 2/mês para suporte por e-mail — inferior a Bundler Premium (US$ 9,99), Pumper (US$ 9,99 a US$ 49,99) e Kaching (US$ 14,99 a US$ 59,99).",
+      "Pro custa $2/mês para personalização da vitrine, upsells no checkout, recomendações de IA, complementos de produtos, frete grátis, análise de funil, suporte por e-mail e assistentes de IA (MCP) — mais barato que Bundler Premium ($9,99), Pumper ($9,99–$49,99) e Kaching ($14,99–$59,99).",
       "Os relatórios em nível de oferta e os testes A/B básicos estão incluídos no Gratuito e não estão bloqueados por um nível superior.",
       "Os descontos são aplicados automaticamente na finalização da compra por meio de um Shopify Function, e não de um código que os compradores precisam inserir.",
       "O administrador permanece pequeno: escolha produtos, defina níveis, entre no ar e a desinstalação remove os descontos BundleStack criados."

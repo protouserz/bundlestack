@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Diskaun kuantiti dan diskaun volum",
-    "description": "BundleStack tambah diskaun kuantiti, BOGO, hadiah percuma, mix & match & Subscribe & Save pada Shopify. Reben, hadiah berperingkat, susun atur tersuai. Percuma."
+    "description": "Tawaran teras, pakej, laci troli, upsell troli/checkout, cadangan AI & analitik corong untuk Shopify. Percuma; Pro $2/bulan."
   },
   "hero": {
     "titleBefore": "Tukar pesanan tunggal kepada ",
     "titleHighlight": "troli yang lebih besar",
-    "text": "Diskaun kuantiti, BOGO, hadiah percuma, campur & padan, pembina himpunan dan cart upsells on the Percuma plan — Beli 2 jimat 10%, Beli 3 jimat 15% — dengan widget halaman produk, tag foto dan penyegerakan diskaun automatik Shopify. Pro ialah $2/bulan untuk sokongan e-mel.",
+    "text": "Tawaran teras, BOGO, hadiah percuma, campur & padan, pembina himpunan, dan upsell troli pada pelan Percuma — Beli 2 jimat 10%, Beli 3 jimat 15% — dengan widget halaman produk, tag foto, dan penyelarasan diskaun Shopify automatik. Pro ialah $2/bulan untuk bar pengumuman, laci troli, pop-up, troli melekit, CSS tersuai, HTML dan peraturan, upsell di halaman checkout dan terima kasih, cadangan AI, tambah produk, penghantaran percuma, dan analitik corong.",
     "imageAlt": "Halaman produk dengan Beli 2 dan Beli 3 diskaun kuantiti peringkat dan pemilih campuran dan padan",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Semua yang anda perlukan untuk mengembangkan AOV",
-    "subheading": "BundleStack menyimpan diskaun kuantiti, BOGO, hadiah percuma, campur & padan, pembina himpunan dan kerap dibeli bersama pada rancangan Percuma. Pro ialah $2/bulan untuk sokongan e-mel.",
+    "subheading": "BundleStack mengekalkan tawaran teras, BOGO, hadiah percuma, campur & padan, pembina himpunan, dan kerap dibeli bersama pada pelan Percuma. Pro ialah $2/bulan untuk bar pengumuman, laci troli, pop-up, CSS dan HTML tersuai, peraturan tersuai, upsell checkout dan terima kasih, cadangan AI, tambah produk, penghantaran percuma, dan analitik corong.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widget, reka letak dan tag foto",
-        "text": "Lepaskan blok BundleStack pada halaman produk. Pembeli memilih peringkat dalam satu klik. Pilih susun atur bertindan, baris atau bungkus, gayakan tawaran dengan warna jenama anda sendiri dan tunjukkan teg tawaran pada koleksi dan foto produk."
+        "title": "Bar pengumuman, laci troli & kedai tersuai",
+        "text": "Letakkan blok BundleStack pada halaman produk dan sesuaikan keseluruhan perjalanan — bar pengumuman yang boleh ditutup dengan meter kemajuan, laci troli yang meluncur, pop-up, troli melekit, CSS tersuai, HTML, peraturan tersuai, dan salinan pelbagai mata wang dan pelbagai bahasa."
       },
       {
         "icon": "🛒",
-        "title": "Campurkan, padankan, pembina dan jual naik",
-        "text": "BOGO, hadiah percuma, campur & padan, pembina himpunan, kerap dibeli bersama dan kupon kekal pada rancangan Percuma. Pembeli boleh menambah jualan padanan daripada halaman produk atau troli."
+        "title": "Upsell semasa checkout, cadangan AI & analitik corong",
+        "text": "Tawaran teras termasuk campur & padan, pembina himpunan, kerap dibeli bersama, dan kupon. Pro menambah upsell halaman checkout dan terima kasih, cadangan AI, add-on produk, tawaran penghantaran percuma, serta analitik corong dan cadangan dengan saranan pengoptimuman."
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack papan pemuka dengan kesihatan kedai dan pratonton tawaran langsung",
-        "caption": "Papan pemuka, kesihatan kedai dan pratonton tawaran"
+        "alt": "Papan pemuka Analitik BundleStack menunjukkan langkah corong, atribusi cadangan, dan saranan pengoptimuman",
+        "caption": "Analitik corong & cadangan dengan petua pengoptimuman"
       },
       {
-        "alt": "Senarai tawaran dengan pilihan penyasaran koleksi dan susun atur",
-        "caption": "Pilihan penyasaran dan reka letak koleksi"
+        "alt": "BundleStack Tetapan penyesuaian kedai dengan bar pengumuman, CSS dan HTML tersuai, serta pilihan laci troli",
+        "caption": "Penyesuaian kedai: bar pengumuman, laci troli & penjualan tambahan semasa pembayaran"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Baharu: lencana, langganan dan hadiah berperingkat",
-    "subheading": "Jadikan halaman produk enjin penukaran dengan lencana reben, Langgan & jimat dan pencapaian hadiah percuma — semuanya dikonfigurasi dalam BundleStack dan diskaun digunakan secara automatik di checkout.",
+    "subheading": "Sesuaikan seluruh perjalanan pembelian dalam BundleStack Pro — bar pengumuman yang boleh ditutup dengan meter kemajuan, pop-up, troli melekit, laci troli seret, CSS dan HTML tersuai serta peraturan, tambahan halaman pembayaran dan terima-kasih, cadangan AI, penghantaran percuma, dan laporan saluran.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Lencana Paling popular, Terlaris & Sedang trending",
-        "text": "Tambah lencana reben pada mana-mana peringkat kuantiti atau kad promosi supaya pembeli nampak tawaran terbaik anda serta-merta."
+        "title": "Bar pengumuman, pop-up & troli melekit",
+        "text": "Paparkan bar pengumuman yang boleh ditutup dengan kemajuan perbelanjaan atau kuantiti, pop-up berjadual, butang troli melekit, dan peraturan tersuai yang menyasarkan halaman, produk, dan troli. Tambah terjemahan untuk setiap lokasi."
       },
       {
         "icon": "🔁",
-        "title": "Langgan & jimat",
-        "text": "Pembeli memilih penghantaran berulang dengan pemilih kekerapan dan diskaun langganan tambahan di atas diskaun kuantiti."
+        "title": "Laci troli seret dengan penjualan tambahan",
+        "text": "Gantikan halaman troli dengan laci buka-slide yang menunjukkan kerap dibeli bersama upsell, kemajuan penghantaran percuma, dan dibuka secara automatik apabila pembeli menambah ke troli."
       },
       {
-        "icon": "🎁",
-        "title": "Hadiah berperingkat",
-        "text": "Buka hadiah percuma pada setiap ambang perbelanjaan. Hadiah ditambah ke troli secara automatik dan menjadi $0 di checkout."
+        "icon": "💳",
+        "title": "Slide-over cart drawer with upsells",
+        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+      },
+      {
+        "icon": "🎨",
+        "title": "Kustom CSS, HTML & pelbagai mata wang",
+        "text": "Suntik CSS dan HTML kustom dengan markup tidak selamat dialih keluar secara automatik, formatkan harga dalam mata wang aktif pembeli, dan sesuaikan salinan kedai mengikut bahasa."
+      },
+      {
+        "icon": "🤖",
+        "title": "Cadangan AI, tambahan & penghantaran percuma",
+        "text": "Paparkan cadangan AI dan tambahan produk di halaman produk, troli, dan pembayaran, serta buka penghantaran percuma apabila mencapai had perbelanjaan atau kuantiti."
+      },
+      {
+        "icon": "📊",
+        "title": "Analitis corong & cadangan",
+        "text": "Jejaki tontonan, klik, tambah ke troli, pembayaran, dan penebusan; semak atribusi cadangan mengikut jenis tawaran dan dapatkan cadangan pengoptimuman automatik."
       }
     ],
-    "figureAlt": "Halaman produk dengan lencana reben Paling popular, pilihan Langgan & jimat dan pencapaian hadiah berperingkat"
+    "figureAlt": "BundleStack Pro tetapan kedai dengan bar pengumuman, CSS dan HTML tersuai, laci troli, dan analitik corong"
   },
   "pricing": {
     "heading": "penentuan harga",
-    "subheading": "Mulakan pada Free. Tingkatkan kepada Pro untuk sokongan e-mel dan pembantu AI (MCP).",
+    "subheading": "Mula dengan pelan Percuma. Tingkatkan ke Pro untuk penyesuaian kedai, jualan tambahan semasa daftar keluar, cadangan AI, tambah produk, penghantaran percuma, analitik corong, sokongan e-mel, dan pembantu AI (MCP).",
     "forever": "selama-lamanya",
     "month": "bulan",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Simpan setiap Free ciri dan tambah sokongan e-mel dan pembantu AI (MCP).",
+        "blurb": "Kekalkan semua ciri Percuma dan tambah penyesuaian kedai, jualan tambahan semasa daftar keluar, cadangan AI, tambah produk, penghantaran percuma, analitik corong, sokongan e-mel, dan pembantu AI (MCP).",
         "features": [
           "Semua dalam Percuma",
-          "Sambungkan pembantu AI (MCP)",
-          "Sokongan pelanggan e-mel",
-          "Bantuan dengan soalan persediaan tawaran"
+          "Bar pengumuman, pop-up, troli melekit & laci troli",
+          "Slide-over cart drawer with upsells",
+          "CSS tersuai, HTML tersuai, peraturan tersuai & pelbagai mata wang",
+          "Kandungan kedai berbilang bahasa",
+          "Cadangan AI, tambah produk & penghantaran percuma",
+          "Analitik corong, atribusi & tips pengoptimuman",
+          "Sokongan e-mel & pembantu AI (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Bagaimana kita membandingkan dengan apl lain",
-    "subheading": "Bundler, Pumper dan Kaching ialah apl diskaun kuantiti utama, manakala Bold dan Rebuy meliputi dagangan yang lebih luas. Sesetengah rancangan percuma mengehadkan hasil atau mengenakan bayaran lebih setiap bulan. BundleStack mengekalkan jenis tawaran terasnya — ditambah pelaporan asas dan A/B ujian — percuma, dengan pelan Pro pada harga $2/bulan sahaja untuk sokongan e-mel.",
+    "subheading": "Bundler, Pumper, dan Kaching memimpin tawaran teras, manakala Bold dan Rebuy merangkumi peruncitan yang lebih luas. Sesetengah pelan percuma mempunyai had mengikut hasil atau mengenakan lebih bayaran setiap bulan. BundleStack mengekalkan jenis tawaran utama — ditambah laporan asas dan ujian A/B — secara percuma, dengan Pro pada $2/bulan untuk bar pengumuman, laci troli, CSS dan HTML tersuai, naik jualan semasa checkout, cadangan AI, add-on, penghantaran percuma, dan analitik corong.",
     "columns": {
       "whatYouGet": "Apa yang anda dapat",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Harga biasa",
-        "us": "Pelan percuma; Pelan pro $2/bulan",
+        "us": "Tawaran utama Percuma selama-lamanya; Pro $2/bulan untuk kedai, checkout & analitik",
         "specialists": "Bundler: Pelan percuma (Premium $9.99/bulan, Executive $19.99/bulan); Pumper: Pelan percuma sehingga $300 hasil tambahan, dibayar $9.99–$49.99/bulan; Kaching: $14.99–$59.99/bulan",
         "suites": "Bold Bundles: harga tersuai, selalunya $29–$129/bulan; AOV suite penuh lebih mahal"
       },
       {
         "label": "Pelan percuma dan had hasil",
-        "us": "Tawaran teras secara Percuma tanpa had hasil",
+        "us": "Tawaran utama pada pelan Percuma tanpa had hasil; Pro adalah $2/bulan tetap",
         "specialists": "Pelan percuma Bundler tidak mempunyai had hasil; Pelan percuma Pumper dihadkan pada $300; Kaching tidak mempunyai rancangan percuma untuk kedai langsung",
         "suites": "Biasanya percubaan atau berbayar sahaja"
       },
@@ -200,8 +219,8 @@
         "suites": "Ya, di samping jenis promosi lain"
       },
       {
-        "label": "Halaman produk dan troli meningkat",
-        "us": "Termasuk pada Percuma",
+        "label": "Naik jualan halaman produk, troli & checkout",
+        "us": "Naik jualan halaman produk dan troli pada pelan Percuma; laci troli, checkout dan naik jualan halaman terima kasih pada Pro",
         "specialists": "Pelan percuma Bundler mempunyai peningkatan jualan halaman produk; Pumper dan Kaching selalunya mengehadkan peningkatan jualan kepada pelan berbayar",
         "suites": "Biasanya ciri utama"
       },
@@ -218,39 +237,51 @@
         "suites": "Biasanya disertakan"
       },
       {
-        "label": "Pelaporan & A/B ujian",
-        "us": "Disertakan pada Percuma: tawaran paparan, klik, tambah pada troli, penebusan dan ujian A/B peringkat",
+        "label": "Laporan, ujian A/B & analitik corong",
+        "us": "Termasuk dalam pelan Percuma: tawaran paparan, klik, tambah ke troli, penebusan, dan ujian tahap A/B. Pro menambah analitik corong, atribusi cadangan, dan cadangan pengoptimuman.",
         "specialists": "Kaching termasuk A/B ujian; Bundler analitis pada Executive ($19.99/bln); yang lain berbeza-beza",
         "suites": "Biasanya analitis, dengan A/B ujian pada rancangan yang lebih tinggi"
       },
       {
+        "label": "Penyesuaian kedai",
+        "us": "Bar pengumuman, pop-up, troli melekit, laci troli, CSS & HTML tersuai, dan peraturan tersuai pada Pro",
+        "specialists": "Berbeza; sering terhad atau dikunci untuk pelan yang lebih tinggi",
+        "suites": "Biasanya sebahagian daripada suite AOV tahap lebih tinggi"
+      },
+      {
+        "label": "Cadangan AI, tambahan & penghantaran percuma",
+        "us": "Cadangan AI, tambah produk, dan tawaran penghantaran percuma pada Pro",
+        "specialists": "Jarang termasuk dalam aplikasi diskaun kuantiti",
+        "suites": "Sering sebahagian daripada suite AOV yang lebih luas"
+      },
+      {
         "label": "Diskaun pembayaran",
-        "us": "Shopify Function — automatik, tiada kod diperlukan",
-        "specialists": "Shopify Berfungsi pada beberapa pelan; yang lain masih bergantung pada kod diskaun",
+        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
+        "specialists": "Varies; often limited or locked to higher plans",
         "suites": "Biasanya automatik"
       },
       {
-        "label": "Widget & lencana halaman produk",
-        "us": "Blok tema, benaman apl, lencana reben dan tanda nama foto",
-        "specialists": "Biasanya; lebih sedikit pilihan susun atur dan lencana",
+        "label": "AI recommendations, add-ons & free shipping",
+        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
+        "specialists": "Rarely included in quantity-break apps",
         "suites": "Biasanya, selalunya lebih banyak templat"
       },
       {
-        "label": "Shopify POS",
-        "us": "belum lagi",
-        "specialists": "Bundler dan Pumper menyokong Shopify POS; Kaching berbeza-beza",
-        "suites": "Selalunya disertakan pada rancangan yang lebih tinggi"
+        "label": "Diskaun pembayaran",
+        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
+        "specialists": "Varies; often limited or locked to higher plans",
+        "suites": "Biasanya automatik"
       },
       {
-        "label": "Sokongan e-mel",
-        "us": "Pelan pro ($2/bulan)",
-        "specialists": "Biasanya dibayar; Bundler sokongan adalah berasaskan e-mel",
-        "suites": "Biasanya peringkat yang lebih tinggi"
+        "label": "AI recommendations, add-ons & free shipping",
+        "us": "Pro ($2/bulan) dengan penyesuaian kedai, penjualan semasa checkout, cadangan AI, tambah produk, penghantaran percuma, analitik corong, dan pembantu AI (MCP)",
+        "specialists": "Rarely included in quantity-break apps",
+        "suites": "Biasanya, selalunya lebih banyak templat"
       },
       {
         "label": "Semakan dan pemasangan",
-        "us": "Penyenaraian baharu — ulasan awam masih berkembang",
-        "specialists": "Bundler 4.9★ (2,800+), Pumper 4.9★ (3,700+), Kaching 5.0★ (7,200+)",
+        "us": "Shopify Function — automatik, tiada kod diperlukan",
+        "specialists": "Shopify Berfungsi pada beberapa pelan; yang lain masih bergantung pada kod diskaun",
         "suites": "Selalunya beribu-ribu ulasan"
       }
     ],
@@ -259,7 +290,7 @@
     "winsTitle": "Di mana BundleStack menang",
     "wins": [
       "Pelan percuma tanpa had hasil untuk pecahan kuantiti, BOGO, hadiah percuma, adunan & padanan, pembina himpunan, jual beli troli dan kupon.",
-      "Pro ialah $2/bulan untuk sokongan e-mel — lebih rendah daripada Bundler Premium ($9.99), Pumper ($9.99–$49.99) dan Kaching ($14.99–$59.99).",
+      "Pro adalah $2/bulan untuk penyesuaian kedai, penjualan tambahan semasa pembayaran, cadangan AI, tambahan produk, penghantaran percuma, analitik corong, sokongan e-mel, dan pembantu AI (MCP) — lebih rendah daripada Bundler Premium ($9.99), Pumper ($9.99–$49.99), dan Kaching ($14.99–$59.99).",
       "Pelaporan peringkat tawaran dan ujian A/B asas disertakan pada Percuma, tidak terkunci di belakang peringkat yang lebih tinggi.",
       "Diskaun dikenakan secara automatik semasa pembayaran melalui Shopify Function, bukan kod yang perlu dimasukkan oleh pembeli.",
       "Pentadbir kekal kecil: pilih produk, tetapkan peringkat, buat siaran langsung — dan nyahpasang mengalih keluar diskaun BundleStack yang dibuat."

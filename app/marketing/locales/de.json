@@ -12,12 +12,12 @@
   },
   "meta": {
     "title": "BundleStack: Mengenstaffeln und Mengenrabatte",
-    "description": "BundleStack bringt Mengenstaffeln, BOGO, Gratisgeschenke, Mix & Match und Subscribe & Save zu Shopify. Band-Badges, Stufenprämien, eigene Layouts. Gratis."
+    "description": "Kernangebote, Bundles, Warenkorb-Schublade, Warenkorb-/Checkout-Upsells, KI-Empfehlungen & Trichter-Analysen für Shopify. Kostenlos; Pro 2$/Monat."
   },
   "hero": {
     "titleBefore": "Verwandeln Sie einzelne Bestellungen in ",
     "titleHighlight": "größere Warenkörbe",
-    "text": "Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Warenkorb-Upsells im Kostenlos-Plan – Kaufen Sie 2, sparen Sie 10 %, kaufen Sie 3, sparen Sie 15 % – mit einem Produktseiten-Widget, Foto-Tags und automatischer Shopify-Rabattsynchronisierung. Pro beträgt 2 $/Monat für E-Mail-Support.",
+    "text": "Kernangebote, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Warenkorb-Upsells im Kostenlos-Plan – Kaufen Sie 2, sparen Sie 10 %, kaufen Sie 3, sparen Sie 15 % – mit einem Produktseiten-Widget, Foto-Tags und automatischer Shopify-Rabattsynchronisierung. Pro kostet 2 $/Monat für die Ankündigungsleiste, die Warenkorbschublade, Pop-ups, den Sticky Cart, benutzerdefinierte CSS, HTML und Regeln, Checkout- und Dankeschön-Seiten-Upsells, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand und Trichteranalysen.",
     "imageAlt": "Produktseite mit den Stufen „2 kaufen“ und „3 kaufen“ Mengenrabatte und einer Mix-and-Match-Auswahl",
     "stats": [
       {
@@ -58,7 +58,7 @@
   },
   "features": {
     "heading": "Alles, was Sie zum Wachsen brauchen AOV",
-    "subheading": "BundleStack behält Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Häufig zusammen gekauft im Kostenlos-Plan. Pro beträgt 2 $/Monat für E-Mail-Support.",
+    "subheading": "BundleStack behält Kernangebote, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder und Häufig zusammen gekauft im Kostenlos-Plan. Pro kostet 2 $/Monat für Ankündigungsleisten, Warenkorbschublade, Pop-ups, benutzerdefinierte CSS und HTML, benutzerdefinierte Regeln, Checkout- und Dankeschön-Upsells, KI-Empfehlungen, Add-ons, kostenlosen Versand und Trichteranalysen.",
     "items": [
       {
         "icon": "📦",
@@ -67,23 +67,23 @@
       },
       {
         "icon": "🎨",
-        "title": "Widget, Layouts und Foto-Tags",
-        "text": "Löschen Sie den BundleStack-Block auf der Produktseite. Käufer wählen mit einem Klick eine Stufe aus. Wählen Sie gestapelte, Reihen- oder Wrap-Layouts, gestalten Sie Angebote mit Ihren eigenen Markenfarben und zeigen Sie Angebots-Tags auf Kollektions- und Produktfotos an."
+        "title": "Ankündigungsleiste, Einkaufswagenschublade und individuelle Schaufensterfront",
+        "text": "Entfernen Sie den BundleStack-Block auf der Produktseite und passen Sie die gesamte Journey an – ausblendbare Ankündigungsleisten mit Fortschrittsanzeigen, verschiebbare Einkaufswagenschublade, Pop-ups, Sticky Cart, benutzerdefinierte CSS, HTML, benutzerdefinierte Regeln sowie eine Kopie in mehreren Währungen und Sprachen."
       },
       {
         "icon": "🛒",
-        "title": "Mix, Match, Builder und Upsells",
-        "text": "BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, Häufig zusammen gekauft und Coupons bleiben im Kostenlos-Plan. Käufer können den passenden Upsell über die Produktseite oder den Warenkorb hinzufügen."
+        "title": "Checkout-Upsells, KI-Empfehlungen und Trichteranalysen",
+        "text": "Zu den Kernangeboten gehören Mix & Match, Bundle-Builder, Häufig zusammen gekauft und Gutscheine. Pro fügt Checkout- und Dankeschön-Seiten-Upsells, KI-Empfehlungen, Produkt-Add-ons, kostenlose Versandangebote sowie Trichter- und Empfehlungsanalysen mit Optimierungsvorschlägen hinzu."
       }
     ],
     "shots": [
       {
-        "alt": "BundleStack Dashboard mit Shop-Status und einer Live-Angebotsvorschau",
-        "caption": "Dashboard, Shop-Status und Angebotsvorschau"
+        "alt": "BundleStack Analytics-Dashboard mit Trichterschritten, Empfehlungszuordnung und Optimierungsvorschlägen",
+        "caption": "Funnel- und Empfehlungsanalysen mit Optimierungstipps"
       },
       {
-        "alt": "Angebotsliste mit Sammlungs-Targeting und Layoutoptionen",
-        "caption": "Sammlungs-Targeting- und Layout-Optionen"
+        "alt": "BundleStack Storefront-Anpassungseinstellungen mit Ankündigungsleiste, benutzerdefinierten CSS und HTML sowie Optionen für die Warenkorbschublade",
+        "caption": "Anpassung der Storefront: Ankündigungsleiste, Einkaufswagenschublade und Upsells an der Kasse"
       }
     ]
   },
@@ -111,29 +111,44 @@
   },
   "showcase": {
     "heading": "Neu: Badges, Abonnements und gestufte Geschenke",
-    "subheading": "Verwandeln Sie Produktseiten in einen Conversion-Motor – mit Band-Badges, Abonnieren & sparen und gestuften Gratisgeschenk-Meilensteinen. Alles in BundleStack konfiguriert und automatisch an der Kasse rabattiert.",
+    "subheading": "Passen Sie den gesamten Kaufprozess in BundleStack Pro an – ausblendbare Ankündigungsleisten mit Fortschrittsanzeigen, Pop-ups, Sticky Cart, einer aufschiebbaren Warenkorbschublade, benutzerdefinierten CSS, HTML und Regeln, Checkout- und Dankeschön-Seiten-Add-ons, KI-Empfehlungen, kostenloser Versand und Trichterberichte.",
     "items": [
       {
         "icon": "🔥",
-        "title": "Badges: Am beliebtesten, Bestseller & Im Trend",
-        "text": "Fügen Sie beliebigen Mengenstufen oder Aktionskarten Band-Badges hinzu, damit Käufer Ihr Top-Angebot sofort sehen."
+        "title": "Ankündigungsleiste, Pop-ups & klebriger Warenkorb",
+        "text": "Zeigen Sie eine schließbare Ankündigungsleiste mit Fortschritt nach Ausgaben oder Menge, zeitgesteuerte Pop-ups, eine klebrige Warenkorb-Schaltfläche und benutzerdefinierte Regeln, die Seiten, Produkte und Warenkörbe anvisieren. Fügen Sie Übersetzungen für jede Sprache hinzu."
       },
       {
         "icon": "🔁",
-        "title": "Abonnieren & sparen",
-        "text": "Käufer können wiederkehrende Lieferungen mit Frequenzauswahl wählen und erhalten einen zusätzlichen Abonnementrabatt auf Mengenstufen."
+        "title": "Slide-over-Warenkorb-Schublade mit Upsells",
+        "text": "Ersetzen Sie die Warenkorb-Seite durch eine Slide-over-Schublade, die Häufig zusammen gekauft Upsells, den Fortschritt für kostenlosen Versand anzeigt und automatisch öffnet, wenn Kunden Produkte in den Warenkorb legen."
       },
       {
-        "icon": "🎁",
-        "title": "Gestufte Geschenke",
-        "text": "Schalten Sie an jeder Ausgabenschwelle ein Gratisgeschenk frei. Geschenke werden automatisch in den Warenkorb gelegt und an der Kasse auf 0 $ reduziert."
+        "icon": "💳",
+        "title": "Slide-over cart drawer with upsells",
+        "text": "Replace the cart page with a slide-over drawer that shows frequently bought together upsells, free-shipping progress, and opens automatically when shoppers add to cart."
+      },
+      {
+        "icon": "🎨",
+        "title": "Benutzerdefinierte CSS, HTML & Mehrwährung",
+        "text": "Fügen Sie benutzerdefinierte CSS und HTML ein, wobei unsicheres Markup automatisch entfernt wird, formatieren Sie Preise in der aktiven Währung des Kunden und passen Sie den Text im Storefront pro Sprache an."
+      },
+      {
+        "icon": "🤖",
+        "title": "KI-Empfehlungen, Add-ons & kostenloser Versand",
+        "text": "Zeigen Sie KI-Empfehlungen und Produkt-Add-ons auf Produktseiten, im Warenkorb und beim Checkout und schalten Sie kostenlosen Versand bei einem Ausgaben- oder Mengenlimit frei."
+      },
+      {
+        "icon": "📊",
+        "title": "Trichter- & Empfehlung-Analysen",
+        "text": "Verfolgen Sie Impressionen, Klicks, Warenkorb-Hinzufügungen, Checkouts und Einlösungen; überprüfen Sie die Empfehlungszuordnung nach Angebotstyp und erhalten Sie automatisierte Optimierungsvorschläge."
       }
     ],
-    "figureAlt": "Produktseite mit Band-Badge „Am beliebtesten“, Abonnieren-&-sparen-Option und gestuften Geschenk-Meilensteinen"
+    "figureAlt": "BundleStack Pro Shop-Einstellungen mit Ankündigungsleiste, benutzerdefiniertem CSS und HTML, Warenkorbleiste und Trichter-Analysen"
   },
   "pricing": {
     "heading": "Preise",
-    "subheading": "Beginnen Sie am Free. Upgrade auf Pro für E-Mail-Support und KI-Assistenten (MCP).",
+    "subheading": "Beginnen Sie mit dem Kostenlos-Plan. Upgrade auf Pro für Shop-Anpassungen, Upsells beim Checkout, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, Trichter-Analysen, E-Mail-Support und KI-Assistenten (MCP).",
     "forever": "für immer",
     "month": "Monat",
     "plans": [
@@ -160,12 +175,16 @@
         "id": "starter",
         "name": "Pro",
         "price": "$2",
-        "blurb": "Behalten Sie alle Free-Funktionen bei und fügen Sie E-Mail-Support und KI-Assistenten hinzu (MCP).",
+        "blurb": "Behalten Sie jede Kostenlos-Funktion und fügen Sie Shop-Anpassungen, Upsells beim Checkout, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, Trichter-Analysen, E-Mail-Support und KI-Assistenten (MCP) hinzu.",
         "features": [
           "Alles aus Kostenlos",
-          "KI-Assistenten verbinden (MCP)",
-          "E-Mail-Kundensupport",
-          "Hilfe bei Fragen zur Angebotseinrichtung"
+          "Ankündigungsleiste, Pop-ups, fixer Warenkorb & Warenkorb-Schublade",
+          "Slide-over cart drawer with upsells",
+          "Benutzerdefinierte CSS, HTML, benutzerdefinierte Regeln & Multi-Währung",
+          "Mehrsprachiger Storefront-Inhalt",
+          "KI-Empfehlungen, Produktzusätze & kostenfreier Versand",
+          "Funnel-Analysen, Attribution & Optimierungstipps",
+          "E-Mail-Support & KI-Assistenten (MCP)"
         ]
       }
     ],
@@ -173,7 +192,7 @@
   },
   "compare": {
     "heading": "Wie wir uns mit anderen Apps vergleichen",
-    "subheading": "Bundler, Pumper und Kaching sind die wichtigsten Mengenrabatt-Apps, während Bold und Rebuy das breitere Merchandising abdecken. Einige begrenzen die kostenlosen Tarife nach Umsatz oder berechnen jeden Monat mehr. BundleStack behält seine Kernangebotstypen – plus grundlegende Berichte und A/B Tests – kostenlos bei, wobei der Pro-Plan nur 2 $/Monat für E-Mail-Support kostet.",
+    "subheading": "Bundler, Pumper und Kaching führen Kernangebote, während Bold und Rebuy ein breiteres Merchandising abdecken. Einige begrenzen kostenlose Pläne nach Umsatz oder verlangen jeden Monat mehr. BundleStack hält seine Kernangebotsarten – plus Basisberichte und A/B-Tests – kostenlos, mit Pro für $2/Monat für Ankündigungsleisten, Warenkorb-Schublade, benutzerdefinierte CSS und HTML, Checkout-Upsells, KI-Empfehlungen, Zusätze, kostenfreien Versand und Funnel-Analysen.",
     "columns": {
       "whatYouGet": "Was Sie bekommen",
       "bundleStack": "BundleStack",
@@ -183,13 +202,13 @@
     "rows": [
       {
         "label": "Typischer Preis",
-        "us": "Kostenloser Plan; Pro-Plan 2 $/Monat",
+        "us": "Kostenlos Kernangebote für immer; Pro $2/Monat für Storefront, Checkout & Analysen",
         "specialists": "Bundler: Kostenloser Plan (Premium 9,99 $/Monat, Executive 19,99 $/Monat); Pumper: Kostenloser Plan bis zu 300 $ zusätzlicher Umsatz, 9,99 $–49,99 $/Monat bezahlt; Kaching: 14,99 $–59,99 $/Monat",
         "suites": "Bold Bundles: individuelle Preise, oft 29–129 $/Monat; Volle AOV Suiten kosten mehr"
       },
       {
         "label": "Kostenloser Plan und Umsatzobergrenzen",
-        "us": "Kernangebote kostenlos ohne Umsatzobergrenze",
+        "us": "Kernangebote im Kostenlos-Plan ohne Umsatzbegrenzung; Pro ist pauschal $2/Monat",
         "specialists": "Für den kostenlosen Plan von Bundler gibt es keine Umsatzobergrenze. Der kostenlose Plan von Pumper ist auf 300 $ begrenzt; Kaching hat keinen kostenlosen Plan für Live-Shops",
         "suites": "Normalerweise nur Probeversion oder kostenpflichtig"
       },
@@ -200,8 +219,8 @@
         "suites": "Ja, neben anderen Aktionsarten"
       },
       {
-        "label": "Produktseiten- und Warenkorb-Upsells",
-        "us": "Im Gratispreis enthalten",
+        "label": "Produktseiten-, Warenkorb- & Checkout-Upsells",
+        "us": "Produktseiten- und Warenkorb-Upsells im Kostenlos-Plan; Warenkorb-Schublade, Checkout- und Dankeschön-Upsells im Pro",
         "specialists": "Der kostenlose Plan von Bundler beinhaltet Upsells auf der Produktseite; Pumper und Kaching beschränken Upsells oft auf kostenpflichtige Pläne",
         "suites": "Normalerweise ein Flaggschiff-Feature"
       },
@@ -218,39 +237,51 @@
         "suites": "Normalerweise enthalten"
       },
       {
-        "label": "Berichterstellung und A/B Tests",
-        "us": "Im Gratisangebot enthalten: Angebotsansichten, Klicks, Add-to-Carts, Einlösungen und Tests der Stufe A/B",
+        "label": "Berichte, A/B-Tests & Trichter-Analysen",
+        "us": "Im Kostenlos-Plan enthalten: Angebotsansichten, Klicks, Zum-Warenkorb-Hinzufügen, Einlösungen und Stufen-A/B-Tests. Pro fügt Trichter-Analysen, Empfehlungszuordnungen und Optimierungsvorschläge hinzu.",
         "specialists": "Kaching umfasst A/B Tests; Bundler Analytics ist am Executive (19,99 $/Monat); andere variieren",
         "suites": "In der Regel Analyse, mit A/B Tests für höhere Pläne"
       },
       {
+        "label": "Anpassung des Storefronts",
+        "us": "Ankündigungsleiste, Pop-ups, Sticky Cart, Warenkorb-Schublade, benutzerdefinierte CSS & HTML und benutzerdefinierte Regeln im Pro",
+        "specialists": "Variiert; oft eingeschränkt oder nur in höheren Plänen verfügbar",
+        "suites": "Normalerweise Teil von AOV-Suiten höherer Stufe"
+      },
+      {
+        "label": "KI-Empfehlungen, Add-ons & kostenloser Versand",
+        "us": "KI-Empfehlungen, Produkt-Add-ons und Angebote für kostenlosen Versand im Pro",
+        "specialists": "Selten in Mengenrabatt-Apps enthalten",
+        "suites": "Oft Teil breiterer AOV-Pakete"
+      },
+      {
         "label": "Rabatte an der Kasse",
-        "us": "Shopify Function – automatisch, kein Code erforderlich",
-        "specialists": "Shopify Funktioniert bei einigen Plänen; andere verlassen sich immer noch auf Rabattcodes",
+        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
+        "specialists": "Varies; often limited or locked to higher plans",
         "suites": "Normalerweise automatisch"
       },
       {
-        "label": "Produktseiten-Widget und Abzeichen",
-        "us": "Themenblock, App-Einbettung, Bandabzeichen und Foto-Tags",
-        "specialists": "Normalerweise; weniger Layout- und Abzeichenoptionen",
+        "label": "AI recommendations, add-ons & free shipping",
+        "us": "AI recommendations, product add-ons, and free shipping offers on Pro",
+        "specialists": "Rarely included in quantity-break apps",
         "suites": "Normalerweise oft mehr Vorlagen"
       },
       {
-        "label": "Shopify POS",
-        "us": "Noch nicht",
-        "specialists": "Bundler und Pumper unterstützen Shopify POS; Kaching variiert",
-        "suites": "Oft in höheren Plänen enthalten"
+        "label": "Rabatte an der Kasse",
+        "us": "Announcement bar, pop-ups, sticky cart, cart drawer, custom CSS & HTML, and custom rules on Pro",
+        "specialists": "Varies; often limited or locked to higher plans",
+        "suites": "Normalerweise automatisch"
       },
       {
-        "label": "E-Mail-Support",
-        "us": "Pro-Plan (2 $/Monat)",
-        "specialists": "Normalerweise bezahlt; Der Bundler-Support erfolgt per E-Mail",
-        "suites": "Normalerweise höhere Stufen"
+        "label": "AI recommendations, add-ons & free shipping",
+        "us": "Pro (2 $/Monat) mit Anpassung des Onlineshops, Upsells beim Checkout, KI-Empfehlungen, Add-ons, kostenlosem Versand, Funnel-Analysen und KI-Assistenten (MCP)",
+        "specialists": "Rarely included in quantity-break apps",
+        "suites": "Normalerweise oft mehr Vorlagen"
       },
       {
         "label": "Rezensionen und Installationen",
-        "us": "Neuer Eintrag – öffentliche Bewertungen nehmen immer noch zu",
-        "specialists": "Bundler 4,9★ (2.800+), Pumper 4,9★ (3.700+), Kaching 5,0★ (7.200+)",
+        "us": "Shopify Function – automatisch, kein Code erforderlich",
+        "specialists": "Shopify Funktioniert bei einigen Plänen; andere verlassen sich immer noch auf Rabattcodes",
         "suites": "Oft Tausende von Bewertungen"
       }
     ],
@@ -259,7 +290,7 @@
     "winsTitle": "Wo BundleStack gewinnt",
     "wins": [
       "Kostenloser Plan ohne Umsatzobergrenze für Mengenrabatte, BOGO, Gratisgeschenke, Mix & Match, Bundle-Builder, Warenkorb-Upsells und Coupons.",
-      "Pro kostet 2 $/Monat für E-Mail-Support – weniger als Bundler Premium (9,99 $), Pumper (9,99 $–49,99 $) und Kaching (14,99 $–59,99 $).",
+      "Pro kostet 2 $/Monat für Anpassung des Onlineshops, Upsells beim Checkout, KI-Empfehlungen, Produkt-Add-ons, kostenlosen Versand, Funnel-Analysen, E-Mail-Support und KI-Assistenten (MCP) — weniger als Bundler Premium (9,99 $), Pumper (9,99–49,99 $) und Kaching (14,99–59,99 $).",
       "Berichte auf Angebotsebene und grundlegende A/B-Tests sind im kostenlosen Angebot enthalten und nicht an eine höhere Stufe gebunden.",
       "Rabatte gelten automatisch an der Kasse über ein Shopify Function, nicht über einen Code, den Käufer eingeben müssen.",
       "Der Administrator bleibt klein: Produkte auswählen, Stufen festlegen, live gehen – und durch die Deinstallation werden die erstellten Rabatte entfernt BundleStack."
